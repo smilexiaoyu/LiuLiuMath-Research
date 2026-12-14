@@ -31,4 +31,5 @@ Use an independent toolchain and lockfile if a future work needs source hosted
 here. This repository does not impose one Lean environment on linked projects.
 Do not add manuscripts that are not approved for release, compiled objects,
 dependency caches, routine build logs or working notes. The root license
-applies to the new catalog content and scripts, not to works linked elsewhere.
+applies to the catalog content and scripts only. Verification sources retain
+their original licenses and notices, including third-party notices.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.1.0",
+  "catalog_version": "0.2.0",
   "works": [
     {
       "id": "pisot-substitution",
@@ -54,6 +54,42 @@
         "document": "https://github.com/smilexiaoyu/erdos-193-five-step/blob/047cb481c572fade06afa8fe6a9471058c9864c7/README.md",
         "proof": "https://github.com/smilexiaoyu/erdos-193-five-step/tree/047cb481c572fade06afa8fe6a9471058c9864c7/project",
         "verification": "https://github.com/smilexiaoyu/erdos-193-five-step/blob/047cb481c572fade06afa8fe6a9471058c9864c7/README.md"
+      }
+    },
+    {
+      "id": "higher-dimensional-pisot-76",
+      "title": "Higher-dimensional Pisot Conjecture 7.6: an aperiodic counterexample",
+      "title_zh": "高维 Pisot 猜想 7.6：完全非周期反例",
+      "claim": "Four planar prototiles give a completely aperiodic legal hull whose translation spectrum is not pure discrete.",
+      "claim_zh": "四种二维原型瓦片构成反例：每个合法铺砌都无非零平移周期，但平移谱不是纯离散。",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-76/README.md",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-76/verification/Formal/AFullFinal.lean#L27",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-76/verification"
+      }
+    },
+    {
+      "id": "higher-dimensional-pisot-79",
+      "title": "Higher-dimensional homological Pisot Conjecture 7.9: a planar counterexample",
+      "title_zh": "高维同调 Pisot 猜想 7.9：二维反例",
+      "claim": "A planar substitution on 24 marked rectangles has the predicted Čech cohomology dimension, but its translation spectrum is not pure discrete.",
+      "claim_zh": "24 种带标记的二维矩形瓦片给出同调反例：Čech 上同调维数达到猜想要求，但平移谱不是纯离散。",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-79/README.md",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-79/verification/src/OriginalEndpoints.lean#L34",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-79/verification"
       }
     }
   ]

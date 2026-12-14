@@ -3,6 +3,14 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.2.0
+
+- Added separate source and verification entries for the planar counterexamples
+  to higher-dimensional Pisot Conjecture 7.6 and homological Conjecture 7.9.
+- The 7.9 package contains the complete frozen source closure. Its verification
+  summary distinguishes source recovery from the recorded Lean 4.36.0
+  verification on macOS arm64.
+
 ## Catalog v0.1.0
 
 - Initial entries: general irreducible Pisot substitutions, four-integer

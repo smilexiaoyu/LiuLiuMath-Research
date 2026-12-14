@@ -8,6 +8,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 STATUS = {
+    "in-catalog": ("Lean; source in this repository", "Lean；复验源码在本仓"),
     "in-paperlib": ("Lean; included in PaperLib", "Lean；已被 PaperLib 收录"),
     "external-source": ("Lean; external source", "Lean；证明在独立仓库"),
 }
@@ -53,7 +54,7 @@ def render(cfg, chinese):
           "[English](README.md) · [引用](CITATION.cff) · [版本记录](HISTORY.md)",
           "",
           "Chunqing Liu、Chuyu Liu的数学成果公开目录。",
-          "每项列出准确结论、边界、固定版本及复验入口。原论文和证明保留在各自的源仓库。",
+          "每项列出准确结论、边界、固定版本及复验入口。原稿保留在各自的源仓库，部分复验源码可在本仓获取。",
           "",
           "| 成果 | 本版本证明了什么 | 证据状态 |",
         ]
@@ -64,8 +65,8 @@ def render(cfg, chinese):
           "[中文](README.zh-CN.md) · [Citation](CITATION.cff) · [Release history](HISTORY.md)",
           "",
           "A public index of mathematical results by Chunqing Liu and Chuyu Liu.",
-          "Each entry states its scope and links to a fixed manuscript, proof and verification",
-          "entry point. The original works remain in their own repositories.",
+          "Each entry states its scope and links to a fixed result description, proof and verification",
+          "entry point. Selected verification sources are hosted here.",
           "",
           "| Result | What this version proves | Evidence |",
         ]
