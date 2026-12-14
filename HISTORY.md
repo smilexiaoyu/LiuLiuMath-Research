@@ -3,6 +3,13 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.3.0
+
+- Added the English v1.0 preprint and Lean verification of transcendence for
+  periodic-directive Arnoux–Rauzy words over algebraic bases.
+- The catalog pins the preprint and proof to one commit. The manuscript uses
+  CC BY 4.0; Lean verification sources retain Apache-2.0.
+
 ## Catalog v0.2.0
 
 - Added separate source and verification entries for the planar counterexamples

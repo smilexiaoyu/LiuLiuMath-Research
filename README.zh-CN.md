@@ -12,6 +12,7 @@ Chunqing Liu、Chuyu Liu的数学成果公开目录。
 | [Erdős #193：三维五种步向量](works/erdos-193/README.md) | 三维整数格上五种固定步向量足够，三种不够。本版证明最少为四或五，未判定四种是否可行。 | Lean；证明在独立仓库 |
 | [高维 Pisot 猜想 7.6：完全非周期反例](works/higher-dimensional-pisot-76/README.md) | 四种二维原型瓦片构成反例：每个合法铺砌都无非零平移周期，但平移谱不是纯离散。 | Lean；复验源码在本仓 |
 | [高维同调 Pisot 猜想 7.9：二维反例](works/higher-dimensional-pisot-79/README.md) | 24 种带标记的二维矩形瓦片给出同调反例：Čech 上同调维数达到猜想要求，但平移谱不是纯离散。 | Lean；复验源码在本仓 |
+| [周期指令 Arnoux–Rauzy 词的超越性](works/periodic-ar-transcendence/README.md) | 周期指令涵盖全部字母时，任意非恒定整数编码在任意模大于 1 的复代数底数中都给出超越数。 | Lean；复验源码在本仓 |
 
 引用单项成果时，请使用成果页所列论文与固定提交，而非总仓的 main。
 代码内核核验、上游收录和同行评审是不同的状态。

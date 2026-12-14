@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.2.0",
+  "catalog_version": "0.3.0",
   "works": [
     {
       "id": "pisot-substitution",
@@ -90,6 +90,24 @@
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-79/README.md",
         "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-79/verification/src/OriginalEndpoints.lean#L34",
         "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-79/verification"
+      }
+    },
+    {
+      "id": "periodic-ar-transcendence",
+      "title": "Transcendence of periodic-directive Arnoux–Rauzy words",
+      "title_zh": "周期指令 Arnoux–Rauzy 词的超越性",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Every nonconstant integer coding of a covering periodic Arnoux–Rauzy directive gives a transcendental value in every complex algebraic base of modulus greater than one.",
+      "claim_zh": "周期指令涵盖全部字母时，任意非恒定整数编码在任意模大于 1 的复代数底数中都给出超越数。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/f510b30e3fdba6b816a66bd8cdfb68877afff5ee/works/periodic-ar-transcendence/paper/Periodic-AR-Transcendence-Revised.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/f510b30e3fdba6b816a66bd8cdfb68877afff5ee/works/periodic-ar-transcendence/verification/Papers/periodic_ar_algebraic_transcendence/Main.lean",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/f510b30e3fdba6b816a66bd8cdfb68877afff5ee/works/periodic-ar-transcendence/verification"
       }
     }
   ]
