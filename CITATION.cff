@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this record for the catalog. To cite an individual mathematical result, use the fixed work and proof versions on its result page."
+title: "LiuLiuMath Research"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Chunqing
+  - family-names: Liu
+    given-names: Chuyu
+version: "0.1.0"
+url: "https://github.com/smilexiaoyu/LiuLiuMath-Research"
+repository-code: "https://github.com/smilexiaoyu/LiuLiuMath-Research"
+license: Apache-2.0

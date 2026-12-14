@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "catalog_version": "0.1.0",
+  "works": [
+    {
+      "id": "pisot-substitution",
+      "title": "Irreducible Pisot substitutions",
+      "title_zh": "一般不可约 Pisot 代换",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Pure discrete spectrum for the two-sided shift and the real Perron suspension over any finite nonempty alphabet.",
+      "claim_zh": "任意有限非空字母表上的不可约 Pisot 代换：双向移位与正 Perron 瓦长实悬挂流均有纯离散谱。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-paperlib",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/pisot-substitution-paper/blob/df590834239dcfa8c9e170946674a1c7f51c48e6/main.pdf",
+        "proof": "https://github.com/google-deepmind/formal-papers/blob/c563da3cfb34c6d5f92a43ef54308b0029b3ff4e/PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum.lean#L350-L450",
+        "verification": "https://github.com/google-deepmind/formal-papers/blob/c563da3cfb34c6d5f92a43ef54308b0029b3ff4e/PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum.lean#L350-L450"
+      }
+    },
+    {
+      "id": "four-integer-avoidance",
+      "title": "Additive-square avoidance on four integers",
+      "title_zh": "四整数加法平方规避",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Four integers suffice for an infinite additive-square-free word; three do not.",
+      "claim_zh": "四个正整数足够构造无限加法平方规避词，三个整数不够。本条不主张数值直径最优。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "external-source",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/four-integers-additive-square-free/tree/144d71ea821b871700de7f1a595cbfeec4bdabb6/paper",
+        "proof": "https://github.com/smilexiaoyu/four-integers-additive-square-free/blob/144d71ea821b871700de7f1a595cbfeec4bdabb6/verification/lean/R29/lean/src/FourPositive.lean#L134-L138",
+        "verification": "https://github.com/smilexiaoyu/four-integers-additive-square-free/tree/144d71ea821b871700de7f1a595cbfeec4bdabb6/verification/lean/R29"
+      }
+    },
+    {
+      "id": "erdos-193",
+      "title": "Erdős #193: five step types in three dimensions",
+      "title_zh": "Erdős #193：三维五种步向量",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Five fixed integer steps suffice; three do not. This release proves a minimum of either four or five.",
+      "claim_zh": "三维整数格上五种固定步向量足够，三种不够。本版证明最少为四或五，未判定四种是否可行。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "external-source",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/erdos-193-five-step/blob/047cb481c572fade06afa8fe6a9471058c9864c7/README.md",
+        "proof": "https://github.com/smilexiaoyu/erdos-193-five-step/tree/047cb481c572fade06afa8fe6a9471058c9864c7/project",
+        "verification": "https://github.com/smilexiaoyu/erdos-193-five-step/blob/047cb481c572fade06afa8fe6a9471058c9864c7/README.md"
+      }
+    }
+  ]
+}
