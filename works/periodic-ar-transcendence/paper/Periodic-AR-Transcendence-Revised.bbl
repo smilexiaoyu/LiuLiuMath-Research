@@ -1,0 +1,83 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{AB}
+Boris Adamczewski and Yann Bugeaud, \emph{On the complexity of algebraic
+  numbers {I}. {Expansions} in integer bases}, Ann. of Math. (2) \textbf{165}
+  (2007), no.~2, 547--565, \url{https://doi.org/10.4007/annals.2007.165.547}.
+
+\bibitem{AD}
+Artur Avila and Vincent Delecroix, \emph{Some monoids of {Pisot} matrices}, New
+  Trends in One-Dimensional Dynamics (Maria~Jos{\'e} Pacifico and Pablo
+  Guarino, eds.), Springer Proc. Math. Stat., vol. 285, Springer, Cham, 2019,
+  \url{https://doi.org/10.1007/978-3-030-16833-9_3}. Preprint
+  arXiv:1506.03692v1; theorem numbering cited here refers to that version,
+  pp.~21--30.
+
+\bibitem{FM}
+S{\'e}bastien Ferenczi and Christian Mauduit, \emph{Transcendence of numbers
+  with a low complexity expansion}, J. Number Theory \textbf{67} (1997), no.~2,
+  146--161, \url{https://doi.org/10.1006/jnth.1997.2175}.
+
+\bibitem{KLOSW24}
+Pavol Kebis, Florian Luca, Jo{\"e}l Ouaknine, Andrew Scoones, and James
+  Worrell, \emph{On transcendence of numbers related to {Sturmian} and
+  {Arnoux--Rauzy} words}, 51st International Colloquium on Automata, Languages,
+  and Programming ({ICALP} 2024) (Karl Bringmann, Martin Grohe, Gabriele
+  Puppis, and Ola Svensson, eds.), Leibniz Int. Proc. Inform., vol. 297,
+  Schloss Dagstuhl--Leibniz-Zentrum f{\"u}r Informatik, Dagstuhl, 2024,
+  \url{https://doi.org/10.4230/LIPIcs.ICALP.2024.144}, pp.~144:1--144:15.
+
+\bibitem{KLOSW}
+\bysame, \emph{Transcendence for {Pisot} morphic words over an algebraic base},
+  Ergodic Theory Dynam. Systems \textbf{46} (2026), no.~12, 3025--3046,
+  \url{https://doi.org/10.1017/etds.2026.10324}.
+
+\bibitem{Frozen}
+Chunqing Liu and Chuyu Liu, \emph{Periodic-directive {Arnoux--Rauzy}
+  transcendence: frozen {Lean} 4.36.0 proof package}, Unpublished accompanying
+  source archive, \path{Periodic-AR-Lean436.zip}, 2026, Source identity,
+  theorem correspondence, and the original verification receipts are specified
+  in Appendix~\ref{app:formalization} and the accompanying correspondence
+  table.
+
+\bibitem{LiuLiu}
+\bysame, \emph{Pure discrete spectrum of {Pisot} substitutions: real suspension
+  flow and native coincidence interfaces}, Lean source in PaperLib, fixed
+  commit \texttt{6fbdced1be1cb1154052f19f5ca64052e32dc819}, 2026,
+  \path{PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum.lean}
+  and its dependencies.
+  \url{https://github.com/google-deepmind/formal-papers/tree/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution}.
+
+\bibitem{RZ}
+Rebecca~N. Risley and Luca~Q. Zamboni, \emph{A generalization of {Sturmian}
+  sequences: Combinatorial structure and transcendence}, Acta Arith.
+  \textbf{95} (2000), no.~2, 167--184,
+  \url{https://doi.org/10.4064/aa-95-2-167-184}.
+
+\bibitem{Schlickewei}
+Hans~Peter Schlickewei, \emph{Die {$p$}-adische {Verallgemeinerung} des
+  {Satzes} von {Thue--Siegel--Roth--Schmidt}}, J. Reine Angew. Math.
+  \textbf{288} (1976), 86--105, \url{https://doi.org/10.1515/crll.1976.288.86}.
+
+\bibitem{SchmidtST}
+Wolfgang~M. Schmidt, \emph{Norm form equations}, Ann. of Math. (2) \textbf{96}
+  (1972), no.~3, 526--551, \url{https://doi.org/10.2307/1970824}.
+
+\bibitem{SeoSteiner}
+Jihyuk Seo and Wolfgang Steiner, \emph{Transcendence of dendric beta-expansions
+  with pure discrete spectrum}, 2026, Preprint, arXiv:2610.00856v2, 19 October
+  2026. \url{https://arxiv.org/abs/2610.00856v2}.
+
+\bibitem{SS}
+V.~F. Sirvent and B.~Solomyak, \emph{Pure discrete spectrum for one-dimensional
+  substitution systems of {Pisot} type}, Canad. Math. Bull. \textbf{45} (2002),
+  no.~4, 697--710, \url{https://doi.org/10.4153/CMB-2002-062-3}.
+
+\end{thebibliography}

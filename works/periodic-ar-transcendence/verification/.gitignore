@@ -1,0 +1,28 @@
+# Lake build artifacts and dependency checkouts
+/.lake
+*.olean
+*.olean.server
+*.olean.private
+*.ilean
+*.trace
+*.hash
+*.tmp
+
+# Never commit raw upstream manuscripts (staged locally only)
+/.source
+/source/
+
+# Scratch / disallowed files
+.gemini/
+PROGRESS.md
+Papers/*/PROGRESS.md
+ERRATA*.md
+Papers/*/ERRATA*.md
+__pycache__/
+*.pyc
+
+# Local verification evidence is distributed separately
+/.verification/
+/audit/
+*.ndjson
+*.log

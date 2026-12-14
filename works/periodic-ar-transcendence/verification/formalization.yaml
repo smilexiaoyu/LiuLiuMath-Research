@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "periodic-ar-algebraic-transcendence"
+  description: "Formalization of Theorem 1.1 of Transcendence of Periodic-Directive Arnoux--Rauzy Words over Algebraic Bases."
+  authors:
+    - "Chunqing Liu"
+    - "Chuyu Liu"
+  license: "Apache-2.0"
+  lean_toolchain: "leanprover/lean4:v4.36.0"
+
+sources:
+  - title: "Transcendence of Periodic-Directive Arnoux--Rauzy Words over Algebraic Bases"
+    authors:
+      - "Chunqing Liu"
+      - "Chuyu Liu"
+    id: "urn:sha256:0a00c5ce2d83f133f4c3de96e369f48c98e1518d1f5d3651f3b3601308f47896"
+    type: "other"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+    year: 2026
+    source_category: "other"
+    note: "Revised 27-page manuscript, bound by its exact TeX SHA-256; see the work page for the preprint and its release terms. No upstream intake approval is asserted."
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "GPT-6 Astra Pro"
+        - "gpt-6.3-astra"
+  notes: "Mac Codex CLI proof development and independent agent reviews. AI tools are not submission authors."
+
+status:
+  scope: "The exact arbitrary-alphabet MainStatement has a proof body. The supporting fixed-base criterion is proved. Local mechanical verification is recorded separately; source preflight remains unpassed."
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.periodic_ar_algebraic_transcendence.periodic_ar_transcendence"
+      file: "Papers/periodic_ar_algebraic_transcendence/Main.lean"
+      sorry_count: 0
+
+fidelity:
+  divergences: "The main statement is unchanged. Direct AR contraction replaces a citation-only spectral step; local positioned-overlap proofs establish specified-prefix BPA; future word-length weights establish the required sparse estimates; a direct number-field relation gap proof replaces the broader Laurent-polynomial gap lemma. See DECLARATIONS.md for the exact scope of each correspondence."
+
+review:
+  status: "agent-reviewed"
+  notes: "Independent source-semantic reviews of the spectral, mismatch and number-theory interfaces are distinct from the recorded mechanical checks. Public-source preflight, remote CI and maintainer review are not represented as passed."
+
+acknowledgements: "The authors acknowledge the mathematical sources cited in README.md and the formal libraries at the pinned revisions. Tool assistance is recorded under automation; no unverified individual contribution narrative is added."
