@@ -1,0 +1,157 @@
+{
+  "status": "PASS",
+  "scope": "exact finite rule, seed and overlap witnesses; closed all-depth parity invariant",
+  "not_certified_by_this_program": [
+    "tile topology",
+    "full hull existence and FLC",
+    "Meyer property",
+    "aperiodicity",
+    "actual complex L2 spectrum"
+  ],
+  "matrix": [
+    [
+      2,
+      2,
+      1,
+      1
+    ],
+    [
+      2,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ]
+  ],
+  "matrix_squared": [
+    [
+      10,
+      5,
+      4,
+      2
+    ],
+    [
+      5,
+      5,
+      2,
+      2
+    ],
+    [
+      4,
+      2,
+      2,
+      1
+    ],
+    [
+      2,
+      2,
+      1,
+      1
+    ]
+  ],
+  "charpoly_low_to_high": [
+    1,
+    -2,
+    -7,
+    -2,
+    1
+  ],
+  "witnesses": {
+    "seed": [
+      "AC",
+      [
+        3,
+        6
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "a": [
+      "AC",
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "b": [
+      "AC",
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "c": [
+      "AC",
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "d": [
+      "AC",
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        5
+      ]
+    ]
+  },
+  "same_type_return": [
+    [
+      -1,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "returned_difference": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "parity_invariant": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ]
+  ]
+}

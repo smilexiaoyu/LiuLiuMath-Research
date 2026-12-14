@@ -1,0 +1,61 @@
+{
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "audit_scope": "Actual four-prototype completely aperiodic planar counterexample to Conjecture 7.6: full legal hull, full Jordan-Pisot condition, irreducible actual incidence polynomial and actual complex L2 non-density for every invariant Borel probability.",
+  "audited_declaration_count": 93,
+  "dependency_manifest_sha256": "08c7d5f86d0d77cbda17a833ee7e89c8d4d2190af1db9b266b5f4b6ca917a1a2",
+  "endpoint_axioms": {
+    "Aperiodic76.Concrete.aperiodic_pisot76_counterexample": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "lean_version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "project_module_count": 35,
+  "project_source_sha256": {
+    "Formal/AActualSpectrum.lean": "945ca1b643f02a179970552d60b76aa402be6a1e9a2f07aba62ceb3d3c645428",
+    "Formal/AAnchorTrialCover.lean": "fdec97b5afa00b68f5f005c0b1de3e7a57960103043bae5b025a8b23bdb5d07d",
+    "Formal/AArithmetic.lean": "1540f1bd0faa20d3c79ff62327e7f7557bb6f78897f23308c2bd7a75918637d4",
+    "Formal/AAudit.lean": "c527ad8eb79ccc94cb6afca2db261177c5ef13aabaf10ddb1baba959edc1ec3f",
+    "Formal/AConcrete.lean": "c0d365bedf44854d64a3d72e6dbfef1ade6b1c3b37b3471dd6ab77b8d651b899",
+    "Formal/AConcreteCross.lean": "137ccf9d51e8a78c060cd17f87ebfa944e156dd5a11f02eb34ebf1fc83ae9788",
+    "Formal/ADefs.lean": "e9c1d14f64031558b9269e8246185e667180c98d77721d12dfe1e750a9647b50",
+    "Formal/AEndpointAudit.lean": "e046cfb80b3a344c179acb26828b5a6ced13a446973403ee5a63d039e92b0263",
+    "Formal/AFiniteCoverSpectrum.lean": "6b0c93f0dfe8a8838a0aedc4f618b5de03ac6cb95d4fdcbb3625e889b1274192",
+    "Formal/AFullFinal.lean": "2ffff0385cc40b4c99284d3afda50aaa4ffce5a768ead7d21d6528be959046fa",
+    "Formal/AFullPhysical.lean": "aae59ea2614b52a86a8c1476d14a36940f914ae0706f1cc4a84490625d40c3c2",
+    "Formal/AGActualWitness.lean": "af4c7e4ce9fcdbdc5ce8500078191c13703d6c6239f8d62e863dfd81c06e397f",
+    "Formal/AGDistinct.lean": "bccfef8402a2609f5184fbe47c07289bab9f246bd5a74f28955e26547a942df3",
+    "Formal/AGInput.lean": "e175f0453c62164c667d59e34d12268b3321dde8ad94683083ba0520b5861a98",
+    "Formal/AGPisot.lean": "2d1e60c64920ba67ba98784b32ce1f01f5685a770cd4614b2ba0ccee6404c81e",
+    "Formal/AGTileDisjoint.lean": "ce596b3a64e6a0e9c6f88f880f90de5df4ba28e7b35820e19ffa8365b71f2238",
+    "Formal/AGTileEquation.lean": "a1c5a229fa2a5207e5a3d1fd986d16d98be62661d9aae4aa133e4c15c8ca121d",
+    "Formal/AGTileExistence.lean": "3313fd186faa4fdfdb0829045c7b7af475aa4a6fca415cb7709b963f20551701",
+    "Formal/AGTileRegular.lean": "bd910832a6a8ced332f354f297d9a5e03c758864da651fbade9aedea76f0dd8f",
+    "Formal/AGeometryStages.lean": "13b5b66ad210a6e476c5e4d934a36df1e7be1395a674fad22a5e1db8dd835e47",
+    "Formal/AInputPaths.lean": "870025d2270ec66c971442c7418da034f66142f23bbd5a1991e56688bd3cfaad",
+    "Formal/AInvariant.lean": "dde3410f34118a602b39db1a7f71ae0cef5d7e5d9a4163d2da7e3fb2516b5b7f",
+    "Formal/ALocalOccurrence.lean": "f4fd8b58fa5a66c9089131d531813754dbcebb4d8a0ff0b427ae978a27f4a839",
+    "Formal/AMatrix.lean": "55b36977104e7f677065f26c554079848fe351c404bfe3c6d583ce7d54017ae2",
+    "Formal/APathObstruction.lean": "b5abd488cf16c9e0b91f1a4fd2850e33360ea83f0afaf2c4e6537cf75c8fbc52",
+    "Formal/APathWitness.lean": "dd8fc89e7ff518fb203b5a0c3c6e6352a7bef05af025327f5bf20044b66c48fe",
+    "Formal/APhysicalBounds.lean": "9d8d9c671a46c8d48e491b2c06beeb2c873e42b393ceb69784977ddfa155a287",
+    "Formal/APhysicalBridge.lean": "afc25cbafbef0c6ebec2bea284ad2748ee08ff2b40f4594cbd14040e3bd638de",
+    "Formal/APhysicalRegions.lean": "75f9f5712ea873eaafc6b0ca702b5a0e52c1f2fd045bbded232abcab60569e20",
+    "Formal/ASeparation.lean": "ded1c5af388b4f1ff028c1ac5a11b6d99a5a56473ffe6f133da61f116f94de3e",
+    "Formal/AStars.lean": "75f3ff1c581b3f1c61ae4291853f60960b423c3e7835c922c2454a9a2fc9a1d1",
+    "Formal/ATopology.lean": "b665eb706770f60949e6d054783b546468f3d8aa78ff4056e3cb8c8eaae96446",
+    "Formal/ATopologyCompact.lean": "d395240e0d952fe50dd6739c1cb9414c09bd8d18b5b84e4c10223523a17de979",
+    "Formal/ATopologyLanguage.lean": "496e9795a392eaad307724052e72462c638069f8b8ee163118091bd9e3382a34",
+    "Formal/AVerticalFirst.lean": "2923662946f9470baf5864c0f06198029cd030d9d3e36c3e58d2090dd199ba62"
+  },
+  "seconds": 227.098,
+  "status": "PASS",
+  "theorem_complete": true,
+  "trust_level": 0,
+  "utc": "20261214T101905Z"
+}

@@ -1,0 +1,47 @@
+{
+  "all_audited_declarations": 183,
+  "delivery_compatibility_inputs": {
+    "locally_pinned": 92,
+    "patches": 0,
+    "patches_rebased": 0,
+    "restorable": 553
+  },
+  "delivery_scope": "Source-only with complete frozen project/vendor sources; no claim of a second complete kernel rebuild.",
+  "endpoint_axioms": {
+    "Pisot79.Native.original_R2_complex_L2_not_pure_discrete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Pisot79.Native.original_rule_and_space_certificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Pisot79.Native.original_space_cech_four_and_nonpure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Pisot79.Native.rectangleCech_finrank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "fresh_project_modules": 72,
+  "original_manifest_sha256": "91b436bd84365819cf990e109e17b966df1e81cf2d75b4b75f1fae366d9d5c0d",
+  "public_package": {
+    "frozen_source_build_modules": 873,
+    "frozen_sources_added_by_hash": 553,
+    "old_vendor_objects_required": false,
+    "reference_external_objects_required_for_exact_rebuild": true
+  },
+  "receipt_sha256": "c1fae0003d8c0f6539ecda70d2ef6911b7fb666c1933b3a52b2585ee089deabf",
+  "reference_rebuild_status": "PASS",
+  "specified_audit_declarations": 71,
+  "toolchain": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "trust": 0,
+  "used_frozen_vendor_objects": true,
+  "verified_frozen_vendor_modules": 801
+}

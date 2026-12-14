@@ -1,0 +1,3153 @@
+{
+  "compressed_lock_sha256": "1e8c923e8aafae3a5840bc51ea2e98555ad41827a96fff893a01c9c6d7e9c488",
+  "distribution": "All source-lock files are included. The original Git object in each provenance record is not a download prerequisite.",
+  "git_sources": {
+    "paperlib": {
+      "commit": "eab045cff1e3732d1b1f4219d53b73d18e3b5619",
+      "url": "https://github.com/google-deepmind/formal-papers"
+    },
+    "tauceti": {
+      "commit": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "url": "https://github.com/TauCetiProject/TauCeti"
+    }
+  },
+  "locally_pinned_compatibility_sources": {
+    "dependencies/vendor-Ergodic/src/PaperLib/Algebra/Divisibility/Defs.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "d833d7806508b7fe836d51782ef0007bcdbe560e466f9a2b54408a7e0b147c13"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Algebra/Group/Pointwise/Set/SyndeticThickSet.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "43d322da133a06f37e30198f916067608453a37e8ff788faf60143d4002ec7e4"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Algebra/Module/AscentDescent.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "5817129b008bc985df079d23521ce2ef2df8337aefaa712f64a19be3472f530f"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Analysis/ErgodicDualityPrinciple/BirkhoffEnvelope.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "9471dd2f021d12e660ab0d1b47d14c54c6ccf92d3a74a55500fa1e582f8475d5"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Analysis/ErgodicDualityPrinciple/CesaroPotential.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "ae56b9468d1ff28a8a51fc96a3b87fa8ad56836f99e3bd38d0ad0ef6da11ea88"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Analysis/ErgodicDualityPrinciple/ErgodicOptimization.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "859efb4eb1f2390d64f2f6b7bc8480f41c36244ba5e9d0ea4cb6f6748b9f69c1"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Analysis/ErgodicDualityPrinciple/MeasureDuality.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "a39ab58c82acf326ee82604f2799268a45111e3a1ffaa68303298c72fbec675c"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Analysis/ErgodicDualityPrinciple/OrderUnit.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "36e820e34a0aa30c961b2bd281f1813d75211f4d6a538a2eba7444ddb1c02d95"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Analysis/Fredholm/AnalyticResolvent.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "8ad30ad442dd97c5d47570c054fe8fcd542291e14b64b86796f095a6bdda583d"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Analysis/Fredholm/CalkinAlgebra.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "817922247937fa83bb2347eec31377575104e6dc1141b323289f97b9b208537e"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Analysis/Fredholm/EssentialSpectralRadius.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "f91e1a5a6a413a46cc47f7d69bbd3304686bfe3d96ddb09e254cc13f5e7df137"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Analysis/Fredholm/EssentialSpectrum.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "557e4257f1ca3e4bd1d7ad74b8063d9c8d341ad81f0af66594f0fdde6e02feac"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Analysis/Fredholm/OuterSpectralSplitting.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "ae5393a241e61ccf2564a0853c7f44fc5209fc3246f917fa4af54ac3382715e3"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Analysis/LectureErgodicTransformations/MeanDecorrelation.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "6db5b300dd7eb23bb870bb26c2fb4c1c64a1608f3a2568fed9284ea4c4a21da2"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Analysis/LectureErgodicTransformations/PointwiseErgodic.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "0ffe0748f22f022c673bba1ee65416bab6b6ffd5a99003b79b0e0e39b40eabad"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Analysis/Normed/ComplexificationSpectrum.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "6442163199033ab411a94435dc3b1443eb306989fa48cd6e022fe75afeb87fe3"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Analysis/Spectral/RieszProjection/Basic.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "9c02d28257fc01da2e1c09f8d492161cfe11e24244fc08d2316987556b2eb97e"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Analysis/Spectral/RieszProjection/Decomposition.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "f7d6a19a9e1d496f604be013a586f4fe1dba9a8dd5ae43758749476749ed1d07"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Analysis/Spectral/RieszProjection/SimplePole.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "da6d7f0cb8b9bd419517cadaab4b488783f47b59758576acfbea9cc8a16cf726"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Combinatorics/Words/InfiniteWord.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "6d3b4521d2350d651d4d8858fec0b677c2f43ec54bb14373061350124530ef77"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/BirkhoffSum/Basic.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "4eb094e6bbf4fdd4174f0b47d0a36eadfb1037038276f948789befcf3e30ca50"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Ergodic/GroupUniqueErgodicity.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "7d173eef3706f23c35484de14adee965e09f92b4f923577e08a21da342ef048a"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Ergodic/KolmogorovSinai/Basic.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "b1a5a6a6a77936c1f4fa0827778ad5918352fe17d452bc2813c2e8e66d2b9397"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Ergodic/KolmogorovSinai/Bernoulli.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "9e7720d676643fe1ec6706d51b866f48ada6955cc84a05337db1446a280bf9d2"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Ergodic/KolmogorovSinai/ErgodicDisintegration.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "1fd731e3701f80c03277169919f9ee27f33240970fe3d65f2a1bd25a8e936c86"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Ergodic/KolmogorovSinai/KatokCoverEntropy.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "4431151cabbbb75c166b35337733c833b219c3cbafc5cd5d9251fb56b56d1e97"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Ergodic/KolmogorovSinai/MeanDimVariational.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "eb63612540356599513291a0fdafd1d89a4142ea0329ec7cf37b13466f01f209"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Ergodic/KolmogorovSinai/MisiurewiczFixedScale.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "de18f290b53080a2527b2c7dccdad18fff157f778e4b5699f9fa9e2129cc33c7"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Ergodic/KolmogorovSinai/RomagnoliCoverEntropy.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "35b08b950d9a15c5ccc2543f0e77da57b539473de55a931c1c04ed2d81450ac1"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Ergodic/KolmogorovSinai/RomagnoliNaturalExtension.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "bd70f2f97f1216ca14d14a6a73ce848c83317848c8cd6d15841bd10dccd1b741"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Ergodic/KolmogorovSinai/ShannonMcMillan.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "a07ad1166b35d096f96281463c9e4ec69e1b7a3d02f92d4976252daa8815b361"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Ergodic/KolmogorovSinai/ShapiraCoverEntropy.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "287556fb7d97893a02e8eb199dae1c57d33385a7865bb5938d5ee99e0effc973"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Ergodic/KolmogorovSinai/ShapiraTower.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "a18bdfa31e8db2352283001dcea27512c24e0c0f619b2a1357ab29d69320773f"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Ergodic/KolmogorovSinai/UltrametricGroup.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "45d7b867c74b96744f732a53ede1786f0531f66c1fdc8afae87a44a8270f0a9b"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Ergodic/LindenstraussMaximal.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "28de9bced01e9260cc59d5a80543a2a3242902eaec4aad48a3492293dd59202d"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Ergodic/UniqueErgodicity.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "424a738c41e0e2f2084615e0bbc92aebe8041762b64f277f79f9d9520b1bbccc"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Flow/MinimalSet.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "a0fdaa88ef5b4f64cf1726b0f2d0a9193df0990f8b2a8277a8189dbfd742d251"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Flow/RoofSuspension/Basic.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "c64a2de587d221f5b45748104035f108e15f33916ae742ccf783fc0a93bb4c5a"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Flow/RoofSuspension/Measure.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "3b242b21fffbcb94ec564a7023e52fef1dabf2c986b460fbb47562fbbe897c32"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Flow/SpecialSemiflow.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "53b78bf2e5fd11b2058a3c2973b020a20a5f94e980ee2506ed5b4679b9ebf5ef"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Flow/SuspensionMeasure/Abramov.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "28bf9dc7a0221f9ede33b7386178826f5dc11bed3387eb4a6e817b2789c57809"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Flow/SuspensionMeasure/Basic.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "002ce9882ad4dfdd8bcdaa6613d79399b11e78e3bba72ef65a4a95d93c065589"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Flow/SuspensionMeasure/Ergodicity.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "fb49527683f4a462efda773f2d17c989382b5c707325f7a6565f0def65bcd5c1"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Flow/SuspensionMeasure/UnboundedSkyscraper.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "5af47905d2d2afb4f05531b928a6c34ad11da6ec53fefb0c7ec3c03e85305a70"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/HyperbolicMarkovCoding/AbramovEntropy.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "990d0ecdffd0edd29f0e601c55aa3d92574e553109ca8f44d25a334fdb294419"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/HyperbolicMarkovCoding/DiscreteUpperBound.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "9fc5a0b03bff6037604063b4eb340b4dbb4afb89d5cc3fd2951a851fe0f79c0e"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/HyperbolicMarkovCoding/FiniteFactorEntropy.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "6fc265e39dc770df6e671b1c94570e8bf1f3f8e32249aae7aa5f22f188b48886"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/HyperbolicMarkovCoding/ProductEntropyApprox.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "d8d7c2c0db2c82924a91aa28df87c9d40e073efafb87ba372bc8ac9afd611c6e"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/HyperbolicMarkovCoding/SkyscraperEntropy.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "8693375d57566f444a9a952694c2ee7dfbe7e5b4b00a95c363fa818ed846167b"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/OrbitEquivalence/FlowEquivalence.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "26f8808f21a469661ff3f34a8286a0d3d893bb769910239d1ecd335016903af1"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Semigroup/BoxDimension.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "3fcc2530ef49f5c56a4eedfe559c60b9ec09afd37779e6fdebce19e6910651d1"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/SymbolicDynamics/CompactSubstitution.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "b3f98880b8e4d3d4979e3b25350d905aabb250710c1b8f10d29dd028f99f531b"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/SymbolicDynamics/CompactSubstitutionErgodic.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "f1f6c045b64bd1486e35719fcf8c720010de3a946a67b8543cb461901f1c69cc"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/SymbolicDynamics/CompactSubstitutionSpectral.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "05592d221246ca1b302e8565df1232c18ca300d64c96d7a18bd34d76a4d01492"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/SymbolicDynamics/Subshift.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "ced7ada01664a6293e3108ca4585d3308ece104284c07f6118d06945846831b1"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/SymbolicDynamics/UniqueErgodicity.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "f293b4e2caaefbbcba201ef9c38aaae5b1b3fffef6ad6f98b40fa47f5d7b54a0"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/ThermodynamicFormalism/PartitionSum.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "3e39889dbcbd641ff32ca6d99909bc57f4b39ca45a76075d3562b5e1213b1fc5"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/ThermodynamicFormalism/Pressure.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "cc4b1359dff49af0856bcc45b32be49f110cd8fdc1ede226193fa4942a7449d8"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Topological/AlmostWeakSpecification.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "07e09a3ff66a8f4412f4dc96f1495f686bca306970f7e7de322341e0c94b65be"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Topological/Expansivity.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "4da52164a8e9ba3145593c0acc132aaf0c74b60613eb0a3089e01f03d34e9817"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/Topological/Recurrence.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "0848addba69a667250ae04cbf0695736ff85a2ea04b0418591e928c56fb0296a"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/TopologicalEntropy/BowenCaratheodory.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "9560a5adb00b9dbd12b5e0d00daae4c273a0773f68f8e98e862587b19810350f"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/TopologicalEntropy/IterateProduct.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "b2977c039d6e3e111c419eae87db316e405bf8d68cf276df79c56052f720e6f5"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/TopologicalEntropy/Metric.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "06be4605bbb43a80fa01cb0ac3d29eeace8e8aff75194dea941d90d876dc1bbd"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/TopologicalEntropy/MetricMeanDimension.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "e3a634ddbddb675949d6581d3c5e671b15483d0a423134352eb6895232cbf0ed"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/TopologicalEntropy/OpenCover.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "0b4fc9c331275978a36dfd5b53c78bad11fe125820f9a52e9ae9b0e28f930e2f"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Dynamics/TopologicalEntropy/VariationalPrinciple.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "9a618df77c1cfe8e08ce9f0ef9f16171d03b8427564bc02cef2dfb01d5ae8864"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/GroupTheory/Amenable/Elementary.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "dfdaa30aec416cdf8809d072547ea89fd753d6b0ae55c1642c811bc0e6f29057"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/GroupTheory/Amenable/Growth.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "bb9638f392b6bce16dc58416e9eb914a56048ffa497c22e9e8bbc5bd65ad9ba3"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/GroupTheory/ArithmeticLattice/Arithmetic.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "93faf651fda25b410acde55d144baca3889be26c50c4064c2a2c9987eb54a46f"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/GroupTheory/ArithmeticLattice/Congruence.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "2624f5142abcd8127afcc29686331651ee916c1e64aa848df1222a15cb102789"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/GroupTheory/Geometric/SubgroupSeparability.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "d39b011a750cd1f7e1161cc7f36f3376c8c665b734c8bbfee7abf04a69cbd70f"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/GroupTheory/GeometricGroupTheory/WordMetric.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "7b68fc9397f6e51b37f64ae786e15c1d1ae6443e9ae6e80da2b0081a999b3d22"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/GroupTheory/Growth/Basic.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "4384582b47bf7b9d1a9650ff9c2e7ad07d834a8d431d20fe86310eb4023dd224"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/GroupTheory/SubgroupGrowth/Basic.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "6210a54743896cd86afe3f01e7dc98c76d8e4a3636b561ec82c1325097039cc6"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/GroupTheory/SubgroupGrowth/Defs.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "b17343950584813095b9e01fca7f9b69a5d1d3b11d26f3ea5181bc2a7b3c496d"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/GroupTheory/SubgroupGrowth/Polycyclic.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "0f9576135b7dd13229d969060a8a4da2bb6c62922740e1c1a23f812ae747052c"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/GroupTheory/SubgroupGrowth/PolynomialGrowth.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "b2534384c2870a904985252769164aad23ae13d870f65fd84418220347e86b0b"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/GroupTheory/SubgroupGrowth/WohlfahrtFormula.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "1ea678c5158268b79ed72d0ea65e35f8c0a44fb2e098379e1b1a44b9f47fe62c"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/LinearAlgebra/Eigenspace/Fitting.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "829da71b1f4b98c9cbbb3125ef253edbf009ce99d27f96b7bccb104680a3107a"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/MeasureTheory/Group/FoelnerVanHove.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "7a09d2c60e6841a8d6bc4aba0db8eb54b878ad0f00801d888144b5153d62d93c"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/MeasureTheory/Group/SubexponentialGrowth.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "b979fb07485ffd7cfe7e145d6b4f5b2888aa9d74257a0b4a44fb3e384ab5d50c"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/NumberTheory/ArithmeticInterpretability/BaumslagSolitar.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "27f3d10facaa55bd49679b0ebc821e6d50981c51b76527a7396fb7fcf8c52849"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Probability/Ergodic/ErgodicDecomposition.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "871de1b4891b8b055993e6af9083ea330183455349861d1f5213b129498cede1"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/RingTheory/SimpleModule/DuoModule.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "c334b6ddfdc55da3e8a7b8c851eeb9dd1f0be9e498de6a7ad6eb93d01c5aced8"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Topology/Category/InverseLimit.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "7925157f45ceeb9664c1689482d2f961ee51cf1ec4401a389f3b1a9a9db671b8"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Topology/Category/InverseSeq.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "ae1a8a4aad89f18034ec84a92ad648f3f0402720c5715749fbaa5ef0292941c7"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Topology/MetricSpace/BiLipschitz.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "8e037a47e8b3e9ffd29ece456ffef0ad5b1edd51d8ced6ab476c9aa9856f9bd8"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Topology/MetricSpace/BoxDimension.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "c736d0944d0f723a2bc5056b2b98617e9f9074455208f3da0bd47ca45a308ca1"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Topology/MetricSpace/GromovHyperbolic.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "a99706987f24564bdf62eb24f7b14fb5ccf6e67358c33167734dc5bd749a48e6"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Topology/MetricSpace/ProductBoxDimension.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "3aaaa4a757daac3987d8319a02b90d00c07516f8b8299eb1829104e957b0b09c"
+    },
+    "dependencies/vendor-Ergodic/src/PaperLib/Topology/MetricSpace/QuasiIsometry.lean": {
+      "reason": "absent from the recorded upstream Git tree; exact locally verified source included",
+      "source_sha256": "15108d70ed6a91a0a2cc275b40548ccbedfd13d84737b797032925e241deb0e8"
+    }
+  },
+  "reference_source_lock_sha256": "146c05a3c0ab060e7359d0fcf79b1bc329952cf073aa707702aa962fe449a67b",
+  "restore": {
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/BigOperators/Fin.lean": {
+      "original_sha256": "fdfbfac5178d56b1c2bd410a21b8a976933a9a1575c87aa16c2f80b92a35ebe6",
+      "path": "TauCeti/Algebra/BigOperators/Fin.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/BigOperators/Finset/Average.lean": {
+      "original_sha256": "d61f2ee4eea39926675765b63480bdff0566eedb100f7475156e21afbb75b276",
+      "path": "TauCeti/Algebra/BigOperators/Finset/Average.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/BigOperators/Finset/LayerCake/Real.lean": {
+      "original_sha256": "a98f49b201050e667489b2ddaaf3c28234d145939b5cfc45a60f22c7fb39068b",
+      "path": "TauCeti/Algebra/BigOperators/Finset/LayerCake/Real.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/BigOperators/Finset/PartialSum.lean": {
+      "original_sha256": "2e20a158084b4921af9d5a245e3c78fcac0c1fc7b648c28c8cb84f2c3d5124f9",
+      "path": "TauCeti/Algebra/BigOperators/Finset/PartialSum.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/BigOperators/Finset/Range.lean": {
+      "original_sha256": "0251949c9399c59bf81675b35d01612c5cab4320cb2d848f08a6911a4582b041",
+      "path": "TauCeti/Algebra/BigOperators/Finset/Range.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/FreeAbelianGroup/Basic.lean": {
+      "original_sha256": "ef824a69b3a106226d876ab8021d72ed5726760eef24d4497730116fd66f3c76",
+      "path": "TauCeti/Algebra/FreeAbelianGroup/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/Group/Action/Equidecomp.lean": {
+      "original_sha256": "47d7fd146abd7fc81dd86977283c434ec95be83144cca483fafe599e45cbd0a0",
+      "path": "TauCeti/Algebra/Group/Action/Equidecomp.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/Group/Action/Equipartition.lean": {
+      "original_sha256": "b9f881b77826e9d30006d971b8db11eb1c3ff7bed17b8829bc0a3313bed7005a",
+      "path": "TauCeti/Algebra/Group/Action/Equipartition.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/Group/Action/Paradoxical.lean": {
+      "original_sha256": "cbf62e43d41e57f37f2606111dafbe388bd26f4d43ee0257ac9c302e25047a6c",
+      "path": "TauCeti/Algebra/Group/Action/Paradoxical.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/Group/Action/Pointwise/Finset.lean": {
+      "original_sha256": "ea909f2391a7cae43ab405f5cb3630a474cf7d625fd584976c86e2da87a295e1",
+      "path": "TauCeti/Algebra/Group/Action/Pointwise/Finset.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/Group/Equiv/Pi.lean": {
+      "original_sha256": "192c7e3d0ab40d550ce5b99c601f56a4e16b9484798efce2e867447c658f1501",
+      "path": "TauCeti/Algebra/Group/Equiv/Pi.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/Group/Subgroup/Map.lean": {
+      "original_sha256": "fe88f26988bbcce1f922c0c74808827fa33abafb1b87bcc1c52548b3b20108ea",
+      "path": "TauCeti/Algebra/Group/Subgroup/Map.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/Group/Subgroup/ZPowers.lean": {
+      "original_sha256": "a7e56d96a5ebcee52cba2983baa1bbd5320ed1358d6922e6e648be61eeb39ce1",
+      "path": "TauCeti/Algebra/Group/Subgroup/ZPowers.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/Module/Equiv/Basic.lean": {
+      "original_sha256": "68d9c7da276778cd7f2086186626fb7186fff1d0cf5fa0c3788a1780e8f942c3",
+      "path": "TauCeti/Algebra/Module/Equiv/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/Module/LinearMap/Index.lean": {
+      "original_sha256": "d97f92e9ed20f70437495711f8fa357affd434934102b80d37a8c51d3ca98d22",
+      "path": "TauCeti/Algebra/Module/LinearMap/Index.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/Module/SpanRank.lean": {
+      "original_sha256": "569e5b23a2de916f156745a9e7c74685a3234f2c886b46fb15fa5e800e011af5",
+      "path": "TauCeti/Algebra/Module/SpanRank.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/MonoidAlgebra/MapDomain.lean": {
+      "original_sha256": "a52b03350ee6fd9a290ecde38f0f93a7fb42a213d5cd0900d7bd6dbd9f265df6",
+      "path": "TauCeti/Algebra/MonoidAlgebra/MapDomain.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/Order/BigOperators/Sum/UnitWeights.lean": {
+      "original_sha256": "ef14a2751a661326b5a4b7725b2f2b1d62b5b32b85f3ab642c53ec61a0cfce44",
+      "path": "TauCeti/Algebra/Order/BigOperators/Sum/UnitWeights.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/Order/Field/Basic.lean": {
+      "original_sha256": "fcdc90c18c3323611123abc3884bf8f63d1a7ff5ddc1f95a896f80fd8afae2b2",
+      "path": "TauCeti/Algebra/Order/Field/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/Order/Floor/Ring.lean": {
+      "original_sha256": "93b04e405af3063919682b443117940fe088754a7b1a2682c2a5db51d0f91970",
+      "path": "TauCeti/Algebra/Order/Floor/Ring.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/Order/Ring/Abs.lean": {
+      "original_sha256": "844ad7319e89980c001fd33fc5314aa3a83a374c33722bd4276258aeb7479dda",
+      "path": "TauCeti/Algebra/Order/Ring/Abs.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/Polynomial/BigOperators.lean": {
+      "original_sha256": "c185dcb8ac5f606b32640d995da5b23e297b6e94e82568262601dc0fe81ab393",
+      "path": "TauCeti/Algebra/Polynomial/BigOperators.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/Star/Basic.lean": {
+      "original_sha256": "51fdd52fc5c8d6653c850cbab4d416eff50093a07ee364c9bc48fc75d8f13b48",
+      "path": "TauCeti/Algebra/Star/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Algebra/Star/Subalgebra.lean": {
+      "original_sha256": "4863a237f0d0645335abb3fc957e8a5559f34a38291dd8356ee0b8ec940446a3",
+      "path": "TauCeti/Algebra/Star/Subalgebra.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Analytic/ExtractZeros.lean": {
+      "original_sha256": "479069bc11e9c572e1435b1bf98efecc93a90f829e221e0f646468ac3dace686",
+      "path": "TauCeti/Analysis/Analytic/ExtractZeros.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Analytic/Order.lean": {
+      "original_sha256": "8d6119369a2240bb3e043e47fabdf04c9817803fac2ba15924df714f3b8968fe",
+      "path": "TauCeti/Analysis/Analytic/Order.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/BoxIntegral/IntervalIntegral.lean": {
+      "original_sha256": "0d2d6f05c86256c16dab22dba6164227615ce4779145ad44a3fefc4b81700fca",
+      "path": "TauCeti/Analysis/BoxIntegral/IntervalIntegral.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/CStarAlgebra/ApproximateUnit.lean": {
+      "original_sha256": "4d815c03d61d2009f7a1dd392d4b06f1af80a6d00a4b87aaced823e834fa4bc9",
+      "path": "TauCeti/Analysis/CStarAlgebra/ApproximateUnit.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/CStarAlgebra/Basic.lean": {
+      "original_sha256": "5abba4529df2889f8491b5b490a8910fefa09203453b8a6a5aa099c25c69ed7b",
+      "path": "TauCeti/Analysis/CStarAlgebra/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Subalgebra.lean": {
+      "original_sha256": "43016549e3483df87e4456ebe95e008c4410d62d2917de10b9630fd40f69cd92",
+      "path": "TauCeti/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Subalgebra.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/CStarAlgebra/Hom.lean": {
+      "original_sha256": "ae503bdb7569bd18bd178ef90f6720a24a1c35b8305f0371201cb47b131b3ac0",
+      "path": "TauCeti/Analysis/CStarAlgebra/Hom.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/CStarAlgebra/Ideal.lean": {
+      "original_sha256": "cbc4d82b427b46baa3c39f7411c4b84c2ec254839a00246643b9d8400903e1d6",
+      "path": "TauCeti/Analysis/CStarAlgebra/Ideal.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/CStarAlgebra/Quotient.lean": {
+      "original_sha256": "5478031092e26482581a402feee29bb75b13acbc2f8555f96c751143c7d6eed2",
+      "path": "TauCeti/Analysis/CStarAlgebra/Quotient.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Calculus/ContDiff/Bounds.lean": {
+      "original_sha256": "9b95b732a062beba7137d622acfbeb88be2d36dd2881bcf0e5f40b004b654ce5",
+      "path": "TauCeti/Analysis/Calculus/ContDiff/Bounds.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Calculus/ContDiff/ClosedInterval.lean": {
+      "original_sha256": "baa992a97f49a6769af60e17ccf71291750af0ab3d0505889e0b1a65ff66a02a",
+      "path": "TauCeti/Analysis/Calculus/ContDiff/ClosedInterval.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Calculus/ContDiff/PiecewiseC1On.lean": {
+      "original_sha256": "03d2dc19d4263b215f55143f0cc5ba9133ce6f09f173c2bfaf937e79bac2c2cd",
+      "path": "TauCeti/Analysis/Calculus/ContDiff/PiecewiseC1On.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Calculus/ContDiff/PiecewiseC1On/AbsolutelyContinuous.lean": {
+      "original_sha256": "d7bcc04b4dce01fc578b5aa31dae8dbb61d0bfb8e594715611c9403bc2e19a31",
+      "path": "TauCeti/Analysis/Calculus/ContDiff/PiecewiseC1On/AbsolutelyContinuous.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Calculus/ContDiff/PiecewiseC1On/Polygonal.lean": {
+      "original_sha256": "8fef724c957a9924b42eac5840cf423f67529ff8d737b07934cb6d18da088e6b",
+      "path": "TauCeti/Analysis/Calculus/ContDiff/PiecewiseC1On/Polygonal.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Calculus/DSlope/Basic.lean": {
+      "original_sha256": "5e9b1f3387ed6635c20b644de1777436a6b8ee6c5befbad9eb62cd75586a239b",
+      "path": "TauCeti/Analysis/Calculus/DSlope/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Calculus/DSlope/Continuous.lean": {
+      "original_sha256": "ffcde0d8dba42a4698fe245c3190d43f222b2b1e8de757fe0b768924b5bfb233",
+      "path": "TauCeti/Analysis/Calculus/DSlope/Continuous.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Calculus/Deriv/Slope.lean": {
+      "original_sha256": "eac850fe76f62bae335469d0577e72b736ac1c6de11aa54400c3bc3567f1b28d",
+      "path": "TauCeti/Analysis/Calculus/Deriv/Slope.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Calculus/FDeriv/Comp.lean": {
+      "original_sha256": "c5564809d313fa410b27fe7cb2715a08b98de3b1a8a8c5e27b8576f23b8abe97",
+      "path": "TauCeti/Analysis/Calculus/FDeriv/Comp.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Calculus/IntervalIntegral/ParametricPrimitive.lean": {
+      "original_sha256": "a8edf68fdbd87717054a0c6eac4a712d0cb7a58b15fe457b25bb81572d2993bb",
+      "path": "TauCeti/Analysis/Calculus/IntervalIntegral/ParametricPrimitive.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Calculus/IteratedDeriv/Leibniz.lean": {
+      "original_sha256": "f97e27a92cecd9c6c0560c46830a1997136a721ba95dd075f037f7328c9d5653",
+      "path": "TauCeti/Analysis/Calculus/IteratedDeriv/Leibniz.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Calculus/IteratedDeriv/Within.lean": {
+      "original_sha256": "85cf6e7b9fa0b9cdf3d99aa8456c3a9533125df4d1b3d37984a2bd7ed5e8c4fd",
+      "path": "TauCeti/Analysis/Calculus/IteratedDeriv/Within.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Calculus/IteratedFDeriv/CompLinear.lean": {
+      "original_sha256": "3ed74b542da27a9910b1e7e4a28b28f76d5eaa60c9d22bc756c8a328cbda7da9",
+      "path": "TauCeti/Analysis/Calculus/IteratedFDeriv/CompLinear.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Calculus/LogDeriv.lean": {
+      "original_sha256": "d17c238dc36c722d8bff262035ad168e1e293aae7e9383ff84e60a3f3fa3978b",
+      "path": "TauCeti/Analysis/Calculus/LogDeriv.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Calculus/OneSidedDerivLimit.lean": {
+      "original_sha256": "94007d148f46c0c1f9d085d9dc8207890242033decd0482da338af23b861462e",
+      "path": "TauCeti/Analysis/Calculus/OneSidedDerivLimit.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Calculus/SegmentIncrement.lean": {
+      "original_sha256": "55bcf3575faacdc28037b6dc13e9e35870d557bd1de3b8b09c97ee56aa9b9abd",
+      "path": "TauCeti/Analysis/Calculus/SegmentIncrement.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Complex/Basic.lean": {
+      "original_sha256": "ed139372b8c4599426e3e0eb64396718a0c718814f32110365456e3cc22a712b",
+      "path": "TauCeti/Analysis/Complex/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Complex/CauchyKernel.lean": {
+      "original_sha256": "1808ecbd17b5f8e5e5852f95b4a1b3846d66473fa69c53d57bec4dd19830f140",
+      "path": "TauCeti/Analysis/Complex/CauchyKernel.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Complex/Circle.lean": {
+      "original_sha256": "556329b51c3f9887ff19e30187d1e5d98d1082ddfa931f2d7f6d499724c0bceb",
+      "path": "TauCeti/Analysis/Complex/Circle.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Complex/PlaneSeparation/Segment.lean": {
+      "original_sha256": "8867262883ac7f35ff9313da2b337848ef5b6fcbd39b17152261b7f06412e36b",
+      "path": "TauCeti/Analysis/Complex/PlaneSeparation/Segment.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Complex/Rectangle.lean": {
+      "original_sha256": "09ac535741a97e3d6a75bdab0eb4263ca962440ab8b47809271a3be33154ebcd",
+      "path": "TauCeti/Analysis/Complex/Rectangle.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Complex/SlitPlane.lean": {
+      "original_sha256": "d3a3d13c625a9089a76545e62270c201f0c8dbec8e096dec3e7f29d931456e52",
+      "path": "TauCeti/Analysis/Complex/SlitPlane.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Complex/UpperLogContinuity.lean": {
+      "original_sha256": "147736492a30cc9dbb84623614d5a34481d287aa566eb177152eceedbbaa5f37",
+      "path": "TauCeti/Analysis/Complex/UpperLogContinuity.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Complex/WindingNormalization.lean": {
+      "original_sha256": "2b7068ad3a1cc72379ee245599d8ff489207a9a42f935fa48e202880908c1985",
+      "path": "TauCeti/Analysis/Complex/WindingNormalization.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/ConstantSpeed.lean": {
+      "original_sha256": "09d8b7a4e3fedfd9fd816716e0f18d85349fde5709de83cefcc2935f7f63364a",
+      "path": "TauCeti/Analysis/ConstantSpeed.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/AbsolutelyContinuous.lean": {
+      "original_sha256": "058e8a4c12bfd3309e3a78201db567f888a7d325ab4197378c5e60601d022024",
+      "path": "TauCeti/Analysis/Contour/AbsolutelyContinuous.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Argument/Lift.lean": {
+      "original_sha256": "ba37c0f8a06774f58eb141a31b898a66c573ed0b0beea65c4da06efe3fa40388",
+      "path": "TauCeti/Analysis/Contour/Argument/Lift.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Cauchy/IntegralFormula.lean": {
+      "original_sha256": "3ea79181a2b4c1b31ed4a511e682ca46a26d503aa0fa26882c81aee310016aaf",
+      "path": "TauCeti/Analysis/Contour/Cauchy/IntegralFormula.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Cauchy/PrincipalValue/Basic.lean": {
+      "original_sha256": "1a8316374f01322f76e46d5b7f67700b709a1342a73b814c80e6b4e0ddf73209",
+      "path": "TauCeti/Analysis/Contour/Cauchy/PrincipalValue/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Chord/TangentBound.lean": {
+      "original_sha256": "6fad8fce1d758eabd994ac2958f8bacb6034634c91b174f80cf70e01d9a1e10b",
+      "path": "TauCeti/Analysis/Contour/Chord/TangentBound.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Crossing/Monotonicity.lean": {
+      "original_sha256": "bc2c6150b6be7f8697ce46b550f4590389335bd4a9ea76749523958f727d88af",
+      "path": "TauCeti/Analysis/Contour/Crossing/Monotonicity.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Crossing/Windows.lean": {
+      "original_sha256": "c7742d149563da23d72c1c0e0ee76f016783567d033d9975a2b9989533a2355d",
+      "path": "TauCeti/Analysis/Contour/Crossing/Windows.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Curve/Circle/Basic.lean": {
+      "original_sha256": "2e2f0ea369e4f9eba52a7df714dd6bb4eff96e57a1fecae741ade90856eb120d",
+      "path": "TauCeti/Analysis/Contour/Curve/Circle/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Curve/Distance.lean": {
+      "original_sha256": "2d1fa00bc4e9613d08399cdcdd54882a6da132e2fd9377dbbae9eb318c25c43e",
+      "path": "TauCeti/Analysis/Contour/Curve/Distance.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Curve/Integrability.lean": {
+      "original_sha256": "bc88c6d546a32259d0a828ee89b5695a1b9ca8b8ec9557faf59a1a9434539771",
+      "path": "TauCeti/Analysis/Contour/Curve/Integrability.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Curve/IntegralBound.lean": {
+      "original_sha256": "6e278bf15c005e1b83ede917dffccbb707ef27461755f1264004315662444a16",
+      "path": "TauCeti/Analysis/Contour/Curve/IntegralBound.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Curve/Rectangle.lean": {
+      "original_sha256": "e83af89fe93d869f8d1d2717dab2e519acb0ac99c5aecceb86ddcec3afd3740a",
+      "path": "TauCeti/Analysis/Contour/Curve/Rectangle.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Curve/Reparam.lean": {
+      "original_sha256": "e690fd1931a0d344131afe7813a641b92d1b9ddf2425866555dbb69b7f2ee536",
+      "path": "TauCeti/Analysis/Contour/Curve/Reparam.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Cycle/Basic.lean": {
+      "original_sha256": "5b1daea1595b203870a25d787cb096dbcdcd550ab8a7751690adfbe68492d0b4",
+      "path": "TauCeti/Analysis/Contour/Cycle/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Cycle/Circle.lean": {
+      "original_sha256": "60d8746e72e8140db1d4135e0224066a231fdf257b396cc58f22e72a44ca228c",
+      "path": "TauCeti/Analysis/Contour/Cycle/Circle.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Cycle/Fubini.lean": {
+      "original_sha256": "2df6917d2a7c995bf0ffaff2123693ef2664f3bf6d5fee6945c9905ef159ba52",
+      "path": "TauCeti/Analysis/Contour/Cycle/Fubini.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Cycle/Grid.lean": {
+      "original_sha256": "0eceea1b9fe8ecff8248ac2a76a67e4f071c77711e7b9d3ca02110012fe241fc",
+      "path": "TauCeti/Analysis/Contour/Cycle/Grid.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Cycle/HomologyCauchy.lean": {
+      "original_sha256": "0d049019bbd2085e039b47a248586109642dc8c964d0a26e31c8dea29e93ec5c",
+      "path": "TauCeti/Analysis/Contour/Cycle/HomologyCauchy.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Cycle/Polygon.lean": {
+      "original_sha256": "b2156876c605c0ea45168841e7c83b9df75227c8cc96cd3fb41b24e3df2b71ff",
+      "path": "TauCeti/Analysis/Contour/Cycle/Polygon.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Cycle/Residue.lean": {
+      "original_sha256": "31785fc89bda20f88d0978bc72c2c6a637be8dfcf74e0dd6c58fe1bac241f591",
+      "path": "TauCeti/Analysis/Contour/Cycle/Residue.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Cycle/Winding.lean": {
+      "original_sha256": "97bc4cc3115e934ed3e591ba80cd8b84dadeda56b79c84b2c58f93c9f7f808f5",
+      "path": "TauCeti/Analysis/Contour/Cycle/Winding.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Dixon/Def.lean": {
+      "original_sha256": "9604011d783b6abfcf69fd8ab6cbcb339b6a6d8c2cc3baea3b0e1e8d855838b1",
+      "path": "TauCeti/Analysis/Contour/Dixon/Def.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Dixon/FunctionDiff.lean": {
+      "original_sha256": "d01939c23c029a84c681725c97e73d4c61a4f537b918855ce48355330a4f62af",
+      "path": "TauCeti/Analysis/Contour/Dixon/FunctionDiff.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Dixon/H1Diff.lean": {
+      "original_sha256": "6766a0faae4d076206ddec4d3f07677fde09f2e6f339a8a5a85a54603b48cbbe",
+      "path": "TauCeti/Analysis/Contour/Dixon/H1Diff.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Dixon/H2/Bound.lean": {
+      "original_sha256": "63e8d8dfce05bce2fa8776117672c655a34954532fc4e0b388d74bc8d52c47b5",
+      "path": "TauCeti/Analysis/Contour/Dixon/H2/Bound.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Dixon/H2/Diff.lean": {
+      "original_sha256": "fe164cfe140d51a903d4ae64c8c5566dc6ebc759a065c909f87614f5508306b5",
+      "path": "TauCeti/Analysis/Contour/Dixon/H2/Diff.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Dixon/Liouville.lean": {
+      "original_sha256": "05583e9b3168c11052e547a4debe8046a23ca86ce4e4d54889fc2b8844a49ea2",
+      "path": "TauCeti/Analysis/Contour/Dixon/Liouville.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/ExitTime.lean": {
+      "original_sha256": "4eb0a7bb6885f7b3f26c2ebff7f2a70d1df10aad4d40a7fbc1d8bf101232e86f",
+      "path": "TauCeti/Analysis/Contour/ExitTime.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Grid.lean": {
+      "original_sha256": "388a3d0b8263bf9fc5dc601165d090c40e96c9a8f858dbca23d6687b1eead7ac",
+      "path": "TauCeti/Analysis/Contour/Grid.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/HigherOrder/Asymptotics.lean": {
+      "original_sha256": "6dd797a108945d1d00b16b827e210ee88911ca40e5aa15c7b1c2bee00154fec8",
+      "path": "TauCeti/Analysis/Contour/HigherOrder/Asymptotics.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/HomologyCauchy.lean": {
+      "original_sha256": "f992fa000f399425add9dfbf5e1902e01c379c5d87c0f3641920d91d67c02929",
+      "path": "TauCeti/Analysis/Contour/HomologyCauchy.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/LogDerivFTC.lean": {
+      "original_sha256": "fa636b4d36322e005d887208f5e9c6662bad5532af71df2f24d166817020fb35",
+      "path": "TauCeti/Analysis/Contour/LogDerivFTC.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/MeromorphicLaurent.lean": {
+      "original_sha256": "d31fb4541cf1e9aaf5115551d0ebd88050cfca2d689da3dfbdd3787f0f55ccbc",
+      "path": "TauCeti/Analysis/Contour/MeromorphicLaurent.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/NullHomologous.lean": {
+      "original_sha256": "d706d19e72aa1f8e96dbbfbf7818dac13878b1e5c74b02e750b6e840a6c7e0c7",
+      "path": "TauCeti/Analysis/Contour/NullHomologous.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/PerWindow/HigherOrder.lean": {
+      "original_sha256": "3d959f652a8026353fee92ec82ef957323c7929ed0f8d384429d1427069a64dd",
+      "path": "TauCeti/Analysis/Contour/PerWindow/HigherOrder.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/PolarPart/Decomposition.lean": {
+      "original_sha256": "db8268941d67f9be31e6bbd5e4019bf3ead506cb1f630e5aa9df8549bc0c06d6",
+      "path": "TauCeti/Analysis/Contour/PolarPart/Decomposition.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/RegularityConditions.lean": {
+      "original_sha256": "1aae5d64e13ad5347387b6a9017d104271aea9cb6f0bc34c40a0d6141701794c",
+      "path": "TauCeti/Analysis/Contour/RegularityConditions.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Residue/Basic.lean": {
+      "original_sha256": "263ce9a99d0eb899b824d0bbd795c7f6194884a8e1041de2559429b4a88dfb87",
+      "path": "TauCeti/Analysis/Contour/Residue/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Residue/Cycle.lean": {
+      "original_sha256": "2720c7a903ce4d1cb67879385e02936aed113c7489b920a3272d51ba7a51a6a2",
+      "path": "TauCeti/Analysis/Contour/Residue/Cycle.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/SectorCancellation.lean": {
+      "original_sha256": "6bf3f74f6e1ff9734bb52e745f1ddb0ab2f16a9495a260cc5635a54ceb247c12",
+      "path": "TauCeti/Analysis/Contour/SectorCancellation.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/TangentForcing.lean": {
+      "original_sha256": "e760f9333c2bf3e60a6ed20bf0ebcb14177008272b030ba692740c3c8f7f6ddf",
+      "path": "TauCeti/Analysis/Contour/TangentForcing.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/AbsolutelyContinuous/Basic.lean": {
+      "original_sha256": "b4724aad30c5874ac87d3b1863d407d0e0a074403be2db7a07f0f5632c6616b1",
+      "path": "TauCeti/Analysis/Contour/Winding/AbsolutelyContinuous/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/AbsolutelyContinuous/LocallyConstant.lean": {
+      "original_sha256": "ce79103c6d059e16d4b8be6e707cc01588b8c14b20003c593892ab96fe58d6b3",
+      "path": "TauCeti/Analysis/Contour/Winding/AbsolutelyContinuous/LocallyConstant.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/AbsolutelyContinuous/Path.lean": {
+      "original_sha256": "64353298edadc5fc24c76e21520038f9e03fa9348042df9514cb52e808341dde",
+      "path": "TauCeti/Analysis/Contour/Winding/AbsolutelyContinuous/Path.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/AbsolutelyContinuous/Proximity.lean": {
+      "original_sha256": "936f345ed2c9901ed012abe172113d4c67d2689a350b1cb4fd32b2acab25ff2f",
+      "path": "TauCeti/Analysis/Contour/Winding/AbsolutelyContinuous/Proximity.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/AbsolutelyContinuous/Reparam.lean": {
+      "original_sha256": "ad7f5bea7975f5aa8af193060c2d21a2f12d627edae671920f38dfe56eae4fb4",
+      "path": "TauCeti/Analysis/Contour/Winding/AbsolutelyContinuous/Reparam.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/AbsolutelyContinuous/StarConvex.lean": {
+      "original_sha256": "8a7c0fdd2dc7eb2a910f08e48c2c49dc6ab231d983789f7a1ac9b54731088908",
+      "path": "TauCeti/Analysis/Contour/Winding/AbsolutelyContinuous/StarConvex.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/AbsolutelyContinuous/UnboundedComponent.lean": {
+      "original_sha256": "4da388fcea8b95213571a57150688f222880302598877ae5d0b3a83bfe44dfeb",
+      "path": "TauCeti/Analysis/Contour/Winding/AbsolutelyContinuous/UnboundedComponent.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/Continuity.lean": {
+      "original_sha256": "f34519a0dd621876161c4ab8152c249a90339795b991d35462e64570ff60e5dc",
+      "path": "TauCeti/Analysis/Contour/Winding/Continuity.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/Integer.lean": {
+      "original_sha256": "6374fd040d76d4af6e7ecc12000784138ef49a4a229501e11074ca36cc050872",
+      "path": "TauCeti/Analysis/Contour/Winding/Integer.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/LocallyConstant.lean": {
+      "original_sha256": "140517b8fa9cd304db36c6c891de99a768cd2f57e05dd268a5ec079421acecd5",
+      "path": "TauCeti/Analysis/Contour/Winding/LocallyConstant.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/Number/AbsolutelyContinuous.lean": {
+      "original_sha256": "542e48086e145483b6b9f142e6645777a2bfcc7a83d8ef81b6a7801f23216dc2",
+      "path": "TauCeti/Analysis/Contour/Winding/Number/AbsolutelyContinuous.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/Number/Affine.lean": {
+      "original_sha256": "c11a2ae32a898885e98be84aa2591e7045f2f9077fc77c9e18329d8e6c1191bc",
+      "path": "TauCeti/Analysis/Contour/Winding/Number/Affine.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/Number/Basic.lean": {
+      "original_sha256": "b159837e8ca9aed483726fc724277d25bfa6ad4960509f4a03b4c99321cf53a8",
+      "path": "TauCeti/Analysis/Contour/Winding/Number/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/Number/Circle/Basic.lean": {
+      "original_sha256": "e43dfb705ce1a9157880f4601b0d277d3f1a81d38023692ec9d8fddfac6ba402",
+      "path": "TauCeti/Analysis/Contour/Winding/Number/Circle/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/Number/Concat.lean": {
+      "original_sha256": "aa7d1a1bb0c3186cf5ff1eb15aff0bc8538d3871857cd1ee710571a62fff8164",
+      "path": "TauCeti/Analysis/Contour/Winding/Number/Concat.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/Number/Partition.lean": {
+      "original_sha256": "6cfc8e1a2ebee119492acb54aed5a72e14e674cb3f282e1718da8f9d6ef2418a",
+      "path": "TauCeti/Analysis/Contour/Winding/Number/Partition.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/Number/Rectangle.lean": {
+      "original_sha256": "9a0ee82102ade16571c95a584b30ef1f10b92cbe9140c69eb724d94b6a37dd17",
+      "path": "TauCeti/Analysis/Contour/Winding/Number/Rectangle.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/Number/Reparam.lean": {
+      "original_sha256": "07adfed0eff59ee1afa9897d211cfd475c331208a90960fa24574b9e64543529",
+      "path": "TauCeti/Analysis/Contour/Winding/Number/Reparam.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/Number/Reverse.lean": {
+      "original_sha256": "6689622214caa4520d4da4aff6ff0968f488f1b5e23bbb8b3a779123ad384d27",
+      "path": "TauCeti/Analysis/Contour/Winding/Number/Reverse.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/Number/Scale.lean": {
+      "original_sha256": "053f464ffa304bf99ae4afb7f159aeb95e4451967d24b78879087bada5d66919",
+      "path": "TauCeti/Analysis/Contour/Winding/Number/Scale.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/Number/Segment/Bounds.lean": {
+      "original_sha256": "79a68d2a35fc60b3b4452c9ec2d480b8ecdbe576613cc4085a264310134b626f",
+      "path": "TauCeti/Analysis/Contour/Winding/Number/Segment/Bounds.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/Number/Segment/Formula.lean": {
+      "original_sha256": "0bfc5070835fb7f394e7747641ea52a8d12713827d747c8cd99c0e86c3ce3a6b",
+      "path": "TauCeti/Analysis/Contour/Winding/Number/Segment/Formula.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/Number/Translate.lean": {
+      "original_sha256": "cd44aad0641d98b1ba99964e0fc3a17ed9f999c2f83a39d858bc50f5d4055186",
+      "path": "TauCeti/Analysis/Contour/Winding/Number/Translate.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/StarConvex.lean": {
+      "original_sha256": "3c58af3feb12e6d2b02690967976620e2816d98a6dc1be686ca7e78eac0b1ada",
+      "path": "TauCeti/Analysis/Contour/Winding/StarConvex.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/UnboundedComponent.lean": {
+      "original_sha256": "8113856d4ba959cdaf35fcee48e96d940a31f5f7d07d9893f274fe358d75c84e",
+      "path": "TauCeti/Analysis/Contour/Winding/UnboundedComponent.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/Winding/Vanishing.lean": {
+      "original_sha256": "9d43c97b69a1c3213d6cd2d60ce1eddffde571e16de6e68ef7bb3f09a6589361",
+      "path": "TauCeti/Analysis/Contour/Winding/Vanishing.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Contour/WindowSplitting.lean": {
+      "original_sha256": "bd808f7ec4bc0563ed88f14bec009c1d7c7f64dbc77593284c8e1a38e6af3661",
+      "path": "TauCeti/Analysis/Contour/WindowSplitting.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Convex/Between.lean": {
+      "original_sha256": "fea935b6a3cda5692d0e808966b359d1541fbc2b3d6a6e64c15b71cc0669857b",
+      "path": "TauCeti/Analysis/Convex/Between.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Convex/Continuous.lean": {
+      "original_sha256": "19265f8d3d61c89744d4b472073165ba9d900ff5e3c251591070b103e46c4cda",
+      "path": "TauCeti/Analysis/Convex/Continuous.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Convex/Join.lean": {
+      "original_sha256": "04b68eef94cea3004e195bb9deef8347d961a9518fdddb00890e2a754087a0bc",
+      "path": "TauCeti/Analysis/Convex/Join.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Convex/LogConcave.lean": {
+      "original_sha256": "1167b3c177a2780929eea7a99daf14c8dc179fa8c3ecf18435218ab51e528673",
+      "path": "TauCeti/Analysis/Convex/LogConcave.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Convex/Measure.lean": {
+      "original_sha256": "ee147e8815449460f159750081ec5450f6da94c2bbfcf7aa04a26c3c60447bec",
+      "path": "TauCeti/Analysis/Convex/Measure.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Convex/Prod.lean": {
+      "original_sha256": "84a6bb03510e412fdfcd0d7ccc62b30eeb04a58380858a9bb5dc22032dfba44d",
+      "path": "TauCeti/Analysis/Convex/Prod.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Convex/Segment.lean": {
+      "original_sha256": "fa45213c6c6c8bd0c42565fde94fdf461530aca87b0d79eb398be05f7c0fbdc3",
+      "path": "TauCeti/Analysis/Convex/Segment.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Convex/Separation.lean": {
+      "original_sha256": "2b2386aa3e122e495b1d794b13891bf3433c25f3108d5d73c464ef73044094c4",
+      "path": "TauCeti/Analysis/Convex/Separation.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Convex/Topology.lean": {
+      "original_sha256": "8145d801ec49b6818c8b8230ec7336378e90c641bb58a8c9b050d5a466746c58",
+      "path": "TauCeti/Analysis/Convex/Topology.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Fourier/AddCircle.lean": {
+      "original_sha256": "ddde377a817b46f7cd2511cb7c328a3124636c4ad709fa54ce08ca8458e012a0",
+      "path": "TauCeti/Analysis/Fourier/AddCircle.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Fourier/Hardy/Basic.lean": {
+      "original_sha256": "d4dae68fc37ed4724094771df8e108301e42b1cab37f591ff9c6fed947817360",
+      "path": "TauCeti/Analysis/Fourier/Hardy/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Fourier/Hardy/Index.lean": {
+      "original_sha256": "2edc1fa2363b8cc13d25b7081a5b2489edabdb17b44e582d4ef6b1653fed09e1",
+      "path": "TauCeti/Analysis/Fourier/Hardy/Index.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Fourier/Hardy/Toeplitz.lean": {
+      "original_sha256": "3956192ec4d4060ade09a27f27deb8929fd12fa0a77d3cb9e7ac7624edb287a4",
+      "path": "TauCeti/Analysis/Fourier/Hardy/Toeplitz.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Fourier/Monomial.lean": {
+      "original_sha256": "5b054ef40af348557a006f341f69288564118633a4e260d4a96ea200f48f3f75",
+      "path": "TauCeti/Analysis/Fourier/Monomial.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Fredholm/Adjoint.lean": {
+      "original_sha256": "4f79fceff0993e6322e5fc1bbef1e416ac0b64b94acbeaf2416a9df39535eb56",
+      "path": "TauCeti/Analysis/Fredholm/Adjoint.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Fredholm/Basic.lean": {
+      "original_sha256": "cb1a6a77265de3070362fe42c5773d1044c7c53855516dd5492e587eefc73564",
+      "path": "TauCeti/Analysis/Fredholm/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Fredholm/ClosedRange.lean": {
+      "original_sha256": "bcd6cabb5a5d7e8b7d74c57217c31e8bde205ffe081a278b1bb1c66fad9eee8b",
+      "path": "TauCeti/Analysis/Fredholm/ClosedRange.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Fredholm/CompactPerturbation.lean": {
+      "original_sha256": "dddef76be32c39a831f46da206d28800af974a82c493bf18ff3f1237263f23e6",
+      "path": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Fredholm/ContinuousFamily.lean": {
+      "original_sha256": "cf37878eb00c28b984bdf8f08c5cb49ea67d2a1f6746c1d214d3df888cd4fc92",
+      "path": "TauCeti/Analysis/Fredholm/ContinuousFamily.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Fredholm/FiniteRank.lean": {
+      "original_sha256": "1bf77a1a454ba54184a084e9676535896a343be5262b13d3d3169d2fd5a65120",
+      "path": "TauCeti/Analysis/Fredholm/FiniteRank.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Fredholm/NormalForm.lean": {
+      "original_sha256": "36fd09549a5846d78b84923ce6b70e3fe9bf6595362766fbe0fad47a41776a20",
+      "path": "TauCeti/Analysis/Fredholm/NormalForm.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Fredholm/Pow.lean": {
+      "original_sha256": "6807c2f3df020e2db006a8c17c56dec21fa2bd2d466cbbf1bf796818ddd1a40a",
+      "path": "TauCeti/Analysis/Fredholm/Pow.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Fredholm/Prod.lean": {
+      "original_sha256": "75114c48dfe5dd0525dbfce5b530f5d61e927716c7592b2e3d8f65404f0fd204",
+      "path": "TauCeti/Analysis/Fredholm/Prod.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Fredholm/SelfAdjoint.lean": {
+      "original_sha256": "2329af4136979c0ab424748a89cb46ddfd11f109a927c0707711a4a5033ecd8f",
+      "path": "TauCeti/Analysis/Fredholm/SelfAdjoint.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Fredholm/SmallPerturbation.lean": {
+      "original_sha256": "117b0e483014c7c67ff60ba5ad05961ef016d8f2cb8008b7953facf8e9c43771",
+      "path": "TauCeti/Analysis/Fredholm/SmallPerturbation.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Fredholm/Transpose.lean": {
+      "original_sha256": "399640bc821a8e5ab6c9601e8b106a890f6889147971ab6c31637878a1859607",
+      "path": "TauCeti/Analysis/Fredholm/Transpose.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Green/BoundaryChain/Basic.lean": {
+      "original_sha256": "3b2b36f57cf5029bd427850dad2a9088581de8e6e7baa6e21e509d117ac6f55c",
+      "path": "TauCeti/Analysis/Green/BoundaryChain/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Green/Polygonal/Basic.lean": {
+      "original_sha256": "f4d76e1c2a3b05bc720d74a8217b91b478f1bd7ae4c9d79b7a502b16908e7438",
+      "path": "TauCeti/Analysis/Green/Polygonal/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Green/Polygonal/Fan.lean": {
+      "original_sha256": "40cfc7a7791c8fb90e031d16bbd9c1f4e68e817711d970c80a0bd9855c99c06a",
+      "path": "TauCeti/Analysis/Green/Polygonal/Fan.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Green/Polygonal/Geometry.lean": {
+      "original_sha256": "55106665ba999feac7dd36b16d44c65fea819f2880e3fbd4ef6007a32e163ef3",
+      "path": "TauCeti/Analysis/Green/Polygonal/Geometry.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Green/Polygonal/Index.lean": {
+      "original_sha256": "ab2751468ea0e0822092331ec96f59024c0177703eece7fe06d4539defeb8a15",
+      "path": "TauCeti/Analysis/Green/Polygonal/Index.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Green/WindingWeight/Basic.lean": {
+      "original_sha256": "7c2cb8424ad10806331f15e7b11a9b57d98201c59ea1bd04049314f3609cd89a",
+      "path": "TauCeti/Analysis/Green/WindingWeight/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/InnerProductSpace/Adjoint.lean": {
+      "original_sha256": "7762c455679dd18f09a971aace9e0f1caa4bba69672497d31d2ce758dac5d23d",
+      "path": "TauCeti/Analysis/InnerProductSpace/Adjoint.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/InnerProductSpace/Complexification.lean": {
+      "original_sha256": "97b37d6c05bc6ea99e58b65fb801bd4a7efb2385d4a2a1b3e1f2149a20a4a950",
+      "path": "TauCeti/Analysis/InnerProductSpace/Complexification.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/InnerProductSpace/Compression.lean": {
+      "original_sha256": "fe387db7b1af4d67a740016700ed1b27ab8f3d7ef882fc49aaa5557df9c05174",
+      "path": "TauCeti/Analysis/InnerProductSpace/Compression.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/InnerProductSpace/ContinuousFunctionalCalculus.lean": {
+      "original_sha256": "619f7a7c239b631f193707f9d03de79775b1a0a16824bf8e1e1efa298a4f45c3",
+      "path": "TauCeti/Analysis/InnerProductSpace/ContinuousFunctionalCalculus.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/InnerProductSpace/HilbertBasis/Basic.lean": {
+      "original_sha256": "a460e1537a204bde281c4887efd012101e5609281cc86d5e2521bcb64eb981fe",
+      "path": "TauCeti/Analysis/InnerProductSpace/HilbertBasis/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/InnerProductSpace/LinearIsometry.lean": {
+      "original_sha256": "623517b4cdfdec829d46c818c0b55f70e437557692bebd59eb6fd12bac469fb5",
+      "path": "TauCeti/Analysis/InnerProductSpace/LinearIsometry.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/InnerProductSpace/Projection/Basic.lean": {
+      "original_sha256": "6658da115c1f4b74f59c7cf61618c86465c63d67a47358d04325c4a79ff9e7c0",
+      "path": "TauCeti/Analysis/InnerProductSpace/Projection/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/LocallyConvex/WeakDual/Basic.lean": {
+      "original_sha256": "f5e982fc4005cb10c7d062b3e08bf459cea1c3986934e6126dde6ed813ec7502",
+      "path": "TauCeti/Analysis/LocallyConvex/WeakDual/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/MeanInequalities.lean": {
+      "original_sha256": "2b87f71fd2208bb84c42d3ff93463c085ab8efe281bce2dd878e7da7051ad0f8",
+      "path": "TauCeti/Analysis/MeanInequalities.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Meromorphic/Germ.lean": {
+      "original_sha256": "057a45862ad4008f1a56d85b4e31d14ea4225560d1529a814bfb96b5c9e9e0b5",
+      "path": "TauCeti/Analysis/Meromorphic/Germ.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Meromorphic/PrincipalPart.lean": {
+      "original_sha256": "fd095cfde1d6c8d93506311782ad9dba70ecb204dd776e26a5c4f5c7598866ba",
+      "path": "TauCeti/Analysis/Meromorphic/PrincipalPart.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Algebra/DoubleCentralizer.lean": {
+      "original_sha256": "1f9302ad19f2209aab8adfdba0ff674a5262259772ec30b4375f4e3e63696269",
+      "path": "TauCeti/Analysis/Normed/Algebra/DoubleCentralizer.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Algebra/GelfandRadius.lean": {
+      "original_sha256": "2a73bd11212b1f24ebf9b53c962012ab7dae2b7642a20848e1ce0461f0d61063",
+      "path": "TauCeti/Analysis/Normed/Algebra/GelfandRadius.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Group/Real.lean": {
+      "original_sha256": "bdcd3b7c588c986f3c90fc8963a1ed7af6f90490c4ec3a5e86c58416ba83432a",
+      "path": "TauCeti/Analysis/Normed/Group/Real.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Lp/Basic.lean": {
+      "original_sha256": "7c80c10065a069d95955eb3744c002676126f638db4669513933e93874d9b5e3",
+      "path": "TauCeti/Analysis/Normed/Lp/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Lp/Diagonal/Basic.lean": {
+      "original_sha256": "c0f82cf84d3add5f79a6524f765e0812d8be0a5e68208906590fcafdb276ba55",
+      "path": "TauCeti/Analysis/Normed/Lp/Diagonal/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Lp/MapCLM.lean": {
+      "original_sha256": "c7e4fe863a5dbab66b10d2dcc2556e3c1c430ac0bd8a1c03fee11c37cbca4d26",
+      "path": "TauCeti/Analysis/Normed/Lp/MapCLM.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Lp/PiLp.lean": {
+      "original_sha256": "c339900817a6f63e54bc7871f293c9f76eac80d9c097f2d2fb78316e183fca83",
+      "path": "TauCeti/Analysis/Normed/Lp/PiLp.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Lp/ProdLp.lean": {
+      "original_sha256": "9a600b8364e2301a3bd85bcbbd8c3094f5fcc2edb3fcf043c3ec0702ed9c8439",
+      "path": "TauCeti/Analysis/Normed/Lp/ProdLp.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Module/Ball.lean": {
+      "original_sha256": "67896311e262562941b986ea61bf15a1d0598c7ce9139dbc98353f7c2c5eb63b",
+      "path": "TauCeti/Analysis/Normed/Module/Ball.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Module/Ball/Exterior.lean": {
+      "original_sha256": "74a436f4abecec6b4cdbb10d9f2f29009d9ab6272946a4ab3e945678613a1a1a",
+      "path": "TauCeti/Analysis/Normed/Module/Ball/Exterior.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Module/Basic.lean": {
+      "original_sha256": "8c99eba8363420270af32df251f00e20a943939fef194420bcfb227b61516ab4",
+      "path": "TauCeti/Analysis/Normed/Module/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Module/Complexification.lean": {
+      "original_sha256": "3dba9a12355bc9b2c5874fdde006484489e912e1020352dd2ee067ce3bc2d978",
+      "path": "TauCeti/Analysis/Normed/Module/Complexification.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Module/Convex.lean": {
+      "original_sha256": "a19f270cb0a81f1313ae99d6b774bb3e0d46800b23fe396e878fe89a2d2ebff2",
+      "path": "TauCeti/Analysis/Normed/Module/Convex.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Module/Dual/Adjoint.lean": {
+      "original_sha256": "2c720fa1a3dfa8c1578effe23888c3c537f13ba9f7bf6ccfb379524fd8498b78",
+      "path": "TauCeti/Analysis/Normed/Module/Dual/Adjoint.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Module/Dual/Basic.lean": {
+      "original_sha256": "88b5fe331f3404aa8a555574d814156a6306149e670297836edb5df4e096228b",
+      "path": "TauCeti/Analysis/Normed/Module/Dual/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Module/FilledHull.lean": {
+      "original_sha256": "fc41db8edcb046937354c934b6bb7ddb8b2ad3d8dedf821e7946a8e842b4a582",
+      "path": "TauCeti/Analysis/Normed/Module/FilledHull.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Module/RCLike/Real.lean": {
+      "original_sha256": "8b9d1356a6ec1fd82f4f03e9f57dcb09bd7b395a50c3cbde7b435fd5982896ba",
+      "path": "TauCeti/Analysis/Normed/Module/RCLike/Real.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Module/RieszLemma.lean": {
+      "original_sha256": "5365b318e87fe43911c40d085140a8b2596cb40f3a53f2afc3dff2f805528938",
+      "path": "TauCeti/Analysis/Normed/Module/RieszLemma.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Operator/Banach.lean": {
+      "original_sha256": "cc7afd5d50bd3ee656f24555600ec255a642578fd5d2d493905ec8a2351f6994",
+      "path": "TauCeti/Analysis/Normed/Operator/Banach.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Operator/Basic.lean": {
+      "original_sha256": "aeed96a82580f945a7915619ea6d485651820306f3277f453562f988f5e0654c",
+      "path": "TauCeti/Analysis/Normed/Operator/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Operator/ClosedRange.lean": {
+      "original_sha256": "ce563d2ffe977024436e55638f5f8ba5bcb17e9821b93db781563726567580ac",
+      "path": "TauCeti/Analysis/Normed/Operator/ClosedRange.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Operator/Compact/Basic.lean": {
+      "original_sha256": "ec29523953d9fc480843ebb5481c51550befd76b5fdc59a5ef0786165467ecf6",
+      "path": "TauCeti/Analysis/Normed/Operator/Compact/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Operator/Compact/Decomposition.lean": {
+      "original_sha256": "dd9e407fa2df5023f364ece8adb8744e361f7dd66238428a264669a10f6ce611",
+      "path": "TauCeti/Analysis/Normed/Operator/Compact/Decomposition.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Operator/Compact/Eigenspace.lean": {
+      "original_sha256": "7424ef32c4c10b6287ea68ead3304225220a7602fd9ec2233124d23bec8bd52b",
+      "path": "TauCeti/Analysis/Normed/Operator/Compact/Eigenspace.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Operator/Compact/Estimate.lean": {
+      "original_sha256": "ca4b7e7a9c9a91e7b802990d920bf1857166fca8b21f4cfe58461a7231c94539",
+      "path": "TauCeti/Analysis/Normed/Operator/Compact/Estimate.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Operator/Compact/Finite/Rank.lean": {
+      "original_sha256": "77074d706807e4b0bb6f3ca6d1cde843d0d9e1c34c359b86ed16c977c4d58277",
+      "path": "TauCeti/Analysis/Normed/Operator/Compact/Finite/Rank.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Operator/Compact/HilbertAdjoint.lean": {
+      "original_sha256": "e311345caac753a9dc5227b909a31bf58ef8b97756816c34f69b4f45de6ec040",
+      "path": "TauCeti/Analysis/Normed/Operator/Compact/HilbertAdjoint.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean": {
+      "original_sha256": "33571c65e01c4cb682b61c14be6cd1ebc8d06540c9330461fec0a5b2915ad5f4",
+      "path": "TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Operator/Dense.lean": {
+      "original_sha256": "b0bee33e9997b31d9e5a3e613edfcb7dacc74c6a2235a6ec4f15b3a8d802722c",
+      "path": "TauCeti/Analysis/Normed/Operator/Dense.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Operator/Resolvent/Analytic.lean": {
+      "original_sha256": "6b7a25205c0856e48ab76afa5cba978c3ed70cac49b966450ae5b235c5932f3d",
+      "path": "TauCeti/Analysis/Normed/Operator/Resolvent/Analytic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Operator/Resolvent/Spectrum.lean": {
+      "original_sha256": "26605fe625a1563936a5875354363199ca91695993b74ea88419721746d9e5b9",
+      "path": "TauCeti/Analysis/Normed/Operator/Resolvent/Spectrum.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Operator/Resolvent/Unbounded.lean": {
+      "original_sha256": "866b36b28959577184dfe4eb27b0d5ab03ceb18357831d211fa9bc99b1a05242",
+      "path": "TauCeti/Analysis/Normed/Operator/Resolvent/Unbounded.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Order/PositiveLinearMap.lean": {
+      "original_sha256": "47603db3797889f8a0c4174e6ebda0fa8ffa1803caf0d08eca60aac99c158001",
+      "path": "TauCeti/Analysis/Normed/Order/PositiveLinearMap.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/Normed/Ring/TwoSidedIdeal.lean": {
+      "original_sha256": "f112aa0617af3133ff68368686a04e59ad2034347b01087d8924f6ad9573f730",
+      "path": "TauCeti/Analysis/Normed/Ring/TwoSidedIdeal.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Adjoint.lean": {
+      "original_sha256": "a1f78df46b291649e79c8d7aba1698bc07855a6a0158ba02f12a502af61e0a7a",
+      "path": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Adjoint.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Basic.lean": {
+      "original_sha256": "f0a8119ff86afe5766766346f7e6dce4ac37d95b05a5e77afcab52d99ec96a23",
+      "path": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Compact.lean": {
+      "original_sha256": "3b09b722ba14eb8971af381f81df072a6a510b66069e37d1613324cfc649b7e7",
+      "path": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Compact.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/SpecialFunctions/Complex/Arg.lean": {
+      "original_sha256": "1e086d267f33378ae5206625eeb86f448a3d392ff3ccc5ad5368fecea9689995",
+      "path": "TauCeti/Analysis/SpecialFunctions/Complex/Arg.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/SpecialFunctions/Exp/Bounds.lean": {
+      "original_sha256": "7dfd9929f7fb0b420a5013a44326e006373ecd764d0b867eaa50023e907cc517",
+      "path": "TauCeti/Analysis/SpecialFunctions/Exp/Bounds.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/SpecialFunctions/Exp/Deriv.lean": {
+      "original_sha256": "a7afe9aee1077aa48f56350ded085aedc810ddecf4ec029f04fe735dbb0f5de0",
+      "path": "TauCeti/Analysis/SpecialFunctions/Exp/Deriv.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/SpecialFunctions/Pow/Bounds.lean": {
+      "original_sha256": "215dcf130ca1e203b5e9de1ccb369719dbac3618b803b21ceb87a22ca0784573",
+      "path": "TauCeti/Analysis/SpecialFunctions/Pow/Bounds.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/SpecialFunctions/Pow/Integral.lean": {
+      "original_sha256": "0e5fb1ef146e0c038cd3b6e1f536eb1ded0a46363813e19a998634caae693c15",
+      "path": "TauCeti/Analysis/SpecialFunctions/Pow/Integral.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/SpecialFunctions/Pow/NNReal.lean": {
+      "original_sha256": "a21aca881f05c33790fbbf9207f8b2e64bbe1239eada094144ec5785f329ea5e",
+      "path": "TauCeti/Analysis/SpecialFunctions/Pow/NNReal.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/SpecialFunctions/Pow/Real.lean": {
+      "original_sha256": "c55e84179ba906b5cdfae21766772c4b544ccf9b476471e32cda36c1367c04e1",
+      "path": "TauCeti/Analysis/SpecialFunctions/Pow/Real.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/SpecialFunctions/Sqrt.lean": {
+      "original_sha256": "82d6218cc69c3fb9afe915686ab59668ef77fd633b436be93519cd211528982a",
+      "path": "TauCeti/Analysis/SpecialFunctions/Sqrt.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/SpecialFunctions/Trigonometric/Angle.lean": {
+      "original_sha256": "8aaf3231569ffbb2e8dbbe38d579ee6a38d7e015e24ff9e965bc95afe2300bce",
+      "path": "TauCeti/Analysis/SpecialFunctions/Trigonometric/Angle.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Analysis/SpecialFunctions/Trigonometric/Bounds.lean": {
+      "original_sha256": "b7ba63cfcac3d751f09909826e6fc96231900e54bf239b447c03dc17f83fda26",
+      "path": "TauCeti/Analysis/SpecialFunctions/Trigonometric/Bounds.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/CategoryTheory/Pro/Basic.lean": {
+      "original_sha256": "c6c60e1ec67013808cc79ca3b7993552da21fbcd289f2dfc35c867e56f38db60",
+      "path": "TauCeti/CategoryTheory/Pro/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Additive/Expansion.lean": {
+      "original_sha256": "2e65493a45763fe12b9e4861640cefbd0dec5a89734186122bfbc89574aee3c4",
+      "path": "TauCeti/Combinatorics/Additive/Expansion.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Serre/Basic.lean": {
+      "original_sha256": "353102af1854d3086418798bb54845eede34f2dd2b3283b8985133636597c758",
+      "path": "TauCeti/Combinatorics/Graph/Serre/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Serre/Core.lean": {
+      "original_sha256": "6b4f530e59cc2d149a38dcbf0e24782d7a3938b450cef877ad163a83537c9cfd",
+      "path": "TauCeti/Combinatorics/Graph/Serre/Core.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Serre/Cycle/Basic.lean": {
+      "original_sha256": "bc46bf09953c5c6e9a254a9e90877df70e3b9659bb16fedd41cd6cf0ff6adac7",
+      "path": "TauCeti/Combinatorics/Graph/Serre/Cycle/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Serre/Cycle/Basis.lean": {
+      "original_sha256": "a7a9ff3f70f4895033170fc7f9cf4fdb908649bab290e816dc42ee5977c5ecaa",
+      "path": "TauCeti/Combinatorics/Graph/Serre/Cycle/Basis.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Serre/Cycle/Coefficients.lean": {
+      "original_sha256": "35d6e1c759b71c061f3aefce357422602321ac6c3e4354ca78504b153ef4534a",
+      "path": "TauCeti/Combinatorics/Graph/Serre/Cycle/Coefficients.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Serre/Cycle/Forest.lean": {
+      "original_sha256": "3b84dbd267af86a19adf1756bb471b79d4428ba7c287306d843a33ea2229b49e",
+      "path": "TauCeti/Combinatorics/Graph/Serre/Cycle/Forest.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Serre/Cycle/Independence.lean": {
+      "original_sha256": "23849fa26a47e8cecae5cae6dd7506d8c74cd1562a6a7d3f298e422a2712a1ff",
+      "path": "TauCeti/Combinatorics/Graph/Serre/Cycle/Independence.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Serre/Cycle/SpanningTree.lean": {
+      "original_sha256": "1d8bfa8284d6672c393cb49e354eec706bee9ab596fb6e04547adb30b39b1197",
+      "path": "TauCeti/Combinatorics/Graph/Serre/Cycle/SpanningTree.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Serre/Degree.lean": {
+      "original_sha256": "bf5ecb798a59ff9ab71fee56d2bf8b8edea99127287d6819ec1ff7c16db9015c",
+      "path": "TauCeti/Combinatorics/Graph/Serre/Degree.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Serre/Iso.lean": {
+      "original_sha256": "f093a27729eb966ce13892b158b2524c03ada8ba5777b1a9a45c2ad4c4de0490",
+      "path": "TauCeti/Combinatorics/Graph/Serre/Iso.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Serre/Path/Basic.lean": {
+      "original_sha256": "cc88e6d895b5d812d678bf3829119cce569f89149ab50dd612b8714b46575c1a",
+      "path": "TauCeti/Combinatorics/Graph/Serre/Path/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Serre/Path/Functoriality.lean": {
+      "original_sha256": "02d64f49cf92e9fbc12993303e3d2af553e876f549d4ed4a4600e935e9066400",
+      "path": "TauCeti/Combinatorics/Graph/Serre/Path/Functoriality.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Serre/Path/Group.lean": {
+      "original_sha256": "a27f468569f01441d902aa45051009dcda4ead79017eb41ba5024ef67f86ab68",
+      "path": "TauCeti/Combinatorics/Graph/Serre/Path/Group.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Serre/Path/SpanningTree.lean": {
+      "original_sha256": "27071eb62eeb2b7a446bb331c55d203e57d9902a86f238cdce9b87e462f5f54a",
+      "path": "TauCeti/Combinatorics/Graph/Serre/Path/SpanningTree.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Serre/Reduction.lean": {
+      "original_sha256": "b38db090665eaf7624faf348d45ca953beb5ed7d2b3593d08385942d67e246da",
+      "path": "TauCeti/Combinatorics/Graph/Serre/Reduction.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Serre/SpanningTree.lean": {
+      "original_sha256": "2e34488b4ef400cd782bc2faee6d7a4f1ff3ac606d616ee8f9d223de36d21657",
+      "path": "TauCeti/Combinatorics/Graph/Serre/SpanningTree.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Serre/Tree.lean": {
+      "original_sha256": "e69c9ca317612956467ff16c89885d8029aedfe8e410150360cdd6042f7db2ce",
+      "path": "TauCeti/Combinatorics/Graph/Serre/Tree.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Stallings/Basic.lean": {
+      "original_sha256": "42aec9d5e0fa65a874a5ad248ce3c5d4b00917ac5914f57eca13ce1a5f30c195",
+      "path": "TauCeti/Combinatorics/Graph/Stallings/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Stallings/Basis.lean": {
+      "original_sha256": "1c8d80bcee565cbc003355aba7c90b6405575a6f912161258e77e30bcc48d81f",
+      "path": "TauCeti/Combinatorics/Graph/Stallings/Basis.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Stallings/Complete.lean": {
+      "original_sha256": "17c0be27da29d9882389c0d9682b35f675f23c4965c6b09d3548938616f22a86",
+      "path": "TauCeti/Combinatorics/Graph/Stallings/Complete.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Stallings/Core.lean": {
+      "original_sha256": "214a8e5d7e1a3d73bbcfdde035b7f3f3344a0ac44387d514a877034a177c776c",
+      "path": "TauCeti/Combinatorics/Graph/Stallings/Core.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Stallings/Coset/Basic.lean": {
+      "original_sha256": "785b3e7f1a2f43bc30dffe6d9f3ada8af5e48fefb87c4b5d215d6e9e4019ce0e",
+      "path": "TauCeti/Combinatorics/Graph/Stallings/Coset/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Stallings/Folded.lean": {
+      "original_sha256": "a0076ea3e967078a9f5bde980657b68b42cb060917e1e7705b658693fb80d0b9",
+      "path": "TauCeti/Combinatorics/Graph/Stallings/Folded.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Stallings/Isomorphism.lean": {
+      "original_sha256": "48016b962b322f75ed05182739cbda97e0c9181711a9618d92d74a3e1d8d431b",
+      "path": "TauCeti/Combinatorics/Graph/Stallings/Isomorphism.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Graph/Stallings/Morphism.lean": {
+      "original_sha256": "ddaf40cd13653a45c94e2bd8fa0b838043efe1278573d99785a5e918cad8acb7",
+      "path": "TauCeti/Combinatorics/Graph/Stallings/Morphism.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Quiver/PathWeight.lean": {
+      "original_sha256": "a61700a467309cafd2835e95b5ed7f4a12f4ba95232d1092e8fe25653f30d1e3",
+      "path": "TauCeti/Combinatorics/Quiver/PathWeight.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/Quiver/Prefunctor.lean": {
+      "original_sha256": "5e62aca187c95e2614253d960b12a5332593d6d9569e4add3299e99d447e6da2",
+      "path": "TauCeti/Combinatorics/Quiver/Prefunctor.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/SimpleGraph/Connectivity/Connected.lean": {
+      "original_sha256": "b50de259a3e3b24e09662b868357b722167604ddaf83997a365689423425e162",
+      "path": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Combinatorics/SimpleGraph/Dart.lean": {
+      "original_sha256": "159b7ad9ce4b576608906eb6024cf1e60927daecb776d19f76c2ef7802561578",
+      "path": "TauCeti/Combinatorics/SimpleGraph/Dart.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Data/ENNReal/Inv.lean": {
+      "original_sha256": "e84c192a9099ef72a30697d2af038e289f67fa163f05c4386e21878004fe962d",
+      "path": "TauCeti/Data/ENNReal/Inv.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Data/ENNReal/NatCastDiv.lean": {
+      "original_sha256": "4abed63bf6fa04b1938b7a8fd645551abce9a470bc17266929408d70f7f6a0d2",
+      "path": "TauCeti/Data/ENNReal/NatCastDiv.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Data/Fin/Basic.lean": {
+      "original_sha256": "03da0471917e9b70d68e7912e46a8ffb4cee4c9f667586a8b158be397f2a431d",
+      "path": "TauCeti/Data/Fin/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Data/Finset/Sort.lean": {
+      "original_sha256": "901a4c1665e8056a7c6d05d7b4d9be4f12e94ab17e7435adaae0c57798e74ab7",
+      "path": "TauCeti/Data/Finset/Sort.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Data/Finsupp/MapDomain.lean": {
+      "original_sha256": "07b0d62660ea0c3eb821f49f7d6a0ebbcf9c42848d57fbf4b1d3adb85fa4b120",
+      "path": "TauCeti/Data/Finsupp/MapDomain.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Data/Finsupp/Single.lean": {
+      "original_sha256": "a3e8ed977d09cee3083a4c7bd32bc2ae4366d3c1b2f41b05cf599eab609e03d5",
+      "path": "TauCeti/Data/Finsupp/Single.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Data/Int/Cast/Basic.lean": {
+      "original_sha256": "eb4c1ec6ea087b9815fc8bbf99405882b1d265d0c8bbf594ddaf5e13777adb92",
+      "path": "TauCeti/Data/Int/Cast/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Data/Int/Interval.lean": {
+      "original_sha256": "0bbd0d01d8fca193fe99ffb5bfd8ff0a6339633e8b53742449e6961b4eaf0674",
+      "path": "TauCeti/Data/Int/Interval.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Data/List/CommonPrefix.lean": {
+      "original_sha256": "ab912e8ea52c3abc3a4326ea74b4ea6ce8a92f7d49109bb04e604f6cff062a99",
+      "path": "TauCeti/Data/List/CommonPrefix.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Data/List/Unsplit.lean": {
+      "original_sha256": "062bdb44da217510f2db57fce9e9edb6559bc653f447c176a83d92692d0e2dfb",
+      "path": "TauCeti/Data/List/Unsplit.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Data/Nat/Factorization/MulDvd.lean": {
+      "original_sha256": "b026e3a7795cb536d21a3609b58541cdb870ec8427f619939423014b0ef29452",
+      "path": "TauCeti/Data/Nat/Factorization/MulDvd.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Data/Nat/GCD.lean": {
+      "original_sha256": "efee0e0354f3f182ef46658078ef7fff341c5fd19ad871ae3a7bb6c33ed942ba",
+      "path": "TauCeti/Data/Nat/GCD.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Data/ZMod/Units.lean": {
+      "original_sha256": "5a9f190cb468fb89f9865a57e1915e3e4f9f42a8e91a4a3218075892767ed28e",
+      "path": "TauCeti/Data/ZMod/Units.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Dynamics/Ergodic/Action/Map.lean": {
+      "original_sha256": "83bbe5e37860b5023980db73fd0aa0c04ef41071037a83ab113a9f16b9064cc3",
+      "path": "TauCeti/Dynamics/Ergodic/Action/Map.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Dynamics/Flow/Basic.lean": {
+      "original_sha256": "3400a0257ae39af8af0aa72e1201d9cd3e4be9320a1a9169f4bf5bc601b13d06",
+      "path": "TauCeti/Dynamics/Flow/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Dynamics/Flow/ClosedOrbit.lean": {
+      "original_sha256": "3710c56fd663cb18ec83e09d050003e9eb664ff3c327067da868e1c82a50af70",
+      "path": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Dynamics/Flow/Conjugacy.lean": {
+      "original_sha256": "b86b191138ed425415a9c722b7d7883d62bd6e2d2bd954ac01c1997e124d1690",
+      "path": "TauCeti/Dynamics/Flow/Conjugacy.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Dynamics/Flow/Stable.lean": {
+      "original_sha256": "0cccc01d7ce6bae22d85e40f3f1f6d4ec7d3a459164ed8fad418e52ccfbb6376",
+      "path": "TauCeti/Dynamics/Flow/Stable.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Geometry/Euclidean/Volume/Measure.lean": {
+      "original_sha256": "759dd4f88c147cbc3d6104a9ef924554c8247d3294943978ee2b7a89fdb7c707",
+      "path": "TauCeti/Geometry/Euclidean/Volume/Measure.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Geometry/Polygon/Basic.lean": {
+      "original_sha256": "d61883e8eaebd25e05bdb62b60328f39fa0c6c50614326f5b40ba9b57283872f",
+      "path": "TauCeti/Geometry/Polygon/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Geometry/Polygon/Simple.lean": {
+      "original_sha256": "fb493296ba510d16d59658456b7c739ffc850f5831f837e6292c18bc90af6602",
+      "path": "TauCeti/Geometry/Polygon/Simple.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/Abelian.lean": {
+      "original_sha256": "60583948ecb6d93939d9a5ab2dd9e888858c3655416f8cc86589e3823abcf771",
+      "path": "TauCeti/GroupTheory/Amenable/Abelian.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/Additive.lean": {
+      "original_sha256": "97c75a0573844f68b8a954515aad30dbcf92259681b8ea366257ce6d7a162ec5",
+      "path": "TauCeti/GroupTheory/Amenable/Additive.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/Average.lean": {
+      "original_sha256": "70612b3537668b12b335fd95aea12a10f8a36f39f27d51d0396b3da048453a22",
+      "path": "TauCeti/GroupTheory/Amenable/Average.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/Basic.lean": {
+      "original_sha256": "b7f14c0993a6c6cce29f4d8d7884b1c17d41763d7ce4f05e32abdc269eb85645",
+      "path": "TauCeti/GroupTheory/Amenable/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/Content.lean": {
+      "original_sha256": "5c76423cdab1b22dbb692011deed42fea94a89da6cbbd028b09b9a048e2f718e",
+      "path": "TauCeti/GroupTheory/Amenable/Content.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/DirectedUnion.lean": {
+      "original_sha256": "6355479ad0e823fdde7967d4a9b645c72054937414df05806c8782b3f67cae9c",
+      "path": "TauCeti/GroupTheory/Amenable/DirectedUnion.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/Discrete.lean": {
+      "original_sha256": "9795826c1e4da9d9c0d772aa5aa71cf665f75882e0653da53187ab44884adda0",
+      "path": "TauCeti/GroupTheory/Amenable/Discrete.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/DiscreteFoelner.lean": {
+      "original_sha256": "259e010eea12379e71fe7865394031bdff4f915b00009d017cf696da08a1830e",
+      "path": "TauCeti/GroupTheory/Amenable/DiscreteFoelner.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/Expansion.lean": {
+      "original_sha256": "653cc4b8554ce5c759c7da9ac52032835d80d1fc7fc1f6cb0daf0a6c79b16c70",
+      "path": "TauCeti/GroupTheory/Amenable/Expansion.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/Extension.lean": {
+      "original_sha256": "77eb8478659a35929783ca4464339c6127363e4ef9e2f9659b0250b08a508c53",
+      "path": "TauCeti/GroupTheory/Amenable/Extension.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/Finite.lean": {
+      "original_sha256": "c31a1bf524f972d1e8e9392f8ee9ab26f85f0eebfb6a4fb0dc03f475dd4d2b48",
+      "path": "TauCeti/GroupTheory/Amenable/Finite.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/Foelner.lean": {
+      "original_sha256": "9592a9c4f22ddd2826e3abe3dbb2c8c3f7018d23fb8c715c20619240a37ad7ec",
+      "path": "TauCeti/GroupTheory/Amenable/Foelner.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/FreeGroup.lean": {
+      "original_sha256": "1879e698280bce9a5b2bdfe70075dc02584834535a7ec52019670bd40c1a1036",
+      "path": "TauCeti/GroupTheory/Amenable/FreeGroup.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/Int.lean": {
+      "original_sha256": "f88b3a9b74f2506e610d34ca65684b153124d417dd6ca58f34b4c0e357a7c9dc",
+      "path": "TauCeti/GroupTheory/Amenable/Int.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/LevelSet.lean": {
+      "original_sha256": "aa3b1a7bce8f236b4420ef5c652b4c9da4b4d05a999542ac730f45857fc365dc",
+      "path": "TauCeti/GroupTheory/Amenable/LevelSet.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/Mean.lean": {
+      "original_sha256": "262af9a1d27155eef94c374b36bc42e3d5f79037006db613f7ef6334c5cd8f9a",
+      "path": "TauCeti/GroupTheory/Amenable/Mean.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/Prod.lean": {
+      "original_sha256": "4bb9d73462bd6d965cb729d868f3de90e736a26e76d6aa54054aac27971ce243",
+      "path": "TauCeti/GroupTheory/Amenable/Prod.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/Reiter.lean": {
+      "original_sha256": "278ec9b3a6ac4886ba07c3145d20b7c9159d65d6980e748df4a0432434393ccd",
+      "path": "TauCeti/GroupTheory/Amenable/Reiter.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/Sequence.lean": {
+      "original_sha256": "138e34138b48ab79bc726ba3408585a327c7c0a398dacc19c6c5a470f3fedf40",
+      "path": "TauCeti/GroupTheory/Amenable/Sequence.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/Subgroup.lean": {
+      "original_sha256": "a5397a8955140625fa627609741a4a38dd054f608674ba8bdf9b354a10bcf2d5",
+      "path": "TauCeti/GroupTheory/Amenable/Subgroup.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/Tarski.lean": {
+      "original_sha256": "f6db00e5f3d3f072fdd0df0a7ddc8cb89f6eabe342f3ce920a1c7ae5865c2363",
+      "path": "TauCeti/GroupTheory/Amenable/Tarski.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Amenable/WeakStar.lean": {
+      "original_sha256": "54328e7e1876b4ce5e3bc7f4480dacf800c5687c63ecb939a0c38ea08199cae7",
+      "path": "TauCeti/GroupTheory/Amenable/WeakStar.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Commutator.lean": {
+      "original_sha256": "225955049a2663bffdde1d0f218a66a9c01b4c5eaf2dcebbc143eed5101a387c",
+      "path": "TauCeti/GroupTheory/Commutator.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Coprod/Finiteness.lean": {
+      "original_sha256": "44d67f3b75776336098097d97fa23c19f7e1c49e391548e1f1dc08dd09071eef",
+      "path": "TauCeti/GroupTheory/Coprod/Finiteness.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Finiteness.lean": {
+      "original_sha256": "22d96148903b6930d925a47003b9685c960c34ece2ba9a2fd462fc627fbb4907",
+      "path": "TauCeti/GroupTheory/Finiteness.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/FreeGroup/Abelianization.lean": {
+      "original_sha256": "139f696ab7110d3a20cefc08674672b6e03270205b2f4d3f8d380ca47d2f461d",
+      "path": "TauCeti/GroupTheory/FreeGroup/Abelianization.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/FreeGroup/Basic.lean": {
+      "original_sha256": "5dfdc364190d4d5b701584bb3027740d308a3d5b466841caf16d9dd00c9743b8",
+      "path": "TauCeti/GroupTheory/FreeGroup/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/FreeGroup/Basis.lean": {
+      "original_sha256": "7e9cea2682e41b0d827a9f03bfb0dd096c79b976ada8023a40a72cee352748f0",
+      "path": "TauCeti/GroupTheory/FreeGroup/Basis.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/FreeGroup/Paradoxical.lean": {
+      "original_sha256": "f5fe3efe55773af55b4061b4cd199fd2918f7089356ef98e8e95232d2259ad72",
+      "path": "TauCeti/GroupTheory/FreeGroup/Paradoxical.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/FreeGroup/Rank.lean": {
+      "original_sha256": "12df3fe47fa5d3d2aba887d841fd7c5b630dc16015b27a9c34e0e0830ef9ad39",
+      "path": "TauCeti/GroupTheory/FreeGroup/Rank.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/FreeGroup/Reduce.lean": {
+      "original_sha256": "3c19bd5484bdc76ed3f8bcfb558f570ffa2bba93695ca81a38d28651d6e30ec9",
+      "path": "TauCeti/GroupTheory/FreeGroup/Reduce.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/FreeGroup/StartsWith.lean": {
+      "original_sha256": "b53704bd97e6502760f75947ffb37ad656986f17cc8d04460c35462c18da629f",
+      "path": "TauCeti/GroupTheory/FreeGroup/StartsWith.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/GraphOfGroups/Basic.lean": {
+      "original_sha256": "9bc4576a227be2ca1eb8363d35205d29ffea8016fbb5309c829d3419e3289262",
+      "path": "TauCeti/GroupTheory/GraphOfGroups/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/GraphOfGroups/GraphPresentation.lean": {
+      "original_sha256": "b172ff052994220cec80de30285949edc5f889dc81568915877a16dff9f0ab77",
+      "path": "TauCeti/GroupTheory/GraphOfGroups/GraphPresentation.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/GraphOfGroups/PathGroup.lean": {
+      "original_sha256": "c170830e90ba03a4e64ef90094005c17a31db514bf632de189db8f8ec19c0fe0",
+      "path": "TauCeti/GroupTheory/GraphOfGroups/PathGroup.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/GraphOfGroups/Presentation.lean": {
+      "original_sha256": "68e921d0895cf07b8c5b370c1c7c3fbe821e5b4ee7d9efd002d8295f54eac3af",
+      "path": "TauCeti/GroupTheory/GraphOfGroups/Presentation.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/GraphOfGroups/Rank.lean": {
+      "original_sha256": "ab41389eb337c2720797bb364d79862d13e87051d0597b94333b5b9cbca29c34",
+      "path": "TauCeti/GroupTheory/GraphOfGroups/Rank.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/GroupAction/FixedPoints.lean": {
+      "original_sha256": "67788314eb2da6a2ac9cc2f4fee2a540a7ea8ec6db20910dc7164c461d16e257",
+      "path": "TauCeti/GroupTheory/GroupAction/FixedPoints.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Index/Basic.lean": {
+      "original_sha256": "8750443f5ffb5d07208e4c0448d08d957358acaa38c5da75ba15fd9197740a5e",
+      "path": "TauCeti/GroupTheory/Index/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Index/Map.lean": {
+      "original_sha256": "ce718e0703f61cf5ca66321f213f9d18788e972cb44c0b32c6c263f1f5097adf",
+      "path": "TauCeti/GroupTheory/Index/Map.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/NoncommPiCoprod.lean": {
+      "original_sha256": "a33fe07d7408dcd1d68a6c59c334a948f97175efc3f5df7ceeba3ba6786d7f0d",
+      "path": "TauCeti/GroupTheory/NoncommPiCoprod.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/OrderOfElement/Basic.lean": {
+      "original_sha256": "eedd5677404a9394814d1639bf08646c0a96fc9c9864765de239ebb9d90ef72b",
+      "path": "TauCeti/GroupTheory/OrderOfElement/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Perm/Basic.lean": {
+      "original_sha256": "6d1eb95e80febce631fb3b80d4c160f9d15ac3d1d7f2201b10a2ff30f9e02268",
+      "path": "TauCeti/GroupTheory/Perm/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Perm/Cycle/Enumeration.lean": {
+      "original_sha256": "a9ceb6af8cf644132913ce1f238511bb485c9154ab476faadac241bfbeeef4d7",
+      "path": "TauCeti/GroupTheory/Perm/Cycle/Enumeration.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/PresentedGroup.lean": {
+      "original_sha256": "99bd9d66515eb73214b0f8ab8cf4ee8c6857b81d011cbebb8cea38d8a65ddc6a",
+      "path": "TauCeti/GroupTheory/PresentedGroup.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/PropertyT/Basic.lean": {
+      "original_sha256": "915be333a5a6df7b4313b89e9107704c0329af73b611e5585c0b5c5862a749b6",
+      "path": "TauCeti/GroupTheory/PropertyT/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/PropertyT/Foelner.lean": {
+      "original_sha256": "103f07d63c311450a4e05b160a8e8e9f294ecc17aebcde290883ea76be695976",
+      "path": "TauCeti/GroupTheory/PropertyT/Foelner.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/ResiduallyFinite.lean": {
+      "original_sha256": "836a19aa5b015d2b95b5c0f2b9fdc284ca96cea977122967841f39b3b2addcf1",
+      "path": "TauCeti/GroupTheory/ResiduallyFinite.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/Solvable.lean": {
+      "original_sha256": "6cc81c08c77ec109b81a7b5ec2774e090216b6233fa1bf26718e0eab4568d7b8",
+      "path": "TauCeti/GroupTheory/Solvable.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/GroupTheory/SpecificGroups/Dihedral/Basic.lean": {
+      "original_sha256": "71d0ab9268f9dc4417b6f18d437024ec11b0980b78778d25a408f3a0daf56dd5",
+      "path": "TauCeti/GroupTheory/SpecificGroups/Dihedral/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/BilinearForm/Basic.lean": {
+      "original_sha256": "d60e39741f3420f941769cd98979a5186fe2e50e1d1fd22b9262fdac9d72ee73",
+      "path": "TauCeti/LinearAlgebra/BilinearForm/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/BilinearMap/Multilinear.lean": {
+      "original_sha256": "65f39cc7aff99bb69873951ddfca3d8949c47588439a5fdcdc2793578cd71d30",
+      "path": "TauCeti/LinearAlgebra/BilinearMap/Multilinear.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/Complex/Conjugation.lean": {
+      "original_sha256": "f63e8824f16ed8e71f849830bb4db31279b256ba38bfa48dd58bcb6a47cc9eca",
+      "path": "TauCeti/LinearAlgebra/Complex/Conjugation.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/Determinant/Basic.lean": {
+      "original_sha256": "893c64601663ce332bf587a7703a5c01dd383560efba3bb8de0878a97cdc671e",
+      "path": "TauCeti/LinearAlgebra/Determinant/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/Determinant/ConstantRank.lean": {
+      "original_sha256": "45a49477fcc61fa8491953876354cebc9bc6dd28b1ec484e8d54d6dac8dc1f32",
+      "path": "TauCeti/LinearAlgebra/Determinant/ConstantRank.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/Determinant/Dual.lean": {
+      "original_sha256": "8c68fd5531da3c9590a284e154a5bc1440eea10a2e7789c255c209c4f86200f5",
+      "path": "TauCeti/LinearAlgebra/Determinant/Dual.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/Determinant/Line.lean": {
+      "original_sha256": "a02f35c1998d8af34c0317fdf5e53ffb9594e1c59a647344166e3b6061ef7b16",
+      "path": "TauCeti/LinearAlgebra/Determinant/Line.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/Determinant/Prod.lean": {
+      "original_sha256": "7776d91cc0a79b3446d6a5916c754b8227c77ddcabdc32ceb10f17863fefcf8c",
+      "path": "TauCeti/LinearAlgebra/Determinant/Prod.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/Determinant/Projective.lean": {
+      "original_sha256": "881ac83f16855e9201d784ba19e4114ec0ab0b48dfa5b8ca28d75e549757e209",
+      "path": "TauCeti/LinearAlgebra/Determinant/Projective.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/Dimension/Submodule.lean": {
+      "original_sha256": "e0f1634dad9797c13e26414f91d3f50a68bd643e3832372b1823ad2e900aff5c",
+      "path": "TauCeti/LinearAlgebra/Dimension/Submodule.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/Dual/Annihilator.lean": {
+      "original_sha256": "11beea8b5f3e1870f4b98429e463b3f97ca6e9eba4e2d6277d4c701e6e8e1cf4",
+      "path": "TauCeti/LinearAlgebra/Dual/Annihilator.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/Dual/Basis.lean": {
+      "original_sha256": "317ccb8ce1bdbbf15e25a1bc40251d5a8229f16dfb0b3a09471daac38f2477ff",
+      "path": "TauCeti/LinearAlgebra/Dual/Basis.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/Dual/Lemmas.lean": {
+      "original_sha256": "576e82372485ea0114aa097d459e04546807c85c336fece25ffad69a688f6866",
+      "path": "TauCeti/LinearAlgebra/Dual/Lemmas.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/End/Basic.lean": {
+      "original_sha256": "7b85af8dfc369e163529801b2c1b2d5a2ea96712cbb06850689e4fb6da6a9d72",
+      "path": "TauCeti/LinearAlgebra/End/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/End/Centralizer.lean": {
+      "original_sha256": "e0ec3dc93896874fbd402d2799636408816892ea430ceb0375c5b1e9071fb115",
+      "path": "TauCeti/LinearAlgebra/End/Centralizer.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/End/RangePow.lean": {
+      "original_sha256": "3d101e11db8c189f7e05c69126f0c77be1d4dca584d439581107f9733f94d57e",
+      "path": "TauCeti/LinearAlgebra/End/RangePow.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/End/Split.lean": {
+      "original_sha256": "38afb5cbdbce817d833604d7bdc6d3c1d3394494b667dcd3c71f30dbabc25ed8",
+      "path": "TauCeti/LinearAlgebra/End/Split.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/ExteriorAlgebra/BaseChange.lean": {
+      "original_sha256": "f90a379e77db73811bc32e52c824da7a87ddf14c232cec899790fc9605ed38ff",
+      "path": "TauCeti/LinearAlgebra/ExteriorAlgebra/BaseChange.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/ExteriorPower/BaseChange.lean": {
+      "original_sha256": "a9c6bef6a95c898c88ade01045362623164724ee494ff719ea3c97b84bec6819",
+      "path": "TauCeti/LinearAlgebra/ExteriorPower/BaseChange.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/ExteriorPower/Basic.lean": {
+      "original_sha256": "2f9fbd6c85f5a0ee2b588a647854b4f339a9cd59a62993cae636841c6451bad6",
+      "path": "TauCeti/LinearAlgebra/ExteriorPower/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/ExteriorPower/Basis.lean": {
+      "original_sha256": "8b0513b6916f248b612e6de41d26db5f007f00d41c9efbaf908e28febcba36fb",
+      "path": "TauCeti/LinearAlgebra/ExteriorPower/Basis.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/ExteriorPower/Invertible.lean": {
+      "original_sha256": "7ad13c0009cc680cc611613ccc559fc8a1f5efe21c8d13fe3c1ddcd70cf90f80",
+      "path": "TauCeti/LinearAlgebra/ExteriorPower/Invertible.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/LinearMap/Ker.lean": {
+      "original_sha256": "93b81f436c89118f236b1e407eb4e01387f34ea2cc35af781cb940a3afab45ab",
+      "path": "TauCeti/LinearAlgebra/LinearMap/Ker.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/LinearMap/Range.lean": {
+      "original_sha256": "674995da73cd3a7d50c3d7f8481a7043214be62e4032b948d49f82bc608be0aa",
+      "path": "TauCeti/LinearAlgebra/LinearMap/Range.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/LinearPMap/Basic.lean": {
+      "original_sha256": "46c26fc7d28be37576736209ef7d3c29170a84cff5ab3b345d8a2be6f060ce5a",
+      "path": "TauCeti/LinearAlgebra/LinearPMap/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/LinearPMap/Restrict.lean": {
+      "original_sha256": "802bc3b25e5f75c9b66d8094fddf2b86339f9701f589843e8aa6ec8b2e3171f1",
+      "path": "TauCeti/LinearAlgebra/LinearPMap/Restrict.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/LinearPMap/Shift.lean": {
+      "original_sha256": "15512132088d9d140651ffe01f3d09fb4d1ef588ff5d7c984a8043bcde021ecb",
+      "path": "TauCeti/LinearAlgebra/LinearPMap/Shift.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Map.lean": {
+      "original_sha256": "522d45ccbcbb57dc9bb012b5090fe57ed8c02a209a3da20344e1acffecf59f50",
+      "path": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Map.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/Matrix/Module.lean": {
+      "original_sha256": "380d170f985b241933eb53c40c6033b760c02c7ef2f1d713627a28290e6640b2",
+      "path": "TauCeti/LinearAlgebra/Matrix/Module.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/Basic.lean": {
+      "original_sha256": "52d64eb8b4e6d880c63032f65b1749a47b408f3c8ea78d8d1c57dc39cf9dd7f3",
+      "path": "TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/Multilinear/Span.lean": {
+      "original_sha256": "4103940ecc94f19a6c921161d1ed4e1e6dd41a65c41eece82d6bc9200c1162b8",
+      "path": "TauCeti/LinearAlgebra/Multilinear/Span.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/QuadraticForm/Basic.lean": {
+      "original_sha256": "0bcccfe919ed8f058e341bd9ed1eee22ec66ca48c27d9cd6e66d7ae80e7b7586",
+      "path": "TauCeti/LinearAlgebra/QuadraticForm/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/Quotient/Prod.lean": {
+      "original_sha256": "5f230229432eeb96fff5e7144eb9a4f7bac5d6912405f2ce30b80f5a2dc60633",
+      "path": "TauCeti/LinearAlgebra/Quotient/Prod.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/TensorProduct/Basic.lean": {
+      "original_sha256": "6feb65d948edad336833b3571134288165f3a1f61e854147fdc1e25f569601e2",
+      "path": "TauCeti/LinearAlgebra/TensorProduct/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/TensorProduct/Basis.lean": {
+      "original_sha256": "1377bf5a167973fb3602ef3cf0c3decb949f7124d44818142b912f61ec7e7c4b",
+      "path": "TauCeti/LinearAlgebra/TensorProduct/Basis.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/TensorProduct/Separation.lean": {
+      "original_sha256": "0b1841421fabd92347938c09eecdacd2bdbb216ba88cccadb31f2e5e8f7af3fa",
+      "path": "TauCeti/LinearAlgebra/TensorProduct/Separation.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/LinearAlgebra/TensorProduct/Submodule.lean": {
+      "original_sha256": "18617758306fe4a3edeaf1cc4fa9f4fa138353e423f2a4452be58d457298fc79",
+      "path": "TauCeti/LinearAlgebra/TensorProduct/Submodule.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Logic/Equiv/Fin/Basic.lean": {
+      "original_sha256": "623f1ce683e28c385a4f96abbf6d0f754cb371e3080bc987b1c2aab663a7b6d1",
+      "path": "TauCeti/Logic/Equiv/Fin/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Logic/Equiv/Pi.lean": {
+      "original_sha256": "7226a8159db091638f3a0a7f189f855cf4647eae4e6c8ca0e5c198a9336b5b2e",
+      "path": "TauCeti/Logic/Equiv/Pi.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Constructions/BorelSpace/ContinuousMap.lean": {
+      "original_sha256": "2b8eaeb147b2f2a295c6994ce2d3234899e9d1ef7c1fb41a3a64e2a79d3cd68e",
+      "path": "TauCeti/MeasureTheory/Constructions/BorelSpace/ContinuousMap.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Covering/HausdorffDensity.lean": {
+      "original_sha256": "57b9fe389d65ba43850472f1f3b935d3132fd5d339e1f8edb80029a78168ee83",
+      "path": "TauCeti/MeasureTheory/Covering/HausdorffDensity.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/AEStronglyMeasurable.lean": {
+      "original_sha256": "94425f0f735e762055cc5f0de4c67d82333a4e76cf75754cb19d69de5be0d3b7",
+      "path": "TauCeti/MeasureTheory/Function/AEStronglyMeasurable.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/AbsolutelyContinuous/Basic.lean": {
+      "original_sha256": "fd5c04baf54af48f9e7281b4f8f96504088e006b3ca9c96d38002fdc6e8db579",
+      "path": "TauCeti/MeasureTheory/Function/AbsolutelyContinuous/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/AbsolutelyContinuous/Comp.lean": {
+      "original_sha256": "65b15c54e1d855e4ec14ea0e8410e3cba6f5f104d0b258fc7a2cc9804bf5abea",
+      "path": "TauCeti/MeasureTheory/Function/AbsolutelyContinuous/Comp.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/AbsolutelyContinuous/DerivComp.lean": {
+      "original_sha256": "b7d22e029cee95040982706fffbd20587b47b100fc3c15dc82a802b4133f50eb",
+      "path": "TauCeti/MeasureTheory/Function/AbsolutelyContinuous/DerivComp.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/AbsolutelyContinuous/Gluing.lean": {
+      "original_sha256": "747c0ec9f421208c1f9631657df66882cc9e2dc3809bba59c68b001a98160464",
+      "path": "TauCeti/MeasureTheory/Function/AbsolutelyContinuous/Gluing.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/AbsolutelyContinuous/Log.lean": {
+      "original_sha256": "60471ea97b6894b32b35a82454a19672225e00b03d9bdffc1e697993b174afd3",
+      "path": "TauCeti/MeasureTheory/Function/AbsolutelyContinuous/Log.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/AbsolutelyContinuous/Path.lean": {
+      "original_sha256": "0b7161b5c6df771b85dc913e8762b36295c92908da318629aba9025be129cbce",
+      "path": "TauCeti/MeasureTheory/Function/AbsolutelyContinuous/Path.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/AbsolutelyContinuous/PolygonalApproximation.lean": {
+      "original_sha256": "b58b7a106f3d312bfa9acc460343521e39d83f9da71f36c00c11536bf2f831df",
+      "path": "TauCeti/MeasureTheory/Function/AbsolutelyContinuous/PolygonalApproximation.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/AbsolutelyContinuous/Reparam.lean": {
+      "original_sha256": "88825003b6fdb4539b17db6e2464083627c855e14a6e0c856608f8f8185325ce",
+      "path": "TauCeti/MeasureTheory/Function/AbsolutelyContinuous/Reparam.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/AbsolutelyContinuous/Trace.lean": {
+      "original_sha256": "55a2f58f61b8f5912de4f42dd2c7c211a90079cafa5b751a7fef09724eab84c6",
+      "path": "TauCeti/MeasureTheory/Function/AbsolutelyContinuous/Trace.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/IntervalStep.lean": {
+      "original_sha256": "66ecca0473cb48bb6cf51e2870f4e94a85a8398d2fbffe4acf609cbd34f21be8",
+      "path": "TauCeti/MeasureTheory/Function/IntervalStep.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/L1Space/Integrable.lean": {
+      "original_sha256": "b466b4436d3cacb51eba113d017521ca4e5b85283b19d8e1c87c098ad0d0ffe4",
+      "path": "TauCeti/MeasureTheory/Function/L1Space/Integrable.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/LocallyIntegrable.lean": {
+      "original_sha256": "4a78e81b433be71dfa4e0ec47e9c0d95369c3fa34f81fd3605da218f7218df08",
+      "path": "TauCeti/MeasureTheory/Function/LocallyIntegrable.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/Lp/Basic.lean": {
+      "original_sha256": "00c9bb06e71949493aab1022b546bf41434fbf61bc751ec405ea67a71d0179d4",
+      "path": "TauCeti/MeasureTheory/Function/Lp/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/Lp/CompMeasurePreservingEquiv.lean": {
+      "original_sha256": "32401fc726eb4f946121721467a4f71607c868fa0c0b8b124a0dd98e45d14966",
+      "path": "TauCeti/MeasureTheory/Function/Lp/CompMeasurePreservingEquiv.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/Lp/ContinuousFunctions.lean": {
+      "original_sha256": "ea9b3d5227cacba0b881f91d45cff2c28e8ad8f37cf14b24d23183c0e89f7ed6",
+      "path": "TauCeti/MeasureTheory/Function/Lp/ContinuousFunctions.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/Lp/LIntegralRpow.lean": {
+      "original_sha256": "2d92734f11bdb63140e1e5cbbff817686855eae48ae1a9388336e51560767e6b",
+      "path": "TauCeti/MeasureTheory/Function/Lp/LIntegralRpow.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/Lp/LinearIsometry.lean": {
+      "original_sha256": "37e567bd383c07c99b381c50f2d0fa4ea8a99ad4e784ed7e9bf1068205c04ca2",
+      "path": "TauCeti/MeasureTheory/Function/Lp/LinearIsometry.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/Lp/LinftyAlgebra.lean": {
+      "original_sha256": "dafb9595a1d3207de7302cb450be2d078716f7d459a640c6c248522f764636a4",
+      "path": "TauCeti/MeasureTheory/Function/Lp/LinftyAlgebra.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/Lp/Multiplication.lean": {
+      "original_sha256": "a3c9caceda86463236bbd530ecb3adcd1a926375f413c861ac0f4e17994fb450",
+      "path": "TauCeti/MeasureTheory/Function/Lp/Multiplication.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/Lp/Norm.lean": {
+      "original_sha256": "5de19d7b5e1af11d1f1fd3b218d554bcd71a9bbe17cd9ce55a52331d4003a113",
+      "path": "TauCeti/MeasureTheory/Function/Lp/Norm.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/Lp/One.lean": {
+      "original_sha256": "0b654550077235331c18bca0ce233a281537b70a2a32291cb739b824ab1c5363",
+      "path": "TauCeti/MeasureTheory/Function/Lp/One.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/Lp/Operator/LpMultiplication.lean": {
+      "original_sha256": "c93d25899d1bbb2cb06145eea9578328baa96a7c30659bdf1a19f367456df35e",
+      "path": "TauCeti/MeasureTheory/Function/Lp/Operator/LpMultiplication.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/Lp/PiLp.lean": {
+      "original_sha256": "6cbcd882453abc4d8bfabfdebe30e0467a934889e87f163feab736713c51f5a6",
+      "path": "TauCeti/MeasureTheory/Function/Lp/PiLp.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/Lp/Star.lean": {
+      "original_sha256": "75aa7bb9557de9f39f850c91afdf87fa01ee3de9a89ebba13c94bb13e8a55dbe",
+      "path": "TauCeti/MeasureTheory/Function/Lp/Star.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/Lp/Translation.lean": {
+      "original_sha256": "93738a145985f6e3ff699c5870c2631b289abbe824f37139af1bda4eefbe8223",
+      "path": "TauCeti/MeasureTheory/Function/Lp/Translation.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/LpSeminorm/AddMeasure.lean": {
+      "original_sha256": "11b44ca6a41d20b4714cae2cc7b4d09063becb7062d38428fcb559f2d2e8febe",
+      "path": "TauCeti/MeasureTheory/Function/LpSeminorm/AddMeasure.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/LpSeminorm/CompareExp.lean": {
+      "original_sha256": "63c47bced1176766b5c43c7768711d2f27faa9b0a4ed870c5e7978e67f406a6a",
+      "path": "TauCeti/MeasureTheory/Function/LpSeminorm/CompareExp.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/LpSeminorm/Lintegral.lean": {
+      "original_sha256": "635737a6d39f65251ede351a7bc6122ac0452429f68b5e4b3d710671e981deb0",
+      "path": "TauCeti/MeasureTheory/Function/LpSeminorm/Lintegral.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/MetricDerivative/Basic.lean": {
+      "original_sha256": "4869cb7be0676861fcf5186f974bff99cd794599881042bf9884212a134e90f2",
+      "path": "TauCeti/MeasureTheory/Function/MetricDerivative/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/MetricDerivative/ConstantSpeed.lean": {
+      "original_sha256": "46b4bd5bbd6933e605d305de4da047ed2819eb68af8ec961004b11e5f32d7cec",
+      "path": "TauCeti/MeasureTheory/Function/MetricDerivative/ConstantSpeed.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/MetricDerivative/Variation.lean": {
+      "original_sha256": "dcd0dc6971720357c65b7f5a330576fd18270891b77d7ce4738dde94795bf838",
+      "path": "TauCeti/MeasureTheory/Function/MetricDerivative/Variation.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Function/Monotone.lean": {
+      "original_sha256": "8dfb6d73289b330975f7027ee5e90fbecbc5b0a3fcc4a56d3c50a771bcb772fb",
+      "path": "TauCeti/MeasureTheory/Function/Monotone.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Group/Arithmetic.lean": {
+      "original_sha256": "dba79c75584b8c488c1bdf16c6e75d17894fea0e45380a950bc266445562d816",
+      "path": "TauCeti/MeasureTheory/Group/Arithmetic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Group/Foelner/AddContent.lean": {
+      "original_sha256": "aca1621d5327a1b80ab5655dd85f85a3e109044f8b827eb2410c46d8dcc6680b",
+      "path": "TauCeti/MeasureTheory/Group/Foelner/AddContent.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Group/Foelner/Int.lean": {
+      "original_sha256": "9f58288732ca77cb4ee10cfda3dc7d15bb532c3c885abd51a5b72d50e169b689",
+      "path": "TauCeti/MeasureTheory/Group/Foelner/Int.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Group/Integral.lean": {
+      "original_sha256": "e19f52d8985e014eee29cc48d2ae8b78877b7b01e4782e5bdaa9025b9092e67e",
+      "path": "TauCeti/MeasureTheory/Group/Integral.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Group/Measure.lean": {
+      "original_sha256": "09d46884cb9d40f21ee75f5f84b4a8f8198b99512918c80ec7249eb91fd6e5ac",
+      "path": "TauCeti/MeasureTheory/Group/Measure.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Group/ModularCharacter.lean": {
+      "original_sha256": "2ef687cb36916bc0af55aa5c439b39ab92dbebd5328685bc38bda62e335ec29d",
+      "path": "TauCeti/MeasureTheory/Group/ModularCharacter.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Group/Paradoxical.lean": {
+      "original_sha256": "5e13b8b359ce057c484fdec60ba9144bd766811a428a63f6821dfdb3ce7cef53",
+      "path": "TauCeti/MeasureTheory/Group/Paradoxical.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Group/TypeTags.lean": {
+      "original_sha256": "dfcda3acca12287e9a999fc3e142505a10cbf15f7404e531da3486c12bbb501a",
+      "path": "TauCeti/MeasureTheory/Group/TypeTags.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/AddContent.lean": {
+      "original_sha256": "73dd11d9e2e53ccba9b930bb4344b6eaa2ca7b67ff5a8e5194b592328886604a",
+      "path": "TauCeti/MeasureTheory/Integral/AddContent.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/Average.lean": {
+      "original_sha256": "58e874db4648c6927ad8bd58d88889e23f6c78431f17ea346496070cf32c3e7c",
+      "path": "TauCeti/MeasureTheory/Integral/Average.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/Bochner/Basic.lean": {
+      "original_sha256": "5147b6fe3892e084fb315f09f6d7a51458d25553bc6574aec2684d006a6b9cb6",
+      "path": "TauCeti/MeasureTheory/Integral/Bochner/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/Bochner/Set.lean": {
+      "original_sha256": "e1fed1457785bcf225a909e89e863151a2004eeb199906f8cf703edb1665086f",
+      "path": "TauCeti/MeasureTheory/Integral/Bochner/Set.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/Bochner/Star.lean": {
+      "original_sha256": "cfb05a5f4d0bd56b14a9985469af85669e58eb1da9a2e9209e1904ccd91a6226",
+      "path": "TauCeti/MeasureTheory/Integral/Bochner/Star.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/CurveIntegral/Basic.lean": {
+      "original_sha256": "189079a3158a4e11e894510f747de8c5ee7efec72b078b2d435508c55bdb083e",
+      "path": "TauCeti/MeasureTheory/Integral/CurveIntegral/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/CurveIntegral/Reparam.lean": {
+      "original_sha256": "7564d9daa7d81759de7650d1c62aa3c491b7fb57657ee38b7e259fc41567d944",
+      "path": "TauCeti/MeasureTheory/Integral/CurveIntegral/Reparam.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousFun.lean": {
+      "original_sha256": "5594362e6670ff0af22f167df1badb0a900403eee9788084a87bcbbd8f3ed71f",
+      "path": "TauCeti/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousFun.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousSubstitution/Antitone.lean": {
+      "original_sha256": "a6078cad3ea57699c479a33db06bab0161d6925cd2da63773b34ded441d97042",
+      "path": "TauCeti/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousSubstitution/Antitone.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousSubstitution/Basic.lean": {
+      "original_sha256": "a161a20f65aebc2c763699a8402acc21cec9e14ca3ea4289198fdc0aa32ed2f8",
+      "path": "TauCeti/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousSubstitution/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/IntervalIntegral/Basic.lean": {
+      "original_sha256": "b5c6953ec01ba8bdaa3c100042fb42a77150bb5c779055c554b4a02d38588a36",
+      "path": "TauCeti/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/IntervalIntegral/DerivIntegrable.lean": {
+      "original_sha256": "eccea294c156244743f5833c7ec5d77b87cfc22a08213cba7b641ab4fdb17843",
+      "path": "TauCeti/MeasureTheory/Integral/IntervalIntegral/DerivIntegrable.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/IntervalIntegral/LebesgueDifferentiationThm.lean": {
+      "original_sha256": "52efef8446a5389fc7f1de46b0210971fe7f9e7732462e34bf75678e418e73d4",
+      "path": "TauCeti/MeasureTheory/Integral/IntervalIntegral/LebesgueDifferentiationThm.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/Kernel/Potential.lean": {
+      "original_sha256": "eccd09f713bd38914738e5ba466b84885b7eedad4149834e49b0ea31c65e9d00",
+      "path": "TauCeti/MeasureTheory/Integral/Kernel/Potential.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/Lebesgue/Subsequence.lean": {
+      "original_sha256": "47aa3db55d2c71af0e4255aa8869fd1cae1c7fcf87c5d3d1fcb20dedb98b7fe4",
+      "path": "TauCeti/MeasureTheory/Integral/Lebesgue/Subsequence.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/NormRpow.lean": {
+      "original_sha256": "021a99c06bede6be16ca5e44b6f004c03250b5ccaac94a31983ee2edd063b3d3",
+      "path": "TauCeti/MeasureTheory/Integral/NormRpow.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/OddSymmetric.lean": {
+      "original_sha256": "09c76dffccb295759ae66c1365385ce8652713f18f905a5298a27dde04d25975",
+      "path": "TauCeti/MeasureTheory/Integral/OddSymmetric.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/PrekopaLeindler/Basic.lean": {
+      "original_sha256": "481417c7fa2915b55aa819f21ebe871011d8f08b06409d394cda33d1665e0d30",
+      "path": "TauCeti/MeasureTheory/Integral/PrekopaLeindler/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Compact.lean": {
+      "original_sha256": "bb3cdf00cd93e7072f70c779979940ca7c34437224c9c9ab982429de8735d118",
+      "path": "TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Compact.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/MeasurableSpace/Finpartition.lean": {
+      "original_sha256": "a1d81e463fee907e6307ec5b415a4282230a57ef3ba70823dc888fbe97925dad",
+      "path": "TauCeti/MeasureTheory/MeasurableSpace/Finpartition.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/MeasurableSpace/TypeTags.lean": {
+      "original_sha256": "81abc256c747f57e04a6710109f710d2629d101fbb2d340e4c3841e67dfe7c4a",
+      "path": "TauCeti/MeasureTheory/MeasurableSpace/TypeTags.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/AEMeasurable.lean": {
+      "original_sha256": "f543814f353ad92f63f508eac714413b6c0bb657e44927730076041f4b5c4ef6",
+      "path": "TauCeti/MeasureTheory/Measure/AEMeasurable.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/AbsolutelyContinuous.lean": {
+      "original_sha256": "2166c1482e4646810c67659ea8f899ca82760588d1f82d9f5880d8b9a85545ea",
+      "path": "TauCeti/MeasureTheory/Measure/AbsolutelyContinuous.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/AddContent/Basic.lean": {
+      "original_sha256": "0f339b7fced0a7a5a750ea5c7d130250a2d4ef9b1a33ce74003c384222a6be82",
+      "path": "TauCeti/MeasureTheory/Measure/AddContent/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/GiryMonad.lean": {
+      "original_sha256": "8cbaa5809d6fa65f96c47329790949855b85572f3caeb26d08a98f890fa84d9f",
+      "path": "TauCeti/MeasureTheory/Measure/GiryMonad.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/Haar/Hausdorff.lean": {
+      "original_sha256": "32ab60049fb8a6f2571d9237092d227f6ae4605795444f4bb62e9c6d178a9e44",
+      "path": "TauCeti/MeasureTheory/Measure/Haar/Hausdorff.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/Haar/NormedSpace.lean": {
+      "original_sha256": "3b6981c6df496d2374a999110572160f4632c4971cce07b80cb6b2436a8a6b42",
+      "path": "TauCeti/MeasureTheory/Measure/Haar/NormedSpace.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/Haar/Unique.lean": {
+      "original_sha256": "49855fb9f530be972335af21d80b693caee5df2c1ee37c5a8519576fb2a1b7be",
+      "path": "TauCeti/MeasureTheory/Measure/Haar/Unique.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/Hausdorff.lean": {
+      "original_sha256": "f95013a7063a17f9a2b4f3de010970ab84b89f657cbe5917674e01e10ae1d0f3",
+      "path": "TauCeti/MeasureTheory/Measure/Hausdorff.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/InterBall.lean": {
+      "original_sha256": "c44dc0152c0a05d00dfcfcda972e5e7289a970cfcb415ff56cb156145098cd4c",
+      "path": "TauCeti/MeasureTheory/Measure/InterBall.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Basic.lean": {
+      "original_sha256": "b249108a2af01309a7862252be80ca619629b5b0c06bf1363055f4c311adb950",
+      "path": "TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Equality.lean": {
+      "original_sha256": "5c8971c3c95cb2710c10ff5bba77318505bdd2d611ab9e34a2049467ce264c0f",
+      "path": "TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Equality.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Homothety.lean": {
+      "original_sha256": "775dfffdb21fa42b61bd7f407318d1f66cfd7f27f0562d093e23a41d2e1c3007",
+      "path": "TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Homothety.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Quantile.lean": {
+      "original_sha256": "5953f9682e704de644fa99644719d65ac77ef5245cf1bf1d3539b89b05d373d8",
+      "path": "TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Quantile.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Real.lean": {
+      "original_sha256": "fe6889f39458e673034ecd494fe7c1fd272104368c91286c8b428a124a9f2919",
+      "path": "TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Real.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Section.lean": {
+      "original_sha256": "e96a04cc677d6b01455a83dccd41e77cad8edb8a84d59a772f6f1d9f18de658c",
+      "path": "TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Section.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/Lebesgue/EqHaar.lean": {
+      "original_sha256": "9ee6e1cf1ac2f8a4255975f795a9ddcecf36883c23e4f41b94ad8f485d32f770",
+      "path": "TauCeti/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/Lebesgue/Isodiametric.lean": {
+      "original_sha256": "6dbbdc203cc5cfc877e7104b9326517178f799e13f194b0ed0ef7d9525774880",
+      "path": "TauCeti/MeasureTheory/Measure/Lebesgue/Isodiametric.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/Lebesgue/OrthogonalSlices.lean": {
+      "original_sha256": "c3571add5c3d57a2217930ea87538b902fc98678af45bff80fcca489b351fe7b",
+      "path": "TauCeti/MeasureTheory/Measure/Lebesgue/OrthogonalSlices.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/Mod0MeasureIso.lean": {
+      "original_sha256": "d91edd52a574caa30ec90435a8aba831e913b662969f96c0ad95f01615c67613",
+      "path": "TauCeti/MeasureTheory/Measure/Mod0MeasureIso.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/OpenPos.lean": {
+      "original_sha256": "a160c5ac6c6225559685c2a45ee5cb69d9a35f292164f1ccfaf8e509d56d2ad9",
+      "path": "TauCeti/MeasureTheory/Measure/OpenPos.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/ProbabilityMeasure/Coding.lean": {
+      "original_sha256": "dfe29ddec21bb1062c094c130f5457d5292cc5577712e0bce2848b6da01beb9e",
+      "path": "TauCeti/MeasureTheory/Measure/ProbabilityMeasure/Coding.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/ProbabilityMeasure/Ext.lean": {
+      "original_sha256": "8596da0a6a641345e83884f3ac2de6f08ac472b6683d228378861c64783971ae",
+      "path": "TauCeti/MeasureTheory/Measure/ProbabilityMeasure/Ext.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/ProjectiveLimit/Nat.lean": {
+      "original_sha256": "f7bc13ee12be60f7dfc48afb398073a19a1df93d30efb93c20e971457687d6c9",
+      "path": "TauCeti/MeasureTheory/Measure/ProjectiveLimit/Nat.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/Real.lean": {
+      "original_sha256": "e1bade8e55b444baa38bf323b439dae46b732594a3e64e5ffd04c7cdb7a6b382",
+      "path": "TauCeti/MeasureTheory/Measure/Real.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/Regular.lean": {
+      "original_sha256": "247b77befc6446447ea4eaed2cff8b513aadd685454431a42a8926d445278890",
+      "path": "TauCeti/MeasureTheory/Measure/Regular.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/Support.lean": {
+      "original_sha256": "9dc5b29d13dd0d06093dff6da090c26eecb760eebe917c8b975cf0962398070a",
+      "path": "TauCeti/MeasureTheory/Measure/Support.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/Typeclasses/NullSingletonClass.lean": {
+      "original_sha256": "55bab71b04a8bd7819e9d1073d9bddb63f9cf7b6671a0a7ee104202ffe1a5ef7",
+      "path": "TauCeti/MeasureTheory/Measure/Typeclasses/NullSingletonClass.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/WithDensity.lean": {
+      "original_sha256": "0635ff32267187e341ee45e391f018eb2562d78f063763592bd741c2d703aa36",
+      "path": "TauCeti/MeasureTheory/Measure/WithDensity.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/Measure/ZeroOne.lean": {
+      "original_sha256": "e8ab7145a032c4cb61d1c71531899ac589fc8be42b6b5e312ab023db37cadd5c",
+      "path": "TauCeti/MeasureTheory/Measure/ZeroOne.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/MeasureTheory/OuterMeasure/SymmDiff.lean": {
+      "original_sha256": "67d1766b9938f1ac70563abbfea41128ad50180e94e5c84d87589c73f84ec953",
+      "path": "TauCeti/MeasureTheory/OuterMeasure/SymmDiff.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Order/Hom/PowersetCard.lean": {
+      "original_sha256": "b621f766d8912ded794b009353dbdad709e742ab38606fb3e16cabc007335cdb",
+      "path": "TauCeti/Order/Hom/PowersetCard.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Order/Interval/Finite.lean": {
+      "original_sha256": "7a13c28b0e24b9cf81631d3c3638ed6f6b4a1576ad59b420f9cb84e5aae8e61f",
+      "path": "TauCeti/Order/Interval/Finite.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Order/Interval/Set/Subdivision.lean": {
+      "original_sha256": "c346198309459162a05d179038ba86975c92805044b62b03a022bbce6c53d565",
+      "path": "TauCeti/Order/Interval/Set/Subdivision.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Order/Partition/Finpartition.lean": {
+      "original_sha256": "cfd8a9dfc3669bd2e16df836368a580cace978c6d231dc9edc610d451ea71161",
+      "path": "TauCeti/Order/Partition/Finpartition.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Order/SymmDiff.lean": {
+      "original_sha256": "49b8f67ec5807463a0114c2b2ae9f37bb15d60641dc1cd4f76976b4e2873c7eb",
+      "path": "TauCeti/Order/SymmDiff.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Order/WithBot.lean": {
+      "original_sha256": "38d702ab65d0f96b75896a50f65a485153f4b7c39493add2d4b6484e22fee20b",
+      "path": "TauCeti/Order/WithBot.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Probability/Cdf.lean": {
+      "original_sha256": "ef7d13e17ca558a13c1015271dbea9008be5a1084f5d19ca9bfcd4d4aa132e6a",
+      "path": "TauCeti/Probability/Cdf.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Probability/ConditionalProbability.lean": {
+      "original_sha256": "77e2513dad48b1eb765896f6d5889bd3c634ea344cc808fe9b18de182a5141de",
+      "path": "TauCeti/Probability/ConditionalProbability.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Probability/Ergodic/BernoulliShift.lean": {
+      "original_sha256": "63976675c926b9a8ae94c8e418f010d960a6c59219ce78ffc0e2a721046ea52d",
+      "path": "TauCeti/Probability/Ergodic/BernoulliShift.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Probability/Ergodic/BirkhoffLp.lean": {
+      "original_sha256": "8fc526734155387dea55ddd72f2e2f4105761f2304e4cb82cfdf1f95a7145563",
+      "path": "TauCeti/Probability/Ergodic/BirkhoffLp.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Probability/Ergodic/CondExpProjection.lean": {
+      "original_sha256": "f5608330b5591cd20275ec6ecb47bbf423ec4b69f749889603b69e81e3707f0a",
+      "path": "TauCeti/Probability/Ergodic/CondExpProjection.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Probability/Ergodic/FixedSpace.lean": {
+      "original_sha256": "cf927ba1bd2f66ebcc6b46cb15f0ebd07a9e88093efaf490c5a6662c5d0d603d",
+      "path": "TauCeti/Probability/Ergodic/FixedSpace.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Probability/Ergodic/InvariantSigma.lean": {
+      "original_sha256": "7c685056b4848bf8e00b1eb868820006e78f0d6e2e913becc5169eca6fc907bd",
+      "path": "TauCeti/Probability/Ergodic/InvariantSigma.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Probability/Ergodic/MeanErgodic.lean": {
+      "original_sha256": "5af8697b50f74d79a0bac727f289624eb74a31724150003c3279eec300467e9d",
+      "path": "TauCeti/Probability/Ergodic/MeanErgodic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Probability/Kernel/Invariant.lean": {
+      "original_sha256": "03b01c6fba4c51a71b046a8eb20b0d0c4043227960183b60d0e82b804891c559",
+      "path": "TauCeti/Probability/Kernel/Invariant.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Probability/Process/PathLaw/Basic.lean": {
+      "original_sha256": "faa0134150a2452072e2315ef0fc07a82b066bb228d8d0df7bc69c3c66a57a52",
+      "path": "TauCeti/Probability/Process/PathLaw/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Probability/Process/PathLaw/Shift.lean": {
+      "original_sha256": "435d4c415a89d0def97e9c62950bd3c8c73a250d7cf8745d3e2ef0edaec3cd16",
+      "path": "TauCeti/Probability/Process/PathLaw/Shift.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Probability/Process/Tail/Basic.lean": {
+      "original_sha256": "dd6ac6a90df7f4ae3c50841780c4ef5f9be91d29c10d33c86108c57d5daf7d86",
+      "path": "TauCeti/Probability/Process/Tail/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Probability/Process/Tail/ShiftInvariant.lean": {
+      "original_sha256": "70a3d9ebd3c10aab27b519739a6f26140ae5d3f8d17df51e26280ce898a50eee",
+      "path": "TauCeti/Probability/Process/Tail/ShiftInvariant.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Probability/Quantile.lean": {
+      "original_sha256": "d1f09ea386d02a2e1c3365b094505a68d8fdfb679492b1e3df785ce3540266b4",
+      "path": "TauCeti/Probability/Quantile.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RepresentationTheory/AsModule.lean": {
+      "original_sha256": "03de98ea1517f781ee6a87f0aab104225b3ef27250d55f1b4c4b10c5d09f292d",
+      "path": "TauCeti/RepresentationTheory/AsModule.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RepresentationTheory/Continuous/AlmostInvariant.lean": {
+      "original_sha256": "8a8d3e88c4204c703c5361440d58a6095760212fd067bc77ab92edea4befc6fe",
+      "path": "TauCeti/RepresentationTheory/Continuous/AlmostInvariant.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RepresentationTheory/Continuous/LeftRegular/Basic.lean": {
+      "original_sha256": "70b83745721f494485ead2b5d92cca5c1d1dc55465579e06aa254f84e9926ddf",
+      "path": "TauCeti/RepresentationTheory/Continuous/LeftRegular/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RepresentationTheory/Continuous/LeftRegular/Foelner.lean": {
+      "original_sha256": "f0ab1c481a6dd934d43452b0b0869f3af8ea1b5cc2bab0a9c0d3ba8af886bee7",
+      "path": "TauCeti/RepresentationTheory/Continuous/LeftRegular/Foelner.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RepresentationTheory/Continuous/Subrepresentation.lean": {
+      "original_sha256": "c5be9e744686279b8824d79800dbbcef65a0407eecfddfcd3ebf00a01b6441a0",
+      "path": "TauCeti/RepresentationTheory/Continuous/Subrepresentation.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RepresentationTheory/Continuous/Unitary/Basic.lean": {
+      "original_sha256": "33e82a30aceeac65c4a978b12ee3d87673b16f3bfa46bbae7571bf49ffc48a6e",
+      "path": "TauCeti/RepresentationTheory/Continuous/Unitary/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RepresentationTheory/FDRep/Basic.lean": {
+      "original_sha256": "05a9b3c8e7d8bb2ebde62b93e8ea299cb4013f71a51e0ceef10d88bcd0aa9662",
+      "path": "TauCeti/RepresentationTheory/FDRep/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RepresentationTheory/Finsupp.lean": {
+      "original_sha256": "d5e3bf464f5212ffffad158543853f59b95d0f071799b71b2fbaae55b14d6d69",
+      "path": "TauCeti/RepresentationTheory/Finsupp.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RepresentationTheory/Intertwining.lean": {
+      "original_sha256": "ea091773c7fc80d1b92cdfe8cb0d8232e8094face43762acfa37c597a29a2176",
+      "path": "TauCeti/RepresentationTheory/Intertwining.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RepresentationTheory/Invariants.lean": {
+      "original_sha256": "82b50dadc4898f677043a84650275224651f3f768869a4841b71be9fd70269e3",
+      "path": "TauCeti/RepresentationTheory/Invariants.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RepresentationTheory/Irreducible.lean": {
+      "original_sha256": "e59141d139f9f04aeef6ffef488fa35d339778b58b6fcf2fe1e47169355fb90b",
+      "path": "TauCeti/RepresentationTheory/Irreducible.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RepresentationTheory/Subrepresentation.lean": {
+      "original_sha256": "49b39488f4520bc506e8f8c234ba13e801d89af0b84f4c1ef3450cb5b5398fe6",
+      "path": "TauCeti/RepresentationTheory/Subrepresentation.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RingTheory/Artinian/Finrank.lean": {
+      "original_sha256": "4a2a82ce0227dff6b5c54b1873341058e8ad755550c8cf22e184d11d87bd3727",
+      "path": "TauCeti/RingTheory/Artinian/Finrank.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RingTheory/Flat/Rank.lean": {
+      "original_sha256": "aa0eda08a6927a6f92526762bc0508063e61ef41c732c71d6cf70cb96e7401f4",
+      "path": "TauCeti/RingTheory/Flat/Rank.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RingTheory/Ideal/Maps.lean": {
+      "original_sha256": "60c48dc4b07cabec40bed63b772c29f6a81a899fd65c110a340478fdac6a2f36",
+      "path": "TauCeti/RingTheory/Ideal/Maps.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RingTheory/Ideal/Quotient/Operations.lean": {
+      "original_sha256": "f3e9cdaeff900c9355ee3f02698981a5b162843785ccfef528328d0167600061",
+      "path": "TauCeti/RingTheory/Ideal/Quotient/Operations.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RingTheory/KrullSchmidt/Indecomposable.lean": {
+      "original_sha256": "7d131e7daf1b8d6ad33d0d54720a303fd64e0e70b4108586a03adee9278e3024",
+      "path": "TauCeti/RingTheory/KrullSchmidt/Indecomposable.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RingTheory/LocalRing/Basic.lean": {
+      "original_sha256": "f435dc44d1b34e4c38a36590ecae616dd8864fb56f31cbcdc67a91a7275729c7",
+      "path": "TauCeti/RingTheory/LocalRing/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RingTheory/Norm/RCLike.lean": {
+      "original_sha256": "1e7589a3dd23b13114f3485298aab5322c2bbbdd1902066fa791296fadd762dd",
+      "path": "TauCeti/RingTheory/Norm/RCLike.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RingTheory/PicardGroup/RankOne.lean": {
+      "original_sha256": "35c23cb0f88c54e94d6e0671752e9d950a9e358fccd2120beacfd5f889c95307",
+      "path": "TauCeti/RingTheory/PicardGroup/RankOne.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RingTheory/Semisimple/DoubleCentralizer.lean": {
+      "original_sha256": "33a833d9a15a9a8e773130dc7f9962ec295959078f46d1428e21c3e799689d52",
+      "path": "TauCeti/RingTheory/Semisimple/DoubleCentralizer.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RingTheory/Semisimple/Schur.lean": {
+      "original_sha256": "d950e23a7ce0ce3db3f04ae48d2605055f8aeeb601d9d105a620dd55017d5845",
+      "path": "TauCeti/RingTheory/Semisimple/Schur.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RingTheory/SimpleModule/Basic.lean": {
+      "original_sha256": "2b3c329bdca5df9eafd2ba342262533213b11700299cb59dfbcea9e959705283",
+      "path": "TauCeti/RingTheory/SimpleModule/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/RingTheory/TwoSidedIdeal/Quotient.lean": {
+      "original_sha256": "6a5f09c81d0b95d9c8e5f245eb6ab3fa0ba01ae74637020eacb139dc0d890862",
+      "path": "TauCeti/RingTheory/TwoSidedIdeal/Quotient.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/ContinuousMonoidHom/Basic.lean": {
+      "original_sha256": "e21ba96f1a5b1cfd20c49e28ea57a73d2925a037f39cefbd2633c554ace9f85a",
+      "path": "TauCeti/Topology/Algebra/ContinuousMonoidHom/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/ContinuousMonoidHom/TypeTags.lean": {
+      "original_sha256": "8eae3672a218464f8bfe69cf47197012d4d596bc7903222786a549e1aa568b4f",
+      "path": "TauCeti/Topology/Algebra/ContinuousMonoidHom/TypeTags.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/ContinuousMulEquiv.lean": {
+      "original_sha256": "21f041cc31cf138ecc487d80ed7f0dd0ee817e29f87e23da602b65be22905e5c",
+      "path": "TauCeti/Topology/Algebra/ContinuousMulEquiv.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Group/LimUnder.lean": {
+      "original_sha256": "10cbdd2f4816bbf59ed5f2cc7841b0789c09b2d3bcd639d5cd40180d20960881",
+      "path": "TauCeti/Topology/Algebra/Group/LimUnder.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Group/Pointwise.lean": {
+      "original_sha256": "f242e0ea3e87efaead7d9b5c36c19f38417f400753c597d668b8cff0366d0ea6",
+      "path": "TauCeti/Topology/Algebra/Group/Pointwise.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Group/UCB/Basic.lean": {
+      "original_sha256": "85ed828211ca02c806c17aade76468fbd9ee3c596958460ac00bfd1cad2f1eb7",
+      "path": "TauCeti/Topology/Algebra/Group/UCB/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Group/UCB/CompRight.lean": {
+      "original_sha256": "08f62a105ef64029052acc4b5ff7ec6f79b1962c4bd99111d799baa0660d40bb",
+      "path": "TauCeti/Topology/Algebra/Group/UCB/CompRight.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Group/UCB/Discrete.lean": {
+      "original_sha256": "0e74b27f3daac7c5666f4df9fd8b31e5243286c54636e54f9c62d386a858617a",
+      "path": "TauCeti/Topology/Algebra/Group/UCB/Discrete.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Group/UCB/Prod.lean": {
+      "original_sha256": "3ce8bc47b96752d637784fd8ff401eeb3830cfa94d5e7db9778696fc7c5347cf",
+      "path": "TauCeti/Topology/Algebra/Group/UCB/Prod.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Group/UCB/Translation.lean": {
+      "original_sha256": "f3b03a6ba0cae93949863790d08d55eee6e028b3695f4339feed889331396ecd",
+      "path": "TauCeti/Topology/Algebra/Group/UCB/Translation.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Group/Units.lean": {
+      "original_sha256": "6ba392bc02c996ebe887d72b05acd6041f17a3c61cddff0e7037b13cf6df588c",
+      "path": "TauCeti/Topology/Algebra/Group/Units.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Module/Complement.lean": {
+      "original_sha256": "6d4b2517ad71f8dcc9fde7e7f324ee03dea4bb2145f9f37fda1288d6992f6f80",
+      "path": "TauCeti/Topology/Algebra/Module/Complement.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Module/ContinuousLinearMap/Index.lean": {
+      "original_sha256": "16b9f0d993b75d64010853cb0a2075018805af2e17055bc9ca6234b95438ae23",
+      "path": "TauCeti/Topology/Algebra/Module/ContinuousLinearMap/Index.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Module/ContinuousLinearMap/Invertible.lean": {
+      "original_sha256": "d0a4800bcad5dbd80ef5e6dc536bc85e7b25916905cd9a8cd059510e61ad448d",
+      "path": "TauCeti/Topology/Algebra/Module/ContinuousLinearMap/Invertible.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Module/ContinuousLinearMap/Precomp.lean": {
+      "original_sha256": "c402828e92578fdf9944a22847d249846546e742054386dcc4ec325d124ee9ca",
+      "path": "TauCeti/Topology/Algebra/Module/ContinuousLinearMap/Precomp.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Module/ContinuousLinearMap/RealAlgebra.lean": {
+      "original_sha256": "f8240fd69431148fc0882f3deb6016505e758e50cefebba1f8ba23ca4d7ec48a",
+      "path": "TauCeti/Topology/Algebra/Module/ContinuousLinearMap/RealAlgebra.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Module/Equiv/SMul.lean": {
+      "original_sha256": "f7ad5a964cbfc6ea2b5997f142bc41dcb66d5af12c74510876e73d3dbf3dc5fb",
+      "path": "TauCeti/Topology/Algebra/Module/Equiv/SMul.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean": {
+      "original_sha256": "bf9eacdf0d8e4f32d3a1f8383db886a146e046005198f2c106c895c75d22da70",
+      "path": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Characterization.lean": {
+      "original_sha256": "c922f26541e0b59772f969994055ae6791c8f5a11739108597cc431d70858b35",
+      "path": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Characterization.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Shift.lean": {
+      "original_sha256": "1a7a024adb98a2e280e5789d43dce0b1a630f3bd13e14f938b3ed3bd7bf5ff61",
+      "path": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Shift.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectralMapping.lean": {
+      "original_sha256": "f1a7909419e5d55cdc7832344ed7959127258f877bdb795b40f13331354ee04c",
+      "path": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectralMapping.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Module/LinearPMap/Restrict.lean": {
+      "original_sha256": "a0bbc163f4d876e235c563dae685e53567f7ed19035fbe36876d3fb569f1f013",
+      "path": "TauCeti/Topology/Algebra/Module/LinearPMap/Restrict.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Module/Matrix.lean": {
+      "original_sha256": "9c963d14e52b7799b1d0b1f4c2714b2501dff414102f9855f1079889e311659c",
+      "path": "TauCeti/Topology/Algebra/Module/Matrix.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Module/Spaces/WeakDual.lean": {
+      "original_sha256": "1cd7e917a2c7163d384e3a5b96223dc2c72349a257028c98ca9d4a5aab8ef1b6",
+      "path": "TauCeti/Topology/Algebra/Module/Spaces/WeakDual.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Order/Floor.lean": {
+      "original_sha256": "433168dddc7faa042b60b55883451eff34d35ae085544d21445c24368726c2e6",
+      "path": "TauCeti/Topology/Algebra/Order/Floor.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Ring/TwoSidedIdeal.lean": {
+      "original_sha256": "3d5857f38145b7526e29a272aa533cbf77db7f7b847056e25a9faad7c2c7d648",
+      "path": "TauCeti/Topology/Algebra/Ring/TwoSidedIdeal.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Algebra/Support.lean": {
+      "original_sha256": "21fd3e97345f06dab397f3233b7037a0870ddc0cd1ae056821a9a651a30b25e0",
+      "path": "TauCeti/Topology/Algebra/Support.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/ApproximateUnit.lean": {
+      "original_sha256": "7be4bbf9a0a7c1096940763d315015300fad41746cce213b04d0846d661fda60",
+      "path": "TauCeti/Topology/ApproximateUnit.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Compactness/Compact.lean": {
+      "original_sha256": "657e59fce19726979ef825ac8fcbaa266eeb5fa5593688e9c367a1a2acdedcff",
+      "path": "TauCeti/Topology/Compactness/Compact.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Compactness/InverseSystem.lean": {
+      "original_sha256": "5a4ecc7c7f445cb7a969b3b01fc8b137e143728b5eb5e189b780922a0681bebc",
+      "path": "TauCeti/Topology/Compactness/InverseSystem.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/ConnectedComponents.lean": {
+      "original_sha256": "1f87d020a82d018046e1cc88bc5e66b0bd85965964afd029e3897a5d375e4f9e",
+      "path": "TauCeti/Topology/ConnectedComponents.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/ContinuousMap/Bounded/AddContent.lean": {
+      "original_sha256": "34a284e74a45fb86be5bb49b50947cc04c61e74fdae30d8ba27bce4cafe43019",
+      "path": "TauCeti/Topology/ContinuousMap/Bounded/AddContent.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/ContinuousMap/Bounded/Normed.lean": {
+      "original_sha256": "ea79e0b0427648a74f6bf1cd7fb20eacf801b2c6ef84da67f60a326ff492bec3",
+      "path": "TauCeti/Topology/ContinuousMap/Bounded/Normed.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/ContinuousMap/Bounded/SimpleFunc.lean": {
+      "original_sha256": "ecc37df5d7db36cf928ad8116aaacddbae18728002256ca39e86e00c11c3c398",
+      "path": "TauCeti/Topology/ContinuousMap/Bounded/SimpleFunc.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/ContinuousMap/Precomp.lean": {
+      "original_sha256": "971d3c6787f0ec052751eec50860efc484534bf91e5ecc8a6dc990d683384fa3",
+      "path": "TauCeti/Topology/ContinuousMap/Precomp.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/EMetricSpace/BoundedVariation.lean": {
+      "original_sha256": "4923ec7e6dbc34d06553f2ea6e9ec8f4c3a14fd646c588930f3a3c046ed38fb1",
+      "path": "TauCeti/Topology/EMetricSpace/BoundedVariation.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/EMetricSpace/VariationOnFromTo.lean": {
+      "original_sha256": "af1842cbb601de69c192c3a18faa88b318f3a368c5df21e5de369c968e38968d",
+      "path": "TauCeti/Topology/EMetricSpace/VariationOnFromTo.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/FilledHull.lean": {
+      "original_sha256": "c0c24231a9fa647589f1d257e687ca4c37bfce2b01014e6a2bd89fb3f7751468",
+      "path": "TauCeti/Topology/FilledHull.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Frontier.lean": {
+      "original_sha256": "924de07137afa47b04405188b22d9a1687839b6030cd8d024407b85dd40a6d19",
+      "path": "TauCeti/Topology/Frontier.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Homeomorph/CompactQuotient.lean": {
+      "original_sha256": "add8864ca9849dce47ea5254346d8d0b7eee5cf754a258b70c977fe8b7689199",
+      "path": "TauCeti/Topology/Homeomorph/CompactQuotient.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Homeomorph/Semiconj.lean": {
+      "original_sha256": "1191a942372859a103594abf21fbd9c0023f84f83f07a720c2bc628c5331a528",
+      "path": "TauCeti/Topology/Homeomorph/Semiconj.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Homotopy/GenLoop/Map.lean": {
+      "original_sha256": "5c9af11ee60bf2976cac31420b3a3eac13294c3c08b8b545612d0ff8f7350ce9",
+      "path": "TauCeti/Topology/Homotopy/GenLoop/Map.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Homotopy/Path.lean": {
+      "original_sha256": "f4f9f4b200a0b3df367d1ba868678d655332df16aaa48b7efefbdb2c0097cb03",
+      "path": "TauCeti/Topology/Homotopy/Path.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Instances/AddCircle/UnitAddTorus.lean": {
+      "original_sha256": "f434e1f4825e938dddd3a4c66b2eec530f24887874bc70ebed84aebeffcca730",
+      "path": "TauCeti/Topology/Instances/AddCircle/UnitAddTorus.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Instances/ENNReal.lean": {
+      "original_sha256": "0150f9ffa1ca337375720fa4dca8cc2560b9c43db76d6ad203b5fc5836626c9e",
+      "path": "TauCeti/Topology/Instances/ENNReal.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/JordanCurve/Basic.lean": {
+      "original_sha256": "d5749a65a0b9b8d75ae366586a6fb039bf490dfb1d140fc79f72fa74e01dfa92",
+      "path": "TauCeti/Topology/JordanCurve/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/LocallyConnected.lean": {
+      "original_sha256": "7cd2f0856a24eed4c91be86da2eda0a2bcd3751a65251985be1b6bd7952b5bad",
+      "path": "TauCeti/Topology/LocallyConnected.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/MappingSpace/Based.lean": {
+      "original_sha256": "b40607db912af94c5cbe9e9fadc29fca247957dbce36d88bc6edc16e04fdc6f4",
+      "path": "TauCeti/Topology/MappingSpace/Based.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/MappingTorus/Basic.lean": {
+      "original_sha256": "21d3ebb3a70c2c46c77edb7ff4faad87a0fc512e859016042a076a22405398ac",
+      "path": "TauCeti/Topology/MappingTorus/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/MetricSpace/Arclength/Basic.lean": {
+      "original_sha256": "5ccd3f5090710395d72c3a0cf018b373d5e4818c440dabf54b556db04d515333",
+      "path": "TauCeti/Topology/MetricSpace/Arclength/Basic.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/MetricSpace/Bounded.lean": {
+      "original_sha256": "936158d308e3601f56d4741bca55c645a314048219e28e71d8f82f210dcf80f5",
+      "path": "TauCeti/Topology/MetricSpace/Bounded.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/MetricSpace/Kuratowski.lean": {
+      "original_sha256": "8dcc5a61b03915eb8856c42300e5a885d6fc362c9d3142d9077b449cc729b82a",
+      "path": "TauCeti/Topology/MetricSpace/Kuratowski.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/MetricSpace/SimultaneousApproximation.lean": {
+      "original_sha256": "390df88c5fe5451369d4e34d60576569d19b8a8768cf7014c1bf33594fb5f947",
+      "path": "TauCeti/Topology/MetricSpace/SimultaneousApproximation.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Order/Interval.lean": {
+      "original_sha256": "04fa3abce2ba25a7c8f54bcdac3097ee0f5395570fd8f9b27c17b5cdfa252412",
+      "path": "TauCeti/Topology/Order/Interval.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Order/ProjIcc.lean": {
+      "original_sha256": "de4d162c84d6e145f3dec47c29711c09e102b187839039e143add6bb1da9ac70",
+      "path": "TauCeti/Topology/Order/ProjIcc.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/PathComponent.lean": {
+      "original_sha256": "c34b873e2a38e602acd7ffe2ee594147e6dbc709a54f8ac3767a646ed2a566a3",
+      "path": "TauCeti/Topology/PathComponent.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/Separation/InvFunOn.lean": {
+      "original_sha256": "abe7bc6a2a856a9384cf276649f102bfc435cba301a94c4eca4bdb8443391579",
+      "path": "TauCeti/Topology/Separation/InvFunOn.lean",
+      "repo": "tauceti"
+    },
+    "dependencies/vendor-Ergodic/src/TauCeti/Topology/UnitInterval.lean": {
+      "original_sha256": "0beb450d295d8e99ea53f3cb269175157aeee8bcd8f8d56cf57728353a5c11c9",
+      "path": "TauCeti/Topology/UnitInterval.lean",
+      "repo": "tauceti"
+    }
+  },
+  "source_lock_files_shipped": 875
+}

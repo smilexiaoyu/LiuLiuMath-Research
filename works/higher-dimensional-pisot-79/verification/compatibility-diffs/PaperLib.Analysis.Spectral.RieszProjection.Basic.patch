@@ -1,0 +1,11 @@
+--- a/PaperLib/Analysis/Spectral/RieszProjection/Basic.lean
++++ b/PaperLib/Analysis/Spectral/RieszProjection/Basic.lean
+@@ -704,7 +704,7 @@
+         Cycle.integral_smul, Cycle.cauchyIntegralFormula_nullHomologous hU₁ hφ hΓ₁U hnull₁ hw₁',
+         hw₁ w hw]
+       simp
+-    rw [← hcauchy, ← Cycle.integral_smul_const]
++    rw [Cycle.integral_smul_const (fun z ↦ φ z / (w - z)) (ψ w • A.resolvent w) Γ₁, hcauchy]
+   rw [Cycle.integral_congr hzero, Cycle.integral_smul, zero_smul]
+ 
+ /-- **Product formula for Dunford–Riesz contour integrals over disjoint cycles.** If `Γ₁` does not

@@ -1,0 +1,14 @@
+--- a/PaperLib/Dynamics/SymbolicDynamics/CompactSubstitution.lean
++++ b/PaperLib/Dynamics/SymbolicDynamics/CompactSubstitution.lean
+@@ -1363,7 +1363,10 @@
+       { toFun := fun f b ↦ f b.1, map_add' := fun _ _ ↦ rfl, map_smul' := fun _ _ ↦ rfl }
+     have hfin_dom : FiniteDimensional ℝ C(A, ℝ) :=
+       Module.Finite.of_injective Φ fun f g hfg ↦ by ext a; exact congrFun hfg ⟨a, hmem_all a⟩
+-    exact ⟨1, le_rfl, T, LinearMap.HasFiniteRange.of_finite_dom.isCompactOperator, by simp [T, lam]⟩
++    refine ⟨1, le_rfl, T, LinearMap.HasFiniteRange.of_finite_dom.isCompactOperator, ?_⟩
++    change ‖(T ^ 1 - T : C(A, ℝ) →L[ℝ] C(A, ℝ))‖ < (1 : ℝ)
++    rw [pow_one, sub_self, ContinuousLinearMap.opNorm_zero]
++    exact zero_lt_one
+   · classical
+     have hm_ge : 1 ≤ k := Nat.one_le_iff_ne_zero.mpr hk_ne
+     let P_F : C(A, ℝ) →L[ℝ] C(A, ℝ) :=

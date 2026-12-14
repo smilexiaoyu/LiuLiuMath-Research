@@ -1,0 +1,23 @@
+--- a/PaperLib/Dynamics/TopologicalEntropy/VariationalPrinciple.lean
++++ b/PaperLib/Dynamics/TopologicalEntropy/VariationalPrinciple.lean
+@@ -1014,7 +1014,10 @@
+     hL₀_norm.le.trans (LinearMap.mkContinuous_norm_le _ zero_le_one _)
+   have hL₀_pull : ∀ ψ : C(Y, ℝ), L₀ (ψ.comp qC) = ∫ y, ψ y ∂νbar := fun ψ ↦ by
+     change L₀ (pull ψ) = ∫ y, ψ y ∂νbar
+-    simpa [Λ₀_lin, hpre_pull] using hL₀_ext ⟨pull ψ, ⟨ψ, rfl⟩⟩
++    have he := hL₀_ext ⟨pull ψ, ⟨ψ, rfl⟩⟩
++    change L₀ (pull ψ) = ∫ y, pre ⟨pull ψ, ⟨ψ, rfl⟩⟩ y ∂νbar at he
++    rw [hpre_pull] at he
++    exact he
+   have hL₀_one : L₀ 1 = 1 := by simpa using hL₀_pull 1
+   refine ⟨L₀, hL₀_norm_le, hL₀_one, fun φ hφ ↦ ?_, hL₀_pull⟩
+   have hsub : ‖‖φ‖ • (1 : C(X, ℝ)) - φ‖ ≤ ‖φ‖ :=
+@@ -1083,7 +1086,7 @@
+       (u := fun n ↦ StrongDual.toWeakDual (LStrong n)) (f := atTop)
+       (Filter.tendsto_principal.mpr <| Eventually.of_forall fun n ↦ by
+         change LStrong n ∈ Metric.closedBall (0 : StrongDual ℝ C(X, ℝ)) 1
+-        rw [Metric.mem_closedBall, dist_zero_right]; exact hLS_norm n)
++        rw [Metric.mem_closedBall, dist_zero_right (LStrong n)]; exact hLS_norm n)
+   obtain ⟨𝒰, h𝒰_le, h𝒰_lim⟩ := mapClusterPt_iff_ultrafilter.mp hcluster
+   have heval_lim : ∀ φ : C(X, ℝ), Tendsto (fun n ↦ LStrong n φ) 𝒰 (𝓝 (L φ)) :=
+     fun φ ↦ ((WeakDual.eval_continuous φ).tendsto L).comp h𝒰_lim

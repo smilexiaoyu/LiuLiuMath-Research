@@ -1,0 +1,13 @@
+--- a/PaperLib/Analysis/Fredholm/EssentialSpectrum.lean
++++ b/PaperLib/Analysis/Fredholm/EssentialSpectrum.lean
+@@ -1132,6 +1132,10 @@
+   have hSF : S.IsFredholm := isFredholm_toeplitz_fourierLp 1
+   have := hSF.finite_ker; have := hSF.adjoint.finite_ker
+   have := hSF.finite_coker; have := hSF.adjoint.finite_coker
++  letI : Module.Free ℂ S.ker := Module.Free.of_divisionRing ℂ S.ker
++  letI : Module.Free ℂ (adjoint S).ker := Module.Free.of_divisionRing ℂ (adjoint S).ker
++  letI : Module.Free ℂ (HardySpace ⧸ S.range) := Module.Free.of_divisionRing ℂ (HardySpace ⧸ S.range)
++  letI : Module.Free ℂ (HardySpace ⧸ (adjoint S).range) := Module.Free.of_divisionRing ℂ (HardySpace ⧸ (adjoint S).range)
+   rw [zero_mem_weylSpectrum_iff, not_not, isWeyl_iff]
+   exact ⟨hSF.prodMap hSF.adjoint,
+     by rw [index_prodMap S (adjoint S), index_adjoint S hSF, add_neg_cancel]⟩

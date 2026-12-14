@@ -1,0 +1,83 @@
+--- a/PaperLib/Analysis/Spectral/RieszProjection/SimplePole.lean
++++ b/PaperLib/Analysis/Spectral/RieszProjection/SimplePole.lean
+@@ -305,32 +305,36 @@
+       (mem_spectrum_iff _ _).mpr hnot
+     rw [spectrum_spectralPartOnKer hC] at hzspec
+     exact hzspec.2 (hiso ▸ ⟨hz, hzspec.1⟩)
+-  refine ⟨H, fun z hz ↦ (Φ.analyticAt _).comp
+-    ((spectralPartOnKer hC.isIn_resolventSet).analyticOnNhd_resolvent z (hball_sub hz)),
+-    fun z hz ↦ ?_⟩
+-  have hzR : z ∈ A.resolventSet := by
+-    by_contra hnot
+-    have hzA : z ∈ A.spectrum := (mem_spectrum_iff A z).mpr hnot
+-    exact hz.2 (hiso ▸ ⟨hz.1, hzA⟩)
+-  ext x
+-  have hx_split : x = P x + (Q_N x : E) := by
+-    change x = P x + (x - P x)
+-    abel
+-  have hPx_eig : A ⟨P x, rieszProjection_mem_domain hC.isIn_resolventSet x⟩ = s₀ • P x := by
+-    have h := hsp.apply_pointRieszProjection x
+-    simpa only [hP_eq] using h
+-  have hres_P : A.resolvent z (P x) = (z - s₀)⁻¹ • P x :=
+-    resolvent_apply_of_apply_eq_smul hzR ⟨P x, rieszProjection_mem_domain hC.isIn_resolventSet x⟩
+-      hPx_eig
+-  have hres_Q : A.resolvent z (Q_N x : E) = H z x := by
+-    change A.resolvent z (Q_N x : E) =
+-      ((spectralPartOnKer hC.isIn_resolventSet).resolvent z (Q_N x) : E)
+-    exact (coe_resolvent_spectralPartOnKer_apply hC.isIn_resolventSet hzR (Q_N x)).symm
+-  calc A.resolvent z x
+-      = A.resolvent z (P x + (Q_N x : E)) := by rw [← hx_split]
+-    _ = A.resolvent z (P x) + A.resolvent z (Q_N x : E) := (A.resolvent z).map_add _ _
+-    _ = (z - s₀)⁻¹ • A.pointRieszProjection s₀ x + H z x := by rw [hres_P, hres_Q, hP_eq]
+-
++  refine ⟨H, ?_, fun z hz ↦ ?_⟩
++  · intro z hz
++    have hΦ : AnalyticAt ℂ Φ ((spectralPartOnKer hC.isIn_resolventSet).resolvent z) :=
++      ContinuousLinearMap.analyticAt (𝕜 := ℂ) (E := N →L[ℂ] N) (F := E →L[ℂ] E) Φ
++        ((spectralPartOnKer hC.isIn_resolventSet).resolvent z)
++    exact hΦ.comp ((spectralPartOnKer hC.isIn_resolventSet).analyticOnNhd_resolvent z (hball_sub hz))
++  ·
++    have hzR : z ∈ A.resolventSet := by
++      by_contra hnot
++      have hzA : z ∈ A.spectrum := (mem_spectrum_iff A z).mpr hnot
++      exact hz.2 (hiso ▸ ⟨hz.1, hzA⟩)
++    ext x
++    have hx_split : x = P x + (Q_N x : E) := by
++      change x = P x + (x - P x)
++      abel
++    have hPx_eig : A ⟨P x, rieszProjection_mem_domain hC.isIn_resolventSet x⟩ = s₀ • P x := by
++      have h := hsp.apply_pointRieszProjection x
++      simpa only [hP_eq] using h
++    have hres_P : A.resolvent z (P x) = (z - s₀)⁻¹ • P x :=
++      resolvent_apply_of_apply_eq_smul hzR ⟨P x, rieszProjection_mem_domain hC.isIn_resolventSet x⟩
++        hPx_eig
++    have hres_Q : A.resolvent z (Q_N x : E) = H z x := by
++      change A.resolvent z (Q_N x : E) =
++        ((spectralPartOnKer hC.isIn_resolventSet).resolvent z (Q_N x) : E)
++      exact (coe_resolvent_spectralPartOnKer_apply hC.isIn_resolventSet hzR (Q_N x)).symm
++    calc A.resolvent z x
++        = A.resolvent z (P x + (Q_N x : E)) := by rw [← hx_split]
++      _ = A.resolvent z (P x) + A.resolvent z (Q_N x : E) := (A.resolvent z).map_add _ _
++      _ = (z - s₀)⁻¹ • A.pointRieszProjection s₀ x + H z x := by rw [hres_P, hres_Q, hP_eq]
++  
+ /-- The resolvent `A.resolvent` is meromorphic at every simple spectral pole `s₀`. -/
+ theorem meromorphicAt_resolvent_of_isSimpleSpectralPole {A : E →ₗ.[ℂ] E} {s₀ : ℂ}
+     (hsp : A.IsSimpleSpectralPole s₀) :
+@@ -712,7 +716,7 @@
+     exact (mul_eq_zero.mp h.symm).resolve_left
+       (inv_ne_zero (by simp [Real.pi_ne_zero, Complex.I_ne_zero]))
+   rw [hdecomp, Cycle.integral_add hc0 hc1, Cycle.integral_smul_const, Cycle.integral_smul_const,
+-    hI0, hI1, zero_smul, add_zero, smul_smul,
++    hI0, hI1, zero_smul ℂ (diagTwoOp 0 1), add_zero, smul_smul,
+     inv_mul_cancel₀ (by simp [Real.pi_ne_zero, Complex.I_ne_zero]), one_smul]
+ 
+ /-- **Positive witness for `IsSimpleSpectralPole`.** For distinct `c₀ ≠ c₁`, `c₀` is a simple
+@@ -846,7 +850,7 @@
+         (Cycle.isNullHomologous_univ _) (z := 0) (fun h ↦ htr 0 h rfl)
+       simpa [deriv_const, sub_zero, one_div] using h
+     rw [hcongr, Cycle.integral_add hc1 hc2, Cycle.integral_smul_const, Cycle.integral_smul_const,
+-      hI1, hI2, zero_smul, add_zero, smul_smul,
++      hI1, hI2, zero_smul ℂ jordanTwoOp, add_zero, smul_smul,
+       inv_mul_cancel₀ (by simp [Real.pi_ne_zero, Complex.I_ne_zero]), one_smul]
+   refine ⟨hiso, fun hsp ↦ ?_⟩
+   let e₁ : EuclideanSpace ℂ (Fin 2) := WithLp.toLp 2 ![0, 1]

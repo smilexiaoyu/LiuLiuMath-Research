@@ -1,0 +1,12 @@
+--- a/PaperLib/Dynamics/Ergodic/GroupUniqueErgodicity.lean
++++ b/PaperLib/Dynamics/Ergodic/GroupUniqueErgodicity.lean
+@@ -738,7 +738,8 @@
+   let B : Set (WeakDual ℝ C(X, ℝ)) :=
+     WeakDual.toStrongDual ⁻¹' Metric.closedBall (0 : StrongDual ℝ C(X, ℝ)) 1
+   have hmem : ∀ n, ψseq n ∈ B := fun n ↦ by
+-    rw [Set.mem_preimage, Metric.mem_closedBall, dist_zero_right]
++    rw [Set.mem_preimage, Metric.mem_closedBall]
++    rw [dist_zero_right (WeakDual.toStrongDual (ψseq n))]
+     refine ContinuousLinearMap.opNorm_le_bound _ zero_le_one fun f ↦ ?_
+     simpa [Real.norm_eq_abs, one_mul, ψseq, folnerWeakDual] using
+       abs_folnerAverage_continuous_le (hF.isCompact n) (hF.measure_pos n) f (xseq n)

@@ -1,0 +1,50 @@
+{
+  "PaperLib.Analysis.Fredholm.EssentialSpectrum": {
+    "audited_source_sha256": "557e4257f1ca3e4bd1d7ad74b8063d9c8d341ad81f0af66594f0fdde6e02feac",
+    "diff_sha256": "657020f680f3262279ec3b539bfc823cff19cfc4fd2d0cf54367b90d4a0712a7",
+    "original_source_sha256": "15cac526a09a1b818f27c79f52042cae5a4d9f19a8a2ca4ddab01eb9a36984ec",
+    "path": "compatibility-diffs/PaperLib.Analysis.Fredholm.EssentialSpectrum.patch"
+  },
+  "PaperLib.Analysis.Fredholm.OuterSpectralSplitting": {
+    "audited_source_sha256": "ae5393a241e61ccf2564a0853c7f44fc5209fc3246f917fa4af54ac3382715e3",
+    "diff_sha256": "d5dd5174a455e41620ced9af794b3af1348a088505d87d27ca123346e539226a",
+    "original_source_sha256": "a4658458457f29872895ec626eb6083fad108a7bd020b2a9a619fa8fb54e171d",
+    "path": "compatibility-diffs/PaperLib.Analysis.Fredholm.OuterSpectralSplitting.patch"
+  },
+  "PaperLib.Analysis.Spectral.RieszProjection.Basic": {
+    "audited_source_sha256": "9c02d28257fc01da2e1c09f8d492161cfe11e24244fc08d2316987556b2eb97e",
+    "diff_sha256": "d0bbb5bc4f3cafcefbe948eeb63e35bad1e846ba819e7aa27237cd62dfe59e3f",
+    "original_source_sha256": "4d8aa8da32ab1f737ea0be2832a56e399b3cb67ca78450ca948879ae8214c7e9",
+    "path": "compatibility-diffs/PaperLib.Analysis.Spectral.RieszProjection.Basic.patch"
+  },
+  "PaperLib.Analysis.Spectral.RieszProjection.SimplePole": {
+    "audited_source_sha256": "da6d7f0cb8b9bd419517cadaab4b488783f47b59758576acfbea9cc8a16cf726",
+    "diff_sha256": "aaa07b203f324cea8df825ec1bddcef41128fafb5b9539046ca98352d84739f5",
+    "original_source_sha256": "2fcfb793e80ca684002087d3fc89d70377d4dfc006b79d00c2d7e8a10406dc19",
+    "path": "compatibility-diffs/PaperLib.Analysis.Spectral.RieszProjection.SimplePole.patch"
+  },
+  "PaperLib.Dynamics.Ergodic.GroupUniqueErgodicity": {
+    "audited_source_sha256": "7d173eef3706f23c35484de14adee965e09f92b4f923577e08a21da342ef048a",
+    "diff_sha256": "296d760bf74147902452ec404f9c70cc63e85bc2ebd2be1a03aea145cc76cece",
+    "original_source_sha256": "15015829d04ae31986c807daad2c80f0c1c693b0f149309c19df59c37494a276",
+    "path": "compatibility-diffs/PaperLib.Dynamics.Ergodic.GroupUniqueErgodicity.patch"
+  },
+  "PaperLib.Dynamics.SymbolicDynamics.CompactSubstitution": {
+    "audited_source_sha256": "b3f98880b8e4d3d4979e3b25350d905aabb250710c1b8f10d29dd028f99f531b",
+    "diff_sha256": "5a98bf461ad8771c9b4f05f40b15dcac758cf261f0f3a8b16bbb669e180e1ae1",
+    "original_source_sha256": "c053fe7856e983a19daad255daa946d046b3125595afc61847e90430dea534be",
+    "path": "compatibility-diffs/PaperLib.Dynamics.SymbolicDynamics.CompactSubstitution.patch"
+  },
+  "PaperLib.Dynamics.SymbolicDynamics.CompactSubstitutionSpectral": {
+    "audited_source_sha256": "05592d221246ca1b302e8565df1232c18ca300d64c96d7a18bd34d76a4d01492",
+    "diff_sha256": "39ad7fe44a61b832da2a827ee0c9cb452cfdcba8693409739684dfd8a8245d17",
+    "original_source_sha256": "8dcbf57fa8db127aabec8c4e9ae8e9e6d0d84d9808da435cd84c2528ff307bc2",
+    "path": "compatibility-diffs/PaperLib.Dynamics.SymbolicDynamics.CompactSubstitutionSpectral.patch"
+  },
+  "PaperLib.Dynamics.TopologicalEntropy.VariationalPrinciple": {
+    "audited_source_sha256": "9a618df77c1cfe8e08ce9f0ef9f16171d03b8427564bc02cef2dfb01d5ae8864",
+    "diff_sha256": "e7bc9bb3708d6cf072206661d2d9cabb1ca9052a733a224b9febb7a8326af470",
+    "original_source_sha256": "3de7b1fb6a4e33bba663c7991acdeff47e7917137403b83ba6bdf9216fc2f21f",
+    "path": "compatibility-diffs/PaperLib.Dynamics.TopologicalEntropy.VariationalPrinciple.patch"
+  }
+}

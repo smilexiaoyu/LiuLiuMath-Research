@@ -1,0 +1,189 @@
+--- a/PaperLib/Dynamics/SymbolicDynamics/CompactSubstitutionSpectral.lean
++++ b/PaperLib/Dynamics/SymbolicDynamics/CompactSubstitutionSpectral.lean
+@@ -72,12 +72,26 @@
+ private lemma normalizedSubstOp_pow_nonneg (ρ : A → List A) (hρ : Continuous ρ) {c : ℝ}
+     (hc : 0 ≤ c) (k : ℕ) {f : C(A, ℝ)} (hf : ∀ a, 0 ≤ f a) (a : A) :
+     0 ≤ (((c • substOp ρ hρ) ^ k) f) a := by
++  haveI : IsScalarTower ℝ (C(A, ℝ) →L[ℝ] C(A, ℝ)) (C(A, ℝ) →L[ℝ] C(A, ℝ)) := ⟨fun c S T ↦ by
++    apply ContinuousLinearMap.ext; intro x
++    rfl⟩
++  haveI : SMulCommClass ℝ (C(A, ℝ) →L[ℝ] C(A, ℝ)) (C(A, ℝ) →L[ℝ] C(A, ℝ)) := ⟨fun c S T ↦ by
++    apply ContinuousLinearMap.ext; intro x
++    change c • S (T x) = S (c • T x)
++    rw [map_smul]⟩
+   rw [smul_pow, smul_apply, ContinuousMap.smul_apply, smul_eq_mul]
+   exact mul_nonneg (pow_nonneg hc k) (substOp_pow_nonneg ρ hρ k hf a)
+ 
+ private lemma normalizedSubstOp_pow_mono (ρ : A → List A) (hρ : Continuous ρ) {c : ℝ}
+     (hc : 0 ≤ c) (k : ℕ) {f g : C(A, ℝ)} (hfg : ∀ a, f a ≤ g a) (a : A) :
+     (((c • substOp ρ hρ) ^ k) f) a ≤ (((c • substOp ρ hρ) ^ k) g) a := by
++  haveI : IsScalarTower ℝ (C(A, ℝ) →L[ℝ] C(A, ℝ)) (C(A, ℝ) →L[ℝ] C(A, ℝ)) := ⟨fun c S T ↦ by
++    apply ContinuousLinearMap.ext; intro x
++    rfl⟩
++  haveI : SMulCommClass ℝ (C(A, ℝ) →L[ℝ] C(A, ℝ)) (C(A, ℝ) →L[ℝ] C(A, ℝ)) := ⟨fun c S T ↦ by
++    apply ContinuousLinearMap.ext; intro x
++    change c • S (T x) = S (c • T x)
++    rw [map_smul]⟩
+   simp only [smul_pow, smul_apply, ContinuousMap.smul_apply, smul_eq_mul]
+   exact mul_le_mul_of_nonneg_left (substOp_pow_mono ρ hρ k hfg a) (pow_nonneg hc k)
+ 
+@@ -110,7 +124,8 @@
+     gelfandRadius ((gelfandRadius (substOp ρ hρ))⁻¹ • substOp ρ hρ) = 1 := by
+   have hr_pos : 0 < gelfandRadius (substOp ρ hρ) :=
+     lt_of_lt_of_le zero_lt_one (one_le_gelfandRadius_substOp ρ hρ hρ_ne)
+-  rw [gelfandRadius_smul, Real.norm_of_nonneg (inv_nonneg.mpr hr_pos.le),
++  rw [gelfandRadius_smul (gelfandRadius (substOp ρ hρ))⁻¹ (substOp ρ hρ),
++    Real.norm_of_nonneg (inv_nonneg.mpr hr_pos.le),
+     inv_mul_cancel₀ hr_pos.ne']
+ 
+ omit [CompactSpace A] in
+@@ -340,6 +355,38 @@
+     simp only [Finset.sum_insert hj]
+     exact (hf j (Finset.mem_insert_self j s)).add
+       (ih fun k hk ↦ hf k (Finset.mem_insert_of_mem hk))
++
++private lemma tendsto_clm_polynomial_sum_aux {E : Type*} [NormedAddCommGroup E] [NormedSpace ℂ E]
++    (T : E →L[ℂ] E) (ν : ℕ) :
++    Tendsto (fun t : ℝ ↦
++        ∑ j ∈ Finset.range ν, ((t : ℂ) - 1) ^ (ν - 1 - j) • (T - 1) ^ j)
++      (𝓝[>] (1 : ℝ))
++      (𝓝 (∑ j ∈ Finset.range ν, (if j = ν - 1 then (1 : ℂ) else 0) • (T - 1) ^ j)) := by
++  refine tendsto_finset_sum_aux (ι := ℝ) (E := E →L[ℂ] E)
++    (s := Finset.range ν) (l := 𝓝[>] (1 : ℝ))
++    (f := fun j t ↦ ((t : ℂ) - 1) ^ (ν - 1 - j) • (T - 1) ^ j)
++    (a := fun j ↦ (if j = ν - 1 then (1 : ℂ) else 0) • (T - 1) ^ j) ?_
++  intro j hj
++  have hj_lt : j < ν := Finset.mem_range.mp hj
++  by_cases hjeq : j = ν - 1
++  · subst hjeq; simp only [Nat.sub_self, pow_zero, ↓reduceIte]; exact tendsto_const_nhds
++  · have h1 : Tendsto (fun t : ℝ ↦ ((t : ℂ) - 1) ^ (ν - 1 - j)) (𝓝 (1 : ℝ))
++        (𝓝 ((((1 : ℝ) : ℂ) - 1) ^ (ν - 1 - j))) :=
++      ((Complex.continuous_ofReal.sub continuous_const).pow _).continuousAt.tendsto
++    rw [Complex.ofReal_one, sub_self, zero_pow (by omega : ν - 1 - j ≠ 0)] at h1
++    simpa [hjeq] using (h1.mono_left nhdsWithin_le_nhds).smul_const ((T - 1) ^ j)
++
++private lemma tendsto_clm_polynomial_sum_last_aux {E : Type*} [NormedAddCommGroup E] [NormedSpace ℂ E]
++    (T : E →L[ℂ] E) (ν : ℕ) (hν : 1 ≤ ν) :
++    Tendsto (fun t : ℝ ↦
++        ∑ j ∈ Finset.range ν, ((t : ℂ) - 1) ^ (ν - 1 - j) • (T - 1) ^ j)
++      (𝓝[>] (1 : ℝ)) (𝓝 ((T - 1) ^ (ν - 1))) := by
++  have h := tendsto_clm_polynomial_sum_aux T ν
++  have heq : (∑ j ∈ Finset.range ν,
++      (if j = ν - 1 then (1 : ℂ) else 0) • (T - 1) ^ j) = (T - 1) ^ (ν - 1) := by
++    simp only [ite_smul, one_smul, zero_smul, Finset.sum_ite_eq', Finset.mem_range,
++      show ν - 1 < ν by omega, ↓reduceIte]
++  rwa [heq] at h
+ 
+ omit [T2Space A] [Nontrivial A] in
+ private lemma continuous_eval_at (a : A) : Continuous (fun g : C(A, ℝ) ↦ g a) :=
+@@ -440,12 +487,15 @@
+   have ht_ne : t ≠ 0 := by linarith
+   have ht_sub : t - 1 = δ := by dsimp [t]; ring
+   have hx_norm : ‖-((t - 1) • R₁)‖ ≤ 1 / 2 := by
+-    rw [norm_neg, norm_smul, Real.norm_of_nonneg (by linarith), ht_sub]
+-    calc δ * ‖R₁‖ ≤ δ₁ * ‖R₁‖ := mul_le_mul_of_nonneg_right (min_le_left _ _) (norm_nonneg R₁)
++    rw [ContinuousLinearMap.opNorm_neg]
++    calc
++      ‖(t - 1) • R₁‖ ≤ ‖t - 1‖ * ‖R₁‖ := ContinuousLinearMap.opNorm_smul_le (t - 1) R₁
++      _ = δ * ‖R₁‖ := by rw [Real.norm_of_nonneg (by linarith), ht_sub]
++      _ ≤ δ₁ * ‖R₁‖ := mul_le_mul_of_nonneg_right (min_le_left _ _) (norm_nonneg R₁)
+       _ ≤ (1 / (4 * (‖R₁‖ + 1))) * (‖R₁‖ + 1) := by gcongr; linarith
+       _ = 1 / 4 := by field_simp
+       _ ≤ 1 / 2 := by norm_num
+-  obtain ⟨hinv_u, hinv_norm⟩ := inv_one_sub_norm_le hx_norm
++  obtain ⟨hinv_u, hinv_norm⟩ := inv_one_sub_norm_le (x := -((t - 1) • R₁)) hx_norm
+   let M_inv : C(A, ℝ) →L[ℝ] C(A, ℝ) := Ring.inverse (1 + (t - 1) • R₁)
+   let R_t : C(A, ℝ) →L[ℝ] C(A, ℝ) := M_inv * R₁
+   have hM_mul : M_inv * ((1 : C(A, ℝ) →L[ℝ] C(A, ℝ)) + (t - 1) • R₁) = 1 := by
+@@ -456,15 +506,21 @@
+   have hR_t_left : R_t * (t • (1 : C(A, ℝ) →L[ℝ] C(A, ℝ)) - T) = 1 := by
+     have hsplit : t • (1 : C(A, ℝ) →L[ℝ] C(A, ℝ)) - T =
+         (1 - T) * (1 + (t - 1) • R₁) := by
+-      rw [mul_add, mul_one, mul_smul_comm, hR₁_mul, sub_smul, one_smul]; abel
++      rw [mul_add, mul_one, mul_smul_comm, hR₁_mul]
++      apply ContinuousLinearMap.ext; intro f
++      simp only [sub_apply, add_apply, smul_apply, one_apply_eq_self]
++      rw [sub_smul, one_smul]; abel
+     rw [hsplit, show R_t * ((1 - T) * (1 + (t - 1) • R₁)) =
+         M_inv * ((R₁ * (1 - T)) * (1 + (t - 1) • R₁)) by simp only [R_t, mul_assoc],
+       hmul_R₁, one_mul, hM_mul]
+-  have hR_t_norm : ‖R_t‖ ≤ 2 * ‖R₁‖ := (norm_mul_le _ _).trans (mul_le_mul_of_nonneg_right
++  have hR_t_norm : ‖R_t‖ ≤ 2 * ‖R₁‖ := (norm_mul_le M_inv R₁).trans (mul_le_mul_of_nonneg_right
+     (by change ‖Ring.inverse (1 + (t - 1) • R₁)‖ ≤ 2; rw [← sub_neg_eq_add]; exact hinv_norm)
+     (norm_nonneg R₁))
+-  have hlim_op : Tendsto (fun N : ℕ ↦ ‖(t⁻¹ • T) ^ N‖) atTop (𝓝 0) :=
+-    (tendsto_inv_smul_pow_zero T hT_rad ht_gt).norm.trans (by simp)
++  have hlim_op : Tendsto (fun N : ℕ ↦ ‖(t⁻¹ • T) ^ N‖) atTop (𝓝 0) := by
++    have hn := Filter.Tendsto.norm
++      (E := C(A, ℝ) →L[ℝ] C(A, ℝ)) (a := (0 : C(A, ℝ) →L[ℝ] C(A, ℝ)))
++      (tendsto_inv_smul_pow_zero T hT_rad ht_gt)
++    simpa only [ContinuousLinearMap.opNorm_zero] using hn
+   have hlim_t : Tendsto (fun N : ℕ ↦ t⁻¹ ^ N) atTop (𝓝 0) :=
+     tendsto_pow_atTop_nhds_zero_of_lt_one (by positivity) (inv_lt_one_of_one_lt₀ ht_gt)
+   obtain ⟨N₁, hN₁⟩ := eventually_atTop.mp ((tendsto_order.1 hlim_op).2 1 zero_lt_one)
+@@ -641,10 +697,20 @@
+     (T.toLinearMap.toPMap ⊤).resolvent z (y : E) =
+       ((∑ j ∈ Finset.range ν, ((z - 1) ^ (j + 1))⁻¹ •
+         (LinearPMap.spectralPartOnRange hC - 1) ^ j) y : E) := by
++  let M := LinearMap.range ((T.toLinearMap.toPMap ⊤).rieszProjection C).toLinearMap
++  haveI : IsScalarTower ℂ (M →L[ℂ] M) (M →L[ℂ] M) := ⟨fun c S T ↦ by
++    apply ContinuousLinearMap.ext; intro x
++    rfl⟩
++  haveI : SMulCommClass ℂ (M →L[ℂ] M) (M →L[ℂ] M) := ⟨fun c S T ↦ by
++    apply ContinuousLinearMap.ext; intro x
++    change c • S (T x) = S (c • T x)
++    rw [map_smul]⟩
+   let T₁ := LinearPMap.spectralPartOnRange hC
+   let S := ∑ j ∈ Finset.range ν, ((z - 1) ^ (j + 1))⁻¹ • (T₁ - 1) ^ j
+   have hmul : (z • (1 : _ →L[ℂ] _) - T₁) * S = 1 := by
+     have hsplit : z • (1 : _ →L[ℂ] _) - T₁ = (z - 1) • 1 - (T₁ - 1) := by
++      apply ContinuousLinearMap.ext; intro x
++      simp only [sub_apply, smul_apply, one_apply_eq_self]
+       rw [sub_smul, one_smul]; abel
+     rw [hsplit, Finset.mul_sum]
+     have hteles : ∀ n : ℕ, ∑ j ∈ Finset.range n,
+@@ -662,7 +728,9 @@
+             ((z - 1) ^ n)⁻¹ • (T₁ - 1) ^ n - ((z - 1) ^ (n + 1))⁻¹ • (T₁ - 1) ^ (n + 1) := by
+           rw [sub_mul, smul_mul_assoc, one_mul, mul_smul_comm, smul_smul, hinv_eq, ← pow_succ']
+         rw [hterm]; abel
+-    rw [hteles ν, hν, smul_zero, sub_zero]
++    rw [hteles ν, hν]
++    apply ContinuousLinearMap.ext; intro x
++    simp only [sub_apply, smul_apply, zero_apply, smul_zero, sub_zero]
+   have hT₁_S : z • (S y : E) - T (S y : E) = (y : E) := by
+     have hcoe : (T₁ (S y) : E) = T (S y : E) := by
+       rw [LinearPMap.coe_spectralPartOnRange_apply]; rfl
+@@ -742,6 +810,7 @@
+ 
+ variable {A : Type*} [TopologicalSpace A] [CompactSpace A] [T2Space A] [Nontrivial A]
+ 
++set_option maxHeartbeats 1000000 in
+ private lemma exists_substSpectralWitness_resolvent {ρ : A → List A} (hρ : Continuous ρ)
+     (hρ_ne : ∀ a, ρ a ≠ [])
+     (hqc : (((gelfandRadius (substOp ρ hρ))⁻¹ • substOp ρ hρ).complexify).IsQuasiCompactOperator) :
+@@ -802,24 +871,7 @@
+       rw [smul_smul]; conv_lhs => lhs; rw [show ν = (ν - 1 - j) + (j + 1) by omega, pow_add]
+       rw [mul_assoc, mul_inv_cancel₀ (pow_ne_zero _ htz), mul_one]
+     refine Tendsto.congr' hrew.symm ?_
+-    have hsum_lim : Tendsto (fun t : ℝ ↦
+-          ∑ j ∈ Finset.range ν, ((t : ℂ) - 1) ^ (ν - 1 - j) • (T₁ - 1) ^ j)
+-        (𝓝[>] (1 : ℝ))
+-        (𝓝 (∑ j ∈ Finset.range ν, (if j = ν - 1 then (1 : ℂ) else 0) • (T₁ - 1) ^ j)) :=
+-      tendsto_finset_sum_aux fun j hj ↦ by
+-        have hj_lt : j < ν := Finset.mem_range.mp hj
+-        by_cases hjeq : j = ν - 1
+-        · subst hjeq; simp only [Nat.sub_self, pow_zero, ↓reduceIte]; exact tendsto_const_nhds
+-        · have h1 : Tendsto (fun t : ℝ ↦ ((t : ℂ) - 1) ^ (ν - 1 - j)) (𝓝 (1 : ℝ))
+-              (𝓝 ((((1 : ℝ) : ℂ) - 1) ^ (ν - 1 - j))) :=
+-            ((Complex.continuous_ofReal.sub continuous_const).pow _).continuousAt.tendsto
+-          rw [Complex.ofReal_one, sub_self, zero_pow (by omega : ν - 1 - j ≠ 0)] at h1
+-          simpa [hjeq] using (h1.mono_left nhdsWithin_le_nhds).smul_const ((T₁ - 1) ^ j)
+-    have hsum_eq : (∑ j ∈ Finset.range ν, (if j = ν - 1 then (1 : ℂ) else 0) • (T₁ - 1) ^ j) =
+-        B_M := by
+-      simp only [ite_smul, one_smul, zero_smul, Finset.sum_ite_eq', Finset.mem_range,
+-        show ν - 1 < ν by omega, ↓reduceIte, B_M]
+-    rwa [hsum_eq] at hsum_lim
++    exact tendsto_clm_polynomial_sum_last_aux (E := M_C) T₁ ν hν_pos
+   have hA_N_res : (1 : ℂ) ∈ (LinearPMap.spectralPartOnKer hC.isIn_resolventSet).resolventSet := by
+     by_contra hnot
+     have hspec : (1 : ℂ) ∈ (LinearPMap.spectralPartOnKer hC.isIn_resolventSet).spectrum :=
