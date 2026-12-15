@@ -3,6 +3,13 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.4.0
+
+- Indexed four S-adic Pisot results with fixed public evidence: the binary
+  counterexample to degree-one tiling, the unimodular PRICE-type theorem,
+  common-matrix geometric realization, and noncommuting fixed-block spectral
+  rigidity. No source repositories or manuscripts were modified.
+
 ## Catalog v0.3.0
 
 - Added the English v1.0 preprint and Lean verification of transcendence for

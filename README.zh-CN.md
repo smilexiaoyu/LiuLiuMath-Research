@@ -13,6 +13,10 @@ Chunqing Liu、Chuyu Liu的数学成果公开目录。
 | [高维 Pisot 猜想 7.6：完全非周期反例](works/higher-dimensional-pisot-76/README.md) | 四种二维原型瓦片构成反例：每个合法铺砌都无非零平移周期，但平移谱不是纯离散。 | Lean；复验源码在本仓 |
 | [高维同调 Pisot 猜想 7.9：二维反例](works/higher-dimensional-pisot-79/README.md) | 24 种带标记的二维矩形瓦片给出同调反例：Čech 上同调维数达到猜想要求，但平移谱不是纯离散。 | Lean；复验源码在本仓 |
 | [周期指令 Arnoux–Rauzy 词的超越性](works/periodic-ar-transcendence/README.md) | 周期指令涵盖全部字母时，任意非恒定整数编码在任意模大于 1 的复代数底数中都给出超越数。 | Lean；复验源码在本仓 |
+| [原版 S-adic Pisot 猜想 3.5：二字母反例](works/s-adic-pisot-35-counterexample/README.md) | 二字母指令反驳 2019 年原版猜想的单重铺砌结论。 | Lean；证明在独立仓库 |
+| [幺模 PRICE 型 S-adic Pisot 定理](works/s-adic-pisot-price/README.md) | 任意有限字母数下，幺模 PRICE 型条件推出单重铺砌、环面平移测度共轭和纯离散谱。 | Lean；证明在独立仓库 |
+| [共同矩阵 S-adic Pisot：显式几何实现](works/s-adic-pisot-common-matrix/README.md) | 共享同一不可约 Pisot 矩阵时，任意规则切换仍有实数–非阿基米德几何实现，涵盖非幺模情形。 | Lean；证明在独立仓库 |
+| [非交换 S-adic Pisot 谱定理：固定块收缩](works/s-adic-pisot-noncommuting/README.md) | 固定块正性与二阶复合矩阵收缩推出唯一遍历和纯离散谱，允许非交换、非幺模及任意切换。 | Lean；证明在独立仓库 |
 
 引用单项成果时，请使用成果页所列论文与固定提交，而非总仓的 main。
 代码内核核验、上游收录和同行评审是不同的状态。

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.3.0",
+  "catalog_version": "0.4.0",
   "works": [
     {
       "id": "pisot-substitution",
@@ -108,6 +108,78 @@
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/f510b30e3fdba6b816a66bd8cdfb68877afff5ee/works/periodic-ar-transcendence/paper/Periodic-AR-Transcendence-Revised.pdf",
         "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/f510b30e3fdba6b816a66bd8cdfb68877afff5ee/works/periodic-ar-transcendence/verification/Papers/periodic_ar_algebraic_transcendence/Main.lean",
         "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/f510b30e3fdba6b816a66bd8cdfb68877afff5ee/works/periodic-ar-transcendence/verification"
+      }
+    },
+    {
+      "id": "s-adic-pisot-35-counterexample",
+      "title": "Original S-adic Pisot conjecture 3.5: a binary counterexample",
+      "title_zh": "原版 S-adic Pisot 猜想 3.5：二字母反例",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "An explicit binary directive violates degree-one Rauzy tiling in the original 2019 formulation.",
+      "claim_zh": "二字母指令反驳 2019 年原版猜想的单重铺砌结论。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "external-source",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/s-adic-pisot-counterexample/blob/263c7b5abffb309491efbb5004d0ebb5a8339500/Sadic-Pisot.tex",
+        "proof": "https://github.com/smilexiaoyu/s-adic-pisot-counterexample/blob/263c7b5abffb309491efbb5004d0ebb5a8339500/SadicPisot/Digits.lean",
+        "verification": "https://github.com/smilexiaoyu/s-adic-pisot-counterexample/blob/263c7b5abffb309491efbb5004d0ebb5a8339500/README.md"
+      }
+    },
+    {
+      "id": "s-adic-pisot-price",
+      "title": "The unimodular PRICE-type S-adic Pisot theorem",
+      "title_zh": "幺模 PRICE 型 S-adic Pisot 定理",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Under the PRICE-type hypotheses, arbitrary finite alphabets admit single tiling, measurable torus realization and pure discrete spectrum.",
+      "claim_zh": "任意有限字母数下，幺模 PRICE 型条件推出单重铺砌、环面平移测度共轭和纯离散谱。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "external-source",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/d2c3a22df13dd44da0e3c0468823c7d31f669667/README.md",
+        "proof": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/d2c3a22df13dd44da0e3c0468823c7d31f669667/Price/Main.lean",
+        "verification": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/d2c3a22df13dd44da0e3c0468823c7d31f669667/README.md"
+      }
+    },
+    {
+      "id": "s-adic-pisot-common-matrix",
+      "title": "Common-matrix S-adic Pisot: explicit geometric realization",
+      "title_zh": "共同矩阵 S-adic Pisot：显式几何实现",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Arbitrary switching with a common irreducible Pisot matrix gives mixed real and non-Archimedean realization, including the non-unimodular case.",
+      "claim_zh": "共享同一不可约 Pisot 矩阵时，任意规则切换仍有实数–非阿基米德几何实现，涵盖非幺模情形。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "external-source",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/464c51b1c25b05bbb07331b8f6670e20ea016559/Prism-Verification/paper/Prism-EN.pdf",
+        "proof": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/464c51b1c25b05bbb07331b8f6670e20ea016559/Prism-Verification/project/Adic/Full.lean",
+        "verification": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/464c51b1c25b05bbb07331b8f6670e20ea016559/Prism-Verification/README.md"
+      }
+    },
+    {
+      "id": "s-adic-pisot-noncommuting",
+      "title": "Noncommuting S-adic Pisot spectra under fixed-block contraction",
+      "title_zh": "非交换 S-adic Pisot 谱定理：固定块收缩",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Fixed-block positivity and second-compound contraction imply unique ergodicity and pure discrete spectrum for arbitrary switching.",
+      "claim_zh": "固定块正性与二阶复合矩阵收缩推出唯一遍历和纯离散谱，允许非交换、非幺模及任意切换。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "external-source",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/fb3cfc6c21cf450e79482daf455fe3bcfefa5234/Prism-Verification/noncommuting-finite/release/Proof-ZH.md",
+        "proof": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/fb3cfc6c21cf450e79482daf455fe3bcfefa5234/Prism-Verification/noncommuting-finite/release/Higher/Main.lean",
+        "verification": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/fb3cfc6c21cf450e79482daf455fe3bcfefa5234/Prism-Verification/noncommuting-finite/README.md"
       }
     }
   ]

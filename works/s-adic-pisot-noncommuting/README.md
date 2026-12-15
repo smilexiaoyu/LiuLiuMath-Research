@@ -1,0 +1,20 @@
+# Noncommuting S-adic Pisot spectra under fixed-block contraction
+
+**Chunqing Liu and Chuyu Liu**
+
+## Result
+
+For a finite family of nonsingular incidence matrices over an arbitrary finite alphabet of size at least two, assume that every ordered product P of one fixed block length is entrywise positive and that its second compound has induced 1-norm strictly smaller than the smallest column sum of P. The original two-sided shift is uniquely ergodic and has pure discrete spectrum under arbitrary switching and arbitrary image-word orders. Commutation and unimodularity are not required.
+
+## Verification and scope
+
+The Lean 4.36.0 result is `Sadic.finite_alphabet`, with Lean and Nanoda replay recorded. The proof does not give a geometric tiling or cover the nonuniform physical-word-length budget formulation. Earlier proved milestones are [bounded variable powers](https://github.com/smilexiaoyu/price-s-adic-pisot/pull/5), the [commuting-family theorem](https://github.com/smilexiaoyu/price-s-adic-pisot/pull/6), and the [binary noncommuting theorem](https://github.com/smilexiaoyu/price-s-adic-pisot/pull/7).
+
+## Fixed evidence
+
+- [Text or result description](https://github.com/smilexiaoyu/price-s-adic-pisot/blob/fb3cfc6c21cf450e79482daf455fe3bcfefa5234/Prism-Verification/noncommuting-finite/release/Proof-ZH.md)
+- [Lean source](https://github.com/smilexiaoyu/price-s-adic-pisot/blob/fb3cfc6c21cf450e79482daf455fe3bcfefa5234/Prism-Verification/noncommuting-finite/release/Higher/Main.lean)
+- [Reproduction entry point](https://github.com/smilexiaoyu/price-s-adic-pisot/blob/fb3cfc6c21cf450e79482daf455fe3bcfefa5234/Prism-Verification/noncommuting-finite/README.md)
+- [Research PR](https://github.com/smilexiaoyu/price-s-adic-pisot/pull/8)
+
+Cite this work by its authors and the fixed source commit `fb3cfc6c21cf450e79482daf455fe3bcfefa5234`. The public catalog links existing evidence; it does not relicense it or claim peer review or acceptance into PaperLib.
