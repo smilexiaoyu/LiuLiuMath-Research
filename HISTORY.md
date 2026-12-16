@@ -3,6 +3,12 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.0
+
+- Added the classical Tetranacci Rauzy tile's closed three-ball theorem and
+  its Lean 4.33.1 source-only verification package. The package has its own
+  toolchain, dependency lock, license notices, and replay entry point.
+
 ## Catalog v0.4.0
 
 - Indexed four S-adic Pisot results with fixed public evidence: the binary

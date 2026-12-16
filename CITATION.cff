@@ -7,7 +7,7 @@ authors:
     given-names: Chunqing
   - family-names: Liu
     given-names: Chuyu
-version: "0.2.0"
+version: "0.5.0"
 url: "https://github.com/smilexiaoyu/LiuLiuMath-Research"
 repository-code: "https://github.com/smilexiaoyu/LiuLiuMath-Research"
 license: Apache-2.0

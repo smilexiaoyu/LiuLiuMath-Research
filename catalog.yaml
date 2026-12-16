@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.4.0",
+  "catalog_version": "0.5.0",
   "works": [
     {
       "id": "pisot-substitution",
@@ -180,6 +180,24 @@
         "document": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/fb3cfc6c21cf450e79482daf455fe3bcfefa5234/Prism-Verification/noncommuting-finite/release/Proof-ZH.md",
         "proof": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/fb3cfc6c21cf450e79482daf455fe3bcfefa5234/Prism-Verification/noncommuting-finite/release/Higher/Main.lean",
         "verification": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/fb3cfc6c21cf450e79482daf455fe3bcfefa5234/Prism-Verification/noncommuting-finite/README.md"
+      }
+    },
+    {
+      "id": "tetranacci-rauzy-closed-three-ball",
+      "title": "The classical Tetranacci Rauzy tile is a closed 3-ball",
+      "title_zh": "经典四字母 Rauzy 瓦片是闭三球",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "The central tile for the substitution 1 → 12, 2 → 13, 3 → 14, 4 → 1 is homeomorphic to a closed three-dimensional ball.",
+      "claim_zh": "经典代换 1→12、2→13、3→14、4→1 的中央 Rauzy 瓦片同胚于闭三球；不涉及任意四字母代换。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/68bf4a44a1b91812d1e5e2a57aba3aa5ff54e867/works/tetranacci-rauzy-closed-three-ball/README.md",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/68bf4a44a1b91812d1e5e2a57aba3aa5ff54e867/works/tetranacci-rauzy-closed-three-ball/verification/RauzyN4/OriginalClosedThreeBallCertified.lean",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/68bf4a44a1b91812d1e5e2a57aba3aa5ff54e867/works/tetranacci-rauzy-closed-three-ball/verification"
       }
     }
   ]

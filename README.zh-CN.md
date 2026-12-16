@@ -17,6 +17,7 @@ Chunqing Liu、Chuyu Liu的数学成果公开目录。
 | [幺模 PRICE 型 S-adic Pisot 定理](works/s-adic-pisot-price/README.md) | 任意有限字母数下，幺模 PRICE 型条件推出单重铺砌、环面平移测度共轭和纯离散谱。 | Lean；证明在独立仓库 |
 | [共同矩阵 S-adic Pisot：显式几何实现](works/s-adic-pisot-common-matrix/README.md) | 共享同一不可约 Pisot 矩阵时，任意规则切换仍有实数–非阿基米德几何实现，涵盖非幺模情形。 | Lean；证明在独立仓库 |
 | [非交换 S-adic Pisot 谱定理：固定块收缩](works/s-adic-pisot-noncommuting/README.md) | 固定块正性与二阶复合矩阵收缩推出唯一遍历和纯离散谱，允许非交换、非幺模及任意切换。 | Lean；证明在独立仓库 |
+| [经典四字母 Rauzy 瓦片是闭三球](works/tetranacci-rauzy-closed-three-ball/README.md) | 经典代换 1→12、2→13、3→14、4→1 的中央 Rauzy 瓦片同胚于闭三球；不涉及任意四字母代换。 | Lean；复验源码在本仓 |
 
 引用单项成果时，请使用成果页所列论文与固定提交，而非总仓的 main。
 代码内核核验、上游收录和同行评审是不同的状态。
