@@ -19,6 +19,7 @@ entry point. Selected verification sources are hosted here.
 | [Common-matrix S-adic Pisot: explicit geometric realization](works/s-adic-pisot-common-matrix/README.md) | Arbitrary switching with a common irreducible Pisot matrix gives mixed real and non-Archimedean realization, including the non-unimodular case. | Lean; external source |
 | [Noncommuting S-adic Pisot spectra under fixed-block contraction](works/s-adic-pisot-noncommuting/README.md) | Fixed-block positivity and second-compound contraction imply unique ergodicity and pure discrete spectrum for arbitrary switching. | Lean; external source |
 | [The classical Tetranacci Rauzy tile is a closed 3-ball](works/tetranacci-rauzy-closed-three-ball/README.md) | The central tile for the substitution 1 → 12, 2 → 13, 3 → 14, 4 → 1 is homeomorphic to a closed three-dimensional ball. | Lean; source in this repository |
+| [The classical Pentanacci Rauzy tile is not a closed four-ball](works/pentanacci-rauzy-nonball/README.md) | At an explicit boundary point the original central tile has no closed four-ball neighborhood; the tile is not homeomorphic to a closed four-ball. | Lean; source in this repository |
 
 Cite each result using the work-specific source and fixed commit on its page.
 Kernel verification and upstream inclusion are distinct from peer review.

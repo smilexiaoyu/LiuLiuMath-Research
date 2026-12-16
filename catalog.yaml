@@ -199,6 +199,24 @@
         "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/68bf4a44a1b91812d1e5e2a57aba3aa5ff54e867/works/tetranacci-rauzy-closed-three-ball/verification/RauzyN4/OriginalClosedThreeBallCertified.lean",
         "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/68bf4a44a1b91812d1e5e2a57aba3aa5ff54e867/works/tetranacci-rauzy-closed-three-ball/verification"
       }
+    },
+    {
+      "id": "pentanacci-rauzy-nonball",
+      "title": "The classical Pentanacci Rauzy tile is not a closed four-ball",
+      "title_zh": "经典五字母 Rauzy 瓦片不同胚于闭四球",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "At an explicit boundary point the original central tile has no closed four-ball neighborhood; the tile is not homeomorphic to a closed four-ball.",
+      "claim_zh": "给出经典 Pentanacci 中央瓦片的一个显式边界点，该点没有闭四球邻域；整个瓦片不同胚于闭四球。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d40cf00f27ae9ac300891d3858efe9542f906cf1/works/pentanacci-rauzy-nonball/paper/Pentanacci-Rauzy-Nonball.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d40cf00f27ae9ac300891d3858efe9542f906cf1/works/pentanacci-rauzy-nonball/verification/RauzyNonball/Pentanacci.lean",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d40cf00f27ae9ac300891d3858efe9542f906cf1/works/pentanacci-rauzy-nonball/verification/README.md"
+      }
     }
   ]
 }

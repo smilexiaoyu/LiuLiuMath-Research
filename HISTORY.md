@@ -3,6 +3,11 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Unreleased
+
+- Added the English Pentanacci non-ball short note and licensed Lean 4.36.0
+  verification sources, pinned to one work commit.
+
 ## Catalog v0.5.0
 
 - Added the classical Tetranacci Rauzy tile's closed three-ball theorem and
