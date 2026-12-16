@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the research note when using this proof."
+title: "The Hexanacci Rauzy tile is not a closed five-ball"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Chunqing
+  - family-names: Liu
+    given-names: Chuyu
+preferred-citation:
+  type: unpublished
+  title: "The Hexanacci Rauzy tile is not a closed five-ball"
+  authors:
+    - family-names: Liu
+      given-names: Chunqing
+    - family-names: Liu
+      given-names: Chuyu
+  year: 2026

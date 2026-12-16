@@ -1,0 +1,39 @@
+Third-party source notices
+==========================
+
+The files and licenses listed here remain under their upstream terms.
+The vendor .lean files contain the retained upstream content; the
+accompanying notices record local changes.
+
+MIT; copyright (c) 2026 harfe. See LICENSE-fp.
+Repository: https://github.com/harfe/fixed-point-theorems-lean4
+Revision: 93a3eed3364281a9dbf9652bb52356a8db65057c
+
+  ApplySperner.lean <- FixedPointTheorems/apply_cubical_sperner.lean
+    Changed the local import for cubical_sperner.
+  Brouwer.lean <- FixedPointTheorems/brouwer.lean
+    Changed the local imports for apply_cubical_sperner and convex_homeos.
+  ConvexHomeos.lean <- FixedPointTheorems/convex_homeos.lean
+    Imported as is (local path renamed).
+  Sperner.lean <- FixedPointTheorems/cubical_sperner.lean
+    Changed the local import for cubical_sperner_prep.
+  SpernerPrep.lean <- FixedPointTheorems/cubical_sperner_prep.lean
+    Imported as is (local path renamed).
+
+Files at the pinned revision:
+https://github.com/harfe/fixed-point-theorems-lean4/tree/93a3eed3364281a9dbf9652bb52356a8db65057c/FixedPointTheorems
+
+Apache-2.0; copyright (c) 2025 Steven Sivek and 2026 Kai Lam.
+See LICENSE-id. The original in-file attribution and notices are retained.
+Repository: https://github.com/mccorvie/classification-of-surfaces
+Revision: e3c7230fe78d7b056a415d9ecae6f77887046b32
+  Domain.lean <- ClassificationOfSurfaces/Topology/InvarianceOfDomain.lean
+    Retained lines 1–498 through the open-map theorem, omitted the remainder,
+    and closed the retained namespace locally. Added a change notice.
+    The retained development is otherwise unchanged.
+https://github.com/mccorvie/classification-of-surfaces/blob/e3c7230fe78d7b056a415d9ecae6f77887046b32/ClassificationOfSurfaces/Topology/InvarianceOfDomain.lean
+
+Domain.lean retains the upstream attributions to the earlier developments
+by Steven Sivek and Kai Lam (including mathlib4 PR #36770); these are not
+claimed as contributions of the authors of the Pentanacci note.
+
