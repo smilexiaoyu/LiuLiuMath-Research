@@ -1,0 +1,143 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[inner=21mm,outer=21mm,top=18mm,bottom=18mm]{geometry}
+\usepackage{amsmath,amsthm,amssymb,fontspec,booktabs,xurl,xcolor}
+\usepackage[unicode,colorlinks=true,linkcolor=black,citecolor=teal,urlcolor=teal]{hyperref}
+\setmainfont{Latin Modern Roman}
+\setmonofont{Latin Modern Mono}
+\newcommand{\bb}{\overline{B}^{\,4}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\inr}{\operatorname{int}}
+\newcommand{\Par}{\operatorname{Par}}
+\newcommand{\wv}{\mathtt{0000111011}}
+\newcommand{\ww}{\mathtt{1100100001}}
+\newcommand{\bvec}{(21211,10789,5487,2791,1421)}
+\newcommand{\sect}[1]{\par\addvspace{6pt}\noindent\textbf{#1}\enspace}
+\newcommand{\lname}[1]{\nolinkurl{#1}}
+\newcommand{\papertitle}{The Pentanacci Rauzy tile is not a closed four-ball}
+\hypersetup{pdftitle={\papertitle},pdfauthor={Chunqing Liu and Chuyu Liu}}
+\setlength{\parskip}{2pt plus .5pt}
+\setlength{\emergencystretch}{1.2em}
+\AtBeginDocument{\setlength{\abovedisplayskip}{5pt plus 1pt}
+ \setlength{\belowdisplayskip}{5pt plus 1pt}
+ \setlength{\abovedisplayshortskip}{3pt plus 1pt}
+ \setlength{\belowdisplayshortskip}{4pt plus 1pt}}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\papertitle\par}
+\vspace{5pt}
+{\large Chunqing Liu \qquad Chuyu Liu\par}
+\end{center}
+\noindent\textbf{Abstract.}
+At one explicit boundary point of the classical Pentanacci tile, two address cylinders approach the point but cannot meet nearby in the tile's interior. Invariance of domain gives a local obstruction to a closed four-ball. The computation and obstruction are formalized in Lean.
+\par\noindent\textbf{Keywords.}\ Rauzy fractal, Pentanacci, local topology.\quad
+\textbf{MSC 2020.}\ 28A80; 37B10, 57K40.
+
+
+\sect{1. The point and its addresses.}
+For the central-tile construction, see~\cite{Rauzy,ST}. Here $\sigma$ is the substitution
+\[
+ 1\mapsto12,\quad 2\mapsto13,\quad 3\mapsto14,\quad 4\mapsto15,\quad 5\mapsto1 .
+\]
+Set $u=\lim_m\sigma^m(1)$, and use $\Par$ for the vector of letter counts of a finite word. Put $\sum_{i=1}^5\rho^i=1$ with $1/2<\rho<1$, $\beta=1/\rho$, $r=(\rho,\ldots,\rho^5)$, $E=\{c:\sum_i c_i=0\}\subset\R^5$, and $Pc=c-(\sum_i c_i)r$. The tile and witness are
+\begin{equation}\label{K}
+ K=\overline{\{P\Par(u_{<n}):n\ge0\}},\quad
+ b=\bvec,\quad x=Pb/2 .
+\end{equation}
+
+\noindent\textbf{Theorem.}
+The point $x$ lies in $\partial K$. Every sufficiently small open neighborhood of $x$ in $E$ meets $\inr K$ in a disconnected set. No subset of $K$ containing a relative neighborhood of $x$ in $K$ is homeomorphic to the closed unit ball $\bb\subset\R^4$. In particular $K\not\cong\bb$.
+
+Write $Mc=(\sum_i c_i,c_1,\ldots,c_4)$, $HP=PM$, and $v=Pe_1$ for the first basis vector $e_1$. The eigenvalue $\beta$ is dominant; the other roots of $f_0(t)=t^5-t^4-\cdots-t-1$ lie strictly inside the unit circle. Indeed $(t-1)f_0(t)=t^5(t-2)+1$, so Rouché's theorem on $|t|=R$ just above $1$ encloses five roots, and $|t|=|t-2|=1$ forces $t=1$. Thus $H$ is invertible and its powers decay exponentially. Write $\ell_i=\sum_{j=1}^{6-i}\rho^j$, so $\ell M=\beta\ell$ and $\ell e_1=1$.
+
+A legal stream $a$ has no five consecutive ones; its address value is $\pi(a)=\sum_{j\ge0}a_jH^jv$. A word $w$ of $h$ digits defines the compact cylinder $K_w=\{\pi(a):a\text{ legal},\ a_{<h}=w\}$. Indeed the first and second positions in an image word contribute $0$ and $e_1$ to the next prefix count $Mc$; the first resets the letter to $1$, and the second changes $i<5$ to $i+1$. Starting at $1$ and reading from the top to the bottom of $\sigma^m(1)$ therefore realizes precisely the finite legal addresses (with $a_0$ the bottom digit). Compactness of the stream space, padding with zeros and uniform convergence give $K=\{\pi(a):a\text{ legal}\}$.
+
+For a legal $a$, start at $Z_0=b$ and set $Z_{t+1}=M^{-1}(Z_t-2a_te_1)$. The orbit is integral since $M$ is unimodular. It is bounded if and only if $\pi(a)=x$: the error after $t$ digits is $H^tPZ_t/2$. In the converse direction $PZ_t$ equals twice the address of the remaining tail, and $\ell Z_{t+1}=\rho(\ell Z_t-2a_t)$ bounds the remaining coordinate.
+
+Writing $Z_t=(z_t,\ldots,z_{t+4})$ and $D$ for forward shift, one has $fz=2a$ for $f=1-D-D^2-D^3-D^4-D^5$. Multiply by $q=-1-D-2D^2-4D^3+6D^4$:
+\[
+ qf=-1+14D^4+2D^5+D^6-2D^8-6D^9,\qquad -16\le (qfz)_t\le12 .
+\]
+For a bounded orbit let $B_t=\max_{j\ge t}|z_j|$. At an index $j\ge t+4$ attaining $B_{t+4}$, the identity gives $14B_{t+4}\le16+B_t+11B_{t+4}$. If $B_0>21211$, then $B_4=B_0$, contradicting this inequality. Iterating $B_{t+4}\le\lfloor(16+B_t)/3\rfloor$ nine times gives $B_{36}\le9$.
+
+For a row $g$ and $k\ge36$, put $c_j=gM^je_1$. Expanding $Z_t$ forward $k$ steps gives the bounds below; use the four tests in the table.
+\[
+ 2\sum_{j<k}\min(c_j,0)-9\|gM^k\|_1
+ \le gZ_t\le
+ 2\sum_{j<k}\max(c_j,0)+9\|gM^k\|_1 .
+\]
+\begin{center}\begin{tabular}{@{}lcc@{}}
+\toprule
+$g$ & $k$ & Required interval for\ $gZ_t$\\
+\midrule
+$(-843,1226,436,441,725)$ & $36$ & $[-2973,1981]$\\
+$(81,-135,-133,34,263)$ & $37$ & $[-882,828]$\\
+$(107,49,-338,-167,-336)$ & $37$ & $[-765,1107]$\\
+$(-111,102,-17,770,-565)$ & $40$ & $[-1953,1865]$\\
+\bottomrule
+\end{tabular}\end{center}
+Starting with $(b,0)$, enumerate reachable pairs $(Z_t,r_t)$ where $r_t$ counts terminal ones. Try both digits using the displayed recurrence, discarding five consecutive ones and any state failing a row test. Merge equal pairs; repeatedly remove states with no remaining successor. The provided integer replay gives $40$ reachable states, of which $37$ remain. Only the initial state has two choices, and it is never revisited. Its two paths read
+\begin{equation}\label{addresses}
+ \mathtt{00001110111000110}(\mathtt{01100})^\omega,\qquad
+ \mathtt{1100100001011110}(\mathtt{11000})^\omega .
+\end{equation}
+Every bounded legal orbit survives all tests; every infinite path in the finite graph is legal and bounded, hence gives a genuine address of $x$. Thus~\eqref{addresses} is exhaustive, not a search to a fixed depth.
+
+
+\sect{2. Interior points admit short chains.}
+In the integer strip $\Lambda=\{z\in\Z^5:0\le\ell z<1\}$ define the parent $p(z)=Mz-\lfloor\beta\ell z\rfloor e_1$ and inverse steps $F_d(z)=M^{-1}(z+de_1)$, $d=0,1$. After a zero, height is $<\rho$; at most four ones then keep height $<1$, whereas five ones from any nonnegative height force height $\ge1$. Thus strip paths from zero give precisely the legal streams. For $z\in\Lambda$ let $T_z$ be $Pz$ plus the values of all inverse paths staying in $\Lambda$. The path condition is closed in the digit space (a finite-prefix test at each depth), so $T_z$ is compact. Its paths cannot have five ones and the zero path is allowed. Hence
+\[
+ Pz\in T_z\subset Pz+K,\qquad T_0=K,\qquad H^mT_z\subseteq T_{p^m(z)} .
+\]
+The last inclusion prepends the $m$ parent digits. If $c(w)$ is the endpoint obtained from $0$ by reading $w$ using the $F_d$, then $K_w=H^hT_{c(w)}$ for $|w|=h$, by appending admissible tails.
+
+\emph{The strip tiles.} They are locally finite since bounded $Pz$ and bounded $\ell z$ bound $z$. The set $P\Lambda$ is relatively dense: lift a point of $E$ to $\ker\ell$, round coordinates $2,\ldots,5$, and choose coordinate $1$ by the strip condition. This changes the lift by a uniformly bounded amount, as $\ell_1=1$. Approximate $H^{-m}y$ by $Pz_m$ with this uniform error. Now $H^mPz_m\to y$ and belongs to $T_{p^m(z_m)}$, so closedness and local finiteness give a cover of $E$. Baire's theorem and $T_z\subset Pz+K$ give $\inr K\ne\varnothing$. Every nonempty $K_w$ is the closure of its interior: refine a given address, append a zero, and freely continue. The resulting affine copies of $K$ shrink to the given point.
+
+Every parent orbit reaches $0$. Along it $Pp(z)=HPz-dv$ is bounded and hence the orbit is finite. For $s=\sum_i c_i$, $u=c_1$, and $J(c)=\sum_i c_i^2-s^2$, one has $J(F_dc)-J(c)=2(u-s)(u-s+d)\ge0$. Once $J$ stabilizes, $s$ is $u$ or $u+d$ while the child's sum is $u+d$. Thus sums along the parent orbit eventually stabilize at an integer $L$. Then the first coordinate lies in $\{L-1,L\}$, and after four steps so do all coordinates, by the shift in $M$. If $L\le0$, nonnegative height forces zero. If $L\ge1$, height $<1$ and nonnegative coordinates force the first coordinate to be zero at every subsequent step, so the shift forces all coordinates to be zero.
+
+The first-zero pieces are translates of $H^jK$ ($1\le j\le5$), with volume factors $\rho,\ldots,\rho^5$ with sum $1$, since $|\det H|=\rho$. Hence their pairwise intersections are null. Distinct equal-depth cylinders are likewise null in intersection: remove their common complete blocks $1^j0$ and then use the differing next blocks, completing a terminal run in finitely many ways if necessary. Parent termination sends any two distinct $T_z$ by a common $H^m$ to distinct equal-depth cylinders. Since each cylinder is the closure of its interior, this proves $T_z\cap\inr T_{z'}=\varnothing$ for $z\ne z'$.
+
+\emph{The short-step criterion.} Put $\nu(c)=\sum_i(c_i)_+-s_+$ for $s=\sum_i c_i$, where $t_+=\max(t,0)$. A strip step is short if its difference has $\nu\le1$. Passing to parents preserves shortness: for the parent difference $c$ with first coordinate $u$, the child difference is $F_\delta c$ with $\delta=0,\pm1$, and
+\begin{equation}\label{short}
+ \nu(F_\delta c)-\nu(c)
+ =(2u-s+\delta)_+ +s_+-u_+-(u+\delta)_+\ge0 .
+\end{equation}
+The two pairs have equal sums, and the integer pair $(u,u+\delta)$ minimizes the sum of positive parts because its entries differ by at most one.
+
+Suppose two depth-$h$ cylinders contain an interior point $y$ of $K$. Follow their addresses of $y$ to depth $h+m$. Between the two endpoints round the last four coordinates along their straight segment, changing one coordinate per step, and lift the walk to $\Lambda$ by the strip condition. Each step is short: changing one of the last four coordinates by a unit changes coordinate $1$ by at most one since $0<\ell_i<1$ for $i>1$. The walk stays uniformly close to the segment in all coordinates (its height and the segment's height both lie in $[0,1)$). Therefore its images under $H^{h+m}P$ converge uniformly to $y$. Each image lies in the depth-$h$ strip tile of its $m$-th ancestor. By local finiteness and closedness, for large $m$ all these tiles contain $y$. Their zero-level ancestors are $0$ because $y\in\inr T_0$ and the other strip tiles miss $\inr T_0$. Thus these are actual cylinders, and~\eqref{short} makes their successive steps short. This gives a short-step chain of depth-$h$ cylinders, each containing $y$.
+
+
+\newpage
+\sect{3. The cut.}
+By~\eqref{addresses}, only $A=K_{\wv}$ and $B=K_{\ww}$ at depth ten contain $x$. Iterating $F_d$ gives
+\begin{equation}\label{cut}
+ c(\wv)-c(\ww)=(-1,1,1,0,-1),\qquad \nu(-1,1,1,0,-1)=2 .
+\end{equation}
+Take an open $N\ni x$ avoiding all other depth-ten cylinders. A point of $A\cap B\cap N\cap\inr K$ would require a short step between the only two possible cylinders, contrary to~\eqref{cut}. Thus $x\in\partial K$. Both interiors accumulate at $x$, by the closure-of-interior property. For every open $U$ with $x\in U\subseteq N$, intersecting $U\cap\inr K$ with $A$ and $B$ gives a disjoint cover by two nonempty relatively closed sets.
+
+If $e:\bb\to S\subseteq K$ were a homeomorphism and $S$ contained a relative neighborhood of $x$, take a small open ball $D$ about $e^{-1}(x)$ with $e(D\cap\bb)\subseteq N$. The image of the convex set $D\cap\inr\bb$ is connected and open in $E$ by invariance of domain~\cite{Brouwer}; it thus lies in $N\cap\inr K$. Its closure contains $e(D\cap\bb)$, which contains a relative neighborhood of $x$ in $K$. Since $\inr A$ and $\inr B$ are open and both accumulate at $x$, the image meets both sides, a contradiction.\qed
+
+\sect{Lean and the certificate.}
+In Lean 4.36.0 the tile~\eqref{K} is \lname{RauzyNonball.standardFixedTile} at $5$. The following declarations are in the namespace \lname{RauzyNonball.Pentanacci}.
+\begin{center}\begin{tabular}{@{}ll@{}}
+\toprule
+Statement & Lean declaration\\
+\midrule
+Exact address pair & \lname{exactly_two_addresses}\\
+Disconnected local interior & \lname{locally_disconnected_interior}\\
+No ball neighborhood & \lname{pentanacci_no_ball_neighborhood}\\
+Not a closed four-ball & \lname{pentanacci_not_closed_four_ball}\\
+\bottomrule
+\end{tabular}\end{center}
+The interior chain is \lname{RauzyNonball.Geometry.original_incidenceWalk}. The companion \texttt{verification/} directory contains the finite certificate: \texttt{python3 replay.py} regenerates the graph and checks~\eqref{cut}; \texttt{bootstrap.py} prepares the pinned dependencies and checks the Lean sources (see its README). The two non-ball declarations use only Lean's three standard axioms.
+
+\noindent\emph{AI use.} AI tools assisted in preparing and checking the manuscript.
+\begin{thebibliography}{9}
+\setlength{\itemsep}{0pt}
+\bibitem{Rauzy} G. Rauzy, \emph{Nombres algébriques et substitutions}, Bull. Soc. Math. France \textbf{110} (1982), 147--178. \href{https://doi.org/10.24033/bsmf.1957}{doi:10.24033/bsmf.1957}.
+\bibitem{ST} A. Siegel and J. M. Thuswaldner, \emph{Topological properties of Rauzy fractals}, Mém. Soc. Math. Fr. (N.S.) \textbf{118} (2009), 140 pp. \href{https://doi.org/10.24033/msmf.430}{doi:10.24033/msmf.430}.
+\bibitem{Brouwer} L. E. J. Brouwer, \emph{Beweis der Invarianz des $n$-dimensionalen Gebiets}, Math. Ann. \textbf{71} (1911), 305--313. \href{https://doi.org/10.1007/BF01456846}{doi:10.1007/BF01456846}.
+\end{thebibliography}
+\end{document}
+

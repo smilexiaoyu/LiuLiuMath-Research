@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this research note when using these sources."
+type: software
+title: "The Pentanacci Rauzy tile is not a closed four-ball"
+authors:
+  - family-names: "Liu"
+    given-names: "Chunqing"
+  - family-names: "Liu"
+    given-names: "Chuyu"
+preferred-citation:
+  type: unpublished
+  title: "The Pentanacci Rauzy tile is not a closed four-ball"
+  authors:
+    - family-names: "Liu"
+      given-names: "Chunqing"
+    - family-names: "Liu"
+      given-names: "Chuyu"
+  year: 2026
+
