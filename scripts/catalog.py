@@ -35,6 +35,15 @@ def load():
             raise ValueError(f"missing result page: {ident}")
         if set(x["links"]) != {"document", "proof", "verification"}:
             raise ValueError(f"missing pinned evidence link: {ident}")
+        materials = x.get("release_materials")
+        if materials is not None:
+            if (x["upstream_state"] != "in-catalog"
+                or set(materials) != {"lean", "english_pdf", "frozen"}
+                or not re.fullmatch(r"4\.\d+\.\d+", materials["lean"])
+                or type(materials["english_pdf"]) is not bool
+                or type(materials["frozen"]) is not bool
+                or materials["english_pdf"] != x["links"]["document"].endswith(".pdf")):
+                raise ValueError(f"invalid release materials for {ident}")
         for url in x["links"].values():
             u = urlsplit(url)
             parts = u.path.strip("/").split("/")
@@ -46,6 +55,21 @@ def load():
         raise ValueError("empty catalog")
     return cfg
 
+def evidence_text(work, chinese):
+    part = work.get("release_materials")
+    status = STATUS[work["upstream_state"]][int(chinese)]
+    if part is None:
+        return status
+    lean = f"Lean {part['lean']}"
+    source = ("冻结源码" if part["frozen"] else "复验源码") if chinese else (
+              "frozen source" if part["frozen"] else "verification source")
+    verification = work["links"]["verification"]
+    check = f"[{lean} {source}]({verification})"
+    if not part["english_pdf"]:
+        return check + ("；本条仅发布源码" if chinese else " (source-only release)")
+    paper = "英文 PDF" if chinese else "English PDF"
+    return f"[{paper}]({work['links']['document']}) · {check}"
+
 def render(cfg, chinese):
     if chinese:
         head = [
@@ -53,8 +77,8 @@ def render(cfg, chinese):
           "",
           "[English](README.md) · [引用](CITATION.cff) · [版本记录](HISTORY.md)",
           "",
-          "Chunqing Liu、Chuyu Liu的数学成果公开目录。",
-          "每项列出准确结论、边界、固定版本及复验入口。原稿保留在各自的源仓库，部分复验源码可在本仓获取。",
+          "Chunqing Liu、Chuyu Liu 的数学成果公开目录。",
+          "每项列出准确结论、边界及固定复验版本。作品页区分英文论文与源码；仅发布源码的条目不附论文。",
           "",
           "| 成果 | 本版本证明了什么 | 证据状态 |",
         ]
@@ -65,8 +89,8 @@ def render(cfg, chinese):
           "[中文](README.zh-CN.md) · [Citation](CITATION.cff) · [Release history](HISTORY.md)",
           "",
           "A public index of mathematical results by Chunqing Liu and Chuyu Liu.",
-          "Each entry states its scope and links to a fixed result description, proof and verification",
-          "entry point. Selected verification sources are hosted here.",
+          "Each entry states its scope and links to pinned evidence. Work pages distinguish",
+          "English papers from source-only releases.",
           "",
           "| Result | What this version proves | Evidence |",
         ]
@@ -74,11 +98,11 @@ def render(cfg, chinese):
     for x in cfg["works"]:
         title = x["title_zh" if chinese else "title"]
         claim = x["claim_zh" if chinese else "claim"]
-        status = STATUS[x["upstream_state"]][int(chinese)]
+        status = evidence_text(x, chinese)
         head.append(f"| [{title}](works/{x['id']}/README.md) | {claim} | {status} |")
     head.append("")
     if chinese:
-        head.extend(["引用单项成果时，请使用成果页所列论文与固定提交，而非总仓的 main。",
+        head.extend(["引用单项成果时，请使用该成果的固定论文或源码链接，而非总仓的 main。",
                      "代码内核核验、上游收录和同行评审是不同的状态。"])
     else:
         head.extend(["Cite each result using the work-specific source and fixed commit on its page.",

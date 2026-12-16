@@ -3,8 +3,8 @@
 [中文](README.zh-CN.md) · [Citation](CITATION.cff) · [Release history](HISTORY.md)
 
 A public index of mathematical results by Chunqing Liu and Chuyu Liu.
-Each entry states its scope and links to a fixed result description, proof and verification
-entry point. Selected verification sources are hosted here.
+Each entry states its scope and links to pinned evidence. Work pages distinguish
+English papers from source-only releases.
 
 | Result | What this version proves | Evidence |
 | --- | --- | --- |
@@ -18,10 +18,10 @@ entry point. Selected verification sources are hosted here.
 | [The unimodular PRICE-type S-adic Pisot theorem](works/s-adic-pisot-price/README.md) | Under the PRICE-type hypotheses, arbitrary finite alphabets admit single tiling, measurable torus realization and pure discrete spectrum. | Lean; external source |
 | [Common-matrix S-adic Pisot: explicit geometric realization](works/s-adic-pisot-common-matrix/README.md) | Arbitrary switching with a common irreducible Pisot matrix gives mixed real and non-Archimedean realization, including the non-unimodular case. | Lean; external source |
 | [Noncommuting S-adic Pisot spectra under fixed-block contraction](works/s-adic-pisot-noncommuting/README.md) | Fixed-block positivity and second-compound contraction imply unique ergodicity and pure discrete spectrum for arbitrary switching. | Lean; external source |
-| [The classical Tetranacci Rauzy tile is a closed 3-ball](works/tetranacci-rauzy-closed-three-ball/README.md) | The central tile for the substitution 1 → 12, 2 → 13, 3 → 14, 4 → 1 is homeomorphic to a closed three-dimensional ball. | Lean; source in this repository |
-| [The classical Pentanacci Rauzy tile is not a closed four-ball](works/pentanacci-rauzy-nonball/README.md) | At an explicit boundary point the original central tile has no closed four-ball neighborhood; the tile is not homeomorphic to a closed four-ball. | Lean; source in this repository |
-| [The classical Hexanacci Rauzy tile is not a closed five-ball](works/hexanacci-rauzy-nonball/README.md) | At an explicit boundary point the original central tile has no closed five-ball neighborhood; the tile is not homeomorphic to a closed five-ball. | Lean; source in this repository |
-| [The Closed-Ball Property of Central Rauzy Tiles for Classical n-bonacci Substitutions: A Complete Classification](works/classical-n-bonacci-rauzy-ball-classification/README.md) | The classical central tile is homeomorphic to a closed (n−1)-ball exactly when n is 2, 3, or 4. | Lean; source in this repository |
+| [The classical Tetranacci Rauzy tile is a closed 3-ball](works/tetranacci-rauzy-closed-three-ball/README.md) | The central tile for the substitution 1 → 12, 2 → 13, 3 → 14, 4 → 1 is homeomorphic to a closed three-dimensional ball. | [Lean 4.33.1 verification source](https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/68bf4a44a1b91812d1e5e2a57aba3aa5ff54e867/works/tetranacci-rauzy-closed-three-ball/verification) (source-only release) |
+| [The classical Pentanacci Rauzy tile is not a closed four-ball](works/pentanacci-rauzy-nonball/README.md) | At an explicit boundary point the original central tile has no closed four-ball neighborhood; the tile is not homeomorphic to a closed four-ball. | [English PDF](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d40cf00f27ae9ac300891d3858efe9542f906cf1/works/pentanacci-rauzy-nonball/paper/Pentanacci-Rauzy-Nonball.pdf) · [Lean 4.36.0 verification source](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d40cf00f27ae9ac300891d3858efe9542f906cf1/works/pentanacci-rauzy-nonball/verification/README.md) |
+| [The classical Hexanacci Rauzy tile is not a closed five-ball](works/hexanacci-rauzy-nonball/README.md) | At an explicit boundary point the original central tile has no closed five-ball neighborhood; the tile is not homeomorphic to a closed five-ball. | [English PDF](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/6bb189ad1cb8c2ddc6da0f213b1cf10a94a161cb/works/hexanacci-rauzy-nonball/paper/Hexanacci-Nonball.pdf) · [Lean 4.36.0 verification source](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/6bb189ad1cb8c2ddc6da0f213b1cf10a94a161cb/works/hexanacci-rauzy-nonball/verification/README.md) |
+| [The Closed-Ball Property of Central Rauzy Tiles for Classical n-bonacci Substitutions: A Complete Classification](works/classical-n-bonacci-rauzy-ball-classification/README.md) | The classical central tile is homeomorphic to a closed (n−1)-ball exactly when n is 2, 3, or 4. | [English PDF](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d04c216adda5a5bf38bbc433bff40c7dd28cc46b/works/classical-n-bonacci-rauzy-ball-classification/paper/Closed-Ball-Classification.pdf) · [Lean 4.33.1 frozen source](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d04c216adda5a5bf38bbc433bff40c7dd28cc46b/works/classical-n-bonacci-rauzy-ball-classification/verification/README.md) |
 
 Cite each result using the work-specific source and fixed commit on its page.
 Kernel verification and upstream inclusion are distinct from peer review.

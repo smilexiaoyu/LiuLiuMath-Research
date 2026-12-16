@@ -15,3 +15,5 @@ substitutions.
 This is a source-only release. To verify it, run the documented replay script
 in the `verification` directory. It uses a pinned toolchain and a separate
 build directory; routine build outputs are not part of the release.
+
+See also the [complete closed-ball classification for classical n-bonacci central Rauzy tiles](../classical-n-bonacci-rauzy-ball-classification/README.md). This stand-alone result retains its own scope and toolchain.

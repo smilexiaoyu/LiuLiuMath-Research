@@ -11,8 +11,9 @@ The main result is proved by
 `Papers.periodic_ar_algebraic_transcendence.periodic_ar_transcendence` in
 [`Main.lean`](Papers/periodic_ar_algebraic_transcendence/Main.lean).
 Its type is the original `MainStatement.{u}` at an arbitrary universe. The
-verification receipt, source comparison and submission boundaries are described
-in [VERIFICATION.md](VERIFICATION.md) and [REVIEW.md](REVIEW.md).
+verification receipt and the scope of the public replay are described in
+[VERIFICATION.md](VERIFICATION.md). The [paper-to-Lean map](../Paper-to-Lean.md)
+identifies the corresponding statements and files.
 
 ## The result
 

@@ -35,3 +35,4 @@ To check release-file integrity from this directory, run
 See the [license overview](LICENSE.md) and [third-party sources and notices](verification/RauzyNonball/TopologyVendor/SOURCES.txt)
 for the retained MIT and Apache-2.0 components.
 
+See also the [complete closed-ball classification for classical n-bonacci central Rauzy tiles](../classical-n-bonacci-rauzy-ball-classification/README.md). This stand-alone result retains its own scope and toolchain.

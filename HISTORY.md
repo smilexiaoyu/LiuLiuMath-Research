@@ -5,6 +5,12 @@ dates of the linked works. Work-level versions and dates belong to their sources
 
 ## Unreleased
 
+- Synchronized the English and Chinese catalog descriptions of the classical
+  four-, five-, six-letter and all-order Rauzy results, with pinned release
+  formats and Lean toolchains. Clarified where the all-order descent starts
+  and repaired a periodic Arnoux–Rauzy verification link. No paper or
+  formalization files changed.
+
 - Added the all-order closed-ball classification for classical central
   n-bonacci Rauzy tiles, its English paper, and frozen Lean 4.33.1 source.
 - Added the English Hexanacci non-ball short note and licensed Lean 4.36.0

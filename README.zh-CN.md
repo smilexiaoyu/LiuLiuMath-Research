@@ -2,8 +2,8 @@
 
 [English](README.md) · [引用](CITATION.cff) · [版本记录](HISTORY.md)
 
-Chunqing Liu、Chuyu Liu的数学成果公开目录。
-每项列出准确结论、边界、固定版本及复验入口。原稿保留在各自的源仓库，部分复验源码可在本仓获取。
+Chunqing Liu、Chuyu Liu 的数学成果公开目录。
+每项列出准确结论、边界及固定复验版本。作品页区分英文论文与源码；仅发布源码的条目不附论文。
 
 | 成果 | 本版本证明了什么 | 证据状态 |
 | --- | --- | --- |
@@ -17,10 +17,10 @@ Chunqing Liu、Chuyu Liu的数学成果公开目录。
 | [幺模 PRICE 型 S-adic Pisot 定理](works/s-adic-pisot-price/README.md) | 任意有限字母数下，幺模 PRICE 型条件推出单重铺砌、环面平移测度共轭和纯离散谱。 | Lean；证明在独立仓库 |
 | [共同矩阵 S-adic Pisot：显式几何实现](works/s-adic-pisot-common-matrix/README.md) | 共享同一不可约 Pisot 矩阵时，任意规则切换仍有实数–非阿基米德几何实现，涵盖非幺模情形。 | Lean；证明在独立仓库 |
 | [非交换 S-adic Pisot 谱定理：固定块收缩](works/s-adic-pisot-noncommuting/README.md) | 固定块正性与二阶复合矩阵收缩推出唯一遍历和纯离散谱，允许非交换、非幺模及任意切换。 | Lean；证明在独立仓库 |
-| [经典四字母 Rauzy 瓦片是闭三球](works/tetranacci-rauzy-closed-three-ball/README.md) | 经典代换 1→12、2→13、3→14、4→1 的中央 Rauzy 瓦片同胚于闭三球；不涉及任意四字母代换。 | Lean；复验源码在本仓 |
-| [经典五字母 Rauzy 瓦片不同胚于闭四球](works/pentanacci-rauzy-nonball/README.md) | 给出经典 Pentanacci 中央瓦片的一个显式边界点，该点没有闭四球邻域；整个瓦片不同胚于闭四球。 | Lean；复验源码在本仓 |
-| [经典六字母 Rauzy 瓦片不同胚于闭五球](works/hexanacci-rauzy-nonball/README.md) | 给出经典 Hexanacci 中央瓦片的一个显式边界点，该点没有闭五球邻域；整个瓦片不同胚于闭五球。 | Lean；复验源码在本仓 |
-| [经典 n-bonacci 中央 Rauzy 瓦片的闭球性：全阶分类](works/classical-n-bonacci-rauzy-ball-classification/README.md) | 经典 n-bonacci 代换的中央 Rauzy 瓦片同胚于闭 (n−1) 球，当且仅当 n 为 2、3 或 4。 | Lean；复验源码在本仓 |
+| [经典四字母 Rauzy 瓦片是闭三球](works/tetranacci-rauzy-closed-three-ball/README.md) | 经典代换 1→12、2→13、3→14、4→1 的中央 Rauzy 瓦片同胚于闭三球；不涉及任意四字母代换。 | [Lean 4.33.1 复验源码](https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/68bf4a44a1b91812d1e5e2a57aba3aa5ff54e867/works/tetranacci-rauzy-closed-three-ball/verification)；本条仅发布源码 |
+| [经典五字母 Rauzy 瓦片不同胚于闭四球](works/pentanacci-rauzy-nonball/README.md) | 给出经典 Pentanacci 中央瓦片的一个显式边界点，该点没有闭四球邻域；整个瓦片不同胚于闭四球。 | [英文 PDF](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d40cf00f27ae9ac300891d3858efe9542f906cf1/works/pentanacci-rauzy-nonball/paper/Pentanacci-Rauzy-Nonball.pdf) · [Lean 4.36.0 复验源码](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d40cf00f27ae9ac300891d3858efe9542f906cf1/works/pentanacci-rauzy-nonball/verification/README.md) |
+| [经典六字母 Rauzy 瓦片不同胚于闭五球](works/hexanacci-rauzy-nonball/README.md) | 给出经典 Hexanacci 中央瓦片的一个显式边界点，该点没有闭五球邻域；整个瓦片不同胚于闭五球。 | [英文 PDF](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/6bb189ad1cb8c2ddc6da0f213b1cf10a94a161cb/works/hexanacci-rauzy-nonball/paper/Hexanacci-Nonball.pdf) · [Lean 4.36.0 复验源码](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/6bb189ad1cb8c2ddc6da0f213b1cf10a94a161cb/works/hexanacci-rauzy-nonball/verification/README.md) |
+| [经典 n-bonacci 中央 Rauzy 瓦片的闭球性：全阶分类](works/classical-n-bonacci-rauzy-ball-classification/README.md) | 经典 n-bonacci 代换的中央 Rauzy 瓦片同胚于闭 (n−1) 球，当且仅当 n 为 2、3 或 4。 | [英文 PDF](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d04c216adda5a5bf38bbc433bff40c7dd28cc46b/works/classical-n-bonacci-rauzy-ball-classification/paper/Closed-Ball-Classification.pdf) · [Lean 4.33.1 冻结源码](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d04c216adda5a5bf38bbc433bff40c7dd28cc46b/works/classical-n-bonacci-rauzy-ball-classification/verification/README.md) |
 
-引用单项成果时，请使用成果页所列论文与固定提交，而非总仓的 main。
+引用单项成果时，请使用该成果的固定论文或源码链接，而非总仓的 main。
 代码内核核验、上游收录和同行评审是不同的状态。

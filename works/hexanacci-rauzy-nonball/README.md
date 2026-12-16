@@ -23,3 +23,5 @@ global connectedness or whether the boundary is a four-sphere.
 The manuscript can be rebuilt from its directory with two runs of
 `xelatex -no-shell-escape -halt-on-error Hexanacci-Nonball.tex`.
 Check file integrity from this directory with `shasum -a 256 -c SHA256SUMS`.
+
+See also the [complete closed-ball classification for classical n-bonacci central Rauzy tiles](../classical-n-bonacci-rauzy-ball-classification/README.md). This stand-alone result retains its own scope and toolchain.
