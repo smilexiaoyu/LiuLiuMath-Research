@@ -1,0 +1,133 @@
+{
+  "low": [
+    {
+      "order": 5,
+      "rows": 40,
+      "live_rows": 37,
+      "accepted_edges": 41,
+      "excluded_edges": 38,
+      "cut": 10,
+      "filter_gap": 262100,
+      "geometry_cap": 42341,
+      "verified_cap": 210716,
+      "prefixes": [
+        "0000111011",
+        "1100100001"
+      ]
+    },
+    {
+      "order": 6,
+      "rows": 36,
+      "live_rows": 35,
+      "accepted_edges": 37,
+      "excluded_edges": 35,
+      "cut": 6,
+      "filter_gap": 262064,
+      "geometry_cap": 16648,
+      "verified_cap": 82790,
+      "prefixes": [
+        "001110",
+        "111000"
+      ]
+    },
+    {
+      "order": 7,
+      "rows": 82,
+      "live_rows": 74,
+      "accepted_edges": 86,
+      "excluded_edges": 77,
+      "cut": 7,
+      "filter_gap": 262040,
+      "geometry_cap": 35977,
+      "verified_cap": 247363,
+      "prefixes": [
+        "0000111",
+        "0010111",
+        "1110001"
+      ]
+    },
+    {
+      "order": 8,
+      "rows": 145,
+      "live_rows": 66,
+      "accepted_edges": 146,
+      "excluded_edges": 144,
+      "cut": 6,
+      "filter_gap": 261977,
+      "geometry_cap": 372936715,
+      "verified_cap": 3695923451,
+      "prefixes": [
+        "001011",
+        "101001"
+      ]
+    },
+    {
+      "order": 9,
+      "rows": 589,
+      "live_rows": 112,
+      "accepted_edges": 594,
+      "excluded_edges": 581,
+      "cut": 8,
+      "filter_gap": 261732,
+      "geometry_cap": 281984367,
+      "verified_cap": 3372282141,
+      "prefixes": [
+        "00011111",
+        "11000001",
+        "11011001"
+      ]
+    }
+  ],
+  "finite_high": [
+    {
+      "order": 10,
+      "templates": 71,
+      "integral_offsets": 8,
+      "reached": 2,
+      "cut": 8
+    },
+    {
+      "order": 11,
+      "templates": 105,
+      "integral_offsets": 11,
+      "reached": 2,
+      "cut": 8
+    },
+    {
+      "order": 12,
+      "templates": 148,
+      "integral_offsets": 14,
+      "reached": 2,
+      "cut": 8
+    },
+    {
+      "order": 13,
+      "templates": 201,
+      "integral_offsets": 18,
+      "reached": 2,
+      "cut": 8
+    },
+    {
+      "order": 14,
+      "templates": 265,
+      "integral_offsets": 21,
+      "reached": 2,
+      "cut": 8
+    },
+    {
+      "order": 15,
+      "templates": 341,
+      "integral_offsets": 25,
+      "reached": 2,
+      "cut": 8
+    },
+    {
+      "order": 16,
+      "templates": 430,
+      "integral_offsets": 29,
+      "reached": 2,
+      "cut": 8
+    }
+  ],
+  "convex_local_checks": 45
+}
