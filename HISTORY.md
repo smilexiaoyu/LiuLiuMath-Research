@@ -5,6 +5,8 @@ dates of the linked works. Work-level versions and dates belong to their sources
 
 ## Unreleased
 
+- Added the all-order closed-ball classification for classical central
+  n-bonacci Rauzy tiles, its English paper, and frozen Lean 4.33.1 source.
 - Added the English Hexanacci non-ball short note and licensed Lean 4.36.0
   verification sources, pinned to one work commit.
 - Added the English Pentanacci non-ball short note and licensed Lean 4.36.0

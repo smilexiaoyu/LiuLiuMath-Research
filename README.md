@@ -21,6 +21,7 @@ entry point. Selected verification sources are hosted here.
 | [The classical Tetranacci Rauzy tile is a closed 3-ball](works/tetranacci-rauzy-closed-three-ball/README.md) | The central tile for the substitution 1 → 12, 2 → 13, 3 → 14, 4 → 1 is homeomorphic to a closed three-dimensional ball. | Lean; source in this repository |
 | [The classical Pentanacci Rauzy tile is not a closed four-ball](works/pentanacci-rauzy-nonball/README.md) | At an explicit boundary point the original central tile has no closed four-ball neighborhood; the tile is not homeomorphic to a closed four-ball. | Lean; source in this repository |
 | [The classical Hexanacci Rauzy tile is not a closed five-ball](works/hexanacci-rauzy-nonball/README.md) | At an explicit boundary point the original central tile has no closed five-ball neighborhood; the tile is not homeomorphic to a closed five-ball. | Lean; source in this repository |
+| [The Closed-Ball Property of Central Rauzy Tiles for Classical n-bonacci Substitutions: A Complete Classification](works/classical-n-bonacci-rauzy-ball-classification/README.md) | The classical central tile is homeomorphic to a closed (n−1)-ball exactly when n is 2, 3, or 4. | Lean; source in this repository |
 
 Cite each result using the work-specific source and fixed commit on its page.
 Kernel verification and upstream inclusion are distinct from peer review.

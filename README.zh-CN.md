@@ -20,6 +20,7 @@ Chunqing Liu、Chuyu Liu的数学成果公开目录。
 | [经典四字母 Rauzy 瓦片是闭三球](works/tetranacci-rauzy-closed-three-ball/README.md) | 经典代换 1→12、2→13、3→14、4→1 的中央 Rauzy 瓦片同胚于闭三球；不涉及任意四字母代换。 | Lean；复验源码在本仓 |
 | [经典五字母 Rauzy 瓦片不同胚于闭四球](works/pentanacci-rauzy-nonball/README.md) | 给出经典 Pentanacci 中央瓦片的一个显式边界点，该点没有闭四球邻域；整个瓦片不同胚于闭四球。 | Lean；复验源码在本仓 |
 | [经典六字母 Rauzy 瓦片不同胚于闭五球](works/hexanacci-rauzy-nonball/README.md) | 给出经典 Hexanacci 中央瓦片的一个显式边界点，该点没有闭五球邻域；整个瓦片不同胚于闭五球。 | Lean；复验源码在本仓 |
+| [经典 n-bonacci 中央 Rauzy 瓦片的闭球性：全阶分类](works/classical-n-bonacci-rauzy-ball-classification/README.md) | 经典 n-bonacci 代换的中央 Rauzy 瓦片同胚于闭 (n−1) 球，当且仅当 n 为 2、3 或 4。 | Lean；复验源码在本仓 |
 
 引用单项成果时，请使用成果页所列论文与固定提交，而非总仓的 main。
 代码内核核验、上游收录和同行评审是不同的状态。
