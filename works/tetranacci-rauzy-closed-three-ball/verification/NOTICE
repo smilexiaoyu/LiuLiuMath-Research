@@ -1,0 +1,10 @@
+Tetranacci Rauzy tile: closed three-ball formalization
+Copyright (c) 2026 Chunqing Liu and Chuyu Liu
+Licensed under the Apache License, Version 2.0.
+
+This distribution includes Apache-2.0 material from DifferentialGeometry,
+ClassificationOfSurfaces, hatcher-at, and Mathlib contributors. Their
+attribution and license notices remain in the source files and are described
+in third-party/README.md. The upstream DifferentialGeometry NOTICE is retained
+verbatim at vendor/differential-geometry/NOTICE.
+
