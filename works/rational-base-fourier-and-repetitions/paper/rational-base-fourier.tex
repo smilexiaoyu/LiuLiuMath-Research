@@ -1,0 +1,345 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amssymb,mathtools}
+\usepackage[a4paper,textwidth=146mm,textheight=229mm,centering]{geometry}
+\usepackage{microtype}
+\usepackage{xcolor}
+\definecolor{linkink}{HTML}{16475C}
+\usepackage[colorlinks=true,allcolors=linkink,pdfdisplaydoctitle=true]{hyperref}
+\hypersetup{pdftitle={Fourier cancellation, pattern frequencies, and repetitions in rational bases},pdfauthor={Chunqing Liu and Chuyu Liu},pdfsubject={Arithmetic and combinatorics of rational-base digit sums}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{example}[theorem]{Example}
+\numberwithin{equation}{section}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Tt}{\mathbb T}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\one}{\mathbf{1}}
+\title[Fourier cancellation and repetitions in rational bases]{Fourier cancellation, pattern frequencies, and repetitions in rational bases}
+\author{Chunqing Liu}
+\author{Chuyu Liu}
+\subjclass[2020]{Primary 11A63; Secondary 11L03, 11K36, 68R15}
+\keywords{Rational bases, digit sums, Fourier cancellation, factor frequencies, absorbing Markov chains, critical exponent}
+\date{}
+\begin{document}
+\begin{abstract}
+Let \(s(n)\) be the digit sum of the ordinary integer \(n\) in the rational base \(p/q\), with \(p>q\ge2\) coprime. Outside the exact resonance \(\omega^{p-q}=1\), the sum of \(\omega^{s(n)}e^{2\pi i\theta n}\) over an interval of length \(L\) is \(O_{p,q}(L^{1-c_{p,q}|1-\omega^{p-q}|^2})\), uniformly in the location of the interval, \(\theta\), and the unit complex number \(\omega\). This gives the precise congruence law for digit sums on fixed arithmetic progressions. A finite absorbing carry process gives rational joint frequencies modulo \(m\) at arbitrary fixed offsets, with a power-saving error uniform in the starting point. Independently, a descent on periods in the first-difference word shows that both versions of the base-\(3/2\) Thue--Morse word have critical exponent \(5\). For Dekking's original word this proves Shallit's conjecture, including fractional repetitions.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+In an integer base one can prescribe the lowest digit and the quotient independently. In a rational base these two choices must satisfy a congruence. Even when every admissible short block of digits can be counted, this dependence makes it difficult to control the phase contributed by the \emph{entire} expansion of one integer.
+
+Fix coprime integers \(p>q\ge2\) and put \(\lambda=p/q\). We use the normalization of Akiyama, Frougny and Sakarovitch \cite{AFS}. For \(n\ge0\), write
+\begin{equation}\label{eq:cut}
+ qn=pT(n)+d(n),\qquad T(n)=\lfloor qn/p\rfloor,\qquad 0\le d(n)<p.
+\end{equation}
+With \(d_j(n)=d(T^j n)\) this gives
+\[
+ n=q^{-1}\sum_{j\ge0}\lambda^j d_j(n),\qquad s(n)=\sum_{j\ge0}d_j(n).
+\]
+The expansions terminate because \(T(n)<n\) for \(n>0\). We use leading zero padding. Write \(e(t)=e^{2\pi i t}\) and \(\Tt=\{z\in\mathbb C:|z|=1\}\). Intervals in sums or counts contain only their integer points.
+
+\begin{theorem}[Uniform Fourier estimate]\label{th:fourier}
+There exist effective constants \(c_{p,q}>0\) and \(C_{p,q}<\infty\) such that for \(X\ge0\), \(L\ge2\), and \(\omega\in\Tt\) with \(\omega^{p-q}\ne1\),
+\begin{equation}\label{eq:fourier}
+ \sup_{\theta\in\R}\left|\sum_{X\le n<X+L}\omega^{s(n)}e(\theta n)\right|
+ \le C_{p,q}L^{1-c_{p,q}|1-\omega^{p-q}|^2}.
+\end{equation}
+If \(\omega^{p-q}=1\), then \(\omega^{s(n)}=\omega^{qn}\). In this case a choice of \(\theta\) makes every summand equal to \(1\).
+\end{theorem}
+
+The proof compares the expansion paths of two inputs \(v\) and \(v+k\) after they have reached zero. Their affine maps agree after translation by \(k\). Two pairs at the same distance can have distinct digit-sum increments. A linear Fourier twist multiplies their two phase ratios by the \emph{same} factor \(e(\theta k)\) and cannot remove this separation. A rigidity lemma supplies the pairs; the widths of inverse intervals give a compatible family of finite measures in which this separation forces a norm loss. For fixed offsets, a different coalescence takes place: the carries disappear, leaving a common tail. This leads to the rational law of Section~\ref{sec:patterns}.
+
+\subsection*{Relation to earlier work}
+Gelfond \cite{Gelfond} proved a power-saving progression law for integer-base digit sums under the usual coprimality condition on the digit modulus. Morgenbesser, Steiner and Thuswaldner \cite{MST} counted digit patterns across rational-base expansions and asked for a counterpart of Gelfond's residue-class theorem on ordinary integers (2012 preprint, \S5, p.~19; published in 2013). Our Corollary~\ref{cor:gelfond} gives that counterpart, including the exact obstruction when the moduli are not coprime. The result is not about primes, squares, or digits along one real orbit.
+
+For base \(3/2\), Cassaigne, Espinoza, Rigo and Stipulanti \cite{CERS} proved binary balance in every dyadic input class and proposed the analogous \(1/m\) law in \S4 of their preprint. The general results here include this law and give a uniform error term and an explicit calculation of joint frequencies. Their earlier binary results already suffice for the qualitative frequency questions of Dekking \cite[Conjectures~7--9]{Dekking}; we give the deductions in Section~\ref{sec:attribution}. The critical-exponent question, attributed to Shallit by Dekking \cite[Conjecture~10]{Dekking}, is of a different nature. The proof in Section~\ref{sec:powers} uses their published nine-position Toeplitz structure and a period descent, not Fourier cancellation.
+
+\section{Resonance and inverse interval widths}\label{sec:stationary}
+Summing \(d(v)=qv-pT(v)\) along a terminating orbit gives
+\begin{equation}\label{eq:obstruction}
+ s(n)\equiv qn\pmod{p-q}.
+\end{equation}
+Thus every resonant twist is an additive character. The following stronger converse is useful.
+
+For \(\omega\in\Tt\), a positive integer \(k\) is a \emph{quasi-period} of \(u(n)=\omega^{s(n)}\) if \(u(n+k)/u(n)\) is independent of \(n\ge0\). We call \(\omega\) exceptional if \(\omega^{p-q}=1\).
+
+\begin{lemma}\label{lem:qp}
+A positive quasi-period exists if and only if \(\omega\) is exceptional. In that case \(u(n)=\omega^{qn}\).
+\end{lemma}
+\begin{proof}
+The exceptional case follows from \eqref{eq:obstruction}. Conversely, suppose that \(k\) is the least positive quasi-period. Multiples of a quasi-period are quasi-periods. If \(r>t>0\) are quasi-periods, then \(r-t\) is one as well: evaluate the shift by \(t\) at \(n+r-t\) and the shift by \(r\) at \(n\). Hence the gcd of any two positive quasi-periods is again a quasi-period.
+
+For \(n,t\ge0\) we have
+\begin{equation}\label{eq:shift}
+ d(n+pt)=d(n),\qquad T(n+pt)=T(n)+qt.
+\end{equation}
+If \(e=\gcd(k,p)>1\), then \(pk/e\) is a multiple of \(k\). By \eqref{eq:shift} and \(u(n)=\omega^{d(n)}u(Tn)\), the shift \(qk/e\) has a constant multiplier on the image of \(T\). This image is all of \(\Z_{\ge0}\), since \(T(\lceil py/q\rceil)=y\). Thus \(\gcd(k,qk/e)=k/e\) is a quasi-period, a contradiction. If \(e=\gcd(k,q)>1\), the shift \(qk/e\) is a multiple of \(k\) and induces a child shift \(pk/e\) with the same multiplier by \eqref{eq:shift}. Again \(\gcd(k,pk/e)=k/e\) contradicts minimality. We have proved \(\gcd(k,pq)=1\).
+
+Write \(qk=pa+t\), where \(0<t<p\). The difference \(T(n+k)-T(n)\) is \(a\) or \(a+1\) according as \(d(n)+t<p\) or not. Each occurs on at least one residue class of \(n\bmod p\), since \(d(n)=qn\bmod p\) takes all digit values. On any such fixed class the difference \(\delta\) and both low digits are fixed. The quotient \(u(T(n)+\delta)/u(T(n))\) is therefore constant there, by the quasi-period \(k\). Now \(T(n)\) runs along a progression of step \(q\), which meets every residue modulo \(k\). Also \(u(y+\delta)/u(y)\) is \(k\)-periodic. Hence this quotient is constant for all \(y\ge0\), for both \(\delta=a\) and \(\delta=a+1\). Consecutive positive quasi-periods force \(k=1\); if \(a=0\), the second shift already equals one.
+
+It follows that \(u(n)=\zeta^n\) for some \(\zeta\in\Tt\). Comparing \(n+p\) and \(n\) in \eqref{eq:shift} gives \(\zeta^p=\zeta^q\). Choose \(n\) with \(d(n)=1\). Then \(\omega=\zeta^{n-T(n)}\), whence \(\omega^{p-q}=1\).
+\end{proof}
+
+
+\subsection*{Finite measures from inverse widths}
+It is enough to work with finite cyclic groups at every stage. Let \(R_a=\Z/q^a\Z\) with normalized counting measure \(dx_a\), including the trivial group \(R_0\). For \(0\le d<p\) let
+\[
+ \phi_{d,a}:R_a\longrightarrow R_{a+1},\qquad
+ [x]\longmapsto [(qx-d)p^{-1}].
+\]
+Here \(p^{-1}\) is taken modulo \(q^{a+1}\); changing the lift \(x\) by \(q^a\) does not change the target. No primality assumption on \(q\) is needed.
+
+Extend \(T\) to all integers by \eqref{eq:cut} and put \(C(y)=\lceil py/q\rceil\). Its inverse interval widths are
+\[
+ W_a(y)=C^a(y+1)-C^a(y),\qquad h_a(y)=\lambda^{-a}W_a(y),
+\]
+where \(C^a\) denotes iteration. Indeed \(T^a(x)=y\) if and only if \(C^a(y)\le x<C^a(y+1)\), by iterating \(T(x)\ge y\iff x\ge C(y)\). Also \(C^a(y+q^a)=C^a(y)+p^a\), so \(h_a\) is well defined on \(R_a\).
+
+\begin{lemma}\label{lem:width}
+The measure \(\pi_a=h_a\,dx_a\) is a probability on \(R_a\), with atom \(W_a(y)/p^a\) at \(y\). Averaged over a uniform \(d\), the maps \(\phi_{d,a}\) push \(\pi_a\) to \(\pi_{a+1}\).
+\end{lemma}
+\begin{proof}
+Starting from \(R_0\), apply \(a\) branches with independent uniform digits \(\mathbf d=(d_0,\dots,d_{a-1})\). Their output is \(y\bmod q^a\) if and only if
+\[
+ q^a t=p^a y+\sum_{j=0}^{a-1} q^{a-1-j}p^j d_j
+\]
+has an integer solution \(t\). When it does, reduction modulo \(p\) gives \(qt\equiv d_0\bmod p\), so the first step from \(t\) removes the prescribed Euclidean digit \(d_0\). Repeating gives all the prescribed digits and \(T^a(t)=y\). Conversely every \(t\) with \(T^a(t)=y\) determines exactly one such branch word, and the displayed equation then recovers \(t\). Hence there are \(W_a(y)\) words with this output. This proves the mass formula, and appending a uniform digit proves the claimed pushforward.
+\end{proof}
+
+Although \(h_a\) need not be bounded below uniformly in \(a\), enough nearby translates still overlap. For example, if \(1<p/q<2\), the endpoints \(-1,0\) are fixed by \(C\), so \(h_a(-1)=\lambda^{-a}\).
+
+\begin{lemma}\label{lem:overlap}
+Set \(B=(q-1)/(p-q)\) and choose an integer \(J>B\). On \(R_a\) put \(w_{k,a}(x)=\min(h_a(x),h_a(x+k))\), \(1\le k\le J\). For every \(a\) and \(x\) one has
+\begin{equation}\label{eq:sumoverlap}
+ 0\le h_a(x)\le 1+B,\qquad
+ \sum_{k=1}^J w_{k,a}(x)\ge c\,h_a(x),\qquad c=\frac{J-B}{1+B}>0 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+At each step the rounding error \(C(y)-\lambda y\) lies in \([0,(q-1)/q]\), including at negative \(y\). Therefore the normalized difference of any two iterated endpoints changes at step \(j+1\) by at most \((q-1)\lambda^{-j-1}/q\). The total is bounded by \(B\). This gives \(0\le h_a\le1+B\) by considering adjacent endpoints. By telescoping,
+\[
+ \sum_{k=1}^J h_a(x+k)=\lambda^{-a}\bigl(C^a(x+J+1)-C^a(x+1)\bigr)
+ \ge J-B .
+\]
+Use \(\min(u,v)\ge uv/(1+B)\) for \(0\le u,v\le1+B\) and sum over \(k\).
+\end{proof}
+
+\section{Two comparisons at the same shift}\label{sec:fourierproof}
+For a fixed positive integer \(k\) let \(I_k(v)=s(v+k)-s(v)\).
+The gcd of the integers \(I_k(v)-I_k(0)\), \(v\ge0\), is \(p-q\).
+Indeed all differences are multiples of \(p-q\) by \eqref{eq:obstruction}.
+If they were all zero, any nonresonant character would have quasi-period \(k\), contrary to Lemma~\ref{lem:qp}. If their positive gcd \(g_k\) were greater than \(p-q\), a primitive \(g_k\)-th root of unity would give the same contradiction. Consequently a finite integer linear combination of these differences equals \(p-q\). A finite list \(V_k\) and its coefficients can be found by scanning the integers until the running gcd is \(p-q\). If \(A_k\) is the sum of their absolute coefficients, telescoping products of unit complex numbers gives
+\begin{equation}\label{eq:phase}
+ |1-\omega^{p-q}|\le A_k\max_{v\in V_k}|1-\omega^{I_k(v)-I_k(0)}|.
+\end{equation}
+
+For \(F:R_{a+1}\to\mathbb C\) and a real number \(\vartheta\), define a function on \(R_a\) by
+\[
+ L_{a,\omega,\vartheta}F(x)=
+ p^{-1}\sum_{0\le d<p}\omega^d e(\vartheta d/q)F(\phi_{d,a}(x)).
+\]
+Choose the integer \(J>B\) from Lemma~\ref{lem:overlap}, and set \(A_*=\max_{1\le k\le J}A_k\). Let \(D\ge1\) be a common digit depth for all integers in the pairs \((0,k)\) and \((v,v+k)\), \(v\in V_k\), \(1\le k\le J\). Padding with zeros makes their affine maps \(\Phi_{\mathbf d}=\phi_{d_{D-1}}\circ\cdots\circ\phi_{d_0}\) all of slope \(\lambda^{-D}\). In each pair \((v,v+k)\), both paths end at zero on their respective inputs. Consequently their rational affine maps agree after translation. Reducing the identity modulo \(q^{a+D}\), the induced maps \(R_a\to R_{a+D}\) obey
+\begin{equation}\label{eq:merge}
+ \Phi_{\mathbf d}(x)=\Phi_{\mathbf e}(x+k).
+\end{equation}
+We use the same symbols for the maps on the rational line and on the residue groups. The words \(\mathbf d,\mathbf e\) are distinct since an affine map of nonzero rational slope cannot vanish at both \(v\) and \(v+k\).
+
+Put \(P=p^D\), let \(F:R_{a+D}\to\mathbb C\), and write
+\[
+ f=L_{a,\omega,\vartheta}L_{a+1,\omega,\lambda\vartheta}\cdots
+       L_{a+D-1,\omega,\lambda^{D-1}\vartheta}F
+   =P^{-1}\sum_{\mathbf d} Z_{\mathbf d}.
+\]
+Here
+\[
+ Z_{\mathbf d}(x)=\omega^{\sum_jd_j}
+       e\!\left(\frac{\vartheta}{q}\sum_{j<D}\lambda^jd_j\right)
+       F(\Phi_{\mathbf d}(x)).
+\]
+By Lemma~\ref{lem:width}, the averaged pushforward of \(\pi_a\) over the \(P\) paths is \(\pi_{a+D}\). For a finite probability measure \(\mu\) write \(\|F\|_\mu^2=\sum_x\mu(x)|F(x)|^2\). The variance identity gives
+\begin{equation}\label{eq:variance}
+ E:=\|F\|_{\pi_{a+D}}^2-\|f\|_{\pi_a}^2
+   =P^{-1}\sum_{\mathbf d}\|Z_{\mathbf d}-f\|_{\pi_a}^2.
+\end{equation}
+The one-step version makes \(L_{a,\omega,\vartheta}\) a contraction from the \(\pi_{a+1}\)-norm to the \(\pi_a\)-norm for every \(\vartheta\).
+
+For a selected pair at distance \(k\), the phase ratio in \eqref{eq:merge} is \(\xi=e(\vartheta k)\omega^{I_k(v)}\), by the two exact rational expansions. Write \(\mu_k=w_{k,a}\,dx_a\). The norm of the first endpoint error in the weight \(\mu_k\) is dominated by its \(\pi_a\)-norm. The same holds for the second, using translation invariance of \(dx_a\) and \(w_{k,a}(x)\le h_a(x+k)\). Thus
+\[
+ \|f(\cdot+k)-\xi f\|_{\mu_k}^2
+ \le2\bigl(\|f-Z_{\mathbf d}\|_{\pi_a}^2+\|f-Z_{\mathbf e}\|_{\pi_a}^2\bigr).
+\]
+Compare \((0,k)\) with the pair provided by \eqref{eq:phase}, writing \(\xi_1,\xi_2\) for the two ratios. Their distance is at least \(\delta:=|1-\omega^{p-q}|/A_*\), independently of \(\vartheta\). Subtract the two expressions \(f(\cdot+k)-\xi_i f\) and square. Each selected pair contains distinct words, so no word occurs more than twice among the four. By \eqref{eq:variance}, \(\delta^2\|f\|_{\mu_k}^2\le8PE\). Summing over \(k\) and using Lemma~\ref{lem:overlap} shows
+\begin{equation}\label{eq:block}
+ \|f\|_{\pi_a}^2\le(1+\kappa |1-\omega^{p-q}|^2)^{-1}\|F\|_{\pi_{a+D}}^2,\qquad
+ \kappa=\frac{c}{8Jp^D A_*^2}>0 .
+\end{equation}
+
+\begin{proof}[Proof of Theorem~\ref{th:fourier}]
+For each \(i\ge0\) set \(I_i=\lambda^{-i}[X,X+L)\), \(L_i=\lambda^{-i}L\), and \(\theta_i=\lambda^i\theta\).
+Define the cylinder function
+\[
+ f_i(x)=\frac{q^i}{L_i}
+  \sum_{\substack{n\in I_i\\ n\equiv x\bmod q^i}}\omega^{s(n)}e(\theta_i n).
+\]
+In the digit class \(d\), the quotient is \(v=(qn-d)/p\) and ranges over one residue class \(\phi_{d,i}(x)\) in \(I_{i+1}-d/p\), subject to \(v\ge0\). The inverse \(n=(pv+d)/q\) is integral precisely as imposed by that residue condition, and \(d<p\) guarantees the correct Euclidean step. Replacing the shifted interval by \(I_{i+1}\) changes at most two terms per digit. Since \(n=\lambda v+d/q\) and \(q^{i+1}/L_{i+1}=p q^i/L_i\), the exact normalization gives
+\[
+ \|f_i-L_{i,\omega,\theta_i} f_{i+1}\|_\infty\le2p^{i+1}/L,\qquad
+ \|f_i\|_\infty\le1+p^i/L .
+\]
+Iterate \(r=\lfloor\log L/(2\log p)\rfloor\) times; the accumulated error in sup norm is \(O_p(L^{-1/2})\). For the main term use \eqref{eq:block} on successive full \(D\)-step blocks and the one-step contraction on the remainder. The \(\pi_0\)-norm of \(f_0\) is its absolute value, as \(R_0\) has one element. Put \(t=|1-\omega^{p-q}|^2\in[0,4]\). Then
+\[
+ |f_0|\le (1+\kappa t)^{-\lfloor r/D\rfloor/2}(1+p^r/L)
+               +O_p(L^{-1/2}).
+\]
+Concavity gives \(\log(1+\kappa t)\ge t\log(1+4\kappa)/4\). The floors cost only a constant depending on \(p,q\); one may take
+\[
+ c_{p,q}=\min\left\{\tfrac18,\ \frac{\log(1+4\kappa)}{16D\log p}\right\}.
+\]
+Multiplying by \(L\) proves \eqref{eq:fourier}. In the resonant case \eqref{eq:obstruction} gives the asserted identity, and taking \(e(\theta)=\omega^{-q}\) removes the phase.
+\end{proof}
+
+\begin{example}[A common witness bank in base \(3/2\)]\label{ex:32}
+The five sums \(s(0),\dots,s(4)\) are \(0,2,3,3,5\). At distance one, \((0,1)\) and \((1,2)\) have increments \(2,1\); at distance two, \((0,2)\) and \((2,4)\) have increments \(3,2\). Thus \(J=2,D=3,A_*=1\) work for every \(\omega\); the squared block norm in \eqref{eq:block} is at most \((1+|1-\omega|^2/864)^{-1}\).
+\end{example}
+
+\section{One-point distribution on progressions}
+Let \(D_{X,L}(A,b;H,m)\) count the integers \(n\in[X,X+L)\) with \(n\equiv A\bmod H\) and \(s(n)\equiv b\bmod m\).
+
+\begin{corollary}[Gelfond law]\label{cor:gelfond}
+For \(H,m\ge1\) put \(g=\gcd(H,m,p-q)\). If \(b\not\equiv qA\bmod g\), then the count is identically zero. Otherwise, for some \(\eta=\eta(p,q,m)>0\),
+\begin{equation}\label{eq:gelfond}
+ D_{X,L}(A,b;H,m)=\frac{gL}{Hm}+O_{p,q,m,H}(L^{1-\eta}),
+\end{equation}
+uniformly for \(X\ge0\). In base \(3/2\), every digit-sum residue has relative frequency \(1/m\) on every fixed arithmetic progression.
+\end{corollary}
+\begin{proof}
+The zero count is \eqref{eq:obstruction}. Expand the digit-sum congruence over the \(m\)-th roots \(\omega\); for a nonresonant root expand also the progression indicator as \(H^{-1}\sum_{0\le j<H}e(j(n-A)/H)\). By \eqref{eq:fourier} all nonresonant terms satisfy the power saving, with a common exponent over the finite set. For a resonant root the summand on the progression is \(\omega^{qn}\), a geometric progression of ratio \(\omega^{qH}\). Its sum is bounded unless \(\omega^H=1\), since the order of \(\omega\) divides \(p-q\) and is coprime to \(q\). For the remaining roots, precisely the \(g\)-th roots, the sum is \(\omega^{qA}(L/H+O(1))\). Their weighted average with coefficients \(\omega^{-b}/m\) gives \eqref{eq:gelfond}. If there are no nonresonant roots, take \(\eta=1/2\).
+\end{proof}
+
+For instance, for \(p/q=5/3\), \(H=2,A=1,m=4\), odd inputs have odd digit sum; each of the two odd residues has main term \(L/4\). The error in \eqref{eq:gelfond} is not asserted to be relative to the main term uniformly for growing \(H\).
+As a second consequence, if \(\alpha\) is irrational the fractional parts of \(\alpha s(n)\) are equidistributed along each fixed progression: apply \eqref{eq:fourier} and the progression filter to \(\omega=e(j\alpha)\) for each nonzero integer \(j\), and use Weyl's criterion \cite{Weyl}.
+
+
+
+\section{Joint frequencies from absorbing carries}\label{sec:patterns}
+The preceding theorem only concerns one input at a time. For several nearby inputs, their low digits are correlated. The key point is that this correlation can be recorded by a finite process, because eventually all the quotients coincide.
+
+Adjoin \(h_0=0\) to the list of offsets if necessary, and delete that coordinate at the end if it was not wanted. For the following finite random process, take independent uniform digits \(D_j\in\{0,\dots,p-1\}\), initialize \(c_{i,0}=h_i\), and set
+\begin{equation}\label{eq:carry}
+ c_{i,j+1}=\left\lfloor\frac{D_j+qc_{i,j}}p\right\rfloor,\qquad
+ d_{i,j}=(D_j+qc_{i,j})\bmod p.
+\end{equation}
+Let \(\tau\) be the first level at which all carries are zero and put \(S_i=\sum_{j<\tau}d_{i,j}\bmod m\). Let \(U\) be uniform in \(\Z/m\Z\), independently of the digits.
+
+\begin{theorem}[Joint frequency law]\label{th:patterns}
+For any fixed \(m\ge1\) and any fixed finite list of nonnegative offsets \(h_i\), let \(\nu\) be the law of the tuple \((U+S_i)_i\) in \((\Z/m\Z)^{\{i\}}\). The probabilities \(\nu(\mathbf b)\) are rational and effectively computable. For some \(\eta>0\) depending on \(p,q,m,(h_i)_i\), uniformly in \(X\ge0\) and in the target tuple,
+\begin{equation}\label{eq:pattern}
+ \#\{n\in[X,X+L): (s(n+h_i)\bmod m)_i=\mathbf b\}
+       =L\nu(\mathbf b)+O_{p,q,m,(h_i)}(L^{1-\eta})
+ \qquad(L\ge2).
+\end{equation}
+Every tuple that occurs has positive probability. The subshifts of the consecutive-word language of \((s(n)\bmod m)_{n\ge0}\), one-sided and two-sided, are minimal and uniquely ergodic.
+\end{theorem}
+
+\begin{proof}
+First use the actual base digits \(D_j=d_j(n)\) in \eqref{eq:carry}. From \eqref{eq:cut}, induction gives \(T^j(n+h_i)=T^j(n)+c_{i,j}\), with \(d_{i,j}\) the actual digit of \(n+h_i\) at level \(j\). The carries never increase, since \(D_j+qc<p(c+1)\) for \(c\ge0\). When \(D_j=0\) they strictly decrease wherever positive. Thus there is a fixed \(D_0\ge1\) such that \(D_0\) consecutive zero digits suffice to absorb every carry. Zero carries stay zero.
+
+The \(p^r\) strings of length \(r\) correspond bijectively to the classes modulo \(p^r\): the identity \(T(n+pt)=T(n)+qt\) and the invariance of the low digit show constancy on such a class, and equal \(r\)-digit strings imply \(q^r(n-n')=p^r(T^r(n)-T^r(n'))\). Here coprimality makes the strings distinct on different classes. Under a uniform choice of class the digits are therefore independent and uniform. In particular, the fraction of classes with \(\tau>r\) is at most
+\begin{equation}\label{eq:tail}
+ \beta_r=(1-p^{-D_0})^{\lfloor r/D_0\rfloor}.
+\end{equation}
+We call these classes bad at depth \(r\). Their total number of terms in any interval of length \(L\) is at most \(L\beta_r+p^r\).
+
+To test a joint pattern take \(m\)-th roots \(\omega_i\), and put \(\Omega=\prod_i\omega_i\). On a good class modulo \(p^r\) the character \(\prod_i\omega_i^{s(n+h_i)}\) is a fixed initial weight times \(\Omega^{s(T^r(n))}\). Its quotients \(T^r(n)\) form the part of a progression of step \(q^r\) in a nonnegative interval of length at most \(\lambda^{-r}L+2\): on that class the first \(r\) digits are fixed, so the real affine inverse cut is exact. The progression indicator can be expanded as an average of \(q^r\) additive characters, and the bound \eqref{eq:fourier} is uniform over their frequencies. If \(\Omega^{p-q}\ne1\), the absolute value of the sum over the class is therefore \(O((\lambda^{-r}L+2)^{1-\eta_0})\), with no dependence of the implied constant on \(q^r\). Here \(\eta_0>0\), at most \(1/2\), can be chosen over the finite list of roots under consideration. If \(\Omega\ne1\) but \(\Omega^{p-q}=1\), the geometric ratio is \(\Omega^{q^{r+1}}\ne1\); the sum is \(O_{p,q,m}(1)\). Counting at most \(p^r\) good classes and using \eqref{eq:tail} for the others gives a power saving in both cases when \(r=\lfloor a\log L\rfloor\), for any sufficiently small fixed \(a>0\) (e.g., \(a=\eta_0/(4\log p)\)).
+
+If \(\Omega=1\), the initial weight is constant from the moment of absorption. The count in each residue class differs from \(L/p^r\) by at most one. Dividing by \(L\), the total contribution differs from \(\mathbb E\prod_i\omega_i^{S_i}\) by \(O(\beta_r+p^r/L)\), since discarded classes have probability at most \(\beta_r\). This is a power-saving error with the same choice of \(r\). Adding the independent common \(U\) gives expectation zero in exactly the cases \(\Omega\ne1\), and leaves all the other expectations unchanged. Finite Fourier inversion gives \eqref{eq:pattern}.
+
+The carry vector and the vector of sums modulo \(m\) form a finite Markov chain with rational transition probabilities. Write \(P_0\) for the kernel restricted to transient states and \(R_0\) for the transitions from transient to absorbing states. Then \(\|P_0^{D_0}\|_\infty\le1-p^{-D_0}\) and the terminal distribution from a transient state is the corresponding row of
+\begin{equation}\label{eq:absorb}
+ (I-P_0)^{-1}R_0 .
+\end{equation}
+Taking the common uniform shift gives the claimed rational formula; a starting absorbing state uses its point mass directly.
+
+For an occurrence at \(n_0\), prescribe a finite base digit prefix long enough for all quotients of \(n_0+h_i\) to be zero. This event has positive probability and determines \(\tau\) and \(S_i\). The original tuple has common tail residue \(s(T^\tau n_0)\bmod m\), which the independent \(U\) takes with positive probability. Thus every occurrence has positive frequency. For consecutive offsets, \eqref{eq:pattern} gives bounded gaps and uniform limiting block frequencies. These properties pass to all shift limits. Bounded gaps give minimality, and integration of the uniform averages of cylinder indicators shows that every invariant measure has the same cylinder values. This proves unique ergodicity.
+\end{proof}
+
+\begin{corollary}[Frequency symmetries]\label{cor:symmetry}
+The law in Theorem~\ref{th:patterns} is invariant under a common translation of all residues. For consecutive offsets \(0,\dots,H\), it is invariant under reversal followed by negation of all entries. For \(m=2\), this is ordinary reversal.
+\end{corollary}
+\begin{proof}
+Translation invariance follows from \(U\). To see the second claim, fix \(r\) and choose an integer \(C\) with first \(r\) digits all \(p-1\), large enough that \(C\ge p^r-1+H\). For \(0\le u\le C\), subtract the digit recurrences for \(C\) and \(u\). At each of the first \(r\) steps the digit difference is \(p-1-d_j(u)\in[0,p-1]\), so no borrow is needed and
+\[
+ d_j(C-u)=p-1-d_j(u)\ (j<r),\qquad
+ T^r(C-u)=T^r(C)-T^r(u).
+\]
+For representatives \(0\le n<p^r\), reflect using \(n'=C-n-H\); this permutes the base residue classes, reverses the window, and preserves equality of its parents. On good classes, the truncated sums reverse, are negated, and gain the common integer \(r(p-1)\). The gain disappears after the independent uniform translation. The same law is obtained as \(r\to\infty\), since the mass omitted is at most \(\beta_r\). This proves the symmetry.
+\end{proof}
+
+\section{The two words in base \(3/2\)}\label{sec:attribution}
+Let \(t_n=s(n)\bmod2\) for the AFS normalization, and let \(x=x_{3/2}\) denote Dekking's unnormalized word \cite{Dekking}. In the notation of \cite{CERS} these are \(\mathbf t_{3/2}\) and \(\mathbf t'\), respectively. Their Lemma~4 gives
+\begin{equation}\label{eq:code}
+ x=\varphi(t),\qquad \varphi(0)=010,\quad\varphi(1)=101.
+\end{equation}
+Frequencies transfer to \(x\) by averaging over its three starting alignments. At each alignment the event is a union of finitely many parent-word events. The palindromic codewords also transfer reversal symmetry, and the code commutes with binary complementation.
+
+\subsection*{Adjacent pairs}
+For offsets \(0,1\), there is only one positive carry, equal to \(1\). At digit \(0\) the carry is absorbed, and the digit-sum difference is \(2\). At digit \(1\) or \(2\) the carry persists, with difference \(-1\). Thus the accumulated difference is even with probability
+\[
+ \frac13\sum_{j\ge0}(2/3)^{2j}=\frac35.
+\]
+The common uniform bit gives the frequencies \(3/10,1/5,1/5,3/10\) for \(00,01,10,11\) in \(t\). In \(x\), within each codeword there is one \(01\) and one \(10\); the pair crossing a codeword boundary is the adjacent pair from \(t\). Dividing by the three positions gives \(1/10,2/5,2/5,1/10\) in \(x\).
+
+\subsection*{What the earlier binary results already imply}
+The full qualitative content of Dekking's Conjectures~7--9, including the two proposed pair frequencies, can be deduced from the results of \cite{CERS}, even though those deductions are not presented there as a single theorem. Here is one way to check the implication. Fix a window length and strip \(r\) digits. On every good class \(n=a+3^rk\) the quotient sequence is \(T^r(a)+2^rk\), and all window entries share that quotient. Theorem~18 of \cite{CERS} balances its parity, because it balances parity in every fixed dyadic input class. On every such good class the two complementary lifts of a prescribed difference block then have equal density. The discarded density is at most \(\beta_r\), which tends to zero. Thus each lift has half the frequency of the difference block.
+
+Their Proposition~11 gives a regular Toeplitz description of the difference word \(y_n=t_n+t_{n+1}\bmod2\): a period-nine skeleton has three fixed zeros, two fixed ones and four holes. The holes are filled in order by \(y\) itself. The periodic approximants, of periods \(9^j\), leave a proportion \((4/9)^j\) of holes. They give uniform frequencies of difference blocks, as a fixed window touches a hole in at most its length times that proportion, in the limit. The language reversal in Proposition~17 of \cite{CERS} passes from \(t\) to \(y\). Applied to long reversed windows and the uniform frequencies of \(y\), it gives equality of reversed frequencies. The same proposition also gives the language symmetry for \(x\); the frequency version follows from the lifts and \eqref{eq:code}. Proposition~11 already yields letter frequencies \(3/5,2/5\) in \(y\); halving and then averaging the code alignments gives the two pair values quoted above.
+
+The classical binary frequencies can even be evaluated rationally using this skeleton alone once the equal split of lifts is known. Sampling a periodic approximant on any progression of step coprime to \(3\) visits all its phases by the Chinese remainder theorem; the unresolved density remains at most the window length times \((4/9)^j\). Hence \(y\) has the same block frequencies along such progressions. Now split a block event by its initial position modulo nine. If the prescribed letters agree with the fixed sites, retain the constraints only at the holes; these surviving letters are read from consecutive positions of \(y\), with the new starting point advancing by four. Thus the contribution is \(1/9\) times a shorter-block frequency whenever at least one fixed position was removed. For block lengths at least three there is always a fixed position, since the longest run of holes is two. For length two the only alignment with both positions holes contributes \(1/9\) times the same pair frequency; the other terms are already rational from the one-letter frequencies. Induction computes every binary block frequency. In contrast, Theorem~\ref{th:patterns} provides one carry formula for all coprime bases and moduli, works at arbitrary fixed offsets, and gives a uniform power rate.
+
+
+
+\section{The critical exponent is five}\label{sec:powers}
+For a nonempty finite word \(w\) of length \(N\), a positive period \(P\le N\) means \(w_i=w_{i+P}\) for \(0\le i<N-P\). The exponent of \(w\) is \(N\) divided by its least positive period. The critical exponent of an infinite word is the supremum of the exponents of its factors. To prove an upper bound of \(5\), we rule out every factor of period \(P\) and length \(N>5P\), not just sixth powers.
+
+\begin{theorem}[Shallit's conjecture]\label{th:critical}
+Both the normalized word \(t\) and Dekking's unnormalized word \(x\) have critical exponent \(5\). In \(x\) the block \((101)^5\) occurs at zero-based position \(18\). In particular this proves Conjecture~10 in the journal version of Dekking \cite{Dekking}, numbered Conjecture~9 in its first preprint version.
+\end{theorem}
+
+\begin{proof}
+\emph{The normalized word.}
+Write \(y_n=t_n+t_{n+1}\bmod2\). The digit recurrence \eqref{eq:cut} gives
+\begin{equation}\label{eq:diff}
+ t_{3j}=t_{3j+1}=t_{2j},\quad t_{3j+2}=1-t_{2j+1},
+ \qquad
+ y_{3j}=0,\quad y_{3j+1}=1-y_{2j},\quad y_{3j+2}=1-y_{2j+1}.
+\end{equation}
+The nine-position skeleton used below is the one identified in \cite[Proposition~11]{CERS}. The new step is that an equality window at a distance divisible by three descends with exactly the same ratio of window length to period.
+
+We claim that there is no interval of \(4P\) consecutive indices \(i\ge0\) on which \(y_i=y_{i+P}\). If \(3\mid P\), erase the multiples of three from the comparison window. The other \(8P/3\) indices map in order to consecutive parent indices under \(3j+1\mapsto2j\), \(3j+2\mapsto2j+1\). The shifted indices map to parents at distance \(2P/3\), and both sides of each comparison are complemented in \eqref{eq:diff}. Thus there is an equality window of length \(4(2P/3)\) at the strictly smaller distance \(2P/3\). It remains to rule out \(P\) prime to three.
+
+At residues \(0,3,6\bmod9\), \(y\) is zero, and at residues \(1,5\bmod9\) it is one. The differences from the former set of residues to the latter are \(1,2,4,5,7,8\bmod9\). Thus, if \(3\nmid P\) and \(P\ge3\), a window of length \(4P\) contains a forced mismatch. If \(P=2\), both \(1\) and \(3\bmod9\) are mismatch classes, so no matching window has length more than six. If \(P=1\), four consecutive equalities would give five consecutive equal letters of \(y\). There are no three consecutive ones, since \(y_{3j}=0\). But any five consecutive zeros would retain at least three consecutive parent entries after deleting multiples of three, forcing three consecutive ones by \eqref{eq:diff}. This completes the claim. If a factor of \(t\) of length \(N>5P\) had period \(P\), its first differences would give \(N-P-1\ge4P\) consecutive equalities, contradicting the claim.
+
+\emph{The unnormalized word.}
+Let \(z_i=x_i+x_{i+1}\bmod2\). By \eqref{eq:code},
+\[
+ (z_{3j},z_{3j+1},z_{3j+2})=(1,1,y_j).
+\]
+All zeros occur at residue \(2\bmod3\), and every nine consecutive \(z\)-sites contain a zero, since they cover three consecutive entries \(y_j\). Suppose that a factor of \(x\) of length \(N>5P\) has period \(P\). If \(3\nmid P\) the two matching \(z\)-windows of length \(4P\) at distance \(P\) cannot contain any zero. This is impossible for \(P\ge3\). For \(P=2\) the two overlapping windows together give ten ones, also impossible. For \(P=1\) note that a constant block of \(x\) has length at most two: equality is possible only across a code boundary. Finally if \(P=3R\), each comparison of \(x_i\) with \(x_{i+3R}\) compares parent symbols at distance \(R\), with the same code alignment. The \(N-P\ge12R+1\) consecutive comparisons include at least \(4R+1\) consecutive parent indices, giving a factor of \(t\) of length at least \(5R+1\) and period \(R\). The preceding argument excludes this.
+
+For the lower bound, \eqref{eq:cut} gives sums \(5,7,5,5,7\) at \(n=6,7,8,9,10\), respectively (the explicit expansions are also in \cite[Table~2]{Dekking}). Thus \(t_6\cdots t_{10}=11111\), which gives \(x_{18}\cdots x_{32}=(101)^5\) by \eqref{eq:code}. Each witness attains exponent \(5\) by the upper bound just proved.
+\end{proof}
+
+\subsection*{Acknowledgment}
+The authors used ChatGPT Pro as a research and writing aid.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}
+

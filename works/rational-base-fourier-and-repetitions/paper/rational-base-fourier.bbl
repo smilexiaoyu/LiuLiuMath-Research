@@ -1,0 +1,45 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{1}
+
+\bibitem{AFS}
+Shigeki Akiyama, Christiane Frougny, and Jacques Sakarovitch, \emph{Powers of
+  rationals modulo 1 and rational base number systems}, Israel J. Math.
+  \textbf{168} (2008), 53--91,
+  \href{https://doi.org/10.1007/s11856-008-1056-4}{doi:10.1007/s11856-008-1056-4}.
+
+\bibitem{CERS}
+Julien Cassaigne, Basti{\'a}n Espinoza, Michel Rigo, and Manon Stipulanti,
+  \emph{Symbols frequencies in the {Thue}--{Morse} word in base {$3/2$} and
+  related conjectures}, 2026, Preprint,
+  \href{https://arxiv.org/abs/2602.21895}{arXiv:2602.21895v1}.
+
+\bibitem{Dekking}
+F.~Michel Dekking, \emph{The {Thue}--{Morse} sequence in base {$3/2$}}, J.
+  Integer Seq. \textbf{26} (2023), Article 23.2.3, 6 pp.,
+  \href{https://cs.uwaterloo.ca/journals/JIS/VOL26/Dekking/dek25.pdf}{Journal
+  version}; \href{https://arxiv.org/abs/2301.13563v1}{arXiv:2301.13563v1}.
+
+\bibitem{Gelfond}
+A.~O. Gelfond, \emph{Sur les nombres qui ont des propri{\'e}t{\'e}s additives
+  et multiplicatives donn{\'e}es}, Acta Arith. \textbf{13} (1968), 259--265,
+  \href{https://doi.org/10.4064/aa-13-3-259-265}{doi:10.4064/aa-13-3-259-265}.
+
+\bibitem{MST}
+Johannes~F. Morgenbesser, Wolfgang Steiner, and J{\"o}rg~M. Thuswaldner,
+  \emph{Patterns in rational base number systems}, J. Fourier Anal. Appl.
+  \textbf{19} (2013), 225--250,
+  \href{https://doi.org/10.1007/s00041-012-9246-1}{doi:10.1007/s00041-012-9246-1};
+  preprint (2012), \href{https://arxiv.org/abs/1203.4919}{arXiv:1203.4919}.
+
+\bibitem{Weyl}
+Hermann Weyl, \emph{{\"U}ber die {Gleichverteilung} von {Zahlen} mod. {Eins}},
+  Math. Ann. \textbf{77} (1916), 313--352,
+  \href{https://doi.org/10.1007/BF01475864}{doi:10.1007/BF01475864}.
+
+\end{thebibliography}
