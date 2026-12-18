@@ -1,0 +1,125 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,booktabs}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage[hidelinks,pdfauthor={Chunqing Liu and Chuyu Liu},pdftitle={A near-critical complexity bound for smooth binary words}]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\E}{\mathbb E}
+\newcommand{\calC}{\mathcal C}
+\newcommand{\dd}{\mathcal D}
+\newcommand{\loss}{\Delta}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\intr}{\operatorname{int}}
+\newcommand{\sz}[2]{|#1|_{#2}}
+\newcommand{\spc}{\vspace{.35em}}
+\title{\bfseries A near-critical complexity bound\\for smooth binary words}
+\author{Chunqing Liu \and Chuyu Liu}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+Let \(p(n)\) count all smooth words of length \(n\) over \(\{1,2\}\), and put \(\rho=\log 3/\log(3/2)\). We show that \(p(n)=O(n^{\rho+1.63\cdot10^{-8}})\), using the frequency estimate of Cassaigne and Henry without strengthening it. In their binary tree of strong bispecial words the two complementary choices give opposite changes at the next length update. Averaging a negative power of the length cancels the linear error; the exponent loss is quadratic in the frequency tolerance. Substituting Rao's reported depth--33 transducer value separately gives \(1.62\cdot10^{-8}\) in place of \(1.63\cdot10^{-8}\).
+\end{abstract}
+\noindent\small \textit{2020 Mathematics Subject Classification.} 68R15 (primary); 37B10 (secondary).\\
+\textit{Keywords.} Smooth word, factor complexity, Kolakoski sequence, bispecial word.
+\normalsize
+
+\section{The counting problem}
+Write a word over \(\{1,2\}\) in maximal constant runs. When all run lengths belong to \(\{1,2\}\), its finite derivative is their list, with a first or last entry of \(1\) removed at each end (a lone \(1\) is removed just once). A word is \emph{smooth} if all its successive derivatives are defined up to the empty word. Write \(\calC\) for this language. Its length-\(n\) count is \(p(n)\). A factor of the Kolakoski sequence is smooth, but we do not identify its factor language with \(\calC\).
+
+Put \(r=3/2\) and \(\rho=1+\log 2/\log r=\log 3/\log r\). Weakley \cite{W} and Huang--Weakley \cite{HW} studied length-dependent bounds for this language. Weakley related \(p(n)\) to a tree of special words. For all lengths, Cassaigne and Henry \cite[Corollary~1.4]{CH} give
+\[
+ p(n)=\Omega(n^\rho),\qquad p(n)=O(n^{\rho+0.00023}).
+\]
+A worst-case lower bound for the length of each branch is one way to obtain an upper bound for the count. A short branch, however, should not be charged as though every branch were short.
+
+\begin{theorem}\label{th:main}
+For the full smooth binary language one has
+\(p(n)=O(n^{\rho+1.63\cdot10^{-8}})\).
+\end{theorem}
+The exponent improvement is in the excess over \(\rho\), not a multiplicative improvement of the counting function. Neither the critical upper bound \(O(n^\rho)\) nor a letter density for the initialized Kolakoski sequence is asserted.
+
+\section{Counting two complementary branches together}
+For \(w=w_1\cdots w_m\), form \(P_i(w)\) by writing alternating runs, starting with \(i\), whose lengths are \(1,w_1,\ldots,w_m,1\). Thus \(P_1(2)=1221\) and \(P_2(2)=2112\). Start a tree at \(T_0=\{\eps\}\) and take both primitives at every vertex. They are complementary. The initial letter and the derivative recover the choice and the parent, respectively, so \(|T_h|=2^h\).
+
+We use the following exact identity from \cite[\S3.3, proof of Proposition~3.1, case \(b=a+1\)]{CH}:
+\begin{equation}\label{eq:count}
+p(n)=1+n+\sum_{h\ge0}\ \sum_{w\in T_h}(n-|w|-1)_+ .
+\end{equation}
+Indeed, in this alphabet the empty word is the only strong bispecial root and there are no weak bispecials. The second difference of \(p\) counts the corresponding tree vertices by length; summing twice gives \eqref{eq:count}. This is an identity for \emph{all} smooth words.
+
+Choose the successive primitive indices by independent fair coin tosses. For the resulting vertex \(W_h\in T_h\), set
+\[
+ Y_h=|W_h|+4,\qquad D(w)=\sz w2-\sz w1,\qquad t_h=\frac{|D(W_h)|}{3Y_h}.
+\]
+Since a primitive adds the two singleton end runs,
+\begin{equation}\label{eq:length}
+Y_{h+1}=rY_h+\tfrac12D(W_h).
+\end{equation}
+The shift by \(4\) removes the additive constant. Also \(|W_h|\ge2h\), since each primitive adds at least two letters. Thus a frequency bound valid for all sufficiently long smooth words holds uniformly at sufficiently large heights.
+
+For \(q>0\) and \(0\le t<1\) let \(M_q(t)=((1+t)^{-q}+(1-t)^{-q})/2\). Conditioning on the first \(h-1\) choices fixes \(Y_h\) and \(t_h\). The two choices of the \(h\)-th bit complement \(W_h\) and hence give the two signs of its discrepancy (coinciding at zero). It is the choice \emph{producing} \(W_h\), not the choice producing \(W_{h+1}\), which is averaged here. Therefore for \(h\ge1\),
+\begin{equation}\label{eq:moment}
+\E Y_{h+1}^{-q}=r^{-q}\E\!\left[Y_h^{-q}M_q(t_h)\right].
+\end{equation}
+\begin{lemma}\label{lem:transfer}
+Suppose that for all sufficiently large \(h\) every word at height \(h\) has \(t_h\le d<1\). If \(2r^{-q}M_q(d)<1\), then \(p(n)=O(n^{1+q})\).
+\end{lemma}
+\begin{proof}
+\(M_q\) is increasing on \([0,1)\). By \eqref{eq:moment} the positive sequence \(2^h\E Y_h^{-q}\) is eventually dominated by a decaying geometric sequence. Its sum is finite. Each summand of \eqref{eq:count} is at most \(n(n+4)^q/(|w|+4)^q\): if it is nonzero then \(|w|<n\). Uniform averaging on each \(T_h\) proves the claim.
+\end{proof}
+
+\section{The quadratic loss}
+Let \(q_0=\log 2/\log r\). For \(q=q_0+\loss\) the condition of Lemma~\ref{lem:transfer} becomes
+\begin{equation}\label{eq:test}
+\log M_q(d)<\loss\log r .
+\end{equation}
+The function in the logarithm is even. Taylor's theorem, applied at zero to both signs, gives the uniform estimate
+\begin{equation}\label{eq:taylor}
+\log M_q(d)\le M_q(d)-1
+       \le \tfrac12q(q+1)(1-d)^{-q-2}d^2 .
+\end{equation}
+This is where the linear loss disappears. As the tolerance tends to zero the leading cost is \(q_0(q_0+1)d^2/(2\log r)\) in the exponent, not a constant times \(d\).
+
+\begin{proof}[Proof of Theorem~\ref{th:main}]
+By \cite[Proposition~5.1]{CH}, which cites Nilsson \cite{Nil} and Rao \cite{Rao}, the lower limit of \(\sz w2/|w|\) over all smooth words with length tending to infinity is strictly larger than \(1/2-0.00008\). The language is closed under interchanging \(1\) and \(2\). Hence \(|D(w)|/|w|<0.00016\) for all sufficiently long smooth words. This yields \(d=1/18750\) in Lemma~\ref{lem:transfer}.
+
+Set \(\loss=163/10^{10}\). For this value, \(q<171/100\). For instance the series \(\log x=2\sum_{j\ge0}u^{2j+1}/(2j+1)\), \(u=(x-1)/(x+1)\), bounds \(\log2<1733/2500\) and \(\log r>152/375+2/5^6\). Use the first four terms and a geometric tail for \(x=2\), and the first three terms for \(x=3/2\).
+Writing \(B=18750\), \eqref{eq:taylor} now gives the rational certificate
+\[
+  \log M_q(1/B) \le
+  \frac{46341 B^2}{20000(B-1)^4}
+  <\frac{163}{10^{10}}\frac{152}{375}
+  <\loss\log r.
+\]
+The middle inequality can be checked by multiplication of positive integers. Lemma~\ref{lem:transfer} gives \(p(n)=O(n^{1+q})\), as required.
+\end{proof}
+
+\subsection*{Refinement with Rao's tabulated input}
+The preceding theorem needs no numerical transducer value beyond the frequency proposition quoted in its proof. For comparison, Rao's table \cite[\S1.1, row \(33\)]{Rao} reports maximal cycle output frequency \(f=13815783/27627163\) for his depth-\(33\) transducer. The following refinement uses that specific computational input; we have not rerun its optimization.
+
+\begin{corollary}\label{cor:rao}
+Using Rao's reported cycle bound, \(p(n)=O(n^{\rho+1.62\cdot 10^{-8}})\).
+\end{corollary}
+\begin{proof}
+A finite smooth word extends as a factor in an infinite smooth word \cite[Theorem~1.5]{CH}. Such a word is read on an iterated run transducer (up to the starting phases; see \cite[\S1]{Rao}). For a length-\(m\) output segment discard at most two partial transitions. Remove cycles from the intervening state path. At most \(2^{33}-1\) transitions remain; each emits at most \(2^{33}\) letters. The cycle bound for the counted letter therefore gives an upper deviation of at most \(f-1/2+O(1/m)\) in its frequency. Complement closure gives the bound for the other letter as well. Thus
+\[
+ \limsup_{|w|\to\infty}\frac{|D(w)|}{3(|w|+4)}
+ \le \frac{2f-1}{3}=\frac{4403}{3\cdot27627163}<\frac1{18800}
+ \qquad (w\in\calC).
+\]
+Use \(B=18800\) and \(\loss=162/10^{10}\) in the preceding rational certificate: \(46341B^2/[20000(B-1)^4]<\loss(152/375)\).
+\end{proof}
+
+\begin{thebibliography}{9}\small
+\bibitem{CH} J.~Cassaigne and R.~Henry, \emph{The complexity of smooth words over binary alphabets}, arXiv:2603.10733v6, 2026. \url{https://arxiv.org/abs/2603.10733v6}.
+\bibitem{HW} Y.~B.~Huang and W.~D.~Weakley, A note on the complexity of $C^\infty$-words, \emph{Theoret. Comput. Sci.} \textbf{411} (2010), 3731--3735.
+\bibitem{Nil} J.~Nilsson, Letter frequencies in the Kolakoski sequence, \emph{Acta Phys. Polon. A} \textbf{126} (2014), 549--552.
+\bibitem{Rao} M.~Rao, \emph{Trucs et bidules sur la s\'equence de Kolakoski}, computational tables and notes, 2012, \S1.1. \url{https://www.arthy.org/kola/kola.php}.
+\bibitem{W} W.~D.~Weakley, On the number of \(C^\infty\)-words of each length, \emph{J. Combin.\ Theory Ser.~A} \textbf{51} (1989), 55--62.
+\end{thebibliography}
+\noindent\small\textit{Acknowledgement.} AI tools assisted in preparing this work.
+\end{document}
+

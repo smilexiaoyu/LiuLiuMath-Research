@@ -1,0 +1,22 @@
+Numerical gate (independent binomial-tail enclosure): 18750 163 PASS
+Numerical gate (independent binomial-tail enclosure): 18800 162 PASS
+length 0 all smooth words 1
+length 1 all smooth words 2
+length 2 all smooth words 4
+length 3 all smooth words 6
+length 4 all smooth words 10
+length 5 all smooth words 14
+length 6 all smooth words 18
+length 7 all smooth words 26
+length 8 all smooth words 34
+length 9 all smooth words 42
+length 10 all smooth words 50
+length 11 all smooth words 62
+length 12 all smooth words 78
+length 13 all smooth words 94
+length 14 all smooth words 110
+length 15 all smooth words 126
+length 16 all smooth words 142
+length 17 all smooth words 162
+8 generations of exact negative first-moment identities: PASS
+Finite tests do not establish asymptotics or independently re-run the depth-33 cycle bound.
