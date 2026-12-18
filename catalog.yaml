@@ -273,6 +273,29 @@
         "english_pdf": true,
         "frozen": true
       }
+    },
+    {
+      "id": "rational-base-fourier-and-repetitions",
+      "title": "Fourier Cancellation, Pattern Frequencies, and Repetitions in Rational Bases",
+      "title_zh": "有理底数下的傅里叶消去、模式频率与重复",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Uniform Fourier cancellation and rational joint digit-sum laws in coprime rational bases; critical exponent 5 for both base-3/2 Thue–Morse words.",
+      "claim_zh": "证明一般互素有理底数的统一傅里叶消去及有理联合频率律；两种 3/2 底 Thue–Morse 词的临界指数恰为 5。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/c07e3cb6571e7c22e9f356fefa55e83a4413e707/works/rational-base-fourier-and-repetitions/paper/rational-base-fourier.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/59d085a26cefce06ef067eb5b90d41f0006e37d2/works/rational-base-fourier-and-repetitions/verification/README.md",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/59d085a26cefce06ef067eb5b90d41f0006e37d2/works/rational-base-fourier-and-repetitions/verification/README.md"
+      },
+      "release_materials": {
+        "lean": "4.36.0",
+        "english_pdf": true,
+        "frozen": false
+      }
     }
   ]
 }
