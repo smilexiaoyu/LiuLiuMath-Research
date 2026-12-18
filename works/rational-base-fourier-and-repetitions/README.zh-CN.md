@@ -12,6 +12,6 @@
 
 [英文论文 PDF](paper/rational-base-fourier.pdf) · [LaTeX 源码](paper/rational-base-fourier.tex) · [BibTeX](paper/references.bib)
 
-**状态：** 英文书面证明，Lean 形式化尚未完成。结论不涉及素数或平方数输入。
+**状态：** 定理 1.1、推论 4.1、定理 5.1（含动力系统结论）及定理 7.1 均已有 Lean 4.36.0 证明。[论文与 Lean 声明对照、复验说明](verification/README.md)。结论不涉及素数或平方数输入。
 
-论文 PDF 与原创 LaTeX 正文源码采用 [CC BY 4.0](paper/LICENSE)。引文及第三方材料仍适用原有条款。
+论文 PDF 与原创 LaTeX 正文源码采用 [CC BY 4.0](paper/LICENSE)。原创 Lean 源码及复验脚本采用 [Apache-2.0](verification/LICENSE)。第三方材料继续适用其原有条款。

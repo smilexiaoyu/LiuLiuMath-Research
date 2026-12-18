@@ -12,8 +12,8 @@ For the digit sum $s(n)$ of a nonnegative integer in a coprime rational base $p/
 
 [English paper (PDF)](paper/rational-base-fourier.pdf) · [LaTeX source](paper/rational-base-fourier.tex) · [BibTeX](paper/references.bib)
 
-**Status:** Written proof. Lean formalization is not complete. The paper makes no claim about prime or square inputs.
+**Status:** Lean 4.36.0 proofs are available for Theorem 1.1, Corollary 4.1, Theorem 5.1 (including its dynamical conclusion), and Theorem 7.1. See the [paper-to-Lean map and replay instructions](verification/README.md). The paper makes no claim about prime or square inputs.
 
 To rebuild from the `paper/` directory, run `pdflatex rational-base-fourier.tex`, `bibtex rational-base-fourier`, then run the same `pdflatex` command twice.
 
-The paper PDF and original LaTeX manuscript source are licensed under [CC BY 4.0](paper/LICENSE). Cited and third-party material retains its applicable terms.
+The paper PDF and original LaTeX manuscript source are licensed under [CC BY 4.0](paper/LICENSE). The original Lean and replay code are licensed under [Apache-2.0](verification/LICENSE). Third-party material retains its applicable terms.

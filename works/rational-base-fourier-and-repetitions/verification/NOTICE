@@ -1,0 +1,7 @@
+Rational-base digit sums, pattern frequencies, and repetitions: Lean verification
+Copyright 2026 Chunqing Liu and Chuyu Liu
+
+The original Lean sources and replay script in this directory are under
+Apache-2.0; see LICENSE. Lean, Mathlib, and their dependencies are not bundled
+and retain their respective licenses. The published paper PDF and original
+LaTeX source remain under CC BY 4.0; see ../paper/LICENSE.

@@ -1,0 +1,5 @@
+RationalBase.Base.rationalBaseFourier_theorem_1_1: [propext, Classical.choice, Quot.sound]
+RationalBase.Base.gelfond_corollary_4_1: [propext, Classical.choice, Quot.sound]
+RationalBase.Base.rationalBaseJoint_theorem_5_1: [propext, Classical.choice, Quot.sound]
+RationalBase.Base.rationalBaseJoint_dynamics_5_1: [propext, Classical.choice, Quot.sound]
+RationalBase.shallit_critical_exponent_five: [propext, Classical.choice, Quot.sound]

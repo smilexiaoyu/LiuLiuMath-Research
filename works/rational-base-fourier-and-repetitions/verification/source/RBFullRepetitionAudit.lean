@@ -1,0 +1,2 @@
+import RFCriticalExponent
+#print axioms RationalBase.shallit_critical_exponent_five
