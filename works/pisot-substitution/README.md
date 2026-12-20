@@ -11,6 +11,7 @@ discrete spectrum. The scope includes non-unimodular cases.
 not state an unrestricted S-adic theorem or a theorem about physically
 higher-dimensional tile translations.
 
+- [Hexagon preprint (v1)](https://hexagonmath.org/2612.04443v1)
 - [English manuscript](https://github.com/smilexiaoyu/pisot-substitution-paper/blob/df590834239dcfa8c9e170946674a1c7f51c48e6/main.pdf) (source commit df59083).
 - [PaperLib Lean source](https://github.com/google-deepmind/formal-papers/blob/c563da3cfb34c6d5f92a43ef54308b0029b3ff4e/PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum.lean#L350-L450) (ingestion commit c563da3).
 - [Upstream verification and incorporation record](https://github.com/google-deepmind/formal-papers/commit/c563da3cfb34c6d5f92a43ef54308b0029b3ff4e).
