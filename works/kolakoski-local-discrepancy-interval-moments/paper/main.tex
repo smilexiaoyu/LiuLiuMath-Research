@@ -1,0 +1,2176 @@
+% Self-contained source for pdfLaTeX. Compile twice to resolve references.
+\documentclass[11pt,a4paper]{article}
+\pdfinfoomitdate=1
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,top=27mm,bottom=27mm,left=28mm,right=28mm,
+            headheight=15pt,headsep=8mm,footskip=13mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+
+\definecolor{ink}{HTML}{182F47}
+\definecolor{muted}{HTML}{44586B}
+\definecolor{navy}{HTML}{184967}
+\hypersetup{
+  pdftitle={Local Discrepancy and Divergent Interval Moments in the Classical Kolakoski Sequence},
+  pdfauthor={Chunqing Liu and Chuyu Liu},
+  pdfsubject={Local discrepancy and interval moments for the classical Kolakoski sequence.},
+  pdfkeywords={Kolakoski sequence, local discrepancy, run-length encoding, lower density, logarithmic interval moments},
+  colorlinks=true,linkcolor=navy,citecolor=navy,urlcolor=navy,
+  bookmarksnumbered=true,pdfdisplaydoctitle=true
+}
+\urlstyle{same}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{muted}\itshape Local discrepancy in the classical Kolakoski sequence}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{corollary}{Corollary}
+\renewcommand{\proofname}{Proof}
+\setlength{\parindent}{1.25em}
+\setlength{\emergencystretch}{1.1em}
+\setlength{\abovedisplayskip}{9pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{9pt plus 2pt minus 2pt}
+\setlength{\abovedisplayshortskip}{4pt plus 2pt minus 1pt}
+\setlength{\belowdisplayshortskip}{6pt plus 2pt minus 1pt}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\raggedbottom
+
+\title{Local Discrepancy and Divergent Interval Moments in the Classical Kolakoski Sequence}
+\author{Chunqing Liu and Chuyu Liu}
+\date{}
+\makeatletter
+\renewcommand{\maketitle}{%
+  \thispagestyle{plain}%
+  \begingroup
+  \centering
+  {\fontsize{17}{21}\selectfont\bfseries\color{ink}
+    Local Discrepancy and Divergent Interval Moments\\
+    in the Classical Kolakoski Sequence\par}
+  \vspace{10pt}
+  {\large\@author\par}
+  \vspace{14pt}
+  \endgroup
+}
+\makeatother
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For the classical Kolakoski sequence \(K=122112122\ldots\), let \(D(n)\)
+be the excess of ones over twos in its first \(n\) letters. We prove that
+every threshold is exceeded by some interval of uniformly bounded length
+at a set of starting positions of positive lower density. This gives
+uniform obstructions to bounded-distance matchings of opposite letters.
+We also prove divergence of the rectangular interval averages of
+\(\log(2+|D(i+\ell)-D(i)|)\), taking the upper limit over starting
+positions before the full limit over the range of lengths. The same
+divergence follows for every real power \(p>0\), including average
+absolute discrepancy. A hypothetical logarithmic bound produces an
+invariant law from genuine prefixes and an integer coboundary with
+integrable logarithm. Corrected finite grids preserve the full decorated
+law without a first-moment assumption. Local prediction and a weighted
+finite count contradict the number of distinguishable displacements.
+Both main theorems and their corollaries have complete Lean~4.36.0 proofs
+on the same constructed word.
+\end{abstract}
+
+\begingroup\small
+\noindent\textbf{Keywords.} Kolakoski sequence, discrepancy, run-length encoding, logarithmic interval moments.\par
+\smallskip
+\noindent\textbf{MSC 2020.} Primary 68R15. Secondary 11B83, 11K38.\par
+\endgroup
+
+\section{Introduction and main results}
+\label{sec:intro}
+
+The classical Kolakoski sequence starts with \(1\) and is its own
+run-length encoding. It begins \(1\,|\,22\,|\,11\,|\,2\,|\,1\,|\,22\,|\,1\,|\,22\,|\,11\,|\,2\,|\,\cdots\),
+where the bars separate maximal runs. Index the letters \(K_j\) by
+\(j\in\mathbb N=\{0,1,\ldots\}\). Set
+\[
+ D(n)=\sum_{j=0}^{n-1}(3-2K_j),\qquad E(n)=-D(n).
+\]
+Thus \(D(i+\ell)-D(i)\) is the number of ones minus the number of
+twos in the half-open interval \([i,i+\ell)\). The classical density
+question asks whether \(D(n)/n\to0\). Here we study the size of
+unnormalized interval discrepancies and the frequency with which
+large values occur. Neither result settles the density question.
+
+\begin{theorem}[Local discrepancy]\label{thm:local}
+For each real \(M>0\), some integer \(L\geq1\) satisfies
+\begin{equation}\label{eq:intro-local}
+ \liminf_{N\to\infty}\frac1N
+ \#\left\{0\leq i<N\ \middle|\
+       \max_{1\leq\ell\leq L}|D(i+\ell)-D(i)|>M\right\}>0.
+\end{equation}
+\end{theorem}
+
+\begin{theorem}[Logarithmic interval moments]\label{thm:om}
+With natural logarithms,
+\begin{equation}\label{eq:intro-moment}
+ \lim_{L\to\infty}\ \limsup_{N\to\infty}
+ \frac1{LN}\sum_{\ell=1}^{L}\sum_{i=0}^{N-1}
+ \log\bigl(2+|D(i+\ell)-D(i)|\bigr)=+\infty.
+\end{equation}
+\end{theorem}
+Corollary~\ref{cor:lg-powers} gives the same statement for
+\(G(u)=u^p\), for every real \(p>0\). In particular,
+\begin{equation}\label{eq:intro-first}
+ \lim_{L\to\infty}\ \limsup_{N\to\infty}
+ \frac1{LN}\sum_{\ell=1}^{L}\sum_{i=0}^{N-1}
+ |D(i+\ell)-D(i)|=+\infty.
+\end{equation}
+
+In Theorem~\ref{thm:local} the witnessing length \(\ell\) may depend on
+\(i\). The proof gives an explicit \(L\) and an explicit positive
+lower bound, which Corollary~\ref{cor:pairing} applies to partial
+matchings of the two letters.
+
+In Theorem~\ref{thm:om} the inner upper limit is finite for each fixed
+\(L\). The outer limit runs over all sufficiently large positive integers.
+Every interval uses the actual infinite continuation; no terminal intervals
+are omitted. No inner lower-limit version or critical moment is asserted.
+
+\subsection{Obstacles, mechanisms, and proofs}
+\label{subsec:intro-clock}
+
+Let \(T(n)=\sum_{j<n}K_j\), the boundary preceding run \(n\).
+The identity \(2T(n)=3n+E(n)\) relates the run index to a position
+in the sequence. A position \(x\) lies in a unique run with index
+\(A(x)\). Its offset \(r(x)=x-T(A(x))\) is either \(0\) or \(1\).
+For \(x_k=A^k(x)\) we have
+\begin{equation}\label{eq:intro-clock}
+ 2x_{k-1}=3x_k+E(x_k)+2r(x_{k-1}).
+\end{equation}
+If two positions have equal offsets and equal values of \(E\) at
+the corresponding ancestors for \(h\) levels, subtraction gives
+\(2^h(x-y)=3^h(x_h-y_h)\). Thus they coincide modulo \(3^h\).
+Within a block of \(3^h\) consecutive positions this determines the
+position itself. The offsets alone give only \(2^h\) possibilities.
+
+The remaining information is constrained by the alternating run
+symbols. Since \(E(n)\equiv n\bmod 2\), recovering \(E\) at a single
+ancestor determines the phase needed to expand its neighbourhood.
+This lets us pass a short word down the levels. The two proofs differ
+in how they recover the missing integers.
+
+For Theorem~\ref{thm:local}, nested local minima cannot change often
+under a uniform oscillation bound. Common minima make most corrections
+unnecessary, and a finite multiscale count contradicts the distinct clock
+records. The proof and its two matching consequences are retained below.
+
+For logarithmic moments the obstacle is the change of law when a uniformly
+sampled position is replaced by an ancestor. A finite logarithmic moment
+does not supply the accumulated descendant-weight estimate used in the
+earlier \(u\log^2(2+u)\) proof. We use a new mechanism. Genuine prefix
+laws produce a shift and run-derivative invariant law with an integer
+transfer whose logarithm is integrable. Signed corrections recenter the
+finite grids so that every query has the same raw law. The difference of
+two boundary sums is a bounded coboundary even when its transfer has no
+first moment. This proves preservation of the full law, including frozen
+directions. A fixed local predictor, actual-factor complexity and a finite
+weighted count then contradict the required displacements.
+
+\section{Related work}
+\label{sec:related}
+
+Hammam studies the signed prefix discrepancy and the iterates of the
+run boundary map~\cite[Sections~2--3]{Hammam2018}. In our notation his
+discrepancy is \(E=-D\). The first identity of his Proposition~1 reads
+\(E(T(n))=\sum_{j=0}^{n-1}(-1)^{j+1}K_j\). His Proposition~5 relates
+a limiting letter density to counts at even and odd positions. Our
+statistics concern differences of prefix sums over intervals with
+varying starting positions.
+
+Della Corte distinguishes the expansion of an abstract word from the
+expansion of a specified occurrence in \(K\)~\cite[Definition~4 and
+Remark~1]{DellaCorte2021}. The latter depends on the parity of the
+preceding prefix length. He proves that recurrence implies reversal
+invariance and gives sufficient conditions for letter density
+\(1/2\)~\cite[Theorems~18 and~23]{DellaCorte2021}. In arXiv
+version~7 these are Definition~2, Remark~1 and Theorems~3 and~5.
+We use the phases of actual occurrences to recover positions from
+finite records. Neither recurrence nor a limiting density is assumed.
+
+Cassaigne and Henry~\cite{CassaigneHenry2026} bound the number \(p(n)\)
+of smooth words of length \(n\) over \(\{1,2\}\). Smoothness here
+means that iterating the run-length encoding, discarding singleton
+boundary runs at each step, stays over \(\{1,2\}\) until the word is
+empty. For \(\rho=\log 3/\log(3/2)\), their bounds are
+\[
+ p(n)=\Omega(n^\rho),\qquad p(n)=O(n^{\rho+0.00023}).
+\]
+In version~6 this is Corollary~1.38 in the PDF (p.~10) and
+Corollary~1.4 in the HTML. The upper bound uses Theorem~1.35(i)
+in the PDF (Theorem~1.8(i) in the HTML) and Proposition~5.1 in both
+formats. The latter gives a lower limit greater than \(0.49992\) for
+the proportion of twos as smooth word length tends to infinity.
+Their fixed point \(\kappa\) starts with \(221\), so \(K=1\kappa\).
+Every factor of \(K\) is smooth, so inclusion alone transfers only
+the upper bound. Our first proof permits all \(2^b\) top words of length
+\(b\). For logarithmic moments we derive the coarse actual-factor bound
+\(p_K(m)\leq2^{23}m^{12}\) directly. Neither proof imports the
+Cassaigne--Henry estimate. Positive lower density of local excursions
+and rectangular interval moments are distinct from letter-frequency
+bounds, prefix recurrences and single-interval extremal questions.
+No claim of global priority is made here.
+
+\section{Local discrepancy and lower density}
+\label{sec:local}
+
+We prove Theorem~\ref{thm:local} by a finite counting argument. Write
+\begin{equation}\label{eq:lc-count}
+ C_{M,L}(N)=\#\left\{0\leq i<N\ \middle|\
+     \max_{1\leq\ell\leq L}|D(i+\ell)-D(i)|>M\right\}.
+\end{equation}
+For the parameters in \eqref{eq:lc-scale} and \eqref{eq:lc-parameters}
+we will prove the quantitative bound
+\begin{equation}\label{eq:lc-density}
+ \liminf_{N\to\infty}\frac{C_{M,L}(N)}{N}
+ \geq \frac{1}{2^H(H+1)(L+1)} .
+\end{equation}
+The proof counts the levels at which a local minimum changes when
+the radius of its window increases. Such a change costs at least
+one unit of oscillation, but the divisibility implied by
+\eqref{eq:intro-clock} forces many changes on every scale.
+
+\subsection{Run boundaries and the finite obstruction}
+\label{subsec:lc-run}
+
+Recall that \(T(n)=\sum_{v<n}K_v\) is the boundary preceding run \(n\).
+The first two runs of the classical sequence form the word \(122\).
+After the first \(n\geq2\) runs have been written, their total length
+is at least \(n+1\). Thus \(K_n\) is already available. Appending
+\(K_n\) copies of \(1+(n\bmod 2)\) preserves the length bound for the
+next step. This determines the sequence uniquely and gives
+\begin{equation}\label{eq:lc-clock}
+ \begin{gathered}
+ K_{T(n)+v}=1+(n\bmod 2)\qquad(0\leq v<K_n),\\
+ T(n+1)-T(n)=K_n,\quad 2T(n)=3n+E(n),\quad E(n)\equiv n\pmod 2.
+ \end{gathered}
+\end{equation}
+In particular \(T\) is strictly increasing and \(n\leq T(n)\leq2n\).
+
+Intervals of positions contain only integer points. The ancestor
+\(A(x)\) satisfies \(T(A(x))\leq x<T(A(x)+1)\), so \(A\) is
+nondecreasing and \(A(x+1)-A(x)\) is either zero or one.
+In particular \(0\leq r(x)<K_{A(x)}\leq2\). Superscripts on
+\(A,T\) denote iteration, with the zeroth iterate the identity.
+For all nonnegative integers \(t,d\),
+\begin{equation}\label{eq:lc-fiber}
+ \{x\geq0\mid A^d x=t\}=[T^d(t),T^d(t+1)).
+\end{equation}
+Indeed, the preimage under \(A\) of an interval \([b,c)\) is the
+union of the adjacent runs with indices \(b,\ldots,c-1\), hence is
+\([T(b),T(c))\). This proves \eqref{eq:lc-fiber} by induction.
+
+Choose any integer \(m\geq M\) with \(m\geq1\), for instance
+\(m=\lceil M\rceil\). Define
+\begin{equation}\label{eq:lc-scale}
+ \begin{aligned}
+ q&=4(m+3),& s&=8m(m+1)q^2,& R_0&=1,\\
+ h_i&=8q^2\,2^{R_i},& n_i&=3^{h_i},&
+ R_{i+1}&=R_i+2n_i
+ \end{aligned}
+\end{equation}
+where the second line is applied successively for \(0\leq i<s\). Put
+\begin{equation}\label{eq:lc-parameters}
+ H=h_{s-1},\qquad B=2m+2\cdot3^H,\qquad
+ R_*=R_s,\qquad L=2^H B+2R_*.
+\end{equation}
+All these integers are finite. For each \(i<s\), both \(4\) and
+\(q^2\) divide \(h_i\), and \(h_i\) divides \(H\) since
+\(H/h_i=2^{R_{s-1}-R_i}\). We will also use
+\begin{equation}\label{eq:lc-size}
+ h_i\geq 4(2R_i+2),
+\end{equation}
+which follows from \(2^{R_i}\geq R_i+1\).
+
+Fix a root position \(a\geq R_*\). For \(0\leq j\leq H\) define
+\begin{equation}\label{eq:lc-intervals}
+ \begin{aligned}
+ \alpha_j&=T^j(a),&\quad \beta_j&=T^j(a+B),\\
+ I_j&=[\alpha_j,\beta_j),& \omega_j&=\beta_j-\alpha_j,\\
+ \mathcal J_j&=[\alpha_j-R_*,\,\alpha_j+2^HB+R_*].
+ \end{aligned}
+\end{equation}
+We have \(\alpha_j\geq R_*\) and \(B\leq \omega_j\leq2^jB\).
+In particular \(\mathcal J_j\) contains the closed interval
+\([\alpha_j-R_*,\beta_j+R_*]\), and its endpoints are at distance
+\(L\). The inclusion of \(\beta_j\) will matter for the last run in
+\(I_j\).
+
+We claim that for every such \(a\) there are a level \(j\) and points
+\(u<v\) of \(\mathcal J_j\) with \(|E(v)-E(u)|>m\). Suppose, to the contrary,
+that
+\begin{equation}\label{eq:lc-flat}
+ |E(v)-E(u)|\leq m\qquad
+ (0\leq j\leq H,\ u,v\in \mathcal J_j).
+\end{equation}
+We first estimate how often a position in \(I_r\) can be an ancestor
+of points in a later interval.
+
+\begin{lemma}\label{lem:lc-descendants}
+Under \eqref{eq:lc-flat}, for \(r,d\geq0\) with \(r+d\leq H\)
+and every subset \(V\) of \(I_r\),
+\[
+ \frac{\#\{x\in I_{r+d}\mid A^d x\in V\}}{\omega_{r+d}}
+ \leq 2(m+1)\frac{\#V}{\omega_r}.
+\]
+\end{lemma}
+
+\begin{proof}
+For \(t\in I_r\), set \(v_e=T^e(t+1)-T^e(t)\) for \(0\leq e\leq d\).
+Its two defining endpoints lie in
+\([\alpha_{r+e},\beta_{r+e}]\). By \eqref{eq:lc-clock} and
+\eqref{eq:lc-flat}, for \(e<d\) we have
+\[
+ 2(v_{e+1}+m)\leq3(v_e+m),\qquad
+ 2(\omega_{r+e+1}-m)\geq3(\omega_{r+e}-m).
+\]
+Iterating from \(v_0=1\) gives
+\[
+ (v_d+m)(\omega_r-m)\leq(1+m)(\omega_{r+d}-m).
+\]
+Since \(\omega_r\geq2m\), this yields \(v_d \omega_r\leq2(m+1)\omega_{r+d}\).
+By \eqref{eq:lc-fiber}, \(v_d\) is exactly the number of descendants
+of \(t\), and all of them lie in \(I_{r+d}\). Summing over \(t\in V\)
+proves the estimate.
+\end{proof}
+
+\subsection{Changes of a local minimum}
+\label{subsec:lc-minimum}
+
+For \(t\in I_r\) and \(0\leq R\leq R_*\), put
+\[
+ \mathcal W_R(t)=[t-R,t+R],\qquad
+ g_R(t)=E(t)-\min_{v\in\mathcal W_R(t)} E(v).
+\]
+The window lies in \(\mathcal J_r\), including at the ends of \(I_r\).
+Under \eqref{eq:lc-flat}, \(g_R(t)\) takes integer values from \(0\)
+to \(m\) and is nondecreasing in \(R\). For \(0\leq r<H\) and
+\(0\leq i<s\), let
+\[
+ X_{r,i}=\{t\in I_r\mid g_{R_i}(t)\ne g_{R_{i+1}}(t)\}.
+\]
+For fixed \(r,t\), every membership \(t\in X_{r,i}\) increases the
+value of \(g\) by at least one. Hence there are at most \(m\) such
+memberships. Summing first over \(t\) and then over the levels gives
+\begin{equation}\label{eq:lc-upper}
+ \sum_{i=0}^{s-1}\sum_{r=0}^{H-1}\frac{\#X_{r,i}}{\omega_r}\leq mH.
+\end{equation}
+
+We now fix a scale \(i\) and abbreviate
+\[
+ h=h_i,\qquad n=n_i=3^h,\qquad R=R_i.
+\]
+Fix \(0\leq j\leq H-h\). For every \(x\in I_{j+h}\), write
+\[
+ t_0(x)=x,\qquad t_k(x)=A^k x,\qquad
+ d_k(x)=t_{k-1}(x)-T(t_k(x))\quad(1\leq k\leq h).
+\]
+By \eqref{eq:lc-fiber}, \(t_k(x)\in I_{j+h-k}\).
+The offset satisfies \(0\leq d_k(x)<K_{t_k(x)}\leq2\).
+For each \(x\), define the set of exceptional levels by
+\[
+ \mathcal F(x)=\{1\leq k\leq h\mid t_k(x)\in X_{j+h-k,i}\}.
+\]
+Consider an arbitrary block \(C=[u,u+n)\subseteq I_{j+h}\).
+For \(x\in C\), the step bound for \(A\) gives
+\(0\leq t_k(x)-t_k(u)\leq x-u<n\).
+At every level \(k\) use a common minimum for the entire block \(C\).
+Set
+\[
+ c_k=\min_{v\in\mathcal W_{R+n}(t_k(u))}E(v),\qquad
+ b_k(x)=E(t_k(x))-c_k .
+\]
+The bound on the two centres gives
+\[
+ \mathcal W_R(t_k(x))
+ \subseteq \mathcal W_{R+n}(t_k(u))
+ \subseteq \mathcal W_{R+2n}(t_k(x)).
+\]
+Here \(R+2n=R_{i+1}\leq R_*\). In particular all three windows
+lie in \(\mathcal J_{j+h-k}\), and the middle window contains \(t_k(x)\).
+Thus \(0\leq b_k(x)\leq m\). If \(k\notin\mathcal F(x)\), the
+two outer minima coincide. The middle minimum must equal them, so
+\begin{equation}\label{eq:lc-recovery}
+ b_k(x)=g_R(t_k(x))\qquad(k\notin\mathcal F(x)).
+\end{equation}
+
+\subsection{Distinguishing positions in a block}
+\label{subsec:lc-code}
+
+\begin{lemma}\label{lem:lc-code}
+Under \eqref{eq:lc-flat}, every block \(C\) as above satisfies
+\[
+ \#\{x\in C\mid \#\mathcal F(x)\leq h/q^2\}<\frac{3^h}{2}.
+\]
+\end{lemma}
+
+\begin{proof}
+For a centre \(t\geq R\), write
+\(w_R^{\mathrm c}(t)=K_{t-R}\cdots K_{t+R}\). Introduce a blank symbol
+\(\bot\) distinct from the integers \(0,\ldots,m\), and set
+\[
+ z_k(x)=
+ \begin{cases}
+ b_k(x) & \text{if }k\in\mathcal F(x),\\
+ \bot   & \text{otherwise}.
+ \end{cases}
+\]
+To each \(x\in C\) assign the record
+\begin{equation}\label{eq:lc-record}
+ \left(w_R^{\mathrm c}(t_h(x)),\ (d_k(x))_{k=1}^h,\ (z_k(x))_{k=1}^h\right).
+\end{equation}
+We prove injectivity on \(C\) before counting the records with few
+nonblank entries. Since \(C\) is fixed throughout, each \(c_k\) is
+common to all the records being compared.
+
+Suppose we know \(w_R^{\mathrm c}(t_k(x))\), with \(k\geq1\). For a word
+\(w=w_0\cdots w_{2R}\), let
+\(P_w(\ell)=\sum_{0\leq v<\ell}(2w_v-3)\). If \(w=w_R^{\mathrm c}(t)\), then
+\[
+ g_R(t)=P_w(R)-\min_{0\leq\ell\leq2R}P_w(\ell),
+\]
+since \(P_w(\ell)=E(t-R+\ell)-E(t-R)\).
+Thus \eqref{eq:lc-recovery} gives \(b_k(x)\) whenever the entry
+\(z_k(x)\) is blank. Otherwise the entry itself gives \(b_k(x)\).
+In either case, \eqref{eq:lc-clock} determines the parity
+\[
+ t_k(x)\equiv b_k(x)+c_k\pmod 2.
+\]
+This specifies the symbol of the central run. Alternation specifies
+the other run symbols, and the letters of \(w_R^{\mathrm c}(t_k(x))\) give
+their lengths. Expand these \(2R+1\) runs. The offset \(d_k(x)\)
+identifies \(t_{k-1}(x)\) within the central run. There are \(R\)
+complete runs on either side of that run, hence at least \(R\)
+available letters on either side of the identified position.
+Taking the centred word of length \(2R+1\) gives exactly
+\(w_R^{\mathrm c}(t_{k-1}(x))\). Descending from \(k=h\) to \(k=1\) therefore
+recovers every \(b_k(x)\).
+
+The clock identity now gives
+\[
+ 2t_{k-1}(x)=3t_k(x)+b_k(x)+c_k+2d_k(x).
+\]
+For two points \(x,y\in C\) with equal records, subtraction and
+iteration yield
+\begin{equation}\label{eq:lc-divisibility}
+ 2^h(x-y)=3^h\bigl(t_h(x)-t_h(y)\bigr).
+\end{equation}
+Coprimality implies \(3^h\mid x-y\). As \(|x-y|<3^h\), we obtain
+\(x=y\).
+
+It remains to count correction strings with at most \(h/q^2\)
+nonblank entries. Divide such a string into \(h/q\) groups of length
+\(q\). One bit per group indicates whether it contains a nonblank
+entry. At most \(h/q^2\) groups are marked. Concatenate the full
+contents of the marked groups in their original order, then pad with
+blanks to exactly \(h/q\) symbols. The bits specify the number and
+locations of the marked groups, so the padding is unambiguous.
+All these lengths are integers because \(q^2\mid h\). The number of
+possible correction strings is therefore at most
+\[
+ 2^{h/q}(m+2)^{h/q}
+   =\bigl(2(m+2)\bigr)^{h/q}\leq2^{h/4},
+\]
+where \(2(m+2)\leq2^{m+3}=2^{q/4}\).
+The top word and the offsets allow at most \(2^{2R+1}\) and \(2^h\)
+choices, respectively. By \eqref{eq:lc-size}, the number of records
+under consideration is at most
+\[
+ 2^{2R+1}2^h2^{h/4}
+     \leq 2^{h/4-1}2^h2^{h/4}
+     =\tfrac12\,2^{3h/2}<\tfrac12\,3^h ,
+\]
+since \(8<9\) and \(h>0\). Injectivity proves the lemma.
+\end{proof}
+
+\subsection{Summing the changes and obtaining lower density}
+\label{subsec:lc-density}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:local}]
+At the fixed scale \(i\), partition \(I_{j+h}\) from its left end into
+full blocks of length \(n=3^h\) and a remainder of length less than \(n\).
+The full blocks cover at least half the interval because
+\(\omega_{j+h}\geq B\geq2n\). By Lemma~\ref{lem:lc-code}, in each such
+block more than half the positions have more than \(h/q^2\)
+exceptional levels. It follows that
+\[
+ \sum_{x\in I_{j+h}}\#\mathcal F(x)>
+                 \frac{\omega_{j+h}h}{4q^2}.
+\]
+Counting the same incidences by the level of the ancestor and applying
+Lemma~\ref{lem:lc-descendants}, we obtain
+\begin{align*}
+ \sum_{x\in I_{j+h}}\#\mathcal F(x)
+ &=\sum_{r=j}^{j+h-1}
+       \#\{x\in I_{j+h}\mid A^{j+h-r}x\in X_{r,i}\}\\
+ &\leq 2(m+1)\omega_{j+h}
+             \sum_{r=j}^{j+h-1}\frac{\#X_{r,i}}{\omega_r}.
+\end{align*}
+Combining these two bounds gives
+\[
+ \sum_{r=j}^{j+h-1}\frac{\#X_{r,i}}{\omega_r}
+      >\frac{h}{8(m+1)q^2}.
+\]
+Since \(h\mid H\), the choices \(j=0,h,\ldots,H-h\) partition the
+level indices \(0,\ldots,H-1\) into consecutive groups of length \(h\).
+Consequently, for each scale \(i\),
+\[
+ \sum_{r=0}^{H-1}\frac{\#X_{r,i}}{\omega_r}
+       >\frac{H}{8(m+1)q^2}.
+\]
+Summing over the \(s=8m(m+1)q^2\) scales gives a strict lower bound
+of \(mH\), contradicting \eqref{eq:lc-upper}. This proves the finite
+claim for every \(a\geq R_*\).
+
+For each such \(a\), choose a level \(j\) and a pair \(u<v\) in \(\mathcal J_j\)
+with \(|E(v)-E(u)|>m\). We have \(1\leq v-u\leq L\) and
+\(|D(v)-D(u)|>M\). Moreover, by \eqref{eq:lc-intervals},
+\[
+ u=T^j(a)-R_*+k,\qquad 0\leq j\leq H,\quad 0\leq k\leq L .
+\]
+For each pair \((j,k)\), the right side is strictly increasing in \(a\).
+Thus the same start \(u\) can be chosen for at most \((H+1)(L+1)\)
+roots. For a positive integer \(U\), all the roots
+\(R_*,\ldots,R_*+U-1\) yield starts strictly below
+\(2^H(R_*+U)+L\), since \(T^j(a)\leq2^j a\). Hence
+\[
+ (H+1)(L+1)\,C_{M,L}\bigl(2^H(R_*+U)+L\bigr)\geq U .
+\]
+For every sufficiently large \(N\), take
+\(U=\lfloor(N-L)/2^H\rfloor-R_*\). This integer is positive,
+\(2^H(R_*+U)+L\leq N\), and \(U/N\to2^{-H}\).
+Monotonicity of the count in \(N\) now gives \eqref{eq:lc-density}.
+\end{proof}
+
+\subsection{Matchings of bounded length}
+\label{subsec:lc-matching}
+
+\begin{corollary}\label{cor:pairing}
+Fix an integer \(d\geq0\). For each \(N\) choose a partial matching
+of positions in \([0,N)\) into disjoint pairs \(\{x,y\}\) with
+\(K_x\ne K_y\) and \(|x-y|\leq d\). Let \(U_N\) be the unmatched
+positions. Uniformly over these choices,
+\[
+ \liminf_{N\to\infty}\frac{\#U_N}{N}
+    \geq \frac{1}{L\,2^H(H+1)(L+1)}>0 ,
+\]
+where \(H,L\) are given by \eqref{eq:lc-scale} and
+\eqref{eq:lc-parameters} with \(m=2d+1\). The same bound holds if
+\(U_N\) consists of positions in \([0,N)\) left unmatched by a matching
+of the entire sequence with the same restrictions.
+\end{corollary}
+
+\begin{proof}
+For \(I=[i,i+\ell)\subseteq[0,N)\), each pair in \(I\) contributes
+zero to \(D(i+\ell)-D(i)\). A pair meeting \(I\) in just one point
+has that point among the first \(d\) or last \(d\) positions of \(I\).
+These sets cover at most \(2d\) positions even if they overlap.
+Disjointness therefore gives, in either setting,
+\[
+ |D(i+\ell)-D(i)|\leq 2d+\#(U_N\cap I).
+\]
+Take \(M=m=2d+1\). For every start counted by \(C_{M,L}(N)\)
+with \(i+L\leq N\), we have \(U_N\cap[i,i+L)\ne\varnothing\).
+Each \(u\in U_N\) can account for at most \(L\) such starts, since
+\(u-L+1\leq i\leq u\). At most \(L-1\) starts have \(i+L>N\), even
+when \(N<L\). Thus for every matching,
+\[
+ C_{M,L}(N)\leq L\,\#U_N+L-1 .
+\]
+Divide by \(N\) and apply \eqref{eq:lc-density}.
+\end{proof}
+
+\section{The logarithmic obstruction and genuine prefix laws}
+\label{sec:lg-prefix}
+
+\subsection{A common bound at arbitrarily large lengths}
+
+Write \(G_0(u)=\log(2+u)\) for \(u\geq0\), with natural logarithms.
+For positive integers \(L,N\) put
+\begin{equation}\label{eq:lg-array}
+ B_G(L,N)=\frac{1}{LN}\sum_{\ell=1}^L\sum_{i=0}^{N-1}
+ G\bigl(|D(i+\ell)-D(i)|\bigr).
+\end{equation}
+The two indices play different roles in the argument. We shall pass
+to limits of the distributions of the \(N\) starting positions while
+holding \(L\) fixed. We then need the resulting bounds for many
+different values of \(L\) under the \emph{same} distribution.
+
+For fixed \(L\), every argument of \(G\) in \eqref{eq:lg-array}
+belongs to \(\{0,\ldots,L\}\), so the inner upper limit is a finite
+real number for any real-valued \(G\). Consequently
+\(\lim_{L\to\infty}\limsup_{N\to\infty}B_G(L,N)=+\infty\)
+is equivalent to
+\begin{equation}\label{eq:lg-quantifiers}
+ \forall b\in\mathbb R\quad \exists L_0\geq1\quad
+ \forall L\geq L_0\quad \forall N_0\geq1\quad
+ \exists N\geq N_0 \quad B_G(L,N)>b .
+\end{equation}
+Indeed, an inner upper limit greater than \(b\) gives arbitrarily
+large witnesses \(N\). Conversely, the witnesses for \(b+1\) give
+an inner upper limit at least \(b+1\) for every sufficiently large
+\(L\).
+
+Suppose, towards a contradiction, that the divergence fails for
+\(G_0\). Negating \eqref{eq:lg-quantifiers} gives \(B\in\mathbb R\)
+and an unbounded set \(\mathcal L\) of positive integers such that
+\begin{equation}\label{eq:lg-obstruction}
+ \forall L\in\mathcal L\quad \exists N_L\geq1\quad
+ \forall N\geq N_L \qquad B_{G_0}(L,N)\leq B .
+\end{equation}
+Indeed the negation first supplies one threshold \(B\). For every
+proposed \(L_0\) there is then an \(L\geq L_0\) for which some
+positive cutoff excludes all witnesses above \(B\). We take
+\(\mathcal L\) to consist of all such lengths. In particular
+\(B\geq\log 2\). The cutoff \(N_L\) may depend on \(L\).
+
+The eventual bound in the starting-position index will be important.
+When we replace a prefix by the list of runs that start in it, its
+length changes. A bound known only at selected prefix sizes could
+be lost in that passage. For a fixed \(L\in\mathcal L\), every
+sequence of prefix sizes tending to infinity eventually exceeds
+\(N_L\), including the sequence of sizes arising at the parent
+level.
+
+\subsection{The two-sided hull and the derivative of a prefix law}
+
+Give \(X=\{1,2\}^{\mathbb Z}\) the product topology and let
+\((Sx)(j)=x(j+1)\). Thus \(X\) is compact and metrizable, and
+\(S\) is a homeomorphism. We use the letter values \(1,2\)
+throughout, so the binary coordinate of a letter is its value
+minus one. Write
+\[
+ f(x)=2x(0)-3,\qquad
+ F_\ell(x)=\sum_{j=0}^{\ell-1} f(S^j x),\qquad
+ \Psi_L(x)=\frac1L\sum_{\ell=1}^L\log(2+|F_\ell(x)|).
+\]
+These functions depend on finitely many coordinates. Extend the
+given one-sided \(K\) to \(\widetilde K\in X\) by putting
+\(\widetilde K(j)=2\) for \(j<0\). Put \(x_i=S^i\widetilde K\)
+for \(i\geq0\) and form the empirical probabilities
+\[
+ \pi_n=\frac1{n+1}\sum_{i=0}^n\delta_{x_i},\qquad n\geq0 .
+\]
+The sign convention \(E=-D\) gives
+\(F_\ell(x_i)=E(i+\ell)-E(i)\), whence
+\begin{equation}\label{eq:lg-prefix}
+ \int_X\Psi_L\,d\pi_n
+ =\frac{1}{L(n+1)}\sum_{t=0}^{L-1}\sum_{i=0}^{n}
+       \log\bigl(2+|D(i+t+1)-D(i)|\bigr)
+ = B_{G_0}(L,n+1).
+\end{equation}
+Even for \(i=n\) the entire interval is read in \(K\). In
+particular there is no boundary error in this identity.
+
+Let \(X_K\) consist of the \(x\in X\) for which every centered
+block \(x[-m,m]\) occurs in \(K\), with center at some \(i\geq m\).
+For a fixed \(m\) the condition defines a clopen set \(V_m\),
+since it selects a finite union of cylinders. Hence
+\(X_K=\bigcap_{m\geq0}V_m\) is closed. In fact each centered
+block of a row in \(X_K\) occurs arbitrarily far out in \(K\).
+Taking an occurrence of \(x[-m-q,m+q]\) gives an occurrence of
+\(x[-m,m]\) starting at an index at least \(q\). The same argument
+with a larger block around a translated window shows that \(X_K\)
+is invariant under every integer power of \(S\). Every run in a
+row of \(X_K\) has length one or two. A longer run would give
+three equal consecutive letters in \(K\), whose run lengths are
+the letters of \(K\) itself. The argument concerns the factors
+seen in \(X_K\) and requires no recurrence assumption on \(K\).
+
+Let \(C=\{x\in X\mid x(-1)\ne x(0)\}\), a clopen set of run
+starts. On \(C\cap X_K\) let \(r(x)\) list the lengths of the
+successive complete runs, indexing by zero the run that starts at
+the origin. For taking limits it is useful to extend the reader
+\(r\) continuously to all of \(X\). Starting at position \(j=0\),
+write down two if \(x(j)=x(j+1)\) and one otherwise, and advance
+by the number written. This gives coordinates \(0,1,\ldots\).
+Starting again at zero, compare \(x(j-2)\) and \(x(j-1)\) by the
+same rule and go back by the number written. This gives coordinates
+\(-1,-2,\ldots\). Each output coordinate requires only finitely
+many input letters. More precisely, to determine \(r(x)[-m,m]\)
+it suffices to inspect \(x[-2m-2,2m+2]\), since every step moves
+at most two places. On \(C\cap X_K\) the rule reads whole runs in
+both directions. Its values on the artificial left tail of
+\(\widetilde K\) will make the finite prefix identities exact.
+
+Recall that \(T(q)=\sum_{j<q}K_j\) and
+\(T(A(n))\leq n<T(A(n)+1)\). The first letter of \(K\) is one,
+so the left extension makes zero a run start. The run starting at
+\(T(q)\) has length \(K_q\). Reading forward from there recovers
+\(K_q,K_{q+1},\ldots\). Reading backwards recovers the \(q\)
+preceding run lengths in reverse order and then produces only
+twos, including when \(q=0\).
+Consequently
+\[
+ x_i\in C\ \Longleftrightarrow\ i=T(A(i)),\qquad
+ r(x_{T(q)})=x_q .
+\]
+In particular the cuts among \(0,\ldots,n\) are precisely
+\(T(0),\ldots,T(A(n))\), including the last cut even if its run
+continues past \(n\). For every continuous real test \(g\) on \(X\)
+we therefore have
+\begin{equation}\label{eq:lg-parent}
+ \int_C g(r(x))\,d\pi_n(x)
+   =\frac{1}{n+1}\sum_{q=0}^{A(n)}g(x_q)
+   =\frac{A(n)+1}{n+1}\int_X g\,d\pi_{A(n)} .
+\end{equation}
+Taking \(g=1\) identifies the prefactor with \(\pi_n(C)\).
+Taking \(g(x)=x(0)\) counts the total length of these runs and gives
+\begin{equation}\label{eq:lg-endpoint}
+ 1\leq \int_C r(x)(0)\,d\pi_n(x)
+    =\frac{T(A(n)+1)}{n+1}\leq 1+\frac1{n+1}.
+\end{equation}
+Indeed \(T(A(n)+1)>n\), while
+\(T(A(n)+1)=T(A(n))+K_{A(n)}\leq n+2\).
+
+\begin{lemma}[A law fixed by the run derivative]\label{lem:lg-law}
+Under \eqref{eq:lg-obstruction} there is a Borel probability
+\(\eta\) on \(X\) such that
+\begin{equation}\label{eq:lg-law}
+ \eta(X_K)=1,\qquad S_*\eta=\eta,\qquad
+ r_*(\eta|_C)=\tfrac23\eta,\qquad
+ \int_X\Psi_L\,d\eta\leq B\quad(L\in\mathcal L).
+\end{equation}
+Here \(\eta|_C\) denotes restriction without normalization.
+\end{lemma}
+
+\begin{proof}
+Call a weak limit of \(\pi_{n_j}\), with \(n_j\to\infty\), a
+\emph{prefix law}. Such laws exist by weak compactness of the
+probabilities on the compact metric space \(X\). Here one can
+see this compactness directly by extracting a subsequence on which
+all cylinder probabilities converge, since there are countably many
+finite windows and patterns. The limits define a finitely additive
+probability on the algebra of clopen sets. Indeed, each clopen set
+is a finite union of cylinders by compactness, and any finite
+collection of these sets can be tested on a single common window.
+A decreasing sequence of clopen sets with empty intersection is
+eventually empty, again by compactness. This gives continuity at the
+empty set, so the probabilities extend to a Borel probability.
+Continuous functions are uniformly approximable by functions
+constant on the cells of a finite window partition. Thus convergence
+on cylinders gives weak convergence. The same argument applies to
+sequences of measures of mass at most one.
+
+We first establish properties shared by every prefix law \(\mu\).
+For each continuous \(g\) we have
+\[
+ \int_X (g\circ S-g)\,d\pi_n
+ =\frac{g(x_{n+1})-g(x_0)}{n+1}\longrightarrow0.
+\]
+This proves \(S_*\mu=\mu\). For any fixed \(m\), we have
+\(x_i\in V_m\) whenever \(i\geq m\). The indicator of \(X\setminus
+V_m\) is continuous, and its \(\pi_n\)-integral is at most
+\(m/(n+1)\). Passing to the limit and intersecting over all \(m\)
+gives \(\mu(X_K)=1\). Finally fix
+\(L\in\mathcal L\). Once \(n_j+1\geq N_L\), \eqref{eq:lg-prefix}
+gives \(\int\Psi_L\,d\pi_{n_j}\leq B\). Continuity of \(\Psi_L\)
+passes this inequality to \(\mu\). Thus the same set
+\(\mathcal L\) works for every prefix law.
+
+We next show that the bounds force zero drift. Put
+\(b_\mu=\int f\,d\mu\) and
+\(a_t=\int\log(2+|F_t|)\,d\mu\). Invariance gives
+\(\int F_t\,d\mu=t b_\mu\). For any real \(P>0\) set \(M=e^P\).
+Since \(|F_t|\leq t\), we have the pointwise estimate
+\[
+ P|F_t|\leq t\log(2+|F_t|)+PM.
+\]
+When \(|F_t|\leq M\) the last term suffices, and for
+\(|F_t|>M\) the logarithm exceeds \(P\). Integration and the
+triangle inequality give, for \(t\geq1\),
+\[
+ a_t\geq P|b_\mu|-\frac{PM}{t}.
+\]
+If \(b_\mu\ne0\), take \(P=(2(B+1)+1)/|b_\mu|\) and fix an
+integer \(k>PM\). Then \(a_t\geq2(B+1)\) for every \(t\geq k\).
+Choose \(L\in\mathcal L\) with \(L>2k\). Since the remaining
+terms are nonnegative,
+\[
+ \int_X\Psi_L\,d\mu=\frac1L\sum_{t=1}^L a_t
+ \geq\frac{L-k}{L}\,2(B+1)>B,
+\]
+a contradiction. Hence every prefix law satisfies
+\begin{equation}\label{eq:lg-drift}
+ \int_X f\,d\mu=0,\qquad \int_X x(0)\,d\mu(x)=\tfrac32 .
+\end{equation}
+Both conclusions have been deduced under
+\eqref{eq:lg-obstruction}. They require no initial hypothesis
+about letter densities in the given sequence.
+
+We now follow the run lengths of the very prefixes that yielded
+\(\mu\). Pass to a further subsequence along which
+\(\pi_{A(n_j)}\) converges weakly to a probability \(\nu\). For
+each \(q\), the inequality \(n_j\geq T(q)\) implies
+\(A(n_j)\geq q\), so \(A(n_j)\to\infty\). This makes \(\nu\)
+another prefix law. In \eqref{eq:lg-parent} the integrand
+\(\mathbf 1_C(g\circ r)\) is continuous and the prefactor tends
+to \(\mu(C)\). We obtain, for every continuous \(g\),
+\[
+ \int_C g(r(x))\,d\mu(x)=\mu(C)\int_X g\,d\nu .
+\]
+For the test \(g(x)=x(0)\) the left side equals one by
+\eqref{eq:lg-endpoint}. In particular \(\mu(C)\geq1/2\), since
+the letter values are at most two. Up to this point the relation
+between the two laws uses only the complete runs in the original
+prefixes and weak convergence. In particular one can normalize the
+restricted measure and recover the parent law uniquely, regardless
+of which further subsequence gave the limit \(\nu\).
+
+The logarithmic bound now determines the normalizing constant.
+Apply \eqref{eq:lg-drift} to the parent law \(\nu\) to obtain
+\(1=\mu(C)\int_X x(0)\,d\nu(x)=(3/2)\mu(C)\). Thus
+\[
+ \mu(C)=\tfrac23,\qquad
+ r_*(\mu|_C)=\tfrac23\nu .
+\]
+In particular the normalized derivative
+\(\partial_r\mu=\mu(C)^{-1}r_*(\mu|_C)\) is well defined and
+is itself a prefix law. The common value of the cut mass is crucial
+when we take averages of such laws.
+
+Start with any prefix law \(\mu_0\), set
+\(\mu_{j+1}=\partial_r\mu_j\), and take a weak limit \(\eta\)
+of a subsequence of
+\[
+ \overline\mu_p=\frac1p\sum_{j=0}^{p-1}\mu_j,\qquad p\to\infty .
+\]
+Each average is shift invariant, gives full mass to \(X_K\), and
+satisfies every bound for \(L\in\mathcal L\). These properties
+pass to \(\eta\) by continuity of the tests used above. Moreover,
+for any continuous \(g\),
+\[
+ \int_C g(r(x))\,d\overline\mu_p(x)
+       -\frac23\int_X g\,d\overline\mu_p
+ =\frac{2}{3p}\left(\int_X g\,d\mu_p-\int_X g\,d\mu_0\right).
+\]
+The right side tends to zero since \(g\) is bounded. Passing to
+the limit on the left proves the remaining identity in
+\eqref{eq:lg-law}. The construction uses genuine prefix laws at
+each step of the derivative orbit. We need only the stated
+properties of their averaged limit \(\eta\), which need not be
+identified with a single prefix law.
+\end{proof}
+
+\subsection{An integer potential with finite logarithmic moment}
+
+The cofinal estimates in Lemma~\ref{lem:lg-law} control a sum
+of logarithms. To use them at many successive run levels we need a
+single measurable function whose differences recover the entire
+cocycle. We obtain it by recording the endpoint of each orbit
+segment together with its signed sum. The logarithmic bound first
+controls escape in the integer coordinate of this joint distribution.
+It then controls the size of a distinguished integer chosen in each
+fiber.
+
+\begin{lemma}[Integer potential]\label{lem:lg-potential}
+Let \(\eta\) be an \(S\)-invariant Borel probability on \(X\)
+with \(\int_X\Psi_L\,d\eta\leq B\) for \(L\) in an unbounded set
+\(\mathcal L\) of positive integers. There is a Borel measurable
+\(H\colon X\to\mathbb Z\) such that
+\begin{equation}\label{eq:lg-potential}
+ H(Sx)-H(x)=f(x)\quad\text{for \(\eta\)-almost every \(x\)},\qquad
+ \int_X\log(2+|H(x)|)\,d\eta(x)<\infty .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Give \(\mathbb Z\) the discrete topology and consider the continuous
+skew product on \(X\times\mathbb Z\) given by
+\[
+ U(x,z)=(Sx,z+f(x)).
+\]
+Let \(\iota(x)=(x,0)\). By addition of successive increments,
+\(U^\ell \iota(x)=(S^\ell x,F_\ell(x))\). For \(L\in\mathcal L\) form
+\[
+ \xi_L=\frac1L\sum_{\ell=1}^L (U^\ell\circ \iota)_*\eta .
+\]
+Its first marginal is exactly \(\eta\), since every term projects
+to \((S^\ell)_*\eta=\eta\). Writing \(q(z)=\log(2+|z|)\), we have
+\begin{equation}\label{eq:lg-skew-moment}
+ \int_{X\times\mathbb Z} q(z)\,d\xi_L(x,z)
+ =\frac1L\sum_{\ell=1}^L\int_X q(F_\ell(x))\,d\eta(x)
+ =\int_X\Psi_L\,d\eta\leq B .
+\end{equation}
+In particular the time indices in the skew average are exactly
+the interval lengths in \eqref{eq:lg-array}.
+
+For each integer \(M\geq1\), the set \(X\times\{-M,\ldots,M\}\) is
+compact, and the mass of its complement under any \(\xi_L\) is
+at most \(B/\log(2+M)\). Thus these probabilities form a tight
+family. We may take a sequence of \(L\)'s in \(\mathcal L\)
+tending to infinity along which \(\xi_L\) converges weakly to a
+probability \(\xi\). To see the compactness directly in this
+setting, restrict \(\xi_L\) to each slice \(X\times\{z\}\) and
+view the restriction as a measure of mass at most one on \(X\).
+By weak compactness on \(X\) and a diagonal extraction we can
+arrange convergence on every slice. For each \(M\), the total
+limiting mass in the displayed compact set then lies between
+\(1-B/\log(2+M)\) and one. The sum of the slice limits therefore
+has mass one. A bounded continuous test can first be integrated
+on the finitely many slices with \(|z|\leq M\). The omitted
+integrals for both the approximating and limiting laws are bounded
+in absolute value by the uniform norm of the test times
+\(B/\log(2+M)\), which proves the asserted weak convergence.
+
+Tests depending only on \(x\) show that the first marginal of
+\(\xi\) is \(\eta\). For any bounded continuous real test \(v\)
+on the product, telescoping gives
+\[
+ \int (v\circ U-v)\,d\xi_L
+  =\frac1L\int_X
+     \bigl(v(U^{L+1}\iota(x))-v(U\iota(x))\bigr)\,d\eta(x).
+\]
+The absolute value is at most \(2\|v\|_\infty/L\).
+Both functions on the left are bounded and continuous, so that
+\(U_*\xi=\xi\). To pass \eqref{eq:lg-skew-moment} to the limit,
+use the bounded continuous tests \(\min\{q(z),m\}\) for positive
+integers \(m\). Each has \(\xi\)-integral at most \(B\).
+Monotone convergence now gives
+\begin{equation}\label{eq:lg-skew-bound}
+ \int_{X\times\mathbb Z}q(z)\,d\xi(x,z)\leq B .
+\end{equation}
+
+Disintegrate \(\xi\) over its first marginal and write
+\(\kappa_x\) for the conditional probability on \(\mathbb Z\).
+For clarity, on this countable fiber one can obtain the conditional
+probabilities by taking, for each \(z\in\mathbb Z\), the
+Radon--Nikodym derivative \(p_z\) of
+\(A\mapsto\xi(A\times\{z\})\) with respect to \(\eta\).
+These measures are dominated by \(\eta\), and their sum is \(\eta\).
+We may therefore take nonnegative Borel versions with
+\(\sum_z p_z(x)=1\) almost everywhere. Where the sum is one put
+\(\kappa_x(\{z\})=p_z(x)\), and on the exceptional null set
+assign unit mass to zero. The resulting probabilities satisfy
+\[
+ \xi(A\times I)=\int_A\kappa_x(I)\,d\eta(x)
+ \qquad(A\subset X\ \text{Borel},\ I\subset\mathbb Z).
+\]
+All the functions \(x\mapsto\kappa_x(I)\) are measurable, being
+countable sums of measurable functions. In particular let
+\(I_j=\{z\in\mathbb Z\mid z\leq j\}\) and \(P_j(x)=\kappa_x(I_j)\).
+
+We check how this entire family of distribution functions changes
+under a shift. Fix \(d\in\{-1,1\}\) and a Borel subset \(A\) of
+\(\{x\mid f(x)=d\}\). The image \(SA\) is Borel, and injectivity
+of \(S\) gives
+\[
+ U^{-1}(SA\times I_j)=A\times I_{j-d}.
+\]
+Using first invariance of \(\eta\) under the invertible \(S\),
+and then invariance of \(\xi\) under \(U\), we obtain
+\[
+ \int_A P_j(Sx)\,d\eta(x)
+   =\xi(SA\times I_j)
+   =\xi(A\times I_{j-d})
+   =\int_A P_{j-d}(x)\,d\eta(x).
+\]
+As \(A\) ranges over all Borel subsets of the level set, these
+equalities force equality of the integrands almost everywhere
+there. Indeed, taking the subset on which one integrand exceeds
+the other by at least \(1/m\) shows that this subset has measure
+zero for every positive integer \(m\), in either order. Combining
+the two level sets and intersecting over the countably many
+thresholds gives
+\begin{equation}\label{eq:lg-shift-cdf}
+ P_j(Sx)=P_{j-f(x)}(x)\qquad\text{for every \(j\in\mathbb Z\)}
+\end{equation}
+on one set of full \(\eta\)-measure. The simultaneous assertion
+allows the threshold to depend on \(x\).
+
+Define the lower median
+\[
+ H(x)=\min\{j\in\mathbb Z\mid P_j(x)\geq\tfrac12\}.
+\]
+The minimum exists since \(P_j(x)\) tends to zero at the negative
+end of \(\mathbb Z\) and to one at the positive end. Also
+\(\{H\leq j\}=\{P_j\geq1/2\}\), which proves measurability.
+By \eqref{eq:lg-shift-cdf} the set of thresholds attaining one
+half or more at \(Sx\) is the translate by \(f(x)\) of the
+corresponding set at \(x\). The least elements thus satisfy
+\(H(Sx)=H(x)+f(x)\) almost everywhere. Choosing the least such
+threshold fixes the choice even if there is a gap between two
+successive atoms with cumulative mass exactly one half in the gap.
+
+It remains to control the size of this particular representative.
+If \(H(x)\geq0\), then
+\(\kappa_x(\{z\mid z\geq H(x)\})=1-P_{H(x)-1}(x)>1/2\).
+If \(H(x)<0\), then
+\(\kappa_x(\{z\mid z\leq H(x)\})=P_{H(x)}(x)\geq1/2\).
+In either case a set of conditional mass at least one half has
+\(|z|\geq |H(x)|\). Since \(q\) is nonnegative and increases
+with absolute value,
+\[
+ \tfrac12 q(H(x))\leq\sum_{z\in\mathbb Z}q(z)\kappa_x(\{z\}).
+\]
+Integrating, interchanging the nonnegative sum and integral, and
+using \eqref{eq:lg-skew-bound} gives
+\[
+ \int_X q(H(x))\,d\eta(x)\leq2B.
+\]
+This proves \eqref{eq:lg-potential}.
+\end{proof}
+
+Apply Lemma~\ref{lem:lg-potential} to the law of
+Lemma~\ref{lem:lg-law}. We shall use only the integrability of
+\(\log(2+|H|)\). In particular, any subsequent cancellation
+involving unbounded displacements must be justified without a
+first moment for \(H\).
+
+To accommodate changes of origin in either direction, fix the set
+\begin{equation}\label{eq:lg-core}
+ X_*=\bigcap_{k\in\mathbb Z}S^{-k}
+   \{x\in X_K\mid H(Sx)-H(x)=f(x)\}.
+\end{equation}
+Since \(S\) is invertible and preserves \(\eta\), this is a Borel,
+\(S\)-invariant set of full measure. By \eqref{eq:lg-law},
+\(\eta(C\cap r^{-1}(X\setminus X_*))=0\) as well. Thus for almost
+every cut, both its row and its parent belong to \(X_*\). On each
+such row the support condition and the cocycle equation hold at
+every integer translate. In particular, for \(x\in X_*\),
+\(k\in\mathbb Z\) and \(\ell\geq1\), telescoping gives
+\[
+ H(S^{k+\ell}x)-H(S^k x)=F_\ell(S^k x).
+\]
+The identity is simultaneous in \(k\), so it remains available
+when the new origin is chosen as a function of the row itself.
+
+\section{Corrected grids and preservation of the full law}
+\label{sec:lg-corrected-grids}
+
+Fix the probability $\eta$ and integer potential $H$ from
+Lemmas~\ref{lem:lg-law} and~\ref{lem:lg-potential}.  We use the convention
+$(Sx)(j)=x(j+1)$ on $X=\{1,2\}^{\mathbb Z}$.  Put
+$C=\{x:x(-1)\ne x(0)\}$ and write $r$ for the complete-run reader.
+Thus
+\[
+ S_*\eta=\eta,\qquad r_*(\eta|_C)=\tfrac23\eta,\qquad
+ H(Sy)-H(y)=2y(0)-3\quad(y\in X_*).
+\]
+Here $X_*$ is the conull set in \eqref{eq:lg-core} on which membership
+in $X_K$ and the cocycle equation hold at every integer translate.
+No row of $X_K$ contains three consecutive equal letters.  Consequently
+almost every row consists of runs of length one or two on both sides
+of the origin.
+
+Our aim is to follow many displacements of a single point through a
+sequence of expansions.  Each expansion requires a choice of its first
+letter.  We retain the information needed to make that choice as part
+of the point, so that all displacements can use the same direction
+bits.  The key probability calculation concerns one expansion.  It
+must transport the entire law, since the choices retained at one step
+enter the next step.
+
+\subsection{Decorated rows and the return to a run start}
+
+Write $[z]_P$ for the remainder in $\{0,\ldots,P-1\}$ of an integer
+$z$ modulo a positive integer $P$.  A decorated row is a pair
+$p=(x,n)$ in $\mathcal Y=X\times\{0,1,\ldots\}$.  The binary digits of
+$n$ form a stack, with the newest bit in the least significant place.
+The depth will be known at each stage, so leading zeros cause no
+ambiguity.  Use the maps and set
+\[
+ T(x,n)=(Sx,n),\qquad \pi(x,n)=x,\qquad \widehat C=\pi^{-1}C.
+\]
+We shall work with probabilities $\rho$ on $\mathcal Y$ satisfying
+\begin{equation}\label{eq:lg-decor-law}
+ \pi_*\rho=\eta,\qquad T_*\rho=\rho .
+\end{equation}
+The initial law $\rho_0$ of $(x,0)$ for $x$ of law $\eta$ has these
+properties.  The first equality concerns the marginal after averaging
+over all stacks.  The stack may be correlated with the row.  The
+second equality allows us to test the shifted row and the unchanged
+stack together.  In particular a bounded test may use one function
+of the row when the low bit is zero and a different function when
+the low bit is one.  Such tests will appear when we expand a row
+and discard its low bit.
+
+For $y\in X$ and $b\in\{0,1\}$, let $E_b(y)$ be the bilateral expansion
+with run lengths $y(j)$, with run zero starting at coordinate zero,
+and with first letter $1+[b+H(y)]_2$.  The letter alternates at each
+run boundary in both directions.  More explicitly, let $A_y(0)=0$
+and define $A_y(j+1)-A_y(j)=y(j)$ for all $j\in\mathbb Z$.  The
+integer interval $[A_y(j),A_y(j+1))$ carries the letter
+$1+[b+H(y)+j]_2$.  These intervals partition $\mathbb Z$.  Once the
+first letter is specified, a fixed output coordinate is determined by
+finitely many input coordinates because every length is positive.
+This proves measurability of $E_b$ by splitting according to the
+measurable initial phase.  At each $y$ satisfying the cocycle,
+$H(Sy)-H(y)$ is odd.  The initial phase therefore flips, and moving
+the origin across the first run gives the identity
+\begin{equation}\label{eq:lg-expand-shift}
+ E_b(Sy)=S^{y(0)}E_b(y).
+\end{equation}
+To check this across the origin, observe that
+$A_{Sy}(j)=A_y(j+1)-y(0)$ for every integer $j$.  The formula holds
+at zero and both sides have the same increments everywhere.  Thus
+run $j$ on the left corresponds exactly to run $j+1$ on the right.
+The parity change of the phase makes their letters agree.  In
+particular, the old run zero occupies the whole interval
+$[-y(0),0)$ after the shift, as required for a complete run on
+the negative side.
+
+At a start $p=(x,n)\in\widehat C$, put
+\[
+ b(x)=[x(0)-1-H(r x)]_2,\qquad Jp=(r x,2n+b(x)).
+\]
+In the opposite direction define
+\[
+ J^{\downarrow}(y,m)=\bigl(E_{[m]_2}(y),\lfloor m/2\rfloor\bigr).
+\]
+On rows with no triples the reader records each complete length at
+a start, and the bit restores the initial letter.  The preceding run
+ends at coordinate $-1$ and has the opposite letter.  Reading
+consecutively to either side thus proves $J^{\downarrow}(Jp)=p$ at every such
+start.  We use the total measurable reader to define $J$ elsewhere.
+
+Define the parent law by
+\[
+ \rho^+=\tfrac32 J_*(\rho|_{\widehat C}).
+\]
+For any measurable $A\subset X$ the projection is given by
+\[
+ \begin{aligned}
+ \rho^+(\pi^{-1} A)
+   &=\tfrac32 \rho\{(x,n):x\in C,\ r x\in A\}\\
+   &=\tfrac32 \eta(C\cap r^{-1}A)=\eta(A).
+ \end{aligned}
+\]
+In particular $\rho^+$ has total mass one.  Here the event defining
+the restriction to starts depends only on the raw row.  This is why
+the first equality of \eqref{eq:lg-decor-law} suffices even though
+the new stack in $Jp$ depends on both components of $p$.
+
+To prove invariance, denote the next start by $Rp$
+for $p\in\widehat C$.  It is $Tp$ if $Tp\in\widehat C$ and $T^2p$
+otherwise, almost surely.  The reader advances by one run and the
+letter at the new start is the opposite one.  The cocycle holds at
+$r x$ for $\rho|_{\widehat C}$-almost every $p$, by the projection
+just computed.  Hence the change of $H(r x)$ is odd as well, leaving
+$b(x)$ unchanged.  It follows that
+\[
+ J(Rp)=T(Jp)\quad\text{for $\rho|_{\widehat C}$-almost every $p$}.
+\]
+
+Here is a direct return calculation which keeps the stack in the test
+function.  For bounded measurable $\phi$ on $\mathcal Y$, set
+$U=\mathbf 1_{\widehat C}\phi$ and
+$W=\mathbf 1_{\widehat C^c}(\phi\circ T)$.  Almost everywhere,
+\[
+ \mathbf 1_{\widehat C}(p)\phi(Rp)
+    = U(Tp)+W(Tp)-W(p),
+\]
+where the left side is taken as zero off $\widehat C$.  Indeed,
+at a start the first two terms on the right select $\phi(Tp)$ or
+$\phi(T^2p)$ according to the length.  Off the starts, $Tp$ is a
+start because a run cannot have length three, and the terms cancel.
+Integrating by \eqref{eq:lg-decor-law} proves preservation of
+$\rho|_{\widehat C}$ under the return.  Applying this to $\phi=g\circ J$
+and using $JR=TJ$ gives
+\[
+ \begin{aligned}
+ \int g\circ T\,d\rho^+
+   &=\tfrac32\int_{\widehat C} g(TJp)\,d\rho(p)
+     =\tfrac32\int_{\widehat C} g(JRp)\,d\rho(p)\\
+   &=\tfrac32\int_{\widehat C} g(Jp)\,d\rho(p)
+     =\int g\,d\rho^+ .
+ \end{aligned}
+\]
+Thus $T_*\rho^+=\rho^+$.  Starting with $\rho_0$ and defining
+$\rho_{i+1}=\rho_i^+$, induction gives \eqref{eq:lg-decor-law} for
+every $\rho_i$.  The stack at level $i$ is supported on
+$\{0,\ldots,2^i-1\}$ since it begins at zero and each ascent takes
+$n$ to $2n+b$ for a bit $b$.
+
+We shall also need the sum over a complete child run.  For a bounded
+measurable $\phi$ define
+\[
+ (\mathcal R\phi)(y,m)=\sum_{j=0}^{y(0)-1}\phi(T^jJ^{\downarrow}(y,m)).
+\]
+Put $V=\mathbf 1_{\widehat C^c}\phi$.  The inverse identity $J^{\downarrow}Jp=p$
+at a start gives
+\[
+ \mathbf 1_{\widehat C}(p)(\mathcal R\phi)(Jp)
+      =\phi(p)+V(Tp)-V(p) \quad\text{$\rho$-almost everywhere}.
+\]
+The second letter contributes precisely when the next site is inside
+the run.  At a non-start the right side vanishes.  Integration yields
+\begin{equation}\label{eq:lg-complete-run-sum}
+ \int \mathcal R\phi\,d\rho^+=\tfrac32\int\phi\,d\rho .
+\end{equation}
+
+\subsection{One corrected edge}
+
+For $P\ge1$ give the decorated row a grid digit $0\le u<P$.  Write
+$\Gamma_P(\rho)$ for the law of $(x,n,u)$ obtained by drawing
+$(x,n)$ with law $\rho$ and adjoining a uniform digit independently.
+For a bounded measurable test $g$ write
+\[
+ G_Pg(x,n)=\sum_{u=0}^{P-1}g(x,n,u),\qquad
+ \int g\,d\Gamma_P(\rho)=\frac1P\int G_Pg\,d\rho .
+\]
+Indeed $\Gamma_P(\rho)$ is the average of the $P$ pushforwards by
+the embeddings $(x,n)\mapsto(x,n,u)$.  Integrating against each
+pushforward and exchanging a finite sum with an integral gives the
+displayed identity.  Only this new digit is sampled independently.
+In particular the choice of the first letter of an expansion still
+depends on the parent row and its stack.
+
+Fix $k\ge1$.  The parent has period $3k$ and the child has period
+$2k$.  A single parent letter occupies $3k$ ticks, whereas its
+expanded run occupies either $2k$ or $4k$.  An origin placed at the
+start of both rows would therefore assign different lengths to
+corresponding intervals.  To correct this, place the parent origin
+at a signed offset $c_k(y)$ from the corresponding run start in child
+ticks.  The next parent origin will be at $2k\,y(0)+c_k(Sy)$ in the
+same child coordinates.  The desired spacing is equivalent to
+\[
+ c_k(Sy)-c_k(y)=3k-2k\,y(0)=-k f(y).
+\]
+The cocycle supplies the solution $c_k(y)=-kH(y)$.  Its integrality
+is essential here, as each endpoint has to be a grid tick.
+
+Given $(y,m,u)$ on the parent grid, set $b=[m]_2$ and
+$n=\lfloor m/2\rfloor$.  Define the descent $D_k$ by Euclidean division
+\begin{equation}\label{eq:lg-grid-descent}
+ \begin{aligned}
+ u-kH(y)&=2kq+w,\qquad 0\le w<2k,\\
+ D_k(y,m,u)&=(S^q E_b(y),n,w).
+ \end{aligned}
+\end{equation}
+In particular $q$ is the floor of the signed quotient, and can be
+negative even at digit zero.  The map is measurable since the shift
+is fixed on each of the countably many measurable branches indexed by
+$q$.  For instance, for $u=0$ and $H(y)=1$ the corrected coordinate
+is $-k$.  This places the origin at digit $k$ in the preceding child
+letter, so $q=-1$ and $w=k$.  The use of a bilateral expansion lets
+the same rule handle all such negative offsets.
+
+\begin{lemma}\label{lem:lg-grid-edge}
+For every probability $\rho$ satisfying \eqref{eq:lg-decor-law} and
+every $k\ge1$,
+\[
+ (D_k)_*\Gamma_{3k}(\rho^+)=\Gamma_{2k}(\rho).
+\]
+\end{lemma}
+
+\begin{proof}
+Take any bounded measurable real test $g$ on the child grid and use
+$\|g\|_\infty$ for its pointwise supremum in absolute value.  For
+$p=(y,m)$ write $J^{\downarrow}(p)=(x,n)$.  Extend the test along the entire
+expanded row by putting, for $j\in\mathbb Z$,
+\[
+ w_p(j)=g\bigl(S^{\lfloor j/(2k)\rfloor}x,n,[j]_{2k}\bigr).
+\]
+The signed primitive of this sequence is
+\[
+ F_p(t)=
+ \begin{cases}
+ \displaystyle\sum_{j=0}^{t-1}w_p(j),&t\ge0,\\[4pt]
+ \displaystyle-\sum_{j=t}^{-1}w_p(j),&t<0 .
+ \end{cases}
+\]
+Thus $F_p(0)=0$ and $F_p(t+1)-F_p(t)=w_p(t)$ for every integer
+$t$, including $-1$.  Writing $c_k(p)=c_k(\pi p)$ for the offset already chosen, form the
+boundary sum
+\[
+ c_k(p)=-kH(y),\qquad Z(p)=F_p(c_k(p)).
+\]
+For each fixed endpoint the sum is a finite combination of measurable
+functions.  Splitting according to the integer $c_k(p)$ proves that
+$Z$ is a finite measurable function.  Its number of summands can be
+as large as $k|H(y)|$, for which we have no first-moment estimate.
+
+For $\rho^+$-almost every $p$ the cocycle holds at $y$ by the
+projection identity.  Set $N=2k\,y(0)$.  The stack is unchanged by
+$T$, so \eqref{eq:lg-expand-shift} gives
+$w_{Tp}(j)=w_p(N+j)$.  In detail, write $j=2k\ell+w$ with
+$0\le w<2k$.  Adding $N$ preserves this remainder and replaces
+$\ell$ by $\ell+y(0)$.  Evaluating the original test at this new
+quotient has exactly the effect of expanding the shifted row and
+then shifting the expansion by $\ell$.  The calculation applies
+also when $\ell<0$.  The two sides of
+\[
+ F_{Tp}(t)=F_p(N+t)-F_p(N)
+\]
+have equal increments and vanish at $t=0$, proving equality also for
+negative $t$.  At the same point the cocycle gives
+\[
+ N+c_k(Tp)=2k\,y(0)-kH(Sy)=3k-kH(y)=3k+c_k(p).
+\]
+Consequently the change of the boundary sum is exactly
+\begin{equation}\label{eq:lg-grid-flux}
+ \begin{aligned}
+ Z(Tp)-Z(p)
+   &= F_p(c_k(p)+3k)-F_p(c_k(p))-F_p(N)\\
+   &= \sum_{u=0}^{3k-1}w_p(c_k(p)+u)-\sum_{j=0}^{N-1}w_p(j)\\
+   &= G_{3k}(g\circ D_k)(p)-\mathcal R(G_{2k}g)(p).
+ \end{aligned}
+\end{equation}
+Indeed, the first sum uses exactly the quotient and remainder in
+\eqref{eq:lg-grid-descent}.  In the second sum the decomposition
+$j=2k\ell+w$, $0\le w<2k$, groups the terms into $y(0)$ complete
+child grids, one at each of the successive letters of the first run.
+In particular,
+\[
+ |Z(Tp)-Z(p)|\le (3k+2k\,y(0))\|g\|_\infty
+                   \le 7k\|g\|_\infty .
+\]
+
+We justify cancellation of the two boundary terms together.  On a
+probability space with a measure-preserving map $T$, suppose $Z$ is
+finite and measurable and $|Z\circ T-Z|$ has an integrable majorant.
+For integers $a\ge1$, put $Z_a=\max(-a,\min(a,Z))$.  Invariance gives
+$\int (Z_a\circ T-Z_a)=0$ since $Z_a$ is bounded.  Clipping the two
+values at the same height is a $1$-Lipschitz operation, so
+\[
+ |Z_a\circ T-Z_a|\le |Z\circ T-Z|.
+\]
+At each point both values are eventually unchanged by clipping.
+Dominated convergence therefore gives $\int (Z\circ T-Z)=0$.
+We apply this argument to $(\mathcal Y,\rho^+,T)$ using the constant
+majorant just obtained.  This step uses the invariance of the entire
+decorated parent law.
+
+Both finite sums in the last line of \eqref{eq:lg-grid-flux} are
+bounded.  Integrating their difference and using
+\eqref{eq:lg-complete-run-sum} now gives
+\[
+ \begin{aligned}
+ \int g\circ D_k\,d\Gamma_{3k}(\rho^+)
+   &=\frac1{3k}\int \mathcal R(G_{2k}g)\,d\rho^+\\
+   &=\frac1{3k}\,\frac32\int G_{2k}g\,d\rho
+     =\int g\,d\Gamma_{2k}(\rho).
+ \end{aligned}
+\]
+Taking indicators proves the asserted identity of laws.  For example,
+take a measurable event $A$ on decorated rows and specify one
+particular output digit $w$.  The probability of obtaining a row
+and stack in $A$ together with this digit is $\rho(A)/(2k)$.  Thus
+the child digit has exactly the uniform distribution required to
+apply the next edge, even jointly with the remaining stack.  This
+conclusion comes from the integral identity and does not require
+the descent to be one-to-one.
+\end{proof}
+
+\subsection{Moving the origin through the tower}
+
+On a grid of period $P$, a physical displacement of $d$ ticks, for
+an integer $d\ge0$, acts by
+\[
+ M_{P,d}(x,n,u)=(S^s x,n,u'),\qquad
+ u+d=Ps+u',\quad 0\le u'<P .
+\]
+For every fixed $u$, the exponent $s=s(u)$ is a deterministic
+nonnegative integer.  Under $\Gamma_P(\rho)$ the raw row after the
+displacement has law $\eta$.  In fact, for any measurable $A\subset X$,
+the probability of seeing a row in $A$ is
+\[
+ \frac1P\sum_{u=0}^{P-1}\rho\{(x,n):S^{s(u)}x\in A\}
+    =\frac1P\sum_{u=0}^{P-1}\eta(S^{-s(u)}A)=\eta(A).
+\]
+We used \eqref{eq:lg-decor-law} for the first equality and shift
+invariance of $\eta$ for the second.  This calculation averages over
+the initial digit without conditioning on the stack.
+
+We check that the same displacement can be used on both sides of a
+corrected edge.  Suppose $y\in X_*$ and write
+$u+d=3ks+u'$ with $0\le u'<3k$.  Since $s\ge0$, iteration of
+\eqref{eq:lg-expand-shift} and summation of the cocycle give
+\[
+ E_b(S^s y)=S^{A_y(s)}E_b(y),\qquad
+ H(S^s y)-H(y)=2A_y(s)-3s.
+\]
+Let $(q,w)$ be the pair in \eqref{eq:lg-grid-descent}, and let
+$(q',w')$ be the corresponding pair for $(S^s y,m,u')$.
+Substitution gives
+\[
+ \begin{aligned}
+ 2kq'+w' &= u+d-3ks-kH(S^s y)\\
+         &= 2kq+w+d-2kA_y(s),\\
+ w+d     &= 2k\bigl(A_y(s)+q'-q\bigr)+w'.
+ \end{aligned}
+\]
+The last line is the Euclidean division of $w+d$, because
+$0\le w'<2k$.  The shift applied to the original expansion on either
+route is therefore $A_y(s)+q'$.  Both routes discard exactly the
+same bit.  We have proved
+\begin{equation}\label{eq:lg-grid-commutation}
+ D_k M_{3k,d}(y,m,u)=M_{2k,d} D_k(y,m,u).
+\end{equation}
+We used $d\ge0$ to iterate the cocycle forwards from $y$.  Both
+recentering quotients $q$ and $q'$ may have either sign.
+
+Fix an integer height $h\ge1$ and index the levels from bottom to top.
+Write
+\[
+ P_i=3^i2^{h-i}\quad(0\le i\le h),\qquad
+ k_i=3^i2^{h-i-1}\quad(0\le i<h).
+\]
+Then $P_{i+1}=3k_i$ and $P_i=2k_i$.  The law at level $i$ is
+$\Gamma_{P_i}(\rho_i)$.  In particular, the probability on the
+common space of starting points is
+\[
+ \lambda_h=\Gamma_{3^h}(\rho_h).
+\]
+A starting point includes a top row, a stack and an initial digit.
+At each lower level all three coordinates will be functions of this
+one random point.
+
+\begin{lemma}\label{lem:lg-grid-tower}
+For each $v\in\{0,\ldots,3^h-1\}$ put $d_v=2^h v$.  On the common
+probability space with law $\lambda_h$ there are measurable rows
+$x_i^{(v)}\in X$, digits $0\le u_i^{(v)}<P_i$, and a single family of
+direction bits $b_i\in\{0,1\}$ common to all paths.  For each fixed
+$i,v$ the row $x_i^{(v)}$ has law $\eta$.  Simultaneously for all
+$v$ and all levels, on a single conull event the following hold.
+\begin{enumerate}
+ \item For $0\le i<h$ the path satisfies
+ \begin{equation}\label{eq:lg-grid-path}
+ \begin{aligned}
+ u_{i+1}^{(v)}-k_iH(x_{i+1}^{(v)})
+     &=2k_i q_i^{(v)}+u_i^{(v)},\\
+ x_i^{(v)}
+     &=S^{q_i^{(v)}} E_{b_i}(x_{i+1}^{(v)})
+ \end{aligned}
+ \end{equation}
+ with signed integers $q_i^{(v)}$.
+ \item All bottom digits are $u_0^{(0)}$, and
+ $x_0^{(v)}=S^v x_0^{(0)}$.  The top digits
+ $u_h^{(v)}=[u_h^{(0)}+2^h v]_{3^h}$ are pairwise distinct.
+ \item Each $x_i^{(v)}$ belongs to $X_*$.  In particular every
+ centered window of every top row occurs as an actual factor of
+ $K$, and the cocycle holds at all integer translates of every row.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Start with a sample $t$ of law $\lambda_h$.  Put $p_h(t)=t$ and
+construct the undisturbed path by
+\[
+ p_i(t)=D_{k_i}p_{i+1}(t)\quad (i=h-1,\ldots,0).
+\]
+Induction downwards using Lemma~\ref{lem:lg-grid-edge} shows that
+$p_i$ has law $\Gamma_{P_i}(\rho_i)$.  Indeed, the induction
+hypothesis supplies $\Gamma_{3k_i}(\rho_i^+)$ at level $i+1$,
+and the lemma gives $\Gamma_{2k_i}(\rho_i)$ one step lower.
+This use of the lemma needs the joint distribution of the row,
+the stack and the digit at each step.  Knowing the row marginal
+alone would leave the choice of phase at the following edge
+undetermined.
+
+Write $p_i=(x_i,n_i,u_i)$, suppressing the dependence on $t$.
+Define the bits and the displaced paths by
+\[
+ b_i=[n_{i+1}]_2,\qquad
+ (x_i^{(v)},n_i,u_i^{(v)})=M_{P_i,d_v}p_i .
+\]
+All maps used here are measurable, and the stack is unchanged by
+each move.  The fixed-digit calculation preceding
+\eqref{eq:lg-grid-commutation} gives the required marginal at every
+$i,v$.  These are individual distribution statements on a common
+space.  They require no independence among the paths or levels.
+
+Since $X_*$ has full $\eta$-measure, the finitely many events
+$x_i\in X_*$ hold simultaneously almost surely.  On their intersection
+each displaced row is an integer translate of such an $x_i$.  Hence
+it too belongs to $X_*$, even though the shift depends on the
+sample.  In particular all signed translates that occur when
+recentering satisfy the required cocycle.  The factor assertion
+follows from membership in $X_K$ by taking the window around the
+origin and using the defining actual occurrences of that window.
+For each edge we can now apply \eqref{eq:lg-grid-commutation} at
+$p_{i+1}$ with $d=d_v$, proving \eqref{eq:lg-grid-path} for the
+same choice of $b_i$ throughout.  Equivalently, moving the initial
+top point and descending gives the same path as descending first
+and moving the resulting point at every level.  In the latter
+description the stack at a given level is visibly the same for
+all displacements, whereas the first letter of an expansion can
+change through the value of $H$ on the displaced parent.
+
+Finally $P_0=2^h$, so the displacement adds exactly $v$ whole bottom
+periods.  At the top $P_h=3^h$, and equality of the digits for
+$v,v'$ would give $3^h\mid 2^h(v-v')$.  Coprimality forces
+$3^h\mid(v-v')$ and the prescribed range gives $v=v'$.  This proves
+all assertions on the same conull event.
+\end{proof}
+
+\section{Local prediction, finite coding, and the contradiction}
+\label{sec:lg-coding}
+
+Continue under the assumption that the logarithmic limit fails.  Keep
+the law \(\eta\) on \(X=\{1,2\}^{\mathbb Z}\) and the integer potential
+\(H\) from Lemmas~\ref{lem:lg-law} and~\ref{lem:lg-potential}.
+We use two features of
+Lemma~\ref{lem:lg-grid-tower} separately.  For each displacement and
+each level the row has law \(\eta\), which will control the cost of a
+record.  For a fixed starting point the displacements share the
+direction bits and the bottom digit, which will make the records
+distinguish the displacements.  The starting point will be chosen
+after averaging the costs.
+
+\subsection{One predictor for all heights}
+
+For \(m\geq0\) write \(W_m(x)=x[-m,m]=(x(-m),\ldots,x(m))\).  We wish to
+recover \(H(x)\) from a window of fixed radius, sending an extra
+integer whenever this recovery fails.  Since large integers will cost
+more to send, the relevant error is the integral of the logarithmic
+weight over the set of mistakes.  Put
+\[
+ Y(x)=\log(2+|H(x)|),\qquad
+ \nu_Y(A)=\int_A Y\,d\eta .
+\]
+The logarithmic integrability of \(H\) makes \(\nu_Y\) a finite measure.
+
+\begin{lemma}\label{lem:lg-predictor}
+There are a nonnegative integer \(R\) and a measurable function
+\(g\colon X\to\mathbb Z\), determined by \(W_R\), such that
+\begin{equation}\label{eq:lg-missed}
+ \int_{\{g\ne H\}}Y\,d\eta\leq \frac{1}{192}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let \(\mathcal A\) be the algebra of events whose membership is
+determined by finitely many coordinates.  It generates the Borel
+sets of \(X\).  Every Borel set \(A\) admits approximations
+\(C\in\mathcal A\) with \(\nu_Y(A\mathbin{\triangle} C)\) arbitrarily
+small.  Indeed, the class of sets with this property contains
+\(\mathcal A\), is closed under complements, and is closed under
+finite unions by subadditivity of the errors.  For a countable union,
+the increasing sequence of finite partial unions approximates the
+whole union in \(\nu_Y\)-measure by finiteness of \(\nu_Y\).  Approximating
+one such partial union proves closure under countable unions.
+
+Choose an integer \(J\geq0\) with \(\nu_Y\{|H|>J\}<1/384\).
+This is possible by continuity from above, since \(H(x)\) is a finite
+integer for every \(x\).  For each integer
+\(-J\leq j\leq J\) choose \(C_j\in\mathcal A\) approximating
+\(\{H=j\}\) so that the sum of the \(2J+1\) errors is less than
+\(1/384\).  The cylinders \(C_j\) may overlap.  Take \(g(x)\)
+to be the least \(j\) for which \(x\in C_j\),
+with value zero if there is no such \(j\).  Outside the union of the
+symmetric differences, a point with \(|H(x)|\leq J\) lies in exactly
+one of these sets, namely \(C_{H(x)}\).  The mismatch set therefore
+has \(\nu_Y\)-measure at most \(1/192\).  The union of the coordinate
+sets used for the \(C_j\) is finite, so it lies in \([-R,R]\) for
+some \(R\).  This gives the required window and measurability.
+\end{proof}
+
+Fix \(g\) and \(R\) from now on.  The predictor can be regarded as a
+table on the \(2^{2R+1}\) possible windows.  The same table will be
+used for every record, so the number of entries in it and the sizes
+of the integers appearing in it do not enter the count.  In
+particular, a mistake will be corrected by specifying the actual
+value of \(H\) directly.  This makes the cost estimate independent
+of how far the prediction lies from that value.
+
+For every positive integer \(n\) put
+\begin{equation}\label{eq:lg-parameters}
+ h=256n,\qquad U=2^n,\qquad m_i=R+i(U+3)\quad(0\leq i\leq h).
+\end{equation}
+The exponential cutoff \(U\) controls both the size of the window
+needed for decoding and the probability of seeing an exceptionally
+large shift.  Indeed, for \(A_n=\{x:|H(x)|>2^n\}\) we have
+\(Y\geq n\log 2\) on \(A_n\).  Hence
+\begin{equation}\label{eq:lg-tail}
+ 0\leq 256n\,\eta(A_n)
+ \leq \frac{256}{\log 2}\int_{A_n}Y\,d\eta
+ \longrightarrow 0 .
+\end{equation}
+Here \(A_n\) decreases to the empty set and \(\nu_Y\) is finite.  The
+integral over the shrinking tail is essential for obtaining a bound
+that tends to zero after multiplication by the height.
+
+\subsection{Corrections and a common starting point}
+
+If the true value is \(w\in\mathbb Z\) and its prediction is
+\(a\in\mathbb Z\), define the correction symbol and its cost by
+\[
+ z(w,a)=
+ \begin{cases}
+  0& w=a,\\
+  w& w\ne a,\ w<0,\\
+  w+1& w\ne a,\ w\geq0,
+ \end{cases}
+ \qquad
+ c(z)=
+ \begin{cases}
+  0&z=0,\\
+  \log 16+2\log(1+|z|)& z\ne0.
+ \end{cases}
+\]
+For fixed \(a\) the symbol determines \(w\).  A negative symbol is
+read unchanged, a positive one is decreased by one, and a zero
+instructs us to use \(a\).  In particular, a missed prediction of
+the value zero is recorded as \(1\).  On a mistake,
+\(1+|z(w,a)|\leq 2+|w|\) and \(16\leq(2+|w|)^4\).  Taking logarithms
+gives
+\begin{equation}\label{eq:lg-symbol-cost}
+ c\bigl(z(H(x),g(x))\bigr)
+ \leq 6Y(x)\mathbf{1}_{\{g\ne H\}}(x).
+\end{equation}
+
+At a query of the row \(x\), use the nonnegative score
+\[
+ Q_n(x)=h\mathbf{1}_{A_n}(x)
+       +48Y(x)\mathbf{1}_{\{g\ne H\}}(x).
+\]
+The score dominates eight times the correction cost by
+\eqref{eq:lg-symbol-cost}.  It is at least \(h\) whenever
+\(|H(x)|>U\), even at a correct prediction.  The two terms serve
+different purposes.  The first will give a deterministic bound on
+every signed recentering quotient in the selected paths. For the second we need only a
+bound on the sum along each selected path, which allows occasional
+large corrections.  By \eqref{eq:lg-missed} and
+\eqref{eq:lg-tail} there is an \(n_0\geq1\) such that, for every
+\(n\geq n_0\),
+\begin{equation}\label{eq:lg-score}
+ \int_X Q_n\,d\eta
+ \leq \frac14+\frac{48}{192}=\frac12.
+\end{equation}
+
+Fix any such \(n\).  Write \(\mathcal D_h=\{0,\ldots,3^h-1\}\).
+For a top point \(t\) with law \(\lambda_h\), let
+\(x_i^{(v)}(t)\) and \(u_i^{(v)}(t)\) be the row and digit at
+level \(i\) after displacement \(2^h v\), as in
+Lemma~\ref{lem:lg-grid-tower}.  The query on the edge from \(i+1\)
+to \(i\) is made at the parent row.  Define the total score of
+the path by
+\[
+ \sigma_v(t)=\sum_{i=0}^{h-1}Q_n\bigl(x_{i+1}^{(v)}(t)\bigr).
+\]
+Each summand is integrable with respect to \(\lambda_h\) and has
+integral \(\int Q_n\,d\eta\).  Summing the marginal identities gives
+\[
+ \int \sum_{v\in\mathcal D_h}\sigma_v(t)\,d\lambda_h(t)
+ =3^h h\int_X Q_n\,d\eta\leq 3^h h/2 .
+\]
+Choose a single \(t\) in the full-measure event of the tower lemma
+at which the sum is at most \(3^h h/2\).  Such a point exists, since
+a strict excess throughout that event would give a strictly larger
+integral.  At this point the paths satisfy \eqref{eq:lg-grid-path}
+and every row belongs to \(X_*\) from \eqref{eq:lg-core}.  The
+direction bits are now fixed by \(t\).  We used the distribution
+of the queries only before making this choice, so we need no
+assertion about their laws conditional on those bits.
+
+Put \(V=\{v\in\mathcal D_h:\sigma_v(t)<h\}\) and henceforth suppress the
+chosen \(t\) in the notation for rows and digits.
+Every excluded displacement contributes at least \(h\), so
+\begin{equation}\label{eq:lg-half}
+ h(3^h-|V|)\leq 3^h h/2,\qquad |V|\geq 3^h/2.
+\end{equation}
+For \(v\in V\) write \(w_i^{(v)}=H(x_{i+1}^{(v)})\) and
+\(z_i^{(v)}=z(w_i^{(v)},g(x_{i+1}^{(v)}))\).  Nonnegativity of
+every summand and the two score bounds imply
+\begin{equation}\label{eq:lg-cheap}
+ |w_i^{(v)}|\leq U,\qquad |z_i^{(v)}|\leq U+1,\qquad
+ \sum_{i=0}^{h-1}c(z_i^{(v)})\leq h/8 .
+\end{equation}
+The strict cutoff on \(\sigma_v\) rules out even one oversized query.
+Thus the same set \(V\) satisfies both the size and the cost
+conditions.  This use of the marginal laws requires no independence
+between levels or between displacements.  Averaging over displacements
+also avoids an estimate for the probability that all \(3^h\) paths
+simultaneously meet a tail bound.
+
+\subsection{Decoding the displacement}
+
+On an edge suppress \(i,v\), and put \(k=k_i\), \(u=u_{i+1}^{(v)}\),
+\(u'=u_i^{(v)}\), \(w=w_i^{(v)}\), and \(q=q_i^{(v)}\).  The
+corrected division reads
+\[
+ u-kw=2kq+u',\qquad 0\leq u<3k,\qquad 0\leq u'<2k .
+\]
+Write \(-w=2a+r\) with \(a=\lfloor-w/2\rfloor\) and \(r\in\{0,1\}\).
+Since \(0\leq u+kr<4k\), the quotient is given by
+\begin{equation}\label{eq:lg-bit}
+ q=a+\beta,\qquad
+ \beta=\left\lfloor\frac{u+kr}{2k}\right\rfloor\in\{0,1\}.
+\end{equation}
+Indeed, \(u-kw=2ka+(u+kr)\), so division of \(u+kr\) by \(2k\)
+leaves exactly the remainder \(u'\).  This calculation applies
+also when \(u-kw\) is negative.  It gives
+\(|q|\leq\lceil |w|/2\rceil+1\leq U+3\)
+on the selected paths.  Storing the bit \(\beta_i^{(v)}\) therefore
+suffices to recover the signed quotient once \(w_i^{(v)}\) is known.
+
+Let \(\mathcal F_K(m)\) be the set of length \(m\) factors
+\((K_j,\ldots,K_{j+m-1})\) with \(j\geq0\), and put
+\(p_K(m)=|\mathcal F_K(m)|\).  Since the displaced top rows lie
+in \(X_K\), each \(W_{m_h}(x_h^{(v)})\) belongs to
+\(\mathcal F_K(2m_h+1)\).  More explicitly, the defining block
+condition for \(X_K\) gives a center \(j\geq m_h\) at which this
+window occurs in \(K\).  Its starting index \(j-m_h\) is
+nonnegative, so the auxiliary extension to negative positions adds
+no words to the dictionary.  Our record is
+\begin{equation}\label{eq:lg-record}
+ v\longmapsto
+ \left(W_{m_h}(x_h^{(v)}),\
+       (\beta_i^{(v)})_{0\leq i<h},\
+       (z_i^{(v)})_{0\leq i<h}\right).
+\end{equation}
+
+\begin{lemma}\label{lem:lg-decoding}
+For the chosen top point the map \eqref{eq:lg-record} is injective
+on \(V\).
+\end{lemma}
+
+\begin{proof}
+Suppose that two records agree.  Starting with the identical windows
+at level \(h\), we descend one edge at a time.  If the parent windows
+of radius \(m_{i+1}\) agree, their radius \(R\) subwindows agree.
+They yield the same prediction.  The common correction symbol then
+gives the same value \(w_i\) in the two paths, and the common bit
+gives the same quotient \(q_i\) by \eqref{eq:lg-bit}.
+
+To see how much of the child row is determined, recall that the
+expansion \(E_{b_i}\) has initial binary phase \([b_i+w_i]_2\).
+The direction \(b_i\) is common to all displacements of \(t\).
+With equal initial phases, equal parent windows of radius \(m\)
+yield equal expanded windows of radius \(m\) about the start of
+run zero.  Indeed, the runs numbered \(0,\ldots,m\) cover positions
+\(0,\ldots,m\), since every run has length at least one.
+The runs numbered \(-1,\ldots,-m\) likewise cover the \(m\)
+positions immediately to the left.  The lengths on both sides and
+the alternating letters are fixed by the window and the phase.
+
+The child row is obtained from this expansion by the shift \(S^{q_i}\).
+For \(|j|\leq m_i\) we have
+\[
+ |j+q_i|\leq m_i+U+3=m_{i+1}.
+\]
+Thus the child windows agree at the required radius \(m_i\).  This
+proves the descending induction and recovers common values of
+\(w_i,q_i\) on every edge without first knowing any parent digit.
+
+Now work upwards.  The bottom digit is common because the displacement
+\(2^h v\) is a multiple of the bottom period \(2^h\).  The division
+identity determines each next digit by
+\[
+ u_{i+1}=u_i+2k_iq_i+k_iw_i .
+\]
+Consequently the top digits coincide.  For displacements \(v,v'\)
+this says \(2^h(v-v')\equiv0\pmod{3^h}\).  Since \(2^h\) and \(3^h\)
+are coprime and \(v,v'\in\mathcal D_h\), we obtain \(v=v'\).
+\end{proof}
+
+The direction bits and the bottom digit enter this argument as
+fixed data for the chosen point.  There is no factor in the count
+for choosing them afresh with each record.  The only binary choices
+in \eqref{eq:lg-record} apart from its top word are the \(h\)
+quotient bits.
+
+\subsection{Counting the possible top words}
+
+The number of letters in the top window grows exponentially with
+\(n\).  A bound that allowed arbitrary binary words of this length
+would be too large.  The self-description of \(K\) gives a polynomial
+bound for the dictionary of actual factors, including factors that
+begin inside a run.
+
+\begin{lemma}\label{lem:lg-actual-factors}
+For \(m\geq1\) put \(q_K(m)=3\lfloor(m+4)/4\rfloor\).  Then
+\[
+ p_K(m)\leq 4p_K(q_K(m)),\qquad p_K(m)\leq 2^{23}m^{12}.
+\]
+\end{lemma}
+
+\begin{proof}
+Each run of \(K\) has length at most two, so every three consecutive
+letters contain a two and have sum at least four.  Applying this to
+successive triples of run lengths gives
+\[
+ T(a+3s)-T(a)=\sum_{j=0}^{3s-1}K_{a+j}\geq 4s
+ \qquad(a,s\geq0).
+\]
+Let a length \(m\) word begin at position \(x\) in run \(a=A(x)\),
+and write \(x=T(a)+r\) with \(r\in\{0,1\}\).  Taking
+\(s=\lfloor(m+4)/4\rfloor=\lceil(m+1)/4\rceil\), we have
+\[
+ T(a+q_K(m))\geq T(a)+m+1\geq x+m .
+\]
+Thus the consecutive runs starting at \(a\) and having lengths
+\(K_a,\ldots,K_{a+q_K(m)-1}\) cover all the required positions.
+The list of lengths is itself a factor of \(K\).  Its alternating
+expansion begins with the letter \(1+(a\bmod 2)\).  After expanding
+the list, delete the first \(r\) letters and take the next \(m\).
+This reconstructs the given word from the list and the two bits
+\(a\bmod2,r\).  Choose one occurrence of each distinct factor of
+length \(m\).  Two of the resulting triples that agree would yield
+identical expanded strings with the same initial deletion, hence
+the same factor.  There are at most four choices of the two bits
+per parent factor.  This gives the first inequality without any
+assumption on the frequency or recurrence of a factor.
+
+For \(1\leq m<24\) the bound \(p_K(m)\leq 2^m\) suffices.  For
+\(m\geq24\),
+\[
+ 1\leq q_K(m)\leq 3m/4+3\leq 7m/8<m .
+\]
+By strong induction, the recurrence therefore gives
+\[
+ p_K(m)\leq 4\cdot 2^{23}q_K(m)^{12}
+ \leq 2^{23}m^{12}\cdot4(7/8)^{12}
+ \leq 2^{23}m^{12},
+\]
+where \(4\cdot 7^{12}<8^{12}\).
+\end{proof}
+
+At the radius in \eqref{eq:lg-parameters} we have
+\[
+ 2m_h+1=2R+1+512n\,2^n+1536n
+ \leq (2R+2049)n\,2^n
+ \quad(n\geq1).
+\]
+Using \(n\leq 2^n\) and Lemma~\ref{lem:lg-actual-factors} we obtain
+\begin{equation}\label{eq:lg-dictionary}
+ p_K\bigl(2[R+256n(2^n+3)]+1\bigr)
+ \leq C_R\,2^{24n},\qquad C_R=2^{23}(2R+2049)^{12}.
+\end{equation}
+In particular, the only dependence on the predictor in this bound
+is through its fixed radius.
+
+\subsection{The finite contradiction}
+
+We collect the consequences of the assumed obstruction in a form
+that involves only finite sets at each height.  For a nonnegative
+integer \(B\) write \(\mathcal Z_B=\{-B,\ldots,B\}\).
+
+\begin{lemma}[Finite coding consequence]\label{lem:lg-certificate}
+If \eqref{eq:lg-obstruction} holds, there are fixed integers
+\(R\geq0\) and \(n_0\geq1\) such that for every \(n\geq n_0\)
+the following holds.  With the parameters in \eqref{eq:lg-parameters},
+the dictionary \(\mathcal F_K(2m_h+1)\) has at most \(C_R2^{24n}\)
+elements.  There are a subset \(V\subseteq\mathcal D_h\) with
+\(2|V|\geq3^h\) and an injection
+\[
+ V\ \longrightarrow\
+ \mathcal F_K(2m_h+1)\times\{0,1\}^h\times \mathcal Z_{U+1}^h
+\]
+such that the integer component \((z_i)_{i=0}^{h-1}\) of every
+image point satisfies \(\sum_{i=0}^{h-1}c(z_i)\leq h/8\).
+\end{lemma}
+
+\begin{proof}
+Choose \(R\) once by Lemma~\ref{lem:lg-predictor} and \(n_0\)
+by \eqref{eq:lg-score}.  For any \(n\geq n_0\) take the common
+point and subset from \eqref{eq:lg-half}.  The map
+\eqref{eq:lg-record} is injective by Lemma~\ref{lem:lg-decoding},
+its last component satisfies \eqref{eq:lg-cheap}, and
+\eqref{eq:lg-dictionary} bounds the size of the dictionary.
+\end{proof}
+
+It remains to show that these finite sets cannot exist for arbitrarily
+large \(n\) at the same \(R\).  A direct count of \(\mathcal Z_{U+1}^h\)
+would discard the bound on the sum of the costs.  Instead, give
+each correction symbol weight \(\omega(z)=\exp(-c(z))\).
+The zero symbol has
+weight one.  For each positive integer \(j\), the two symbols
+of absolute value \(j\) contribute
+\[
+ \omega(j)+\omega(-j)
+ =\frac{1}{8(j+1)^2}
+ \leq\frac18\left(\frac1j-\frac1{j+1}\right).
+\]
+The sum telescopes, giving for every integer \(B\geq0\)
+\[
+ \sum_{z=-B}^{B}\omega(z)
+ \leq \frac98-\frac{1}{8(B+1)}\leq\frac98 .
+\]
+For a fixed top word give each record weight
+\(\prod_{i=0}^{h-1}\omega(z_i)\).  We may sum over the full
+Cartesian product of the two arrays since all weights are positive.
+There are \(2^h\) choices of the binary array.  Expanding the product
+of the \(h\) identical one-coordinate sums counts each integer
+array exactly once.  Thus the total weight available per word is
+\[
+ 2^h\sum_{(z_i)\in \mathcal Z_{U+1}^h}\prod_{i=0}^{h-1}\omega(z_i)
+ =2^h\left(\sum_{z=-U-1}^{U+1}\omega(z)\right)^h
+ \leq (9/4)^h .
+\]
+Every image point of the injection in Lemma~\ref{lem:lg-certificate}
+has weight bounded below by
+\[
+ \exp\left(-\sum_{i=0}^{h-1} c(z_i)\right)
+ \geq \exp(-h/8)\geq(7/8)^h,
+\]
+using \(\exp(-1/8)\geq1-1/8\).  Injectivity allows us to add these lower
+bounds for all the selected displacements.  It follows that
+\[
+ |V|(7/8)^h\leq p_K(2m_h+1)(9/4)^h .
+\]
+Dividing by \(3^h(7/8)^h\) and using \eqref{eq:lg-dictionary} gives
+\begin{equation}\label{eq:lg-count}
+ \frac12\leq\frac{|V|}{3^h}
+ \leq p_K(2m_h+1)(6/7)^h
+ \leq C_R\bigl(2^{24}(6/7)^{256}\bigr)^n .
+\end{equation}
+Since \(2\cdot6^5<7^5\) and \(256=5\cdot51+1\), the right side is at
+most \(C_R\,2^{-27n}\).  This is less than \(1/2\) for all sufficiently
+large \(n\).  Although the chosen point and \(V\) may vary with \(n\),
+\(C_R\) was fixed before \(n\) was chosen.  We have a contradiction.
+
+The assumption used to construct \(\eta\) and \(H\) was precisely the
+failure of the logarithmic assertion, in the form
+\eqref{eq:lg-obstruction}.  We have ruled out that obstruction,
+including the possibility of a different prefix cutoff for every
+length in its unbounded set.  By \eqref{eq:lg-quantifiers} we conclude
+\[
+ \lim_{L\to\infty}\ \limsup_{N\to\infty}
+ \frac1{LN}\sum_{\ell=1}^{L}\sum_{i=0}^{N-1}
+ \log\bigl(2+|D(i+\ell)-D(i)|\bigr)=+\infty .
+\]
+The height parameter \(n\) served only in the finite contradiction.
+The outer limit here runs over all positive integer lengths \(L\).
+
+
+\section{Positive powers and the exact limit contract}
+\label{sec:lg-powers}
+\begin{corollary}\label{cor:lg-powers}
+For every real \(p>0\),
+\[
+ \lim_{L\to\infty}\limsup_{N\to\infty}
+ \frac1{LN}\sum_{\ell=1}^{L}\sum_{i=0}^{N-1}
+ |D(i+\ell)-D(i)|^p=+\infty.
+\]
+For \(p=1\) this is \eqref{eq:intro-first}, with the same word,
+starts, lengths and denominator.
+\end{corollary}
+\begin{proof}
+For every \(u\geq0\) and real \(p>0\),
+\begin{equation}\label{eq:lg-power-comparison}
+ \log(2+u)\leq\log3+\frac{u^p}{p}.
+\end{equation}
+If \(u\leq1\), use \(\log(2+u)\leq\log3\) and \(u^p\geq0\).
+If \(u\geq1\), use \(2+u\leq3u\) and
+\(p\log u=\log(u^p)\leq u^p-1\leq u^p\).
+The additive constant is needed at zero. Averaging exactly \(LN\)
+summands gives, for positive \(L,N\),
+\[
+ B_{G_0}(L,N)\leq\log3+\frac1p B_{u\mapsto u^p}(L,N).
+\]
+Given a real threshold \(R\), apply the finite form of
+Theorem~\ref{thm:om} at \(\log3+R/p\). The same \(L_0\), and every
+corresponding witness \(N\), give \(B_{u\mapsto u^p}(L,N)>R\).
+This proves the full outer limit, including \(p=1\).
+\end{proof}
+
+For any real-valued \(G\) on the nonnegative integers, the exact finite
+statement is
+\begin{equation}\label{eq:lg-finite-contract}
+ \forall R\in\mathbb R\ \exists L_0\geq1\
+ \forall L\geq L_0\ \forall N_0\geq1\
+ \exists N\geq N_0:\quad B_G(L,N)>R.
+\end{equation}
+For fixed \(L\), the sequence in \(N\) is bounded, since it uses only
+\(G(0),\ldots,G(L)\). An upper limit greater than \(R\) gives terms
+above \(R\) arbitrarily far out. Conversely, the finite statement at
+\(R+1\) gives inner upper limits at least \(R+1\) for every sufficiently
+large \(L\). This proves both directions of the equivalence. Allowing
+\(N_0=0\) is equivalent by replacing it with \(\max(1,N_0)\); the
+witness remains positive. No limits are interchanged. The inner lower-limit
+version and a critical moment remain unproved here. None of these interval
+statements determines whether \(D(n)/n\to0\) or claims a solution to
+Keane's half-density question.
+
+\section{Formalization and verification}
+\label{sec:lg-formal}
+The sequence is the original \texttt{Kolakoski.K}, constructed from the
+seed \(122\). Its run identity and uniqueness are proved in
+\texttt{KolakoskiCore}. The discrepancy is \texttt{Kolakoski.D};
+\texttt{D\_counts} identifies it with the two prefix cardinalities after
+conversion to integers. All laws and potentials are constructed inside
+the proof, not assumed at the top level.
+
+\begin{samepage}
+The main declarations in \texttt{Kolakoski.LogMoments} are
+\begin{quote}
+\texttt{logarithmic\_divergence},\\
+\texttt{positive\_power\_divergence},\\
+\texttt{first\_moment\_divergence}.
+\end{quote}
+\end{samepage}
+The first and third have no
+mathematical premise; the second takes a real \(p\) and \(0<p\).
+\texttt{FinalStatementAudit} displays the summation ranges, \(1/(LN)\),
+the inner real \texttt{limsup}, outer \texttt{Tendsto}, all positive
+finite quantifiers and the real exponent. The pointwise comparison is
+\texttt{log\_le\_affine}; the quantifier equivalence is
+\texttt{highPos\_iff\_diverges}. The audit also restates the unchanged
+\texttt{T1\_max}, \texttt{boundedDistancePairing} and
+\texttt{boundedDistancePairingFamily}.
+
+The acceptance run recompiled all 71 project modules from source with
+Lean~4.36.0: 28 frozen baseline modules, three statement and counting
+support modules, and 40 new modules including the audit. Fixed external
+dependencies were reused from a content-pinned cache; no previously
+compiled project module was imported. All 363 requested transitive axiom
+reports were confined to \texttt{propext}, \texttt{Classical.choice},
+and \texttt{Quot.sound}. There are no \texttt{sorry}, \texttt{admit},
+custom axioms or unproved research assumptions in the delivered project.
+This is a fresh project replay with one fixed kernel, not a second-kernel
+verification. The separate verification package retains sources, dependency fingerprints,
+commands, raw compiler logs, axiom reports and a paper--Lean correspondence.
+The historical comparisons and literature checks below are expository;
+neither main proof imports a Cassaigne--Henry complexity theorem.
+
+\appendix
+\section{Two checks on run-length identities}
+\label{app:identities}
+
+\paragraph{A second iterate of the run boundary.}
+Temporarily use the one-based letters \(a_j=K_{j-1}\).
+Run \(j\) has length \(a_j\), carries the symbol
+\((3+(-1)^j)/2\), and ends at position \(T(j)\) in this convention.
+Summing signs over complete runs gives the first identity of
+Hammam~\cite[Proposition~1]{Hammam2018},
+\[
+ E(T(n))=\sum_{j=1}^n(-1)^j a_j.
+\]
+Apply this with \(T(n)\) in place of \(n\) and group the resulting
+alternating sum by complete runs. The two terms of a run of length
+two cancel. A singleton contributes its symbol times the sign at its
+last position. Consequently
+\[
+ E(T^2(n))=
+ \sum_{j=1}^n
+ \frac{1-(-1)^{a_j}}2\,\frac{3+(-1)^j}{2}\,(-1)^{T(j)} .
+\]
+The second identity in the cited proposition prints a plus sign in
+the first numerator. With that sign the right side at \(n=1\) is
+zero, whereas \(E(T^2(1))=-1\). The formula above selects precisely
+the singleton runs.
+
+\paragraph{The length of an appended block.}
+In Della Corte's block construction~\cite[p.~40,
+equations~(26)--(27)]{DellaCorte2021}, let \(u_k=u_{k-1}b_k\) be
+the prefix obtained by integrating \(u_{k-1}\). Then
+\[
+ \frac{|u_k|}{|u_{k-1}|}=1+f_{u_{k-1}}(2),\qquad
+ \frac{|b_k|}{|u_{k-1}|}=f_{u_{k-1}}(2),
+\]
+where \(f_w(2)\) is the proportion of twos in \(w\).
+Indeed, \(|u_k|=T(|u_{k-1}|)\). The expression with the extra \(1\)
+counts the whole new prefix. For the appended block alone one must
+subtract the old prefix length. Both checks follow directly from the
+run decomposition in Section~\ref{sec:local}.
+
+\section{Integer estimates in the Lean proof}
+\label{app:lean-local}
+
+The formal proof of Section~\ref{sec:local} uses the same parameters
+\eqref{eq:lc-scale}--\eqref{eq:lc-parameters}. We describe how it
+counts records and compares levels using only integers.
+
+\paragraph{Recovering the run phase.}
+It suffices to impose \eqref{eq:lc-flat} on the smaller intervals
+\([\alpha_j-R_*,\beta_j+R_*]\). At an exceptional level the last
+component of \eqref{eq:lc-record} stores
+\(1+(E(t_k(x))\bmod(m+1))\), with zero reserved for the blank.
+If two such nonzero entries coincide, their excesses coincide because
+they differ by at most \(m\). For two blanks, each small window lies
+inside the other large window since the centres differ by less than
+\(3^h\). The two stable minima therefore agree. Equal small words
+give equal values of \(g_R\), and hence equal excesses in this case
+as well. The phase and the next word follow as in the proof of
+Lemma~\ref{lem:lc-code}, giving \eqref{eq:lc-divisibility}.
+
+\paragraph{Counting records.}
+Set \(p=2^{m+2}\), \(k=h/q^2\), and assign weight \(p\) to a blank
+and weight one to each other symbol. The sum of the products of the
+weights over all correction strings is \((p+m+1)^h\). A string with
+at most \(k\) nonblank symbols has weight at least \(p^{h-k}\).
+Since \(4(m+1)\leq p\), the number \(S\) of such strings satisfies
+\(4^h S\leq5^h p^k\).
+Here \(2R+2\leq k\) and \(4(m+3)\leq q^2\), so
+\(2R+2+(m+2)k\leq h/4\).
+Including the top word and offsets, the number \(P\) of records
+satisfies
+\[
+ 4^h\cdot2P\leq 2^{2R+2+(m+2)k}10^h
+ \leq 2^{h/4}10^h<12^h,
+\]
+where the last step uses \(2\cdot10^4<12^4\).
+
+\paragraph{Comparing levels.}
+Set \(w_r=2^r3^{H-r}\) and \(V_i=\sum_{r<H}w_r\#X_{r,i}\).
+Iteration of the width estimates from \eqref{eq:lc-clock} gives
+\[
+ 3^H(B-m)\leq w_r \omega_r\leq3^H(B+m),\qquad
+ w_{r+d}v_d\leq(m+1)w_r
+\]
+for the descendant count \(v_d\) of Lemma~\ref{lem:lc-descendants}.
+Multiplying the count of exceptional levels in each group by its last
+weight \(w_{j+h}\), then summing over groups, gives
+\[
+ 3^H(B-m)H<4(m+1)q^2V_i,\qquad
+ \sum_{i<s}V_i\leq H3^H(B+m)m .
+\]
+The second bound counts at most \(m\) changes per centre. Since
+\(H\geq m+1\), we have \(B\geq3m\) and \(B+m\leq2(B-m)\).
+The two bounds contradict \(s=8m(m+1)q^2\).
+
+\paragraph{Prefix counts.}
+A triple \((j,k,u)\) with \(u=T^j(a)-R_*+k\) recovers its root as
+\(A^j(u+R_*-k)\). Put \(P_0=(H+1)(L+1)\). For every \(N\),
+\[
+ N<2^H P_0 C_{m,L}(N)+2^H(R_*+1)+L .
+\]
+Indeed, otherwise the first \(P_0 C_{m,L}(N)+1\) roots from \(R_*\)
+onwards all arise from at most \(P_0 C_{m,L}(N)\) triples.
+Using \(C_{m,L}(N)\leq C_{M,L}(N)\) gives \eqref{eq:lc-density}.
+For Corollary~\ref{cor:pairing}, an involution exchanges each matched pair
+and fixes unmatched sites. For a matching chosen separately on each
+prefix, extend that involution by the identity outside the prefix.
+
+
+\section*{Use of artificial intelligence}
+OpenAI's ChatGPT Pro assisted with mathematical exploration, literature
+checking, proof drafting, Lean development, debugging and manuscript
+preparation. Agent judgments and finite sanity checks are not proof
+certificates. The formal conclusions were checked by a fresh project
+replay in Lean~4.36.0 and a transitive axiom audit.
+No independent human review is claimed.
+
+\begin{thebibliography}{9}
+
+\bibitem{CassaigneHenry2026}
+J.~Cassaigne and R.~Henry,
+\emph{The complexity of smooth words over binary alphabets},
+\href{https://arxiv.org/abs/2603.10733v6}{arXiv:2603.10733v6}
+(2026).
+\href{https://arxiv.org/pdf/2603.10733v6}{PDF} and
+\href{https://arxiv.org/html/2603.10733v6}{HTML}.
+
+\bibitem{DellaCorte2021}
+A.~Della Corte,
+Kolakoski sequence: links between recurrence, symmetry and limit density,
+\emph{Open J. Discrete Appl. Math.} \textbf{4} (2021), no.~1, 29--44.
+\href{https://doi.org/10.30538/psrp-odam2021.0052}{doi:10.30538/psrp-odam2021.0052}.
+Preprint \href{https://arxiv.org/abs/2002.08306v7}{arXiv:2002.08306v7}.
+
+\bibitem{Hammam2018}
+A.~Hammam,
+A necessary condition for the existence of the asymptotic density in
+Kolakoski sequence,
+\emph{Turkish J. Anal. Number Theory} \textbf{6} (2018), no.~2, 57--60.
+\href{https://doi.org/10.12691/tjant-6-2-5}{doi:10.12691/tjant-6-2-5}.
+\href{https://pubs.sciepub.com/tjant/6/2/5/index.html}{Full text}.
+
+\end{thebibliography}
+\end{document}
