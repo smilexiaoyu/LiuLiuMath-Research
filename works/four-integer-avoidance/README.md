@@ -2,6 +2,8 @@
 
 **Chunqing Liu, Chuyu Liu**
 
+[Hexagon preprint 2612.04047v1](https://hexagonmath.org/2612.04047v1)
+
 An additive square consists of two adjacent nonempty blocks with the same
 length and sum. The frozen R29 release proves that an infinite word avoiding
 all additive squares exists on the positive integers

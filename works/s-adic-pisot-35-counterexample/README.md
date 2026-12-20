@@ -2,6 +2,8 @@
 
 **Chunqing Liu and Chuyu Liu**
 
+[Hexagon preprint 2612.04955v1](https://hexagonmath.org/2612.04955v1)
+
 ## Result
 
 For the original [Berthé–Steiner–Thuswaldner Conjecture 3.5](https://doi.org/10.5802/aif.3273), the binary example gives positive-measure overlap of distinct Rauzy subtile translates. It uses the original allowance of an infinite substitution set and balance of the initial language. It does not refute the PRICE or finite-substitution-set versions.

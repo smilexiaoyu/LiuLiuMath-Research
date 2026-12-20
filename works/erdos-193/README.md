@@ -2,6 +2,8 @@
 
 **Chunqing Liu, Chuyu Liu**
 
+[Hexagon preprint 2612.04542v1](https://hexagonmath.org/2612.04542v1)
+
 There is an infinite walk in the integer lattice Z³ with distinct vertices
 and no collinear triple using five fixed step vectors. Three fixed step
 vectors cannot suffice, so this release establishes **4 ≤ s* ≤ 5** for the

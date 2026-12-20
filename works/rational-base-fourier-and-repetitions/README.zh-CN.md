@@ -4,6 +4,8 @@
 
 **Chunqing Liu、Chuyu Liu**
 
+[Hexagon 预印本 2612.04597v1](https://hexagonmath.org/2612.04597v1)
+
 对于互素整数 $p>q\ge2$，以 $s(n)$ 表示非负整数 $n$ 在有理底数 $p/q$ 下的数字和。论文证明：
 
 - **统一傅里叶消去（定理 1.1）**：当 $\omega^{p-q}\ne1$ 时，$\omega^{s(n)}e^{2\pi i\theta n}$ 在长度为 $L$ 的区间上的和有 $O_{p,q}(L^{1-c_{p,q}|1-\omega^{p-q}|^2})$ 上界，统一适用于任意区间起点和实频率 $\theta$。排除的情形恰好是加性字符共振。

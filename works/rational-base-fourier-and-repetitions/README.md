@@ -4,6 +4,8 @@
 
 **Chunqing Liu and Chuyu Liu**
 
+[Hexagon preprint 2612.04597v1](https://hexagonmath.org/2612.04597v1)
+
 For the digit sum $s(n)$ of a nonnegative integer in a coprime rational base $p/q$, $p>q\ge2$, this paper proves:
 
 - **Uniform Fourier cancellation (Theorem 1.1).** If $\omega^{p-q}\ne1$, the sum of $\omega^{s(n)}e^{2\pi i\theta n}$ over an interval of length $L$ is $O_{p,q}(L^{1-c_{p,q}|1-\omega^{p-q}|^2})$, uniformly in the starting point and real frequency $\theta$. The excluded case is an exact additive-character resonance.

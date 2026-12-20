@@ -1,6 +1,8 @@
 # The classical four-letter Rauzy tile is a closed 3-ball
 **Chunqing Liu and Chuyu Liu**
 
+[Hexagon preprint 2612.04493v1](https://hexagonmath.org/2612.04493v1)
+
 For the substitution **1 → 12, 2 → 13, 3 → 14, 4 → 1**, the central Rauzy tile
 is homeomorphic to the closed unit ball in three dimensions. This statement
 concerns the classical Tetranacci substitution, not arbitrary four-letter
