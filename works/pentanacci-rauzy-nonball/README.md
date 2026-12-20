@@ -2,6 +2,8 @@
 
 **Chunqing Liu and Chuyu Liu**
 
+[Hexagon preprint 2612.04990v1](https://hexagonmath.org/2612.04990v1)
+
 For the classical substitution 1 → 12, 2 → 13, 3 → 14, 4 → 15, 5 → 1,
 we give an explicit boundary point of the **original central Rauzy tile**
 where every sufficiently small ambient open neighborhood has disconnected
