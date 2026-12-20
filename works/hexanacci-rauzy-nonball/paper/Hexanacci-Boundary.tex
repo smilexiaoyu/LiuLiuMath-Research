@@ -1,0 +1,477 @@
+% English manuscript and LaTeX: CC BY 4.0.
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xurl}
+\usepackage[hidelinks,hypertexnames=false]{hyperref}
+\pdfgentounicode=1
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathbb F}
+\newcommand{\B}{\overline{\mathbb B}^{\,5}}
+\newcommand{\I}{\operatorname{int}}
+\newcommand{\Par}{\operatorname{Par}}
+\newcommand{\id}[1]{\nolinkurl{#1}}
+\newcommand{\low}[1]{\left\lVert #1\right\rVert_1}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}{Lemma}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\title{The Boundary of the Hexanacci Rauzy Tile Is Not a Four-Sphere}
+\author{Chunqing Liu \and Chuyu Liu}
+\date{}
+\hypersetup{pdftitle={The Boundary of the Hexanacci Rauzy Tile Is Not a Four-Sphere},
+  pdfauthor={Chunqing Liu and Chuyu Liu}}
+\begin{document}
+\maketitle
+\begin{abstract}
+The boundary of the classical Hexanacci central Rauzy tile is not
+homeomorphic to \(S^4\). At an explicit boundary point, two separated
+parts of the tile's interior and the exterior all accumulate. An exact
+integer certificate shows that the point has just two infinite addresses
+and that the corresponding depth-six cylinders cannot be joined near the
+point inside the tile's interior. We use the naturality of Čech--Alexander
+duality to show that the boundary has no four-dimensional manifold chart
+there, without assuming local flatness. The same witness rules out a
+closed five-ball neighborhood in the tile by invariance of domain.
+Lean~4.36.0 verifies the non-spherical boundary conclusion by a
+separate integral-homology argument, as well as the original local
+separation and non-ball conclusion.
+\end{abstract}
+
+\noindent\textbf{Keywords.}
+Rauzy fractal; Hexanacci substitution; local separation; Alexander duality.
+\par\noindent\textbf{MSC 2020.} 28A80; 37B10, 55M05.
+
+\smallskip
+The classical Tetranacci central tile is a closed three-ball~\cite{Tet}.
+In the next order, the Pentanacci tile is not a closed four-ball~\cite{Pent}.
+Here we treat the Hexanacci tile. The interior-chain argument follows the
+Pentanacci construction but uses a new explicit point and its own integer
+certificate. The point of the boundary argument is that the two interior
+parts and the exterior stay separated when neighborhoods are enlarged inside
+a fixed neighborhood. The non-ball assertion alone does not prove this
+boundary conclusion.
+
+\section{The original tile and the witness}
+The classical substitution is
+\[
+1\mapsto 12,\quad 2\mapsto13,\quad 3\mapsto14,\quad
+4\mapsto15,\quad5\mapsto16,\quad6\mapsto1.
+\]
+Let \(u=\lim_m\sigma^m(1)\) and let \(\Par\) denote the column vector of
+letter counts. Set \(\sum_{i=1}^6\rho^i=1\), where \(1/2<\rho<1\), and put
+\[
+ \beta=\rho^{-1},\quad r=(\rho,\ldots,\rho^6),\quad
+ E=\{c\in\R^6:\textstyle\sum_i c_i=0\},\qquad
+ Pc=c-(\textstyle\sum_i c_i)r.
+\]
+In the usual central Rauzy tile construction~\cite{Rauzy,ST} the tile is
+the closure of the projected prefixes. Here we work with this literal
+closure and the following point:
+\begin{equation}\label{eq:tile}
+\begin{gathered}
+ K=\overline{\{P\Par(u_{<n}):n\ge0\}},\\
+ b=(-6453,-3253,-1638,-828,-418,-213),\qquad x=\tfrac15Pb .
+\end{gathered}
+\end{equation}
+
+\begin{thm}\label{thm:main}
+The point \(x\) belongs to \(\partial K\). There is an open neighborhood
+\(N\) of \(x\) in \(E\) such that \(U\cap\I K\) is disconnected for every
+open \(U\) with \(x\in U\subseteq N\). No subset of \(K\) containing a
+relative neighborhood of \(x\) in \(K\) is homeomorphic to \(\B\).
+In particular \(K\not\cong\B\).
+\end{thm}
+
+\begin{thm}\label{thm:boundary}
+The ambient boundary \(\partial K\) is not homeomorphic to \(S^4\).
+More precisely, no relative open neighborhood of the marked point \(x\)
+in \(\partial K\) is homeomorphic to an open subset of \(\R^4\).
+\end{thm}
+
+Write \(M c=(\sum_i c_i,c_1,\ldots,c_5)\), \(HP=PM\), and \(v=Pe_1\).
+The characteristic polynomial is \(F_0(X)=X^6-X^5-\cdots-X-1\).
+Since \((X-1)F_0(X)=X^6(X-2)+1\), Rouché's theorem on
+\(|X|=R\) for \(R>1\) just above \(1\) encloses six roots, one of them
+the extraneous root \(1\). The latter is the only possible root of the
+product on \(|X|=1\), as \(|X-2|=1\) there forces \(X=1\). Thus the five
+roots other than \(\beta\) contract. Also \(M\) is unimodular, so \(H\) is
+invertible and \(|\det H|=\rho\). The row
+\(\ell_i=\sum_{j=1}^{7-i}\rho^j\) satisfies \(\ell M=\beta\ell\) and
+\(\ell e_1=1\).
+
+A legal binary stream \(a\) has no six consecutive ones. Its address is
+\(\pi(a)=\sum_{j\ge0}a_jH^jv\); write \(K_w\) for the addresses beginning
+with the finite word \(w\). At each substitution level, the first
+position of the image resets the letter to \(1\) and contributes zero
+to the next prefix count \(M c\), whereas the second increments the
+letter and contributes \(e_1\). Hence the positions in \(\sigma^m(1)\)
+give precisely the legal length-\(m\) digit words, read from the bottom
+level back to the top. Padding by zeros, compactness of the space of
+legal streams and uniform convergence give \(K=\{\pi(a):a\text{ legal}\}\).
+
+\section{Exhausting all addresses of the marked point}
+
+\paragraph{A bounded integer orbit.}
+For a legal \(a\), set \(Z_0=b\) and
+\(Z_{t+1}=M^{-1}(Z_t-5a_te_1)\). The projected difference between \(x\)
+and the first \(t\) digits is \(H^t PZ_t/5\). A bounded orbit therefore
+gives \(\pi(a)=x\). Conversely, if \(\pi(a)=x\), then \(PZ_t\) is five
+times the address of the remaining tail and is bounded. The coordinate
+\(\ell Z_t\) is bounded as well, since
+\(\ell Z_{t+1}=\rho(\ell Z_t-5a_t)\). These two coordinates control the
+entire orbit because \(P\) has one-dimensional kernel along \(r\) and
+\(\ell r\ne0\).
+
+Write \(Z_t=(z_t,\ldots,z_{t+5})\), let \(D\) denote forward shift, and
+set \(F=1-D-\cdots-D^6\). For \(t\ge0\), \((Fz)_t=5a_t\).
+Extend \(z\) by zero to negative indices. On all of \(\Z\) the forcing
+is then bounded in absolute value by
+\(L=\max(5,6\max_i|b_i|)=38718\).
+
+\paragraph{A uniform cap from one dominant coefficient.}
+The integer vector \(Q\) in the companion \id{certificate.json} satisfies
+the following exact convolution checks:
+\[
+  R=262144D^{192}-QF,\qquad
+  \low R=80,\qquad \low Q=560364.
+\]
+Here \(\|\cdot\|_1\) is the sum of absolute coefficients. At an index
+attaining \(T=\max_{t\in\Z}|z_t|\) for a bounded integer orbit the
+identity gives \((262144-80)T\le560364\,L\). In particular
+\[
+                      |z_t|\le B=82790 .
+\]
+The certificate gives the coefficients of \(Q\), not eigenvalue
+approximations; the bound follows just by convolution and the strict
+gap \(262144-80\).
+
+\paragraph{Five necessary integer tests.}
+For a row \(g=(g_1,\ldots,g_6)\), eliminate its first coordinate by
+\[
+ (g z)_t=g_1(Fz)_t+
+          (g_2+g_1,\ldots,g_6+g_1,g_1)\cdot Z_{t+1}.
+\]
+At each of \(k\) repetitions, add the negative and positive parts of
+the first coefficient respectively to \(L_g\) and \(U_g\); let \(T_g\)
+be the absolute row sum of the remaining row. Then
+\(5L_g-BT_g\le g\cdot Z_t\le5U_g+BT_g\) for \(t\ge0\).
+The five rows are \(g=(\sum_i U_i)m-(m\cdot U)(1,\ldots,1)\),
+with the fixed integer vector \(U\) in the certificate and the following masks:
+\begin{center}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+ & \multicolumn{6}{c}{Mask \(m\)} & \(k\)\\
+\midrule
+ 1&1&0&0&0&0&$-1$&144\\
+ 2&0&0&0&0&1&$-1$&216\\
+ 3&1&1&0&0&0&$-1$&144\\
+ 4&1&0&0&0&0&0&144\\
+ 5&1&$-1$&0&0&0&0&144\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Exhaustive finite calculation.}
+Starting at \((b,0)\), store the residual vector and the terminal run of
+ones. Try both digits by the orbit recurrence, discard an illegal run or
+a failed row test, and merge equal states. The independent integer replay
+gives \(36\) reachable states. Repeated deletion of states without an
+outgoing edge leaves \(35\). Only the initial state admits both digits and
+it is never revisited. The two infinite paths are
+\begin{equation}\label{eq:addresses}
+ \mathtt{00111011100010(001110)^\omega},
+ \qquad
+ \mathtt{1110000011100110(001110)^\omega}.
+\end{equation}
+Any address follows the graph, by the bounds above, and any infinite graph
+path is legal and has a bounded orbit. Thus the list is exact at all depths.
+In particular only \(A=K_{\mathtt{001110}}\) and \(B'=K_{\mathtt{111000}}\)
+at depth six contain \(x\). We now explain why this is a topological cut,
+rather than merely a pair of representations.
+
+\section{Why short steps control the actual interior}
+
+Consider the integer strip \(\Lambda=\{z\in\Z^6:0\le\ell z<1\}\).
+Its parent and its inverse branches are
+\[
+ p(z)=Mz-\lfloor\beta\ell z\rfloor e_1,\qquad
+ F_d(z)=M^{-1}(z+de_1),\qquad d=0,1.
+\]
+Only children lying in \(\Lambda\) are allowed. The strip height of a
+child is \(\rho(\ell z+d)\); a zero resets this height below \(\rho\), and
+six successive ones force it to reach \(1\). Thus paths from \(0\) read
+precisely the legal streams. For \(z\in\Lambda\) let \(T_z\) be \(Pz\) plus
+the address values of its allowed inverse paths. The set of paths is
+compact and \(T_z\subset Pz+K\); the zero path is allowed. In particular
+\(T_0=K\), and \(H^mT_z\subseteq T_{p^m(z)}\), with the inclusion in
+the cylinder determined by the parent digits.
+
+\paragraph{The strip cover.}
+The points \(P\Lambda\) are relatively dense: round
+coordinates \(2,\ldots,6\) of a target point and then choose the first
+integer coordinate to put the height in \([0,1)\), using
+\(\ell_1=1\). This changes the target by a bounded amount.
+Approximate \(H^{-m}y\) this way by \(Pz_m\) and use
+\(H^m Pz_m\in T_{p^m(z_m)}\). The ancestors \(p^m(z_m)\) range over a
+finite set, because their projections are bounded by
+\(T_z\subset Pz+K\) and their strip heights are bounded. A subsequence
+and closedness of \(T_z\) give \(E=\bigcup_z T_z\). This family is
+locally finite by the same two bounds. Baire's theorem gives a tile
+with interior and hence \(\I K\ne\varnothing\).
+In any cylinder, follow an address for a longer prefix and then append
+a zero; every legal continuation is then possible. This puts a shrinking
+affine copy of \(K\) in the cylinder near the given point. In particular
+both the cylinders and each \(T_z\) are closures of their interiors.
+
+\paragraph{No strip overlap can reach the interior.}
+Every parent orbit visits finitely many sites, since \(Pp(z)=HPz-dv\) with \(d\in\{0,1\}\)
+and the strip height stays bounded. Write \(s=\sum_i c_i\) and \(u=c_1\).
+For \(J(c)=\sum_i c_i^2-s^2\) one has
+\[
+                   J(F_d c)-J(c)=2(u-s)(u-s+d)\ge0 .
+\]
+Along successive parents \(J\) therefore stabilizes. Equality implies
+\(s=u\) or \(s=u+d\); the child's sum is \(u+d\), so the sums along the
+eventual parent orbit are nonincreasing and stabilize at an integer \(s_*\).
+Eventually all coordinates are in \(\{s_*-1,s_*\}\), by the shift in \(M\).
+If \(s_*\le0\), the nonnegative strip height forces all to be zero.
+If \(s_*\ge1\), all are nonnegative, and \(\ell_1=1\), \(\ell c<1\) force
+the first coordinate to be zero at each sufficiently late step.
+The shift then forces all coordinates to vanish. Thus every parent
+orbit reaches \(0\).
+
+Partition \(K\) by the position of the first zero. These six affine
+copies of \(K\) have volume factors \(\rho,\ldots,\rho^6\), summing to
+one, so they overlap only in sets of measure zero. Iterating the
+partition gives null intersections for distinct equal-depth cylinders.
+Two distinct strip sites reach \(0\) under a common number of parents
+with different digit words. Applying the corresponding power of \(H\)
+therefore gives a null intersection for their strip tiles as well.
+Because each \(T_z\) is the closure of its interior, no \(T_z\) with
+\(z\ne0\) can meet \(\I K\).
+
+\paragraph{Short-step chains.}
+Put \(\nu(c)=\sum_i(c_i)_+-(\sum_i c_i)_+\).
+If \(c\) is a difference between parents, the difference between their
+children is \(F_\delta c\), \(\delta\in\{-1,0,1\}\). The change in \(\nu\) is
+\[
+    \nu(F_\delta c)-\nu(c)
+       =(2u-s+\delta)_+ + s_+-u_+-(u+\delta)_+\ge0.
+\]
+Indeed the two pairs have the same sum, and the integer pair
+\((u,u+\delta)\) minimizes the sum of positive parts since its entries
+differ by at most one. Thus passing to parents preserves shortness
+\(\nu\le1\).
+
+If two depth-\(h\) cylinders contain \(y\in\I K\), follow their addresses
+to depth \(h+m\). Join the two resulting strip sites by rounding the last
+five coordinates along their straight segment, changing one coordinate
+per step, and lift to the strip by the first coordinate. Each step is
+short: a unit change of another coordinate changes the lift by at most
+one. The rounding stays uniformly close to the segment. After application
+of \(H^{h+m}P\), the path thus converges uniformly to \(y\), since each
+endpoint differs from \(y\) by a bounded tail times \(H^{h+m}\).
+Pass each site through \(m\) parents. For large \(m\) all their depth-\(h\)
+tiles contain \(y\), by local finiteness and closedness; their \(h\)-th
+ancestors must be \(0\) since \(y\in\I K\). The successive depth-\(h\)
+sites are still short, giving a chain of actual cylinders containing \(y\).
+This is the geometric input, not a conclusion about a finite
+approximation of the tile.
+
+\section{The depth-six cut and its topological consequence}
+
+For a word \(w\) let \(c(w)\) be its strip site obtained by starting at
+\(0\) and reading its children in order. The two words from
+\eqref{eq:addresses} give
+\begin{equation}\label{eq:carry}
+ c(\mathtt{001110})-c(\mathtt{111000})=(-1,0,1,1,0,-1),
+ \qquad \nu\bigl(c(\mathtt{001110})-c(\mathtt{111000})\bigr)=2 .
+\end{equation}
+For the simultaneous prefixes of lengths \(0,\ldots,6\) the values of
+\(\nu\) are \(0,0,0,1,1,1,2\); the first strict obstruction occurs at
+depth six. This computation is a six-dimensional integer recurrence.
+
+Choose an open \(N\ni x\) avoiding all other depth-six cylinders;
+there are finitely many and they are closed. A point of
+\(A\cap B'\cap N\cap\I K\) would have a short-step chain using only
+\(A\) and \(B'\), contradictory to \eqref{eq:carry}. In particular
+\(x\notin\I K\), so \(x\in\partial K\). Both \(\I A\) and \(\I B'\)
+accumulate at \(x\) because the cylinders are closures of their interiors.
+For any open \(U\) with \(x\in U\subseteq N\), intersecting with \(A\) and
+\(B'\) gives a separation of \(U\cap\I K\) into two nonempty relatively
+closed sets. This is local and does not assert that the whole tile is
+disconnected.
+
+If \(e:\B\to S\subseteq K\) were a homeomorphism and \(S\) contained a
+relative neighborhood of \(x\), choose a small open ball \(D_0\) about
+\(e^{-1}(x)\) with \(e(D_0\cap\B)\subseteq N\).
+The image \(V=e(D_0\cap\I\B)\) is connected, since its domain is convex,
+and is open in \(E\) by invariance of domain~\cite{Brouwer}. Thus
+\(V\subset N\cap\I K\). Its closure contains \(e(D_0\cap\B)\), which
+contains a relative neighborhood of \(x\) in \(K\). The two open
+interiors \(\I A,\I B'\) accumulate at \(x\), so \(V\) meets each of
+them: a point of either interior sufficiently near \(x\) lies in
+\(\overline V\), and that interior is open. This contradicts the
+separation. Taking \(S=K\) completes the proof of Theorem~\ref{thm:main}.
+
+\section{The boundary obstruction}\label{sec:boundary}
+
+\begin{lem}\label{lem:persistent}
+Let \(F\subset\R^{d+1}\) be compact, with \(d\ge2\), and let \(x\in F\).
+Suppose that in some neighborhood \(N\) of \(x\) the complement \(N\setminus
+F\) is partitioned into three relatively clopen sets, each with \(x\) in
+its closure. Then \(F\) has no open \(d\)-manifold chart at \(x\).
+\end{lem}
+
+\begin{proof}
+Work over \(\F_2\). For nested open Euclidean balls \(V\subset U\subset N\)
+centered at \(x\), the inclusion induces a map
+\[
+ \widetilde H_0(V\setminus F)\longrightarrow
+ \widetilde H_0(U\setminus F)
+\]
+of rank at least two. Indeed, choose one point from each of the three
+parts in \(V\). The map from \(U\setminus F\) to the discrete set of
+three labels is continuous. The two differences of point classes, both
+taken relative to the third point, have linearly independent images in
+the reduced \(H_0\) of that label set.
+
+We compute the same map using Čech cohomology. In the ambient
+compactification \(S^{d+1}=\R^{d+1}\cup\{\infty\}\) put
+\(C_U=S^{d+1}\setminus U\) and \(X_U=F\cup C_U\); define \(C_V,X_V\)
+likewise. Both \(X_U\) and \(X_V\) are compact. Alexander duality for
+compact subsets in its Čech version~\cite[Theorem 3.44 and the subsequent
+remark]{Hatcher} identifies
+\(\widetilde H_0(U\setminus F)\) naturally with
+\(\check H^d(X_U)\). Since \(C_U\) is a closed ball, the exact sequence of
+the pair and the quotient property of Čech cohomology for compact
+pairs give
+\[
+  \check H^d(X_U)
+   \cong \check H^d(X_U,C_U)
+   \cong \widetilde{\check H}{}^d(X_U/C_U)
+   \cong \widetilde{\check H}{}^d\bigl(F/(F\setminus U)\bigr).
+\]
+In the last isomorphism the identification of the quotient spaces
+restricts to the identity on \(F\cap U\): the complement is collapsed
+to the basepoint. The first isomorphism uses \(d\ge2\).
+If necessary we take \(U\) small enough that \(F\setminus U\ne\varnothing\);
+under the assumed existence of a chart, \(x\) is not isolated in \(F\).
+Inclusions \(X_U\subset X_V\) and \(C_U\subset C_V\) thus identify the
+original homology map with pullback by the collapse map
+\[
+ F/(F\setminus U)\longrightarrow F/(F\setminus V).
+\]
+This direction of the collapse map is essential: reduced homology of
+the complements is covariant, while cohomology of the compacta is
+contravariant.
+
+If a \(d\)-manifold chart existed at \(x\), choose a relatively open
+set \(W\) in \(F\) containing \(x\), homeomorphic to an open Euclidean
+\(d\)-ball, and contained in \(F\cap U\). Shrink \(V\) so that
+\(F\cap V\subset W\). The collapse map now factors through
+\(F/(F\setminus W)\), which is the one-point compactification of \(W\)
+and hence homeomorphic to \(S^d\). In degree \(d\) the middle reduced
+Čech cohomology group has dimension one. The original map has rank at
+most one, a contradiction.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:boundary}]
+Take \(F=\partial K\) and \(d=4\). The fixed \(N,A,B'\) from the depth-six
+cut partition \(N\setminus F\) into
+\[
+ N\cap\I K\cap A,\qquad N\cap\I K\cap B',
+ \qquad N\setminus K.
+\]
+The first two parts are relatively closed in \(N\cap\I K\) and
+complementary there. Since \(K\) is closed, \(N\cap\I K\) and
+\(N\setminus K\) are complementary relatively clopen subsets of
+\(N\setminus F\). Hence all three parts are relatively clopen. The
+interiors of the two cylinders accumulate at \(x\), and the exterior
+does so because \(x\in\partial K\). Lemma~\ref{lem:persistent} proves
+the assertion. This argument applies even if the boundary embedding
+is wild; it uses neither local flatness nor a claim about the number
+of global complementary components.
+\end{proof}
+
+\section*{Formal verification and reproduction}
+The exact target \eqref{eq:tile} is \id{RauzyNonball.standardFixedTile}
+at \(6\). The \href{https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/6bb189ad1cb8c2ddc6da0f213b1cf10a94a161cb/works/hexanacci-rauzy-nonball/verification}{fixed Lean 4.36.0 sources}
+cover Theorem~\ref{thm:main} and the precise local separation at \(x\).
+The separate boundary package, described in the
+\href{https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/hexanacci-rauzy-nonball/verification-boundary/README.md}{boundary verification notes},
+works on the same \id{standardFixedTile 6}. Its endpoint
+\id{HexanacciBoundary.frontier_not_four_sphere} proves that the
+ambient frontier is not homeomorphic to the unit sphere in
+\(\mathbb R^5\). A second endpoint,
+\id{HexanacciBoundary.frontier_has_point_with_no_four_chart},
+gives an existential non-manifold point of this frontier.
+
+The formal boundary proof converts three persistent complementary
+branches to an obstruction using integral singular homology and
+Mayer--Vietoris. It does not formalize the Čech--Alexander proof in
+Section~\ref{sec:boundary}. The assertion at the specific displayed
+point \(x\) is proved in that section; the Lean local-chart endpoint
+does not name its witness. The boundary source archive is identified
+by SHA-256
+\id{39ed24fb0fd69e2dbd5abc54df5d795cb943fbcc67735ba336d7de94424035f6}.
+
+\smallskip
+\noindent The following names are in \id{RauzyNonball.Hexanacci}:
+\begin{center}
+\small
+\begin{tabular}{@{}p{.40\linewidth}p{.55\linewidth}@{}}\toprule
+Result & Lean declaration\\\midrule
+Both and only the addresses \eqref{eq:addresses} & \id{exactly_two_addresses}\\
+Depth-six columns and carry \eqref{eq:carry} & \id{exact_columns}, \id{carry_vector}\\
+Fixed local separation of two sides & \id{witness_separates}\\
+Boundary point & \id{witness_mem_frontier}\\
+Disconnected local interior & \id{locally_disconnected_interior}\\
+No closed five-ball neighborhood & \id{hexanacci_no_ball_neighborhood}\\
+Tile not homeomorphic to a closed five-ball & \id{hexanacci_not_closed_five_ball}\\\bottomrule
+\end{tabular}
+\end{center}
+The strip-chain theorem is \id{RauzyNonball.Geometry.original_incidenceWalk}.
+In \id{verification/}, \texttt{python3 replay.py} independently regenerates
+the finite graph; \texttt{bootstrap.py} checks the Lean proofs with the
+pinned dependencies. Both sets of formalized conclusions use only
+\id{propext}, \id{Classical.choice}, and \id{Quot.sound}.
+
+\smallskip\noindent\emph{AI use.}
+OpenAI's ChatGPT assisted with preparation and checking of the manuscript
+and with proof development for the boundary obstruction. The scope of
+the Lean verification is stated separately above.
+
+\smallskip\noindent\emph{Licence.}
+The manuscript and its LaTeX source are distributed under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+The external verification sources retain their separate licenses.
+
+\begin{thebibliography}{9}
+\setlength{\itemsep}{0pt}
+\bibitem{Tet} Chunqing Liu and Chuyu Liu,
+\emph{The Tetranacci Rauzy Tile Is a Closed Three-Ball},
+Hexagon, 2026, \href{https://hexagonmath.org/2612.04493v1}{2612.04493v1}.
+\bibitem{Pent} Chunqing Liu and Chuyu Liu,
+\emph{The Pentanacci Rauzy Tile Is Not a Closed Four-Ball},
+Hexagon, 2026, \href{https://hexagonmath.org/2612.04990v1}{2612.04990v1}.
+\bibitem{Rauzy} G. Rauzy, \emph{Nombres algébriques et substitutions},
+Bull. Soc. Math. France \textbf{110} (1982), 147--178.
+\href{https://doi.org/10.24033/bsmf.1957}{doi:10.24033/bsmf.1957}.
+\bibitem{ST} A. Siegel and J. M. Thuswaldner,
+\emph{Topological properties of Rauzy fractals},
+Mém. Soc. Math. Fr. (N.S.) \textbf{118} (2009), 140 pp.
+\href{https://doi.org/10.24033/msmf.430}{doi:10.24033/msmf.430}.
+\bibitem{Brouwer} L. E. J. Brouwer,
+\emph{Beweis der Invarianz des \(n\)-dimensionalen Gebiets},
+Math. Ann. \textbf{71} (1911), 305--313.
+\href{https://doi.org/10.1007/BF01456846}{doi:10.1007/BF01456846}.
+\bibitem{Hatcher} Allen Hatcher, \emph{Algebraic Topology},
+Cambridge University Press, 2002, Sect.~3.3.
+\href{https://pi.math.cornell.edu/~hatcher/AT/ATpage.html}{Author's electronic edition}.
+\end{thebibliography}
+\end{document}
+

@@ -1,6 +1,17 @@
-# The Hexanacci Rauzy tile is not a closed five-ball
+# The boundary of the classical Hexanacci Rauzy tile is not a four-sphere
 
 **Chunqing Liu and Chuyu Liu**
+
+## Boundary update
+
+For the classical Hexanacci central Rauzy tile, the ambient boundary is not homeomorphic to S⁴. The paper identifies an explicit boundary point with no four-dimensional manifold chart. The original non-closed-five-ball result remains below.
+
+- [English paper (PDF)](paper/Hexanacci-Boundary.pdf) · [editable LaTeX](paper/Hexanacci-Boundary.tex)
+- [Lean 4.36.0 boundary verification and reproduction](verification-boundary/README.md) · [中文](README.zh-CN.md)
+
+The formalization proves the boundary is not a four-sphere and that it has a point with no four-dimensional manifold chart, using integral singular homology and Mayer–Vietoris. The paper's Čech–Alexander proof identifies the displayed point specifically; the Lean local-chart endpoint is existential. The paper places the result alongside the [Tetranacci](https://hexagonmath.org/2612.04493v1) and [Pentanacci](https://hexagonmath.org/2612.04990v1) cases.
+
+## Original stand-alone non-ball note
 
 Consider the classical substitution 1 → 12, 2 → 13, 3 → 14, 4 → 15,
 5 → 16, 6 → 1. For its original central Rauzy tile, the point

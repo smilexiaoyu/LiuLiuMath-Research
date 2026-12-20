@@ -1,0 +1,16 @@
+Hexanacci boundary endpoint audit
+Lean 4.36.0 (commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9).
+Actual fresh endpoint check: PASS, process exit status 0.
+Previously verified, pinned compatible dependencies were reused for this
+single-module check; no fresh full-library build is claimed.
+
+HexanacciBoundary.frontier_not_four_sphere
+  transitive axioms: propext, Classical.choice, Quot.sound
+HexanacciBoundary.frontier_has_point_with_no_four_chart
+  transitive axioms: propext, Classical.choice, Quot.sound
+
+First declaration targets frontier (RauzyNonball.standardFixedTile 6)
+homeomorphism to Metric.sphere (0 : EuclideanSpace ℝ (Fin 5)) 1.
+Second declaration gives an existential bad frontier point. It is not
+an explicit-coordinate computed witness claim. No public source includes
+raw process records, machine paths or memory-gate telemetry.
