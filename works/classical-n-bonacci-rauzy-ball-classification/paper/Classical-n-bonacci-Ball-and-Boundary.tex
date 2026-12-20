@@ -1,0 +1,1099 @@
+% English manuscript and source: CC BY 4.0.
+\def\DoNotLoadEpstopdf{1}
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathtools,booktabs,array}
+\usepackage[a4paper,margin=26mm]{geometry}
+\usepackage{xcolor}
+\usepackage[unicode,colorlinks,linkcolor=blue!35!black,citecolor=blue!35!black,urlcolor=blue!35!black]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Ball}{\overline B}
+\newcommand{\intt}{\operatorname{int}}
+\newcommand{\Pop}{\operatorname{ab}}
+\newcommand{\cut}[1]{\operatorname{cut}_{#1}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\nw}{n\text{-bonacci}}
+\allowdisplaybreaks[1]
+\setlength{\emergencystretch}{2em}
+\title[Classical n-bonacci Rauzy tiles]{Closed-Ball and Boundary-Sphere Classification of Classical \(n\)-bonacci Central Rauzy Tiles}
+\author{Chunqing Liu}
+\author{Chuyu Liu}
+\date{}
+\subjclass[2020]{Primary 37B10, 28A80; Secondary 52C23, 55M05}
+\keywords{Rauzy fractal, substitution, self-affine tiling, address fibre, boundary sphere, Alexander duality}
+\hypersetup{pdftitle={Closed-Ball and Boundary-Sphere Classification of Classical n-bonacci Central Rauzy Tiles},pdfauthor={Chunqing Liu and Chuyu Liu}}
+\raggedbottom
+\begin{document}
+
+\begin{abstract}
+For the classical \(n\)-bonacci substitution, the original central Rauzy
+tile is homeomorphic to a closed \((n-1)\)-ball exactly for \(n=2,3,4\).
+Its ambient boundary is homeomorphic to \(S^{n-2}\) for exactly the same
+orders. For each \(n\ge5\) we construct a point approached by two
+separated parts of the interior and by the exterior. The essential
+combinatorial step is to account for every address of that point.
+For \(n\ge10\), a fixed column deletion sends any additional address
+to an additional address at the preceding order; seven exact base
+cases exclude all such addresses. The resulting cut has depth at most
+ten throughout the negative range. Invariance of domain obstructs
+the filled ball, while natural Čech--Alexander duality obstructs
+the boundary sphere, without assuming a locally flat embedding.
+The two classification statements have Lean verification.
+\end{abstract}
+\maketitle
+
+\section{Introduction and statement}\label{sec:intro}
+
+Let \(n\ge2\). On \(\{0,\ldots,n-1\}\), set
+\[
+ \sigma_n(i)=0(i+1)\quad(0\le i<n-1),\qquad
+ \sigma_n(n-1)=0 .
+\]
+Let \(u=\lim_{m\to\infty}\sigma_n^m(0)\) be the one-sided fixed word and let
+\(\Pop(v)\) record the letter counts of a finite word \(v\). Write \(M=M_n\)
+for the incidence matrix in the column convention:
+\[
+ M(c_0,\ldots,c_{n-1})=\left(\sum_{i=0}^{n-1}c_i,c_0,\ldots,c_{n-2}\right).
+\]
+If \(\beta>1\) is the Perron root and \(P\) projects along its eigenline onto
+the sum-zero hyperplane \(S_n\), define
+\begin{equation}\label{eq:K}
+ K_n=\overline{\{P\Pop(u_0\cdots u_{m-1}):m\ge0\}}\subset S_n .
+\end{equation}
+The empty prefix is included. Projection along the same line onto the
+contracting hyperplane instead gives the image of \eqref{eq:K} under a
+linear isomorphism. This choice of coordinates therefore does not affect
+the question.
+
+\begin{theorem}[Closed-ball classification]\label{thm:main}
+Let \(\Ball^d\) denote the usual closed Euclidean unit ball in dimension \(d\).
+For the central tile \eqref{eq:K},
+\[
+ K_n\cong\Ball^{n-1}\quad\Longleftrightarrow\quad n\in\{2,3,4\}.
+\]
+Moreover, for \(n\ge5\), some point of \(K_n\) has no local topological
+chart of dimension \(n-1\), even with boundary.
+\end{theorem}
+
+\begin{theorem}[Boundary-sphere classification]\label{thm:frontier}
+Let \(\partial_{S_n}K_n\) be the ambient boundary in \(S_n\), and give it
+the subspace topology. Then
+\[
+ \partial_{S_n}K_n\cong S^{n-2}\quad\Longleftrightarrow\quad
+ n\in\{2,3,4\}.
+\]
+For every \(n\ge5\), the marked point in the non-ball proof lies on the
+ambient boundary and has no relative open neighborhood homeomorphic to an
+open subset of \(\R^{n-2}\).
+\end{theorem}
+
+The Fibonacci and Tribonacci tiles give the interval and disk at the beginning
+of this family. The Tribonacci construction goes back to Rauzy~\cite{rauzy}:
+Ito and Kimura studied its boundary~\cite{ito}, and the closed-disk conclusion
+is also a special case of Loridant's classification~\cite{loridant}.
+For the Tetranacci tile Durand and Messaoudi constructed a boundary
+automaton and asked about a two-sphere boundary~\cite{durand}. The
+closed-three-ball question for this tile is recorded by Jolivet~\cite{jolivet}.
+A statement about the sphere alone is not a substitute for a statement about
+the filled tile; other three-dimensional self-affine tiles illustrate
+the distinction~\cite{conner}. We use the closed-three-ball theorem for the
+original Tetranacci tile~\cite{tetranacci}; \S\ref{sec:positive} records its
+coordinate identification and the verification boundary.
+
+The new distinction above order four is local. After finding two
+source addresses of a point, one still has to exclude any further source
+that might connect them. Our proof separates this question into two tasks.
+First an integer carry bounds which cylinders can meet through a tile
+interior. Then a separate address argument determines all cylinders
+through the marked point. For \(5\le n\le9\) we verify a complete finite
+residual graph. For \(n\ge10\) we prove a two-address theorem by reducing
+an \emph{arbitrary} infinite address to one of finitely many periodic
+templates at its own order and ruling out additional templates by
+descent. Thus a table of many orders is not the reason the theorem holds
+in all orders.
+
+These are classifications of two specific properties for the classical
+family. They do not classify the full homeomorphism types of the
+non-ball tiles or their non-spherical boundaries. In particular,
+Loridant's examples already show why the number of letters alone
+cannot decide ballness for a varying substitution.
+
+\section{The address model and the positive orders}\label{sec:positive}
+
+Let \(e=e_0\), \(H=PM|_{S_n}\), \(\rho=\beta^{-1}\), and \(d=Pe\).
+The characteristic polynomial is
+\[
+ f_n(t)=t^n-\sum_{i=0}^{n-1}t^i,\qquad
+   (t-1)f_n(t)=1-(2-t)t^n .
+\]
+It follows that all roots other than \(\beta\) have modulus less than one:
+for \(r>1\) sufficiently close to one, \(r^n(2-r)>1\), and Rouch\'e's
+theorem gives \(n\) roots of \((t-1)f_n(t)\) inside \(|t|=r\).
+The only possible point on the unit circle satisfying \(|2-t|=1\)
+is \(t=1\), which is not a root of \(f_n\). Thus \(H\) contracts
+exponentially and \(|\det H|=\rho\). We also have \(\rho+\cdots+\rho^n=1\).
+
+A binary word or stream is called \emph{legal} if it avoids \(1^n\).
+For a finite word \(W\) and a stream \(a\), in both cases ordered from
+low powers to high, use
+\[
+\begin{gathered}
+ C(W)=\sum_{i<|W|}W_iM^i e,\qquad
+ \pi(a)=\sum_{i\ge0}a_iH^i d,\\
+ K[W]=\{\pi(a):a\text{ is legal and begins with }W\}.
+\end{gathered}
+\]
+Uniform convergence makes every cylinder \(K[W]\) compact.
+
+\begin{lemma}[Literal address identification]\label{lem:literal}
+The set \(K_n\) is the set of \(\pi(a)\) over all legal streams, and
+every nonempty cylinder in this model is a subset of the original tile.
+\end{lemma}
+\begin{proof}
+For each \(m\), the count vectors of proper prefixes of \(\sigma_n^m(0)\)
+are exactly the \(C(W)\) with \(W\) legal of length \(m\).
+Indeed, recursively decomposing \(\sigma_n^m(0)\) gives successive blocks
+\(\sigma_n^{m-1}(0),\ldots,\sigma_n^{m-\min(m,n)}(0)\). If \(m<n\),
+there is also the final letter \(m\). A prefix entering block \(k+1\)
+has already traversed the first \(k\) blocks, contributing the top \(k\)
+digits equal to one, then has a zero in position \(m-k-1\) and a legal
+shorter word for the prefix inside the block. The final letter, when
+present, accounts for the word with all \(m\) digits one. This proves
+the assertion by induction. Since the iterates exhaust the fixed word,
+their proper prefixes exhaust the prefixes in \eqref{eq:K}.
+Padded legal words are dense in the compact space of legal streams, and
+\(P C(W)=\pi(W0^\infty)\). Taking closures gives the claim.
+\end{proof}
+
+At \(n=2\), the single multiplier on \(S_2\) is \(-\rho\), with
+\(\rho^2+\rho=1\). In units of \(d\), splitting a legal stream by its
+first return word \(0\) or \(10\) gives the contractions
+\(x\mapsto-\rho x\), \(x\mapsto1+\rho^2x\).
+Their images of \([-1,\beta]\) are \([-1,\rho]\) and \([\rho,\beta]\).
+Uniqueness of the compact fixed set shows that \(K_2\) is a nondegenerate
+closed interval.
+
+At \(n=3\), put \(a=b=1\) in Loridant's theorem for
+\(1\mapsto 1^a2,\ 2\mapsto1^b3,\ 3\mapsto1\)~\cite{loridant}.
+Its hypothesis \(2b-a\le3\) holds. Relabeling the three letters and
+changing only the complementary projection space identifies that tile
+with \eqref{eq:K}. Thus \(K_3\) is a closed disk.
+
+At \(n=4\), the substitution in~\cite{tetranacci} is
+\(1\mapsto12,\ 2\mapsto13,\ 3\mapsto14,\ 4\mapsto1\), exactly our
+substitution after shifting all letter indices by one. Its theorem proves
+the closed ball for the original central tile, not merely for a boundary,
+a finite model, or an auxiliary cell. The frozen classification's
+coordinate bridge explicitly transports the substitution, projection and
+all infinite addresses between the two implementations; its endpoint is
+\texttt{LiuClassification.standard\_four\_ball}. The separate four-letter
+proof is a positive identification, not an inference from failure to find
+a negative cut. This verifies \(K_4\cong\Ball^3\).
+
+\section{A complete source cut forces local separation}\label{sec:geometry}
+
+The geometry below uses a short-step graph on actual columns, not a
+graph inferred from a bounded picture. Write \(z_W=M^{-|W|}C(W)\)
+for the integer corner of \(W\). Put
+\[
+ T_\delta c=M^{-1}(c+\delta e)
+  =(c_1,\ldots,c_{n-1},2c_0-\textstyle\sum_i c_i+\delta),\qquad
+ \nu(c)=\min\{\textstyle\sum_i(c_i)^+,\sum_i(-c_i)^+\}.
+\]
+Thus \(z_{Wa}=T_a z_W\), and a difference of corners evolves by \(T_{a-b}\).
+
+\begin{lemma}[Two monotone carry statistics]\label{lem:mon}
+For integral \(c\) and \(\delta\in\{-1,0,1\}\),
+\[
+ \nu(T_\delta c)\ge\nu(c),\qquad
+ \mathcal E(T_\delta c)-\mathcal E(c)
+ =2(c_0-s)(c_0-s+\delta)\ge0,\quad
+ \mathcal E(c)=\sum_i c_i^2-s^2,\quad s=\sum_i c_i.
+\]
+\end{lemma}
+\begin{proof}
+The new sum is \(c_0+\delta\); expansion proves the energy identity, and
+two integers differing by at most one cannot have strictly opposite signs.
+For \(g(t)=t^+\), use \(\nu(c)=\sum_i g(c_i)-g(s)\).
+The change is \(g(2c_0-s+\delta)+g(s)-g(c_0)-g(c_0+\delta)\).
+The two pairs have the same sum, and their absolute spacings are
+\(|2(c_0-s)+\delta|\ge|\delta|\). Convexity gives the result.
+\end{proof}
+
+\begin{lemma}[Actual interior incidence]\label{lem:inc}
+Every nonempty \(K[W]\) is regular closed in \(S_n\). For every
+\(y\in\intt K_n\) and \(h\ge1\), the graph on the words \(W\) of
+length \(h\) with \(y\in K[W]\), with edges
+\(\nu(z_W-z_{W'})\le1\), is connected.
+\end{lemma}
+\begin{proof}
+Let \(\lambda\) be the positive left eigenvector normalized by
+\(\lambda e=1\), so \(\lambda_i=\sum_{j=1}^{n-i}\rho^j\).
+For the integer strip \(\Gamma=\{z\in\Z^n:0\le\lambda z<1\}\), define
+\[
+ g(z)=Mz-\lfloor\beta\lambda z\rfloor e.
+\]
+The children of \(z\) are precisely the \(T_a z\) that lie in \(\Gamma\)
+with \(a\in\{0,1\}\), since
+\(\lambda T_a z=\rho(\lambda z+a)\). In particular a zero is always
+allowed. Let \(T_z=Pz+\{\pi(a):a\text{ follows strip children from }z\}\).
+These sets are compact and lie in \(Pz+K_n\): a block of \(n\) ones
+would force the height to be at least one. Conversely the height along
+any finite legal word from zero stays below one. In its reversed
+\(\rho\)-expansion, each block of \(n\) digits is bounded by \(1^{n-1}0\),
+and the entire repeated comparison word has value one.
+Consequently \(T_0=K_n\). Bounded \(Pz\) and bounded \(\lambda z\)
+give bounded \(z\), so the \(T_z\) are locally finite.
+
+Every \(z\) reaches zero under \(g\). Its forward orbit has bounded
+projection under the contracting recursion for \(Pg\), bounded height,
+and hence a periodic tail. Along an inverse cycle,
+Lemma~\ref{lem:mon} makes \(\mathcal E\) constant, so
+\(c_0=s\) or \(c_0=s-a\) at each child step.
+The sum \(c_0+a\) cannot decrease, and on the cycle it must stay \(s\).
+The steps therefore rotate the coordinates, each of which is \(s\) or
+\(s-1\). If \(s\le0\), all are nonpositive and the nonnegative height
+forces zero. Otherwise all are nonnegative and the first coordinate
+must be zero because \(\lambda_0=1\) and \(\lambda z<1\).
+Rotation forces all coordinates zero in this case as well.
+Thus \(H^kT_z\) is an actual central cylinder for all sufficiently large
+\(k\), by prepending the child path from zero, using its zero self-loop
+if necessary.
+
+For coverage, lift \(H^{-m}y\) to the hyperplane \(\lambda s=0\),
+round its last \(n-1\) coordinates down to \(k_i\), and use the
+strip point
+\[
+ b(k)=\left(-\left\lfloor\sum_{i=1}^{n-1}\lambda_i k_i\right\rfloor,
+ k_1,\ldots,k_{n-1}\right).
+\]
+Its distance to the lift is uniformly bounded, so \(H^m P b(k)\to y\).
+Reading the \(m\) child steps from \(g^m b(k)\) and then zeros shows
+that \(H^mP b(k)\in T_{g^m b(k)}\). The locally finite union of
+the \(T_z\) is closed and therefore covers \(S_n\).
+Baire's theorem now gives nonempty interior of a \(T_z\), and hence
+of \(K_n\). After any legal prefix, appending a zero permits an
+arbitrary legal tail. Thus each cylinder contains copies of \(K_n\)
+with interiors arbitrarily close to each of its points, proving
+regular closedness.
+
+By splitting at the first zero, \(K_n\) is covered by \(n\)
+affine copies with linear parts \(H,H^2,\ldots,H^n\).
+Their volume ratios sum to \(\rho+\cdots+\rho^n=1\), so different
+copies have measure-zero overlap. Iterate this division \(h\) times.
+The resulting pieces have the same total volume and each determines
+at least \(h\) digits. Grouping by those digits shows that distinct
+depth-\(h\) cylinders have measure-zero overlap. Regular closedness
+then says that neither may meet the other's interior. By using
+a common depth \(k\) for two strip tiles, the same property holds
+for distinct \(T_z\). In particular if \(y\in\intt K_n\), all
+incident environment tiles \(H^hT_z\) have \(g^h z=0\) and
+are original central cylinders.
+
+Finally, suppose two level-\(h\) environment tiles contain \(y\).
+Choose an address of \(y\) in each and follow them \(m\) levels to
+corners \(w,w'\). The centers \(H^{h+m}Pw,H^{h+m}Pw'\)
+tend to \(y\). In the last \(n-1\) coordinates, rounding along the
+line segment between the corners, resolving simultaneous crossings
+one coordinate at a time, gives a grid path. Applying \(b(k)\)
+keeps the path within bounded distance of that segment and gives
+strip steps with \(\nu\le1\). Its projected images at the fine scale
+are uniformly close to \(y\). Every such projected center lies in
+its own fine tile and thus in its ancestor at level \(h\).
+The level-\(h\) tiles meeting sufficiently close to \(y\) actually
+contain \(y\), by local finiteness and closedness. Applying \(g^m\)
+to the fine grid path yields an incident level-\(h\) walk:
+its steps still have \(\nu\le1\) by Lemma~\ref{lem:mon}, read
+backwards. For \(y\in\intt K_n\) each ancestor is central, as already
+shown. This connects the given cylinders.
+\end{proof}
+
+\begin{proposition}[A first-digit cut]\label{prop:cut}
+Suppose the complete set of depth-\(h\) cylinders through a marked
+\(x\in K_n\) contains both first digits, and every pair with different
+first digits satisfies \(\nu(z_W-z_{W'})>1\). Then \(x\) has no
+local \((n-1)\)-manifold chart with or without boundary.
+\end{proposition}
+\begin{proof}
+Let \(F_i\) be the union of the incident depth-\(h\) cylinders with first
+digit \(i\). Choose an open \(N\) about \(x\) disjoint from all
+nonincident cylinders, a finite family. Then
+\(K_n\cap N\subset F_0\cup F_1\).
+By Lemma~\ref{lem:inc}, \(x\) is in the closure of the interior of
+both \(F_i\), while
+\[
+ (\intt K_n)\cap N\cap F_0\cap F_1=\varnothing .
+\]
+Indeed an interior point in the intersection would require an edge
+across the cut in its connected interior incidence graph.
+
+If some subset \(C\subset K_n\) containing a relative neighborhood of
+\(x\) were a closed ball, consider a small relative ball cap at the
+preimage of \(x\), with image in \(N\) and in that neighborhood.
+The cap's intersection with the open ball is connected, nonempty
+and dense in the cap. Invariance of domain~\cite{brouwer} sends this part onto
+a relatively situated ambient open subset of \(\intt K_n\).
+It meets both \(F_i\) because their interiors accumulate at \(x\)
+and the image is dense in a relative cap neighborhood. The last
+display separates it by two disjoint nonempty closed subsets,
+a contradiction. A local chart (including a half-space chart)
+would supply exactly such a closed-ball subset, by taking a
+small closed ball or closed half-ball in its coordinate domain.
+\end{proof}
+
+\section{The first-digit cut at orders five through nine}\label{sec:low}
+
+Suppose \(X\in\Q^n\) is a rational lift of a marked point \(x=PX\).
+For a stream \(w\) write
+\[
+ R_j=M^{-j}(X-C(w_{<j})).
+\]
+A legal \(w\) reaches \(x\) if and only if \((R_j)\) is bounded.
+In one direction, its projected residual is the address of the
+remaining legal tail, and
+\(\lambda R_j=\rho^j\lambda X-\sum_{i<j}\rho^{j-i}w_i\)
+is bounded. Together these bound the full residual. The converse
+follows by multiplying its stable projection by \(H^j\) and taking
+\(j\to\infty\).
+
+For these five orders, take \(X=C(u)+M^{|u|}(I-M^{|v|})^{-1}C(v)\)
+and the positive denominator \(D\) in the table. The resulting marked
+point is \(\pi(uv^\infty)\), with lifts checked by multiplying out
+\(I-M^{|v|}\) in the companion coordinates.
+\begin{center}\small
+\begin{tabular}{@{}ccll@{}}
+\toprule
+\(n\)&\(D\)& head \(u\)& period \(v\)\\
+\midrule
+5&2&\texttt{000011101110001100110}&\texttt{00110}\\
+6&5&\texttt{00111011100010}&\texttt{001110}\\
+7&3&\texttt{0000111111000110}&\texttt{1011100}\\
+8&7&\texttt{0010110010110110101101110001110}&\texttt{00011110}\\
+9&16&\texttt{110000011001100000100111110}&\texttt{01011010}\\
+\bottomrule
+\end{tabular}
+\end{center}
+The complete prefixes at their certified cut depths are:
+\begin{center}\small
+\begin{tabular}{@{}ccll@{}}
+\toprule
+\(n\)&depth \(h\)&first digit zero&first digit one\\
+\midrule
+5&10&\texttt{0000111011}&\texttt{1100100001}\\
+6&6 &\texttt{001110}&\texttt{111000}\\
+7&7 &\texttt{0000111}, \texttt{0010111}&\texttt{1110001}\\
+8&6 &\texttt{001011}&\texttt{101001}\\
+9&8 &\texttt{00011111}&\texttt{11000001}, \texttt{11011001}\\
+\bottomrule
+\end{tabular}
+\end{center}
+Applying the companion carry to every pair with different first
+digits gives \(\nu=2\). In particular the three actual columns in
+the seven-letter and nine-letter rows must not be shortened to a
+selected pair. Counts in this table are columns at the stated depth,
+not counts of all infinite addresses of every singular point.
+
+Here is how the finite certificate establishes completeness rather
+than empirical plausibility. The integer windows \(v_j=DR_j\)
+evolve by \(v_{j+1}=T_{-Dw_j}v_j\). If their first coordinates are
+\(s_j\), a forward shift \(S\) gives
+\begin{equation}\label{eq:lowfilter}
+ (1-S-\cdots-S^n)s_j=Dw_j .
+\end{equation}
+A graph state includes this window and its current run of consecutive
+ones. The candidate graph is not assumed to include every allowed
+edge. For each omitted but run-legal edge, a certified integer linear
+form proves that its successor window cannot lie on a bounded
+continuation, as follows.
+
+Extend \(s_j\) by zero at negative indices and put
+\(f(S)=1-S-\cdots-S^n\). Then
+\(\|fs\|_\infty\le H_0=\max(D,n\|v_0\|_\infty)\).
+The data provide an integer \(q(S)\), a positive integer \(\alpha\)
+and a shift \(m\). If
+\[
+ E=\alpha S^m-qf,\qquad \alpha-\|E\|_1>0,\qquad
+ H_0\|q\|_1\le(\alpha-\|E\|_1)B,
+\]
+the identity \(\alpha S^m s=qfs+Es\), on two-sided sequences,
+bounds every already bounded solution by \(\|s\|_\infty\le B\).
+This uses only integer coefficient sums.
+
+For a row form \(\gamma=(a,g_1,\ldots,g_{n-1})\), use
+\eqref{eq:lowfilter} to remove the first coefficient and advance
+one time step:
+\[
+ \gamma\cdot v_j=aD w_j+(g_1+a,\ldots,g_{n-1}+a,a)\cdot v_{j+1}.
+\]
+After \(k\) steps let \(N_-,N_+\) sum the negative and the positive
+removed coefficients, respectively, and let \(E_r\) be the terminal
+row norm. Then every bounded continuation must satisfy
+\begin{equation}\label{eq:band}
+ DN_- -BE_r\le\gamma\cdot v_j\le DN_+ +BE_r .
+\end{equation}
+The appropriate form and \(k\) are given for each omitted run-legal
+edge, with strict failure of one inequality on the candidate
+\emph{successor}. Thus all legal bounded continuations from \(v_0\)
+remain in the graph. Conversely an infinite path in this graph
+obeys the exact recurrence and is bounded and legal, so reaches \(x\).
+To determine precisely the prefixes with infinite extensions,
+positive-ranked states have only edges to strictly smaller positive
+ranks, while every rank-zero state has a rank-zero successor.
+The rank-zero prefixes at the stated depth are therefore exactly
+the second table. The full exact data and replay are included with
+the manuscript, with checks summarized in Appendix~\ref{app:checks}.
+
+\section{The complete high-order address fibre}\label{sec:high}
+
+For \(n\ge10\) put \(p=n-1\), \(r=2p\), \(L=2n+4\).
+For \(I\subset\{0,\ldots,p-1\}\) let \([I]\) be its length-\(p\)
+indicator word. Define
+\begin{equation}\label{eq:canonical}
+\begin{aligned}
+ U&=0001111\,0^{\,n-7}\,10010111\,0^{\,n-8}\,1110,\\
+ Z&=111100000\,1^{\,n-7}\,01001010\,1^{\,n-10}\,0001,\\
+ V&=\{5,p-3,p-2\},\qquad J=\{0,1,p-1\},\\
+ A&=[V\cup\{4\}][V],\qquad B=[J\cup\{4\}][J].
+\end{aligned}
+\end{equation}
+Both heads have length \(L\). For a cyclic word \(D\) of length \(r\),
+write \(s_{D,t}\) for the rational lift of the period repeated starting
+at phase \(t\). In particular
+\[
+ s_{D,0}=(I-M^r)^{-1}C(D),\qquad
+ s_{D,t+1}=M^{-1}(s_{D,t}-D_t e).
+\]
+Set \(X=C(U)+M^L s_{A,0}\) and \(x_n=PX\).
+All subscript arithmetic on a periodic word is taken modulo its length.
+
+\begin{theorem}[Exactly two addresses]\label{thm:fiber}
+For each \(n\ge10\), the legal address fibre of \(x_n\) consists exactly
+of \(UA^\infty\) and \(ZB^\infty\).
+\end{theorem}
+
+\subsection{Quantifying over an arbitrary infinite address}\label{sec:compare}
+
+Let \(w\) be any legal address reaching \(x_n\).
+Its bounded residuals \(R_j\) were defined above. At time \(L+t\),
+subtract the reference lift and put \(c_t=R_{L+t}-s_{A,t}\).
+This is an integer trajectory: at \(t=0\) it is
+\(M^{-L}(C(U)-C(w_{<L}))\), and its subsequent update is
+\(T_{\delta_t}\) with \(\delta_t=A_t-w_{L+t}\). It is bounded.
+For a comparison period \(D\) with integral displacement
+\(q_t=s_{D,t}-s_{A,t}\), the sequence \(c_t-q_t\) is another bounded
+integer trajectory, with digits \(D_t-w_{L+t}\).
+Lemma~\ref{lem:mon} makes the energy of each such trajectory eventually
+constant. We can use finitely many comparisons simultaneously:
+the starting time may depend on \(w\). A uniform time will be
+derived later, not presumed here.
+
+We use two types of comparison periods:
+\[
+\begin{aligned}
+ D_0(I)&=[I\cup\{4\}][I],          &&|I|=3,\quad4\notin I,\\
+ D_1(I)&=[I\cup\{5\}][I\cup\{3,4\}], &&|I|=2,\quad I\cap\{3,4,5\}=\varnothing .
+\end{aligned}
+\]
+If \(I(t)\) and \(V(t)\) are indicators, put
+\(\Delta=I(t)-V(t)+\varepsilon(t^3-t^4+t^5)\) for type \(\varepsilon\).
+In particular \(\Delta(1)=0\). Write \(g_j=-\Delta_j\) periodically
+modulo \(p\) and set
+\[
+ u_0=p^{-1}\sum_{j=0}^{p-1}jg_j,\qquad u_{t+1}=u_t+g_t .
+\]
+The period sum of \(u_t\) is zero. Then
+\(v_t=(u_t,\ldots,u_{t+p})\) updates by \(T_{g_t}\).
+For type zero \(q_t=v_t\). For type one,
+\(q_t=v_t+y_t\), where, within one full period,
+\[
+ y_4=e_p,\quad
+ y_t=e_{p+4-t}-e_{p+5-t}\quad(5\le t\le p+4),\quad
+ y_{p+5}=-e_0,
+\]
+and \(y_t=0\) at the other phases. Substitution in \(T_\delta\)
+gives the required input \(A_t-D_t\). A periodic solution of this
+affine recursion is unique, because \(I-M^r\) is invertible.
+This proves the formulas and the integrality criterion
+\begin{equation}\label{eq:moment}
+ q_t\in\Z^n\ \text{for every }t
+ \quad\Longleftrightarrow\quad\sum_{i\in I}i\equiv-4\varepsilon\pmod p.
+\end{equation}
+In fact \(\sum jg_j=2p-\sum_{i\in I}i-4\varepsilon\),
+and \(v_t+y_t\) is integral exactly when \(u_0\) is integral.
+
+Let \(x_t=(c_t)_0\), \(S_t=\sum_i(c_t)_i\), and write
+\(h_t=x_t-S_t\), \(k_t=h_t+A_t-w_{L+t}\).
+The difference of the two trajectories for \(w\) and a comparison
+satisfies \((h_t-h'_t)(k_t-k'_t)=0\) at late times, where primes
+refer to the analogous statistics of \(q_t\) with input \(A_t-D_t\).
+The reference \(A\) gives \((h',k')=(0,0)\).
+For an ordinary residue \(j\ne4\pmod p\) we can find a type-zero
+integral comparison with \((h',k')=(0,2A_t-1)\) at that residue.
+If \(j\in V\) take \(I=J\). Otherwise choose a triple
+\(\{j,k,-j-k\}\) modulo \(p\) with no repeated element and excluding
+\(4\). This requires avoiding \(k=j,4,-2j,-j-4\) and the at most
+two solutions of \(2k=-j\), possible because \(p\ge9\).
+Thus \(h_t=0\) at every ordinary late phase. At residue \(4\),
+the type-one comparison \(I=\{p-3,p-1\}\) gives
+\((h',k')=(-1,0)\) and \((1,0)\) in the two halves of the period.
+Together with \((0,0)\), this forces \(k_t=0\) at that residue.
+The assertions about the comparison pairs follow at once by reading
+the first coordinate and sum of \(v_t+y_t\).
+
+The update of the sum and the new last coordinate now gives
+\[
+ \begin{array}{ll}
+ t\ne4\pmod p:&x_t=S_t,\quad x_{t+n}=S_{t+1},\\
+ t=4\pmod p:&S_{t+1}=S_t,\quad x_{t+n}=x_t .
+ \end{array}
+\]
+Combining two ordinary rows gives \(S_{t+p}=S_t\) away from the
+residues \(4,5\). If \(b_m=S_{4+mp}=S_{5+mp}\), the ordinary
+row at \(3+(m-1)p\), the exceptional row at \(4+mp\), and the
+ordinary row at \(5+(m+1)p\) give \(b_{m-1}=b_{m+1}\).
+In particular \(S_t,x_t\) and the digits are eventually \(2p\)-periodic.
+
+Extend the period backwards as a virtual periodic word \(D\) with
+phases measured from \(L\). Write \(e'=b_0-b_1\) with \(b_0,b_1\)
+the eventual values on the even and odd half periods. At residue \(4\)
+the digit equation gives \(e'=A_4-D_4\in\{0,1\}\).
+The differences of the first and second halves of \(D\) at
+residues \(3,4,5\) are \(-e',1-2e',e'\), and zero at the other
+residues; this follows by using
+\(A_t-D_t=S_{t+1}-x_t\) in the displayed updates.
+Summing the same relation over the first half gives
+\(\sum_{j<p}D_j=4-e'\): \(S_p=S_0\), and the only exception
+to \(x_t=S_t\) contributes \(e'\). If \(e'=0\), the common part
+of the halves therefore has size three and avoids \(4\).
+If \(e'=1\), the common part has size two and avoids \(3,4,5\).
+These are precisely \(D_0(I)\) and \(D_1(I)\).
+
+Far enough into the periodic tail, \(R_{L+t}\) and \(s_{D,t}\)
+have the same stable projection. They are rational, and \(P\) is
+injective on \(\Q^n\). Indeed a nonzero Perron eigenvector has a
+ratio of consecutive coordinates equal to \(\beta\), which is
+irrational by the rational-root test. Hence the two residuals agree
+as rational vectors and \(q_t=c_t\) at the late phases.
+This proves that the virtual period of \emph{any} reaching address
+has the type and integral displacement in~\eqref{eq:moment}.
+
+\subsection{A uniform cutoff from the last differing digit}
+
+Write \(\widehat D\) for the virtual stream prolonged to all positions,
+with phase zero at \(L\). The eventual equality of digits with \(w\)
+does not yet give a common bound on how late it starts.
+For a real prefix define \(a_j=\sum_{i<j}w_i\rho^{\,j-i}<1\)
+and for the virtual period define
+\(a_j^\circ=\sum_{i\ge1}\widehat D_{j-i}\rho^i\).
+Every cyclic five-window of either period type contains a zero.
+For type zero this follows because there are only four distinct
+positions modulo \(p\) carrying ones. In type one, a five-window of
+ones would use all five positions \(I\cup\{3,4,5\}\);
+the digits at \(3,4\) and \(5\) are in opposite halves, and
+a five-window crossing a half-period seam cannot use all three.
+Therefore
+\[
+ 1-a_j^\circ\ge1-\sum_{i=1}^5\rho^i>\rho^6 \qquad(n\ge10).
+\]
+Also \(0<\rho^L\lambda X<\rho^3\). To see this, subtract the
+backward periodic expansion of \(A\) from the reversed prefix \(U\),
+padded by zeros. The first strict difference is \(0111\) versus
+\(0110\) when \(n\ge11\), and \(0111001\) versus \(0111000\)
+when \(n=10\). Each remaining admissible tail has discounted
+value at most one; these particular tails have value strictly
+less than one, since they are finite or have a zero in every
+five-window. The first difference gives positivity, and the
+common first three digits give the strict upper bound.
+
+If \(j\) is the last place where \(w_j\ne\widehat D_j\), the
+future projections at \(j+1\) agree, so again the rational
+residuals at that position agree. The relation
+\(\lambda R_{j+1}=\rho(\lambda R_j-w_j)\), and its periodic
+counterpart, give
+\[
+ \rho^j\lambda X=(w_j-\widehat D_j)+a_j-a_j^\circ .
+\]
+The strict positivity of the left side, \(a_j<1\), and
+\(a_j^\circ\ge0\) rule out \(w_j-\widehat D_j=-1\).
+It must be \(1\), so \(\rho^j\lambda X\ge1-a_j^\circ>\rho^6\).
+If \(j\ge L+3\), the earlier upper bound gives the opposite strict
+inequality. Thus every actual address has a prefix of length
+\[
+ T=L+3=2n+7
+\]
+followed by the virtual period starting at phase \(3\).
+
+\subsection{Exact prefix equation and the seven base cases}
+
+For a given template \(D\) let \(q=(I-M^{2p})^{-1}(C(D)-C(A))\)
+and \(\operatorname{rot}_3D\) denote its phase-three rotation.
+For a legal concatenation \(W(\operatorname{rot}_3D)^\infty\)
+with \(|W|=T\), equality of projected points is equivalent to
+equality of rational lifts:
+\begin{equation}\label{eq:prefix}
+ C(W)=C(U)+M^L\bigl(C(D_{<3})-q\bigr).
+\end{equation}
+This follows by stepping the periodic lift forward three times;
+the rational lifts are unique by the injectivity of \(P\) on \(\Q^n\).
+
+For a fixed \(D\) there is at most one candidate \(W\).
+In fact, \(N_j=\one^{\mathsf T}M^j e\) counts the legal words of
+length \(j\), by the prefix induction in Lemma~\ref{lem:literal}.
+Sort legal length-\(T\) words lexicographically from the highest
+digit down, indexing from zero. The rank of \(W\) is
+\(\sum_{j<T}W_jN_j=\one^{\mathsf T}C(W)\), since a 1-digit may
+be replaced by a zero followed by any legal lower word.
+Thus the sum of coordinates of the right hand side of
+\eqref{eq:prefix} determines the candidate, if it exists. Greedy
+unranking recovers its digits; every coordinate and the join
+to the periodic tail must still be checked.
+
+For \(10\le n\le16\), an exact check lists the subsets in both
+template types, solves for \(q\), and checks \eqref{eq:prefix} and
+the legal concatenation. The supplementary replay uses fraction
+arithmetic for the periodic linear system, rather than assuming
+the asserted integral cases. The outcome is:
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+\(n\)&10&11&12&13&14&15&16\\
+\midrule
+templates&71&105&148&201&265&341&430\\
+integral displacements&8&11&14&18&21&25&29\\
+actual reaching pairs \((W,D)\)&2&2&2&2&2&2&2\\
+\bottomrule
+\end{tabular}
+\end{center}
+Every retained pair is one of \((UA_{<3},A),(ZB_{<3},B)\).
+This checks \(1561\) templates, including \(126\) integral
+displacements. It is not a search to some arbitrary address length:
+the previous argument has already bounded the last mismatch for
+every reaching stream.
+
+\subsection{Deletion of a fixed column in all higher orders}\label{sec:descent}
+
+Represent a word by its polynomial, starting with the coefficient at
+degree zero. The map \(t^j\mapsto M^j e\), \(0\le j<n\), is a
+unimodular change of integer basis: the vectors are triangular
+with diagonal entries one. Work in the quotient by \(f_n\), where
+\(t^n(2-t)=1\). Define \(s=2-t\) and rewrite the prefix difference
+in three rows:
+\[
+ F=W-U-t^L D_{<3}=F_0+t^nF_1+t^{2n}F_2,\qquad \deg F_2\le6 .
+\]
+With \(\Delta\) as above, put
+\begin{equation}\label{eq:row}
+ G=sF_0+F_1,\qquad K=t^5\Delta-(t-1)^2G,\qquad
+ E=sK-(t-1)^2F_2 .
+\end{equation}
+Here \(K\) is a polynomial, not the tile \(K_n\).
+The pair \((W,D)\) satisfies \eqref{eq:prefix} if and only if
+\(f_n\mid E\). Indeed, in the quotient,
+\((1-t^{2p})q=D-A=(1+t^p)\Delta\): the equality in the second
+template type follows because the discrepancy is
+\(t^3(t^n(2-t)-1)\). The factors \(1\pm t^p\) are invertible
+in the rational quotient, since \(I-M^{2p}\) is invertible.
+It follows that \((1-t^p)q=\Delta\), so
+\eqref{eq:prefix} becomes \((1-t^p)F+t^L\Delta=0\).
+Multiplying by the unit \(ts^3\) gives \(E=0\), using
+\(ts-1=-(t-1)^2\). This is a two-way criterion even before an
+integrality check on \(q\), and divisibility is integral because
+\(f_n\) is monic.
+
+In particular the second canonical pair really does reach at
+every order. Its rows and period difference are
+\[
+ \begin{aligned}
+ F_0&=1+t+t^2-t^4-t^5-t^6+\sum_{j=9}^{n-1}t^j,\\
+ F_1&=t-t^5-t^7+t^8+\sum_{j=10}^{n-1}t^j,
+ &F_2&=t^3-1-t-t^2,\\
+ \Delta&=1+t-t^5+t^{n-2}-t^{n-4}-t^{n-3}.
+ \end{aligned}
+\]
+Substitution into \eqref{eq:row}, with
+\((1-t)\sum_{j=k}^{n-1}t^j=t^k-t^n\), gives
+\(E=(3-8t+5t^2+t^3-t^4)f_n\), including empty sums at \(n=10\).
+Both \(UA^\infty\) and \(ZB^\infty\) are legal: the long blocks
+in their heads are interrupted by zeros, their joins have fewer than
+\(n\) consecutive ones, and their periods have a zero in every
+five-window. The first pair reaches by the definition of \(x_n\).
+
+Now let \(n\ge17\) and consider \emph{any} reaching pair.
+If \(E=Q f_n\), the degree bound in \eqref{eq:row} gives
+\(\deg Q\le4\) and evaluation at one gives \(Q(1)=0\).
+Therefore \(E_i=0\) for \(4\le i<n\). The short row
+\((t-1)^2F_2\) has degree at most eight, so
+\(2K_i=K_{i-1}\) for \(9\le i<n\).
+In the two length-\(n\) rows of \(W\) denote the digits by \(a_i,b_i\).
+For \(9\le i\le16\), the nonzero parts of the reference rows
+have already ended, and
+\[
+ G_i=C_i=2a_i-a_{i-1}+b_i\in[-1,3].
+\]
+Now
+\(K_{11}=\Delta_6-C_{11}+2C_{10}-C_9\) has absolute value at most nine,
+whereas the recurrence gives \(K_{11}=16K_{15}\).
+Thus \(K_{11}=0\), and the recurrence gives zero throughout the
+needed interior columns, in particular \(K_{13}=K_{14}=0\).
+For \(11\le i\le16\) this gives
+\begin{equation}\label{eq:convex}
+ C_i-2C_{i-1}+C_{i-2}=\one_{\{i-5\in I\}}.
+\end{equation}
+The fixed exceptional positions of \(\Delta\) do not contribute here:
+\(6\le i-5\le11<n-4\).
+
+The sequence \(C_9,\ldots,C_{16}\) has nondecreasing integer
+slopes. The pairs
+\[
+ (0,-1),\quad (2,3),\quad (-1,-1),\quad (3,3)
+\]
+are forbidden at consecutive positions by \(C_i=2a_i-a_{i-1}+b_i\).
+A strict fall from \(C_{12}\) to \(C_{13}\) would require four
+strict descents in the range \([-1,3]\), and a strict rise would
+require four strict ascents; the resulting lists \(3,2,1,0,-1\)
+and \(-1,0,1,2,3\) both contain forbidden pairs.
+Thus \(C_{12}=C_{13}\ge0\). A further strict rise to \(C_{14}\)
+could only give \(0,1,2,3\) at the right endpoint, again impossible.
+We obtain \(C_{12}=C_{13}=C_{14}\in\{0,1,2\}\).
+If this value is zero, the three \(a\)'s are zero; if it is
+two they are one; if it is one, each \(a_i=a_{i-1}\).
+Hence \(a_{13}=a_{14}\), \(b_{13}=b_{14}\), and
+\eqref{eq:convex} at \(i=14\) gives \(9\notin I\).
+Both digit columns of the period at position nine in their
+respective halves are therefore zero.
+
+Delete column \(14\) from each long row of \(W\) and column \(9\)
+from each half of \(D\), obtaining \(W',D'\) at order \(n-1\).
+Let \(\partial_j\) mean deletion of coefficient \(j\).
+If the coefficients of \(P\) in positions \(j-k,\ldots,j\)
+are constant, deletion \(\partial_j\) commutes past multiplication
+of \(P\) by any polynomial of degree at most \(k\); it suffices to
+check a monomial shifted across that constant window. Also
+\(\partial_{j+k}(t^kP)=t^k\partial_j P\).
+For the rows in \eqref{eq:row}, deletion commutes with
+\(s\) on \(F_0\), with \((t-1)^2\) on \(G\), and with \(s\)
+on \(K\), by the copy and constant-column identities just proved.
+The term \(t^5\Delta\) deletes at \(14\) exactly when
+\(\Delta\) deletes at \(9\). Reference positions in \eqref{eq:canonical}
+shift consistently, and the short row is unchanged. Finally
+the coefficients \(10,\ldots,14\) of \(f_n\) are constant,
+so deletion commutes with \(Q\) and \(\partial_{14} f_n=f_{n-1}\).
+In sum, the new row expression is
+\[
+ E'=\partial_{14}E=Q f_{n-1}.
+\]
+By the two-way criterion it reaches the desired lower-order point.
+
+The deletion must also preserve the legal infinite join. The
+deleted digit of either long row copies its predecessor, so no
+two 1-runs are joined by deleting a zero. A new forbidden
+\(n-1\) run would be an old run avoiding both deletions.
+Before the first deletion there are only \(14<n-1\) digits.
+Between them there are \(n-1\) digits, which cannot all be one
+since the next deleted digit copies the last such digit and
+would have made \(n\) ones in the original word. After the second
+deletion, at most \(n-8\) remaining head digits can join at most
+four ones at the start of the new phase-three tail. Each half of
+that tail is a period of the stipulated form after deletion of a
+zero at position nine; the first five digits of the rotated
+period are not changed. Its period has only seven ones and length
+\(2(n-2)>n-1\). This excludes the remaining new forbidden runs.
+
+The map \((W,D)\mapsto(W',D')\) is injective on reaching pairs:
+recover each removed head digit by copying its predecessor
+and put back zero in each removed period position. The two
+canonical pairs shorten to their respective canonical pairs
+at order \(n-1\), since the head deletions occur in constant
+filler and the high markers shift by one. Thus any additional
+reaching pair above order \(16\) would produce an additional
+pair one order down. The finite base, induction, and the two
+verified canonical pairs complete the proof of Theorem~\ref{thm:fiber}.
+
+\section{A constant-depth cut and the classification}\label{sec:conclusion}
+
+For \(n\ge10\) Theorem~\ref{thm:fiber} identifies precisely the
+cylinders through \(x_n\) at every depth. The first eight digits in
+the two addresses are \(00011110\) and \(11110000\).
+Their successive differences are \(-1,-1,-1,0,1,1,1,0\).
+The first eight updates start with zero in the queue; the appended
+coordinates in order are the successive differences of these
+digit differences (with the previous difference initially zero).
+Thus the relative carry is
+\[
+ (0^{\,n-8},-1,0,0,1,1,0,0,-1),\qquad \nu=2.
+\]
+This is the requisite cut. Its depth is independent of \(n\), in
+contrast to the cutoff \(2n+7\) used for \emph{proving completeness}.
+At orders \(5\) through \(9\) the cuts of \S\ref{sec:low} have depth
+at most ten. By Lemma~\ref{lem:mon}, the first-digit split persists
+under all refinements, giving a single common depth ten at every
+\(n\ge5\). Proposition~\ref{prop:cut} gives a genuine non-manifold
+point of the original \(K_n\). Together with \S\ref{sec:positive}
+this proves Theorem~\ref{thm:main}.
+
+There are two distinct uniformities in this argument. The integer
+descent handles \emph{all} potential addresses across orders,
+even when their initially observed prefixes are long. The short
+geometric cut tests only the interaction of the \emph{certified}
+incident cylinders. No amount of shortening the cut would by
+itself discharge address completeness. This is why the explicit
+Pentanacci and Hexanacci cases~\cite{pentanacci,hexanacci}, which
+can be checked on their own, do not replace the high-order proof.
+
+\section{The ambient boundary}\label{sec:boundary}
+
+We use a local criterion, stated separately because a non-ball theorem
+alone does not settle the boundary question.
+
+\begin{lemma}[Three persistent complementary parts]\label{lem:three-persistent}
+Let \(F\subset\R^{d+1}\) be compact, with \(d\ge2\), and let \(x\in F\).
+Suppose that \(N\setminus F\), for an open neighborhood \(N\) of \(x\),
+is the disjoint union of three relatively clopen subsets, each having
+\(x\) in its closure. Then \(F\) has no open \(d\)-manifold chart at \(x\).
+\end{lemma}
+\begin{proof}
+Use coefficients in \(\mathbb F_2\). If \(V\subset U\subset N\) are
+nested Euclidean open balls centered at \(x\), the inclusion induces a
+map \(\widetilde H_0(V\setminus F)\to\widetilde H_0(U\setminus F)\) of
+rank at least two. Choose one point from each part in \(V\), and take
+the two differences of point classes relative to the third. The
+continuous map labeling the three parts in \(U\setminus F\) sends
+these classes to independent classes in the reduced \(H_0\) of a
+discrete three-point space.
+
+For the upper bound, suppose that \(F\) has a \(d\)-manifold chart at
+\(x\). Choose \(U\) sufficiently small that \(F\setminus U\ne\varnothing\).
+In the one-point compactification \(S^{d+1}\) of the ambient space, let
+\(C_U=S^{d+1}\setminus U\) and \(X_U=F\cup C_U\); define analogous
+compact sets for \(V\). Natural Alexander duality for arbitrary compact
+subsets, in its Čech cohomology form~\cite[Theorem 3.44 and the subsequent
+remark]{hatcher}, gives
+\[
+ \widetilde H_0(U\setminus F)
+ \cong\check H^d(X_U)
+ \cong\check H^d(X_U,C_U)
+ \cong\widetilde{\check H}{}^d\bigl(F/(F\setminus U)\bigr).
+\]
+The second isomorphism uses \(d\ge2\) and the contractibility of the
+closed ball \(C_U\). The last uses the quotient property of Čech
+cohomology on compact pairs and the identification
+\(X_U/C_U\cong F/(F\setminus U)\). The analogous isomorphisms for \(V\)
+are compatible with \(X_U\subset X_V\) and \(C_U\subset C_V\).
+Thus complement inclusion corresponds to pullback by the collapse map
+\[
+ F/(F\setminus U)\longrightarrow F/(F\setminus V).
+\]
+Take a relatively open \(d\)-ball \(W\) about \(x\) inside \(F\cap U\).
+Shrink \(V\) so \(F\cap V\subset W\). The collapse map then factors
+through \(F/(F\setminus W)\), the one-point compactification of \(W\),
+homeomorphic to \(S^d\). In degree \(d\) the intervening reduced
+cohomology has dimension one, contradicting the lower bound.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:frontier}]
+Suppose first \(n=2,3,4\), and let
+\(h:\Ball^{n-1}\to K_n\subset S_n\) be the homeomorphism of
+Theorem~\ref{thm:main}. The image under \(h\) of the open ball is
+ambiently open by invariance of domain, because the domain and \(S_n\)
+have the same dimension. Conversely, apply invariance of domain to
+\(h^{-1}\) restricted to the ambient interior of \(K_n\). Its image is
+an open subset of \(\R^{n-1}\) contained in the closed unit ball, and
+so lies in the open ball. Hence \(h\) identifies the two interiors
+exactly. The complements in the two compact sets are their ambient
+boundaries, giving \(\partial_{S_n}K_n\cong S^{n-2}\).
+
+For \(n\ge5\), use the same marked point \(x\) and the fixed \(N,F_0,F_1\)
+of Proposition~\ref{prop:cut}. The point \(x\) belongs to both \(F_i\).
+The proof of that proposition shows
+\((\intt K_n)\cap N\cap F_0\cap F_1=\varnothing\), so \(x\) is on the
+ambient boundary. In \(N\setminus\partial_{S_n}K_n\) the three sets
+\[
+  N\cap\intt K_n\cap F_0,\qquad
+  N\cap\intt K_n\cap F_1,\qquad N\setminus K_n
+\]
+are a relatively clopen partition. Indeed the two closed cylinder
+unions partition the interior part, and the interior part and
+exterior part are complementary relatively open subsets of the
+complement of the frontier. The two interiors accumulate at \(x\)
+by the proposition; the exterior does so because \(x\) is a boundary
+point. Apply Lemma~\ref{lem:three-persistent} with \(F=\partial_{S_n}K_n\)
+and \(d=n-2\). The uniform cut for \(n\ge10\) uses the proven completeness
+of the address fibre, not a finite-dimensional extrapolation. This
+proves both the local assertion and the failure of the sphere
+homeomorphism for every \(n\ge5\).
+\end{proof}
+
+\appendix
+\section{Finite replay and proof-assistant correspondence}\label{app:checks}
+
+The low-order replay checks the exact marked lift, the residual
+filter, the elimination bands, every permitted transition,
+every omitted run-legal transition, and the rank conditions.
+Its outcome is given below. In the high-order base it checks
+all coordinates of the periodic and prefix equations and the
+full join, with no floating-point decisions.
+\begin{center}\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+\(n\)& graph states&retained edges&excluded run-legal edges&rank-zero states&cut\\
+\midrule
+5&40&41&38&37&10\\
+6&36&37&35&35&6\\
+7&82&86&77&74&7\\
+8&145&146&144&66&6\\
+9&589&594&581&112&8\\
+\bottomrule
+\end{tabular}
+\end{center}
+The deterministic Python replay reads the supplied fixed integer
+data, and can also reconstruct those data from the frozen Lean
+declarations. The title theorem is not verified by Python alone:
+the infinite-address reduction, descending implication, and local
+topology are mathematical proofs.
+
+The historical combined Lean \(4.33.1\) source has the endpoint
+\begin{center}
+\texttt{LiuClassification.liu\_n\_bonacci\_closed\_ball\_iff}.
+\end{center}
+Its hypothesis is \(2\le n\); it states that a homeomorphism
+between \texttt{standardFixedTile n} and the ordinary closed
+Euclidean \((n-1)\)-ball exists if and only if \(n\le4\).
+The equivalent three-value statement is exported separately.
+The \href{https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/0110ca5d99b4a55197ba8a1ba9f89798265b3b20/works/classical-n-bonacci-rauzy-ball-classification/verification/README.md}{fixed whole-tile archive and verification guide}
+gives the exact sources and replay scope.
+For orientation through the source:
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.37\linewidth}>{\raggedright\arraybackslash}p{0.56\linewidth}@{}}
+\toprule
+Mathematical step & Lean module or declaration (relative name)\\
+\midrule
+Original prefix closure and address model & \texttt{ModelFixedWord};
+ \texttt{standardFixedTile\_eq\_fullTile}\\
+Positive orders & \texttt{LiuClassification.Two}, \texttt{ThreeBall},
+ \texttt{FourBall}; point-preserving identification modules\\
+Five finite residual graphs & \texttt{SourcesLow5} through \texttt{SourcesLow9};
+ \texttt{LowSourcesCase5} through \texttt{LowSourcesCase9}\\
+Arbitrary address, template and cutoff & \texttt{SourcesAddressOrbit},
+ \texttt{SourcesMarkBounds}\\
+Seven base cases and actual deletion & \texttt{SourcesBase10} through \texttt{SourcesBase16};
+ \texttt{ModelSourceDeletion}, \texttt{SourcesCanonicalDeletion}\\
+Two-address theorem & \texttt{Sources.high\_fiber\_iff}\\
+Uniform depth-ten geometry and endpoint & \texttt{LiuClassification.NonballCore};
+ \texttt{original\_local\_separation}, \texttt{no\_closedBall\_neighborhood}\\
+\bottomrule
+\end{tabular}
+\end{center}
+The archived combined source audit lists only \texttt{propext},
+\texttt{Classical.choice}, and \texttt{Quot.sound} for the endpoint.
+Its rules for separate source rebuilds and proof-item replays are
+documented in the accompanying verification report; those checks
+have different scopes. The separate five- and six-order notes are useful independent checks
+of those cases, not substitutes for the all-order argument.
+
+The formal boundary classification is in Lean~4.36.0, on the same
+literal fixed-word tile. Its endpoint
+\texttt{BonacciBoundary.fixedTile\_frontier\_sphere\_iff\_orders}
+has hypothesis \(2\le n\). It states that the ambient frontier of
+\texttt{standardFixedTile n} is homeomorphic to the unit sphere in
+\texttt{EuclideanSpace \(\mathbb R\) (Fin (n-1))} exactly when
+\(n=2\), \(n=3\), or \(n=4\). The checked positive branch computes the two interval endpoints
+for order two, identifies the order-three frontier via six arcs
+forming a Jordan curve, and glues two closed boundary pieces at
+order four along their common circle to the two hemispheres of
+a sphere. These are direct boundary proofs after identifying the
+original tile in the ambient coordinates, not a formal replay of
+the two applications of invariance of domain used in the written
+positive proof. In the negative range the code uses the actual
+marked cut and an integral singular-homology argument with
+Mayer--Vietoris, rather than the Čech--Alexander proof in
+\S\ref{sec:boundary}. The archived audit gives only
+\texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}
+for each classification. The whole-tile and boundary endpoints
+are supplied in separate locked versions; this is not a claim
+of a single combined build. The source-only archive for the boundary
+classification has SHA-256
+\begin{center}
+\texttt{a43b4fd45874cd645badcde4d345e011fa79125cdb6e56b0f2ced366d1bd8c15}.
+\end{center}
+
+\subsection*{AI-assisted work}
+OpenAI's ChatGPT assisted with research, manuscript preparation and
+formalization. The scope of the Lean developments is specified above.
+
+\subsection*{Licence}
+The manuscript and its LaTeX source are licensed under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+The verification files have separate licensing; see the source package.
+
+\begin{thebibliography}{99}
+
+\bibitem{rauzy}
+G. Rauzy, \emph{Nombres alg\'ebriques et substitutions},
+Bull. Soc. Math. France \textbf{110} (1982), 147--178.
+\url{https://doi.org/10.24033/bsmf.1957}.
+
+\bibitem{ito}
+S. Ito and M. Kimura, \emph{On Rauzy fractal},
+Japan J. Indust. Appl. Math. \textbf{8} (1991), 461--486.
+\url{https://doi.org/10.1007/BF03167147}.
+
+\bibitem{loridant}
+B. Loridant, \emph{Topological properties of a class of cubic Rauzy fractals},
+Osaka J. Math. \textbf{53} (2016), 161--219.
+\url{https://doi.org/10.18910/58859}.
+
+\bibitem{durand}
+F. Durand and A. Messaoudi,
+\emph{Boundary of the Rauzy fractal sets in
+\(\mathbb R\times\mathbb C\) generated by \(P(x)=x^4-x^3-x^2-x-1\)},
+Osaka J. Math. \textbf{48} (2011), 471--496.
+\url{https://doi.org/10.18910/11710}.
+
+\bibitem{jolivet}
+T. Jolivet, \emph{Combinatorics of Pisot Substitutions},
+Ph.D. thesis, Universit\'e Paris Diderot and University of Turku, 2013,
+Conclusion, p.~131 and Fig.~7.1.
+\url{https://jolivet.org/timo/docs/thesis_jolivet.pdf}.
+
+\bibitem{conner}
+G. R. Conner and J. M. Thuswaldner, \emph{Self-affine manifolds},
+Adv. Math. \textbf{289} (2016), 725--783.
+\url{https://doi.org/10.1016/j.aim.2015.11.022}.
+
+\bibitem{tetranacci}
+Chunqing Liu and Chuyu Liu,
+\emph{The Tetranacci Rauzy Tile Is a Closed Three-Ball}.
+Hexagon, 2026. \href{https://hexagonmath.org/2612.04493v1}{2612.04493v1}.
+
+\bibitem{brouwer}
+L. E. J. Brouwer, \emph{Beweis der Invarianz des \(n\)-dimensionalen Gebiets},
+Math. Ann. \textbf{71} (1911), 305--313.
+\href{https://doi.org/10.1007/BF01456846}{doi:10.1007/BF01456846}.
+
+\bibitem{pentanacci}
+Chunqing Liu and Chuyu Liu,
+\emph{The Pentanacci Rauzy Tile Is Not a Closed Four-Ball}.
+Hexagon, 2026. \href{https://hexagonmath.org/2612.04990v1}{2612.04990v1}.
+
+\bibitem{hexanacci}
+Chunqing Liu and Chuyu Liu,
+\emph{The Boundary of the Hexanacci Rauzy Tile Is Not a Four-Sphere},
+research note and verification, 2026.
+\href{https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/675e29cf350d4069edfc7911c4c7d03bf5de25e1/works/hexanacci-rauzy-nonball/paper/Hexanacci-Boundary.pdf}{Fixed manuscript}.
+
+\bibitem{hatcher}
+A. Hatcher, \emph{Algebraic Topology},
+Cambridge University Press, 2002, Sect.~3.3.
+\href{https://pi.math.cornell.edu/~hatcher/AT/ATpage.html}{Author's electronic edition}.
+
+\end{thebibliography}
+\end{document}

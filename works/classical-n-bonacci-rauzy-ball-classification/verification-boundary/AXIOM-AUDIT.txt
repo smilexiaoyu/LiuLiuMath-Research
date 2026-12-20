@@ -1,0 +1,24 @@
+All-order original Rauzy frontier classification: axiom audit
+Lean 4.36.0 (commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9).
+
+Historical successful endpoint compilation, with pinned dependencies:
+BonacciBoundary.fixedTile_frontier_sphere_iff
+BonacciBoundary.fixedTile_frontier_sphere_iff_orders
+BonacciBoundary.fixedTile_no_euclidean_or_boundary_atlas
+Each declaration depends only on propext, Classical.choice, Quot.sound.
+
+Exact generated sources used by the accepted builds:
+BonacciBoundary.Classification
+  source SHA-256 c91d530721e836e6299dd98d81b9803e540dd7d41c176c06bbde2580bd65bca5
+  checked object SHA-256 85ff125ac78a14ff53fd7adb3fc46abc56e2d685e1c6e81ed7d76941bede7c6b
+BonacciBoundary.StandardAtlas
+  source SHA-256 ae77a7453b32604a73a5f042b6bae0482c63d000810c01d9e967d145eb767efc
+  checked object SHA-256 1f30cd763c634b38f6a8079df0aebb088e9e37c16a2b00afc9d8571f38066846
+
+The classified space is frontier (RauzyNonball.standardFixedTile n);
+the target is Metric.sphere (0 : EuclideanSpace ℝ (Fin (n - 1))) 1.
+The domain is 2 ≤ n, and the exact allowed list is n = 2 ∨ n = 3 ∨ n = 4.
+The StandardAtlas theorem excludes coordinate-neighborhood atlases at
+some frontier point of each n ≥ 5 for Euclidean and half-space models.
+The closure was checked against the compiled proof receipts by SHA-256.
+The new staging audit did not recompile the full project.

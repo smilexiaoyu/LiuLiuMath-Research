@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "The Closed-Ball Property of Central Rauzy Tiles for Classical n-bonacci Substitutions: A Complete Classification"
+title: "Closed-Ball and Boundary-Sphere Classification of Classical n-bonacci Central Rauzy Tiles"
 message: "Please cite the English paper and a fixed revision of its verification source."
 type: software
 authors:
@@ -10,7 +10,7 @@ authors:
 preferred-citation:
   type: unpublished
   year: 2026
-  title: "The Closed-Ball Property of Central Rauzy Tiles for Classical n-bonacci Substitutions: A Complete Classification"
+  title: "Closed-Ball and Boundary-Sphere Classification of Classical n-bonacci Central Rauzy Tiles"
   authors:
     - given-names: Chunqing
       family-names: Liu
