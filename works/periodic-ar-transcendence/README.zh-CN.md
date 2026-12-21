@@ -2,6 +2,7 @@
 
 **Chunqing Liu、Chuyu Liu** · [English](README.md)
 
+[Hexagon 预印本 2612.05330v1](https://hexagonmath.org/2612.05330v1) ·
 [投稿版英文 PDF](paper/hexagon/Periodic-AR-Hexagon.pdf) ·
 [pdfLaTeX 源码、上传 ZIP 和校验和](paper/hexagon/README.md) ·
 [固定原稿](paper/Periodic-AR-Transcendence-Revised.pdf) ·

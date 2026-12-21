@@ -151,7 +151,8 @@
       "evidence_label": {
         "en": "Lean 4.36.0 frozen source",
         "zh": "Lean 4.36.0 冻结源码"
-      }
+      },
+      "hexagon_preprint": "2612.05330v1"
     },
     {
       "id": "s-adic-pisot-35-counterexample",

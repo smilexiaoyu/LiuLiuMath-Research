@@ -2,6 +2,7 @@
 
 **Chunqing Liu and Chuyu Liu** · [中文](README.zh-CN.md)
 
+[Hexagon preprint 2612.05330v1](https://hexagonmath.org/2612.05330v1) ·
 [Read the submission edition (PDF)](paper/hexagon/Periodic-AR-Hexagon.pdf) ·
 [pdfLaTeX ZIP and checksums](paper/hexagon/README.md) ·
 [Frozen manuscript](paper/Periodic-AR-Transcendence-Revised.pdf) ·
@@ -20,7 +21,7 @@ not assert uniform strong echoing or cover arbitrary nonperiodic directives.
 
 The submission edition changes editorial matter and references only. Theorem 1.1
 and the proof sections are unchanged; the original proof identity remains fixed.
-The new edition is not a new Lean replay or a Hexagon publication claim.
+The new edition is not a new Lean replay.
 
 ## Verification and citation
 
