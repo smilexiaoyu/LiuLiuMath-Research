@@ -18,6 +18,14 @@ this entry makes no optimal-diameter claim.
 - [Lean theorem and optimal alphabet-size statements](https://github.com/smilexiaoyu/four-integers-additive-square-free/blob/144d71ea821b871700de7f1a595cbfeec4bdabb6/verification/lean/R29/lean/src/FourPositive.lean#L134-L138).
 - [Lean build and verification entry point](https://github.com/smilexiaoyu/four-integers-additive-square-free/tree/144d71ea821b871700de7f1a595cbfeec4bdabb6/verification/lean/R29).
 
+## PaperLib citation
+
+The [PaperLib documentation](https://github.com/google-deepmind/formal-papers/blob/a3e4347d2b7bb56d2ce731b661b1faa28e080304/PaperLib/Combinatorics/Words/AdditiveSquare.lean#L49-L56)
+credits Chunqing Liu and Chuyu Liu for the four-positive-integer construction
+and the proof that three integers do not suffice. It links the frozen R29
+package as external Lean 4 verification. The documentation change associated
+with [PaperLib #107](https://github.com/google-deepmind/formal-papers/pull/107)
+does not import or incorporate that proof into PaperLib.
+
 Cite the authors' paper and the exact R29 source commit when referring to
-this construction. This catalog points to an external Lean proof; it does
-not claim that the proof itself is in PaperLib.
+this construction.

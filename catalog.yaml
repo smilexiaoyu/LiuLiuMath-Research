@@ -61,7 +61,14 @@
         "proof": "https://github.com/smilexiaoyu/four-integers-additive-square-free/blob/144d71ea821b871700de7f1a595cbfeec4bdabb6/verification/lean/R29/lean/src/FourPositive.lean#L134-L138",
         "verification": "https://github.com/smilexiaoyu/four-integers-additive-square-free/tree/144d71ea821b871700de7f1a595cbfeec4bdabb6/verification/lean/R29"
       },
-      "hexagon_preprint": "2612.04047v1"
+      "hexagon_preprint": "2612.04047v1",
+      "companion_links": [
+        {
+          "en": "Cited in PaperLib documentation",
+          "zh": "PaperLib 文档引用",
+          "url": "https://github.com/google-deepmind/formal-papers/blob/a3e4347d2b7bb56d2ce731b661b1faa28e080304/PaperLib/Combinatorics/Words/AdditiveSquare.lean#L49-L56"
+        }
+      ]
     },
     {
       "id": "erdos-193",
