@@ -5,6 +5,8 @@ dates of the linked works. Work-level versions and dates belong to their sources
 
 ## Unreleased
 
+- Added the [generalized Lyndon extension theorem](works/burcroff-winsor-lyndon-extension/README.md), its English paper, and the pinned Lean 4.36.0 verification source.
+
 - Synchronized the English and Chinese catalog descriptions of the classical
   four-, five-, six-letter and all-order Rauzy results, with pinned release
   formats and Lean toolchains. Clarified where the all-order descent starts

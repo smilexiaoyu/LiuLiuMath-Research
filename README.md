@@ -8,6 +8,7 @@ English papers from source-only releases.
 
 | Result | What this version proves | Evidence |
 | --- | --- | --- |
+| [An eventually periodic extension theorem for generalized Lyndon words](works/burcroff-winsor-lyndon-extension/README.md) | Proves the Burcroff–Winsor extension conjecture for arbitrary alphabets and position-dependent orders. | [English PDF](works/burcroff-winsor-lyndon-extension/paper/Burcroff-Winsor-Extension-Theorem.pdf) · [Lean 4.36.0](works/burcroff-winsor-lyndon-extension/verification/README.md) |
 | [Irreducible Pisot substitutions](works/pisot-substitution/README.md) | Pure discrete spectrum for the two-sided shift and the real Perron suspension over any finite nonempty alphabet. | [Hexagon preprint 2612.04443v1](https://hexagonmath.org/2612.04443v1) · Lean; included in PaperLib |
 | [Additive-square avoidance on four integers](works/four-integer-avoidance/README.md) | Four integers suffice for an infinite additive-square-free word; three do not. | [Hexagon preprint 2612.04047v1](https://hexagonmath.org/2612.04047v1) · Lean; external source |
 | [Erdős #193: five step types in three dimensions](works/erdos-193/README.md) | Five fixed integer steps suffice; three do not. This release proves a minimum of either four or five. | [Hexagon preprint 2612.04542v1](https://hexagonmath.org/2612.04542v1) · Lean; external source |

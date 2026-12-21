@@ -1,0 +1,144 @@
+\documentclass[11pt]{amsart}
+\usepackage[a4paper,left=29mm,right=29mm,top=28mm,bottom=30mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amssymb}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={An Eventually Periodic Extension Theorem for Generalized Lyndon Words},
+  pdfauthor={Chunqing Liu; Chuyu Liu},
+  pdfsubject={Combinatorics on words; MSC 2020: 68R15},
+  pdfkeywords={Generalized Lyndon words, position-dependent lexicographic order, eventually periodic words}
+}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\rot}{R}
+\pagestyle{plain}
+
+\title{An Eventually Periodic Extension Theorem for Generalized Lyndon Words}
+\author{Chunqing Liu}
+\author{Chuyu Liu}
+\subjclass[2020]{68R15}
+\keywords{Generalized Lyndon words, combinatorics on words, position-dependent lexicographic order, eventually periodic words}
+
+\begin{document}
+\begin{abstract}
+We prove the extension conjecture of Burcroff and Winsor: every finite generalized Lyndon word of length at least two is a prefix of an infinite generalized Lyndon word. The alphabet and the sequence of position-dependent total orders are arbitrary. The extension is explicit and eventually periodic. We choose a rotation with the longest common prefix with the input word, and repeat the suffix starting at that cut. The repetition preserves the first discrepancy of every original rotation and reduces every positive shift of the extension to one of those comparisons.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+A generalized lexicographic order uses a possibly different order on the alphabet at each position. Burcroff and Winsor proved a factorization theorem for infinite words in this setting and asked whether every finite generalized Lyndon word of length at least two occurs as a prefix of an infinite one \cite[Section~7, Conjecture~1]{BW}, extending the study of generalized Lyndon words in \cite{DRR}. The usual construction by appending a constant tail need not work. In the alternating order, Burcroff and Winsor give a binary word for which both constant tails fail.
+
+The difficulty is to append letters without reversing any of the strict comparisons that make the finite word Lyndon, while also controlling the new suffixes. The same cut handles both tasks. Repeating the suffix at a longest common-prefix cut preserves all the old first discrepancies. Every new suffix then coincides with one of the original positive shifts of the extension.
+
+\section{The extension theorem}
+
+Let \(A\) be any alphabet, and let \((<_t)_{t\in\N}\) be a family of strict total orders on \(A\), with \(\N=\{0,1,\ldots\}\). For distinct words of the same finite length, or distinct right-infinite words, write \(a\prec b\) if \(a_t<_t b_t\) at their first differing index \(t\). Equal words do not satisfy the strict comparison. Each comparison starts at index zero, even when one of the words being compared is a suffix.
+
+For a word \(u\) of length \(m\), set
+\[
+  \rot_i u=u[i,m)\,u[0,i)\qquad (0\le i<m),
+\]
+where \(u[a,b)\) denotes the factor at indices \(a,\ldots,b-1\). A nonempty finite word \(u\) is generalized Lyndon if \(u\prec\rot_i u\) for \(1\le i<m\). For an infinite word \(x\), define the shift by \((\sigma^k x)_t=x_{k+t}\). The word \(x\) is infinite generalized Lyndon if \(x\prec\sigma^k x\) for all \(k\ge1\).
+
+\newpage
+\begin{theorem}[Extension]
+\label{thm:extension}
+Let \(u\) be a finite generalized Lyndon word of length \(m\ge2\). Put \(U=u^\omega\) and, for \(1\le i<m\), let
+\[
+   \ell_i=\min\{t\ge0: U_t\ne U_{i+t}\}.
+\]
+Choose any \(j\in\{1,\ldots,m-1\}\) at which \(\ell_i\) is maximal, and set \(v=u[j,m)\). Then \(x=uv^\omega\) is an infinite generalized Lyndon word for the same family of orders. Its tail is periodic with period \(m-j\), which need not be the least period.
+\end{theorem}
+
+\begin{proof}
+The first \(m\) letters of \(\sigma^i U\) form \(\rot_i u\). Since \(u\prec\rot_i u\), the two words differ and \(\ell_i<m\). Put \(L=\ell_j=\max_{1\le i<m}\ell_i\). The first copy of \(v\) already occupies positions \(j,\ldots,m-1\) of \(u\), so \(x\) is periodic from \(j\) onwards, with positive period \(d=m-j\). In particular,
+\begin{equation}
+\label{eq:shift-period}
+   x_{m+t}=x_{j+t}\qquad(t\ge0).
+\end{equation}
+We claim that
+\begin{equation}
+\label{eq:common-prefix}
+   x_n=U_n\qquad(0\le n<m+L).
+\end{equation}
+For \(n<m\), this is true by construction. For \(n=m+t\) with \(0\le t<L\), strong induction and \eqref{eq:shift-period} give
+\[
+   x_{m+t}=x_{j+t}=U_{j+t}=U_t=U_{m+t}.
+\]
+The induction applies at \(j+t<m+t\), the next equality uses \(t<\ell_j\), and the last uses the \(m\)-periodicity of \(U\). This works also when \(L>d\), since the induction need not stop after one copy of \(v\).
+
+Now take any \(i\) with \(1\le i<m\). For \(0\le t\le\ell_i\) both \(t\) and \(i+t\) lie below \(m+L\), since \(i+\ell_i\le m-1+L\). Thus \eqref{eq:common-prefix} preserves the original comparison through the first discrepancy:
+\[
+   x_t=x_{i+t}\quad(t<\ell_i),
+   \qquad
+   x_{\ell_i}=U_{\ell_i}<_{\ell_i}U_{i+\ell_i}=x_{i+\ell_i}.
+\]
+The order used is \(<_{\ell_i}\), not \(<_{i+\ell_i}\).
+
+Lastly, for any \(k\ge1\), define
+\[
+ r(k)=
+ \begin{cases}
+ k,& k<j,\\
+ j+((k-j)\bmod d),& k\ge j.
+ \end{cases}
+\]
+We have \(1\le r(k)<m\), because \(j\ge1\) and \(j+d=m\). When \(k\ge j\), periodicity from \(j\) gives \(\sigma^k x=\sigma^{r(k)}x\); when \(k<j\) the equality is immediate. Every positive shift therefore reproduces a strictly winning comparison from the preceding paragraph. This proves the theorem.
+\end{proof}
+
+\begin{corollary}[Burcroff--Winsor, Conjecture 1]
+\label{cor:conjecture}
+For every alphabet and every sequence of orders as above, each finite generalized Lyndon word of length at least two is a prefix of an infinite generalized Lyndon word.
+\end{corollary}
+
+\newpage
+\section{Consequences and an example}
+The choice of \(j\) uses only equalities between letters of \(u\). Hence the same extension works for every order family for which that particular \(u\) is generalized Lyndon. Also, \(\ell_i\le m-2\) for every \(i\): a rotation has the same letter multiplicities as \(u\), so agreement on \(m-1\) positions would force agreement on the last position. Thus every strict comparison of \(x\) with a positive shift is decided by index \(L\le m-2\). Neither observation requires any regularity of the sequence of orders.
+
+\subsection*{The alternating order}
+On \(\{0,1\}\), let the order be \(0<1\) at even comparison indices and \(1<0\) at odd ones. For the word \(u=01000010\) from \cite[Section~7]{BW}, the first-discrepancy indices for shifts \(1,\ldots,7\) are
+\[
+  (0,1,1,1,4,0,1).
+\]
+At each listed discrepancy the order gives \(u\prec\rot_i u\). The maximizing cut is \(j=5\), so the theorem gives \(01000010(010)^\omega\). In this example \(L=4\) exceeds the tail period \(d=3\), illustrating why the argument must work beyond a single copy of the repeated suffix. The original paper gives a different successful tail, \(0\,1^\omega\).
+
+\section{Formal verification}
+The accompanying Lean 4.36.0 development proves Corollary~\ref{cor:conjecture} against the existing, universe-polymorphic PaperLib statement \cite{PaperLib}. The exact Lean endpoint is
+\[
+   \begin{gathered}
+   \text{\texttt{Papers.BurcroffWinsor.extension}}\\[-1pt]
+   \text{\texttt{: InfiniteWord.BurcroffWinsorConjecture}}.
+   \end{gathered}
+\]
+A clean rebuild and a separate axiom audit found only \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. Six bundled proof checkers, run separately in a sandbox, accepted the fresh export of that endpoint. The assertions about the displayed period, the same extension for compatible orders, and the uniform first-discrepancy bound are justified in the paper; they are not claimed as separately verified Lean declarations.
+
+\subsection*{AI assistance}
+ChatGPT Pro assisted with the exploration and drafting of the proof and with the preparation of the Lean formalization.
+
+\begin{thebibliography}{9}
+\bibitem{BW}
+A.~Burcroff and E.~Winsor,
+\emph{Generalized Lyndon factorizations of infinite words},
+Theoret. Comput. Sci. \textbf{809} (2020), 30--38.
+\href{https://doi.org/10.1016/j.tcs.2019.11.003}{doi:10.1016/j.tcs.2019.11.003};
+\href{https://arxiv.org/pdf/1905.04746v2\#page=13}{arXiv:1905.04746v2, Section 7}.
+
+\bibitem{DRR}
+F.~Dolce, A.~Restivo, and C.~Reutenauer,
+\emph{On generalized Lyndon words},
+Theoret. Comput. Sci. \textbf{777} (2019), 232--242.
+\href{https://doi.org/10.1016/j.tcs.2018.12.015}{doi:10.1016/j.tcs.2018.12.015}.
+
+\bibitem{PaperLib}
+Google DeepMind,
+\emph{PaperLib}, module \nolinkurl{PaperLib.Combinatorics.Words.GeneralizedLyndon},
+\href{https://github.com/google-deepmind/formal-papers/blob/73c76b4ba5589d4214cc55baeacc7d3984d29c86/PaperLib/Combinatorics/Words/GeneralizedLyndon.lean\#L825-L849}{fixed revision \texttt{73c76b4}, extension declaration}.
+\end{thebibliography}
+
+\end{document}

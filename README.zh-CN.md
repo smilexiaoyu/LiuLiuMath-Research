@@ -7,6 +7,7 @@ Chunqing Liu、Chuyu Liu 的数学成果公开目录。
 
 | 成果 | 本版本证明了什么 | 证据状态 |
 | --- | --- | --- |
+| [广义 Lyndon 词的最终周期延拓定理](works/burcroff-winsor-lyndon-extension/README.zh-CN.md) | 对任意字母表及逐位置全序，证明 Burcroff–Winsor 原延拓猜想。 | [英文 PDF](works/burcroff-winsor-lyndon-extension/paper/Burcroff-Winsor-Extension-Theorem.pdf) · [Lean 4.36.0](works/burcroff-winsor-lyndon-extension/verification/README.md) |
 | [一般不可约 Pisot 代换](works/pisot-substitution/README.md) | 任意有限非空字母表上的不可约 Pisot 代换：双向移位与正 Perron 瓦长实悬挂流均有纯离散谱。 | [Hexagon 预印本 2612.04443v1](https://hexagonmath.org/2612.04443v1) · Lean；已被 PaperLib 收录 |
 | [四整数加法平方规避](works/four-integer-avoidance/README.md) | 四个正整数足够构造无限加法平方规避词，三个整数不够。本条不主张数值直径最优。 | [Hexagon 预印本 2612.04047v1](https://hexagonmath.org/2612.04047v1) · Lean；证明在独立仓库 |
 | [Erdős #193：三维五种步向量](works/erdos-193/README.md) | 三维整数格上五种固定步向量足够，三种不够。本版证明最少为四或五，未判定四种是否可行。 | [Hexagon 预印本 2612.04542v1](https://hexagonmath.org/2612.04542v1) · Lean；证明在独立仓库 |
