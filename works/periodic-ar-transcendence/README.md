@@ -1,10 +1,11 @@
 # Transcendence of Periodic-Directive Arnoux–Rauzy Words over Algebraic Bases
 
-**Chunqing Liu and Chuyu Liu** · Preprint v1.0 · 15 December 2026
+**Chunqing Liu and Chuyu Liu** · [中文](README.zh-CN.md)
 
-[Read the English preprint](paper/Periodic-AR-Transcendence-Revised.pdf) ·
-[LaTeX and bibliography](paper/) · [Lean verification](verification/) ·
-[Paper-to-Lean correspondence](Paper-to-Lean.md)
+[Read the submission edition (PDF)](paper/hexagon/Periodic-AR-Hexagon.pdf) ·
+[pdfLaTeX ZIP and checksums](paper/hexagon/README.md) ·
+[Frozen manuscript](paper/Periodic-AR-Transcendence-Revised.pdf) ·
+[Lean verification](verification/) · [Paper-to-Lean correspondence](Paper-to-Lean.md)
 
 ## Theorem
 
@@ -16,6 +17,10 @@ converges absolutely and has a transcendental value.
 
 The witnesses in the proof may depend on the chosen base. The theorem does
 not assert uniform strong echoing or cover arbitrary nonperiodic directives.
+
+The submission edition changes editorial matter and references only. Theorem 1.1
+and the proof sections are unchanged; the original proof identity remains fixed.
+The new edition is not a new Lean replay or a Hexagon publication claim.
 
 ## Verification and citation
 

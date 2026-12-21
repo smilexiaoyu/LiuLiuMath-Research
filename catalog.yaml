@@ -133,14 +133,23 @@
         "Chunqing Liu",
         "Chuyu Liu"
       ],
-      "claim": "Every nonconstant integer coding of a covering periodic Arnoux–Rauzy directive gives a transcendental value in every complex algebraic base of modulus greater than one.",
-      "claim_zh": "周期指令涵盖全部字母时，任意非恒定整数编码在任意模大于 1 的复代数底数中都给出超越数。",
+      "claim": "Every nonconstant integer coding of a covering periodic Arnoux–Rauzy directive gives a transcendental value in every complex algebraic base of modulus greater than one. The coding need not be injective.",
+      "claim_zh": "周期指令涵盖全部字母时，任意非恒定整数编码在任意模大于 1 的复代数底数中都给出超越数。 编码可合并不同字母。",
       "proof_state": "lean-formalized",
       "upstream_state": "in-catalog",
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/f510b30e3fdba6b816a66bd8cdfb68877afff5ee/works/periodic-ar-transcendence/paper/Periodic-AR-Transcendence-Revised.pdf",
         "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/f510b30e3fdba6b816a66bd8cdfb68877afff5ee/works/periodic-ar-transcendence/verification/Papers/periodic_ar_algebraic_transcendence/Main.lean",
         "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/f510b30e3fdba6b816a66bd8cdfb68877afff5ee/works/periodic-ar-transcendence/verification"
+      },
+      "release_materials": {
+        "lean": "4.36.0",
+        "english_pdf": true,
+        "frozen": true
+      },
+      "evidence_label": {
+        "en": "Lean 4.36.0 frozen source",
+        "zh": "Lean 4.36.0 冻结源码"
       }
     },
     {
