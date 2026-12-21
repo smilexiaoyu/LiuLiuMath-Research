@@ -13,11 +13,22 @@ STATUS = {
     "external-source": ("Lean; external source", "Lean；证明在独立仓库"),
 }
 
+PROOF_STATES = {"lean-formalized", "lean-partial", "paper-only"}
+
+def pinned_url(url):
+    u = urlsplit(url)
+    parts = u.path.strip("/").split("/")
+    return (u.scheme == "https" and u.netloc == "github.com" and len(parts) >= 4
+            and parts[2] in {"tree", "blob"} and re.fullmatch(r"[0-9a-f]{40}", parts[3]))
+
+def valid_label(text):
+    return bool(text.strip()) and not any(c in text for c in "|\n[]")
+
 def load():
     cfg = json.loads((ROOT / "catalog.yaml").read_text(encoding="utf-8"))
     if cfg.get("schema_version") != 1:
         raise ValueError("unsupported catalog schema")
-    ids = set()
+    ids, preprints = set(), set()
     for x in cfg["works"]:
         ident = x["id"]
         if ident in ids or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", ident):
@@ -27,14 +38,29 @@ def load():
             if not x[field].strip() or any(c in x[field] for c in "|\n"):
                 raise ValueError(f"invalid {field} for {ident}")
         if (not x["authors"] or not all(n.isascii() and n.strip() for n in x["authors"])
-            or x["proof_state"] != "lean-formalized"):
+            or x["proof_state"] not in PROOF_STATES):
             raise ValueError(f"missing credit or unsupported proof state: {ident}")
         if x["upstream_state"] not in STATUS:
             raise ValueError(f"unsupported upstream state: {ident}")
         if not (ROOT / "works" / ident / "README.md").is_file():
             raise ValueError(f"missing result page: {ident}")
-        if set(x["links"]) != {"document", "proof", "verification"}:
+        expected_links = {"document"} if x["proof_state"] == "paper-only" else {"document", "proof", "verification"}
+        if set(x["links"]) != expected_links:
             raise ValueError(f"missing pinned evidence link: {ident}")
+        if x["proof_state"] == "paper-only" and (x.get("release_materials") or x.get("companion_links")):
+            raise ValueError(f"unexpected code evidence on a paper-only deposit: {ident}")
+        version = x.get("hexagon_preprint")
+        if version is not None:
+            if not re.fullmatch(r"\d{4}\.\d{5}v[1-9]\d*", version) or version in preprints:
+                raise ValueError(f"duplicate or invalid Hexagon version: {ident}")
+            preprints.add(version)
+        label = x.get("evidence_label")
+        if label and (set(label) != {"en", "zh"} or not all(valid_label(t) for t in label.values())):
+            raise ValueError(f"invalid evidence label: {ident}")
+        for item in x.get("companion_links", []):
+            if (set(item) != {"en", "zh", "url"} or not valid_label(item["en"])
+                or not valid_label(item["zh"]) or not pinned_url(item["url"])):
+                raise ValueError(f"invalid companion evidence: {ident}")
         materials = x.get("release_materials")
         if materials is not None:
             if (x["upstream_state"] != "in-catalog"
@@ -45,30 +71,44 @@ def load():
                 or materials["english_pdf"] != x["links"]["document"].endswith(".pdf")):
                 raise ValueError(f"invalid release materials for {ident}")
         for url in x["links"].values():
-            u = urlsplit(url)
-            parts = u.path.strip("/").split("/")
-            if (u.scheme != "https" or u.netloc != "github.com"
-                or len(parts) < 4 or parts[2] not in {"tree", "blob"}
-                or not re.fullmatch(r"[0-9a-f]{40}", parts[3])):
+            if not pinned_url(url):
                 raise ValueError(f"evidence is not a full GitHub commit permalink: {url}")
+    present = {p.parent.name for p in (ROOT / "works").glob("*/README.md")}
+    if ids != present:
+        raise ValueError(f"work directories and catalog differ: {sorted(ids ^ present)}")
     if not ids:
         raise ValueError("empty catalog")
     return cfg
 
 def evidence_text(work, chinese):
+    parts = []
+    lang = "zh" if chinese else "en"
+    version = work.get("hexagon_preprint")
+    if version:
+        label = "Hexagon 预印本" if chinese else "Hexagon preprint"
+        parts.append(f"[{label} {version}](https://hexagonmath.org/{version})")
     part = work.get("release_materials")
-    status = STATUS[work["upstream_state"]][int(chinese)]
-    if part is None:
-        return status
-    lean = f"Lean {part['lean']}"
-    source = ("冻结源码" if part["frozen"] else "复验源码") if chinese else (
-              "frozen source" if part["frozen"] else "verification source")
-    verification = work["links"]["verification"]
-    check = f"[{lean} {source}]({verification})"
-    if not part["english_pdf"]:
-        return check + ("；本条仅发布源码" if chinese else " (source-only release)")
-    paper = "英文 PDF" if chinese else "English PDF"
-    return f"[{paper}]({work['links']['document']}) · {check}"
+    links = work["links"]
+    pdf = "英文 PDF" if chinese else "English PDF"
+    if work["proof_state"] == "paper-only":
+        parts.extend([f"[{pdf}]({links['document']})", "本仓仅公开论文" if chinese else "paper-only public deposit"])
+    elif part is None:
+        parts.append(STATUS[work["upstream_state"]][int(chinese)])
+    else:
+        lean = f"Lean {part['lean']}"
+        source = ("冻结源码" if part["frozen"] else "复验源码") if chinese else (
+                  "frozen source" if part["frozen"] else "verification source")
+        if work["proof_state"] == "lean-partial":
+            source = "部分验证与精确复算" if chinese else "partial verification and exact replay"
+        check_label = work.get("evidence_label", {}).get(lang, f"{lean} {source}")
+        if part["english_pdf"]:
+            parts.append(f"[{pdf}]({links['document']})")
+        check = f"[{check_label}]({links['verification']})"
+        if not part["english_pdf"]:
+            check += "；本仓仅发布源码" if chinese else " (GitHub source-only deposit)"
+        parts.append(check)
+    parts.extend(f"[{item[lang]}]({item['url']})" for item in work.get("companion_links", []))
+    return " · ".join(parts)
 
 def render(cfg, chinese):
     if chinese:
@@ -99,7 +139,9 @@ def render(cfg, chinese):
         title = x["title_zh" if chinese else "title"]
         claim = x["claim_zh" if chinese else "claim"]
         status = evidence_text(x, chinese)
-        head.append(f"| [{title}](works/{x['id']}/README.md) | {claim} | {status} |")
+        folder = f"works/{x['id']}"
+        name = "README.zh-CN.md" if chinese and (ROOT / folder / "README.zh-CN.md").is_file() else "README.md"
+        head.append(f"| [{title}]({folder}/{name}) | {claim} | {status} |")
     head.append("")
     if chinese:
         head.extend(["引用单项成果时，请使用该成果的固定论文或源码链接，而非总仓的 main。",

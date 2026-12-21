@@ -6,6 +6,7 @@
 
 For the classical Hexanacci central Rauzy tile, the ambient boundary is not homeomorphic to S⁴. The paper identifies an explicit boundary point with no four-dimensional manifold chart. The original non-closed-five-ball result remains below.
 
+- [Hexagon preprint 2612.05023v1](https://hexagonmath.org/2612.05023v1)
 - [English paper (PDF)](paper/Hexanacci-Boundary.pdf) · [editable LaTeX](paper/Hexanacci-Boundary.tex)
 - [Lean 4.36.0 boundary verification and reproduction](verification-boundary/README.md) · [中文](README.zh-CN.md)
 

@@ -1,7 +1,30 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.0",
+  "catalog_version": "0.5.1",
   "works": [
+    {
+      "id": "burcroff-winsor-lyndon-extension",
+      "title": "An Eventually Periodic Extension Theorem for Generalized Lyndon Words",
+      "title_zh": "广义 Lyndon 词的最终周期延拓定理",
+      "claim": "Proves the Burcroff–Winsor extension conjecture for arbitrary alphabets and position-dependent orders.",
+      "claim_zh": "对任意字母表及逐位置全序，证明 Burcroff–Winsor 原延拓猜想。",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/10a22bb62c673ce3c5a1f54615156c952d777ad2/works/burcroff-winsor-lyndon-extension/paper/Burcroff-Winsor-Extension-Theorem.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/10a22bb62c673ce3c5a1f54615156c952d777ad2/works/burcroff-winsor-lyndon-extension/verification/README.md",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/10a22bb62c673ce3c5a1f54615156c952d777ad2/works/burcroff-winsor-lyndon-extension/verification/README.md"
+      },
+      "release_materials": {
+        "lean": "4.36.0",
+        "english_pdf": true,
+        "frozen": true
+      }
+    },
     {
       "id": "pisot-substitution",
       "title": "Irreducible Pisot substitutions",
@@ -18,7 +41,8 @@
         "document": "https://github.com/smilexiaoyu/pisot-substitution-paper/blob/df590834239dcfa8c9e170946674a1c7f51c48e6/main.pdf",
         "proof": "https://github.com/google-deepmind/formal-papers/blob/c563da3cfb34c6d5f92a43ef54308b0029b3ff4e/PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum.lean#L350-L450",
         "verification": "https://github.com/google-deepmind/formal-papers/blob/c563da3cfb34c6d5f92a43ef54308b0029b3ff4e/PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum.lean#L350-L450"
-      }
+      },
+      "hexagon_preprint": "2612.04443v1"
     },
     {
       "id": "four-integer-avoidance",
@@ -36,7 +60,8 @@
         "document": "https://github.com/smilexiaoyu/four-integers-additive-square-free/tree/144d71ea821b871700de7f1a595cbfeec4bdabb6/paper",
         "proof": "https://github.com/smilexiaoyu/four-integers-additive-square-free/blob/144d71ea821b871700de7f1a595cbfeec4bdabb6/verification/lean/R29/lean/src/FourPositive.lean#L134-L138",
         "verification": "https://github.com/smilexiaoyu/four-integers-additive-square-free/tree/144d71ea821b871700de7f1a595cbfeec4bdabb6/verification/lean/R29"
-      }
+      },
+      "hexagon_preprint": "2612.04047v1"
     },
     {
       "id": "erdos-193",
@@ -54,7 +79,8 @@
         "document": "https://github.com/smilexiaoyu/erdos-193-five-step/blob/047cb481c572fade06afa8fe6a9471058c9864c7/README.md",
         "proof": "https://github.com/smilexiaoyu/erdos-193-five-step/tree/047cb481c572fade06afa8fe6a9471058c9864c7/project",
         "verification": "https://github.com/smilexiaoyu/erdos-193-five-step/blob/047cb481c572fade06afa8fe6a9471058c9864c7/README.md"
-      }
+      },
+      "hexagon_preprint": "2612.04542v1"
     },
     {
       "id": "higher-dimensional-pisot-76",
@@ -126,7 +152,8 @@
         "document": "https://github.com/smilexiaoyu/s-adic-pisot-counterexample/blob/263c7b5abffb309491efbb5004d0ebb5a8339500/Sadic-Pisot.tex",
         "proof": "https://github.com/smilexiaoyu/s-adic-pisot-counterexample/blob/263c7b5abffb309491efbb5004d0ebb5a8339500/SadicPisot/Digits.lean",
         "verification": "https://github.com/smilexiaoyu/s-adic-pisot-counterexample/blob/263c7b5abffb309491efbb5004d0ebb5a8339500/README.md"
-      }
+      },
+      "hexagon_preprint": "2612.04955v1"
     },
     {
       "id": "s-adic-pisot-price",
@@ -203,7 +230,8 @@
         "lean": "4.33.1",
         "english_pdf": false,
         "frozen": false
-      }
+      },
+      "hexagon_preprint": "2612.04493v1"
     },
     {
       "id": "pentanacci-rauzy-nonball",
@@ -226,52 +254,105 @@
         "lean": "4.36.0",
         "english_pdf": true,
         "frozen": false
-      }
+      },
+      "hexagon_preprint": "2612.04990v1"
     },
     {
       "id": "hexanacci-rauzy-nonball",
-      "title": "The classical Hexanacci Rauzy tile is not a closed five-ball",
-      "title_zh": "经典六字母 Rauzy 瓦片不同胚于闭五球",
+      "title": "The Boundary of the Hexanacci Rauzy Tile Is Not a Four-Sphere",
+      "title_zh": "经典六字母 Rauzy 瓦片的边界不是四维球面",
       "authors": [
         "Chunqing Liu",
         "Chuyu Liu"
       ],
-      "claim": "At an explicit boundary point the original central tile has no closed five-ball neighborhood; the tile is not homeomorphic to a closed five-ball.",
-      "claim_zh": "给出经典 Hexanacci 中央瓦片的一个显式边界点，该点没有闭五球邻域；整个瓦片不同胚于闭五球。",
+      "claim": "The original central tile’s boundary is not homeomorphic to a four-sphere, and the tile is not a closed five-ball.",
+      "claim_zh": "原始中央瓦片的边界不同胚于四维球面；瓦片本身也不是闭五球。",
       "proof_state": "lean-formalized",
       "upstream_state": "in-catalog",
       "links": {
-        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/6bb189ad1cb8c2ddc6da0f213b1cf10a94a161cb/works/hexanacci-rauzy-nonball/paper/Hexanacci-Nonball.pdf",
-        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/6bb189ad1cb8c2ddc6da0f213b1cf10a94a161cb/works/hexanacci-rauzy-nonball/verification/RauzyNonball/Hexanacci.lean",
-        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/6bb189ad1cb8c2ddc6da0f213b1cf10a94a161cb/works/hexanacci-rauzy-nonball/verification/README.md"
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/675e29cf350d4069edfc7911c4c7d03bf5de25e1/works/hexanacci-rauzy-nonball/paper/Hexanacci-Boundary.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/675e29cf350d4069edfc7911c4c7d03bf5de25e1/works/hexanacci-rauzy-nonball/verification-boundary/README.md",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/675e29cf350d4069edfc7911c4c7d03bf5de25e1/works/hexanacci-rauzy-nonball/verification-boundary/README.md"
+      },
+      "release_materials": {
+        "lean": "4.36.0",
+        "english_pdf": true,
+        "frozen": true
+      },
+      "hexagon_preprint": "2612.05023v1",
+      "evidence_label": {
+        "en": "Lean 4.36.0 boundary source",
+        "zh": "Lean 4.36.0 边界源码"
+      },
+      "companion_links": [
+        {
+          "en": "Original non-ball PDF",
+          "zh": "原非闭球论文 PDF",
+          "url": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/6bb189ad1cb8c2ddc6da0f213b1cf10a94a161cb/works/hexanacci-rauzy-nonball/paper/Hexanacci-Nonball.pdf"
+        },
+        {
+          "en": "Original non-ball Lean 4.36.0 source",
+          "zh": "原非闭球定理 Lean 4.36.0 源码",
+          "url": "https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/6bb189ad1cb8c2ddc6da0f213b1cf10a94a161cb/works/hexanacci-rauzy-nonball/verification"
+        }
+      ]
+    },
+    {
+      "id": "classical-n-bonacci-rauzy-ball-classification",
+      "title": "Closed-Ball and Boundary-Sphere Classification of Classical n-bonacci Central Rauzy Tiles",
+      "title_zh": "经典 n-bonacci 中央 Rauzy 瓦片的闭球性与边界球面性：全阶分类",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "The classical central tile is a closed (n−1)-ball and its ambient boundary is a sphere S^(n−2), each exactly for n = 2, 3, 4.",
+      "claim_zh": "原始中央瓦片同胚于闭 (n−1) 球，以及其环境边界同胚于球面 S^(n−2)，分别当且仅当 n 为 2、3 或 4。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/5878d80823bc424dcfdfa08ef04256843d242467/works/classical-n-bonacci-rauzy-ball-classification/paper/Classical-n-bonacci-Ball-and-Boundary.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/5878d80823bc424dcfdfa08ef04256843d242467/works/classical-n-bonacci-rauzy-ball-classification/verification-boundary/README.md",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/5878d80823bc424dcfdfa08ef04256843d242467/works/classical-n-bonacci-rauzy-ball-classification/verification-boundary/README.md"
+      },
+      "release_materials": {
+        "lean": "4.36.0",
+        "english_pdf": true,
+        "frozen": true
+      },
+      "hexagon_preprint": "2612.05036v1",
+      "evidence_label": {
+        "en": "Lean 4.36.0 boundary source",
+        "zh": "Lean 4.36.0 边界源码"
+      },
+      "companion_links": [
+        {
+          "en": "Lean 4.33.1 whole-tile source",
+          "zh": "Lean 4.33.1 瓦片本体源码",
+          "url": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d04c216adda5a5bf38bbc433bff40c7dd28cc46b/works/classical-n-bonacci-rauzy-ball-classification/verification/README.md"
+        }
+      ]
+    },
+    {
+      "id": "smooth-binary-word-complexity",
+      "title": "A near-critical complexity bound for smooth binary words",
+      "title_zh": "光滑二元词复杂度的近临界上界",
+      "claim": "The full smooth binary language has complexity O(n^(ρ + 1.63 × 10⁻⁸)); the separate 1.62 × 10⁻⁸ refinement uses Rao’s reported depth-33 cycle bound.",
+      "claim_zh": "全体光滑二元词的复杂度为 O(n^(ρ + 1.63 × 10⁻⁸))；另引 Rao 报告的深度 33 循环界可取 1.62 × 10⁻⁸。",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "proof_state": "lean-partial",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/c7cd64d39ec54f2098ed0f020a1cb860846dec44/works/smooth-binary-word-complexity/paper/smooth-word-complexity.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/c7cd64d39ec54f2098ed0f020a1cb860846dec44/works/smooth-binary-word-complexity/verification/README.md",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/c7cd64d39ec54f2098ed0f020a1cb860846dec44/works/smooth-binary-word-complexity/verification/README.md"
       },
       "release_materials": {
         "lean": "4.36.0",
         "english_pdf": true,
         "frozen": false
-      }
-    },
-    {
-      "id": "classical-n-bonacci-rauzy-ball-classification",
-      "title": "The Closed-Ball Property of Central Rauzy Tiles for Classical n-bonacci Substitutions: A Complete Classification",
-      "title_zh": "经典 n-bonacci 中央 Rauzy 瓦片的闭球性：全阶分类",
-      "authors": [
-        "Chunqing Liu",
-        "Chuyu Liu"
-      ],
-      "claim": "The classical central tile is homeomorphic to a closed (n−1)-ball exactly when n is 2, 3, or 4.",
-      "claim_zh": "经典 n-bonacci 代换的中央 Rauzy 瓦片同胚于闭 (n−1) 球，当且仅当 n 为 2、3 或 4。",
-      "proof_state": "lean-formalized",
-      "upstream_state": "in-catalog",
-      "links": {
-        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d04c216adda5a5bf38bbc433bff40c7dd28cc46b/works/classical-n-bonacci-rauzy-ball-classification/paper/Closed-Ball-Classification.pdf",
-        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d04c216adda5a5bf38bbc433bff40c7dd28cc46b/works/classical-n-bonacci-rauzy-ball-classification/verification/AllOrders.lean",
-        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d04c216adda5a5bf38bbc433bff40c7dd28cc46b/works/classical-n-bonacci-rauzy-ball-classification/verification/README.md"
-      },
-      "release_materials": {
-        "lean": "4.33.1",
-        "english_pdf": true,
-        "frozen": true
       }
     },
     {
@@ -295,7 +376,25 @@
         "lean": "4.36.0",
         "english_pdf": true,
         "frozen": false
-      }
+      },
+      "hexagon_preprint": "2612.04597v1"
+    },
+    {
+      "id": "kolakoski-local-discrepancy-interval-moments",
+      "title": "Local Discrepancy and Divergent Interval Moments in the Classical Kolakoski Sequence",
+      "title_zh": "经典 Kolakoski 序列的局部偏差与区间矩发散",
+      "claim": "Proves frequent local discrepancies above any threshold and divergent logarithmic and positive-power interval moments; the half-density conjecture is not resolved.",
+      "claim_zh": "证明局部偏差以正下密度超过任给门槛，且区间对数矩和所有正幂矩发散；不解决半密度猜想。",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/68397f83e5411002437a8c367093db52cb984528/works/kolakoski-local-discrepancy-interval-moments/paper/Kolakoski-Local-Discrepancy-Interval-Moments.pdf"
+      },
+      "hexagon_preprint": "2612.05053v1"
     }
   ]
 }

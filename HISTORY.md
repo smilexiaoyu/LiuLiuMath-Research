@@ -3,7 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
-## Unreleased
+## Catalog v0.5.1
+
+- Matched the public catalog to all 18 work directories and the 10 published Hexagon versions. Added missing overview records for Kolakoski, the Lyndon extension theorem, and smooth binary word complexity. The latter two are added to the machine-readable index; the overview already listed them.
+- Linked the published Hexanacci boundary paper (2612.05023v1), all-order Rauzy classification (2612.05036v1), and Kolakoski paper (2612.05053v1) in both languages. Distinguished partial verification and paper-only public deposits from public Lean source. No paper or Lean source changed.
 
 - Added the [generalized Lyndon extension theorem](works/burcroff-winsor-lyndon-extension/README.md), its English paper, and the pinned Lean 4.36.0 verification source.
 
