@@ -1,0 +1,32 @@
+[
+  {
+    "id": "LiuLiu261204597",
+    "type": "article",
+    "title": "Fourier cancellation, pattern frequencies, and repetitions in rational bases",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          20
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.04597v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.04597v1",
+    "language": "en"
+  }
+]

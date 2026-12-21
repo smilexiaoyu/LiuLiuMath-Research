@@ -1,0 +1,32 @@
+[
+  {
+    "id": "LiuLiu261204542",
+    "type": "article",
+    "title": "Five step types suffice for Erdős Problem 193",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          20
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.04542v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.04542v1",
+    "language": "en"
+  }
+]

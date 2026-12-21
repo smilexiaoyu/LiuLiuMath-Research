@@ -1,0 +1,518 @@
+{
+  "schema_version": 1,
+  "baseline": "7d43c43b14709b34074bffed21921efdb9deaba2",
+  "audit_date": "2026-12-22",
+  "records": [
+    {
+      "id": "hexagon:2612.04047v1",
+      "hexagon_id": "2612.04047",
+      "version": 1,
+      "slug": "four-integer-avoidance",
+      "citekey": "LiuLiu261204047",
+      "title": "Four Integers Suffice for an Infinite Additive-Square-Free Word",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-18",
+      "published_at": "2026-12-18T21:18:24.153Z",
+      "abstract": "We construct an infinite word over four positive integers in which adjacent nonempty blocks of equal length always have different sums. Four is best possible. The difficulty in passing from letter counts to a single sum is that distinct count vectors may have the same weight. We keep the positions of two letters periodic while the count of a third records an auxiliary word. After two local corrections, the two bounded count discrepancies cut the lattice of possible coincidences down to the origin and eight other points. We exclude these points by comparing inverse images of three cuts with the local data possible at those cuts.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.04047v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.04047v1",
+      "pdf_sha256": "430e204ce6c72283eb3509341b4be9b84b2e0874fce9edf18dc9ee52932a5280",
+      "pdf_bytes": 532386,
+      "pdf_pages": 22,
+      "doi": null,
+      "catalog_claim": "Four integers suffice for an infinite additive-square-free word; three do not.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "external-source",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/four-integers-additive-square-free/tree/144d71ea821b871700de7f1a595cbfeec4bdabb6/paper",
+        "proof": "https://github.com/smilexiaoyu/four-integers-additive-square-free/blob/144d71ea821b871700de7f1a595cbfeec4bdabb6/verification/lean/R29/lean/src/FourPositive.lean#L134-L138",
+        "verification": "https://github.com/smilexiaoyu/four-integers-additive-square-free/tree/144d71ea821b871700de7f1a595cbfeec4bdabb6/verification/lean/R29"
+      },
+      "companion_links": [
+        {
+          "en": "Cited in PaperLib documentation",
+          "zh": "PaperLib 文档引用",
+          "url": "https://github.com/google-deepmind/formal-papers/blob/a3e4347d2b7bb56d2ce731b661b1faa28e080304/PaperLib/Combinatorics/Words/AdditiveSquare.lean#L49-L56"
+        }
+      ],
+      "scope_note": "R29 proof package; PaperLib documentation cites it but does not incorporate the proof. No optimal-diameter claim.",
+      "related_hexagon": []
+    },
+    {
+      "id": "hexagon:2612.04443v1",
+      "hexagon_id": "2612.04443",
+      "version": 1,
+      "slug": "pisot-substitution",
+      "citekey": "LiuLiu261204443",
+      "title": "Pure discrete spectrum for irreducible Pisot substitutions",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-19",
+      "published_at": "2026-12-19T19:38:10.665Z",
+      "abstract": "We prove that the two-sided shift of an irreducible Pisot substitution has pure discrete spectrum, as does the tiling flow for every choice of positive Perron tile lengths. The proof compares two ways of measuring cancellation between substituted lattice paths. For an alphabet of size $d\\ge2$, a nonzero finite cycle and its first $d-2$ images form a basis of the cycle space over a rational function field. A division estimate in a strip of bounded relative width then compares the growth of any two fixed cycles. Geometrically, a typical fibre of multiplicity greater than one in the ancestral phase factor would produce two cycles with incompatible growth. This proves almost-everywhere injectivity of the factor. The argument applies to unit and nonunit Pisot numbers alike.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.04443v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.04443v1",
+      "pdf_sha256": "d3bab6f4b3aa55aa8c0517e17c583a3e52840bfff17b234aa509342daad0eb4a",
+      "pdf_bytes": 356035,
+      "pdf_pages": 18,
+      "doi": null,
+      "catalog_claim": "Pure discrete spectrum for the two-sided shift and the real Perron suspension over any finite nonempty alphabet.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-paperlib",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/pisot-substitution-paper/blob/df590834239dcfa8c9e170946674a1c7f51c48e6/main.pdf",
+        "proof": "https://github.com/google-deepmind/formal-papers/blob/c563da3cfb34c6d5f92a43ef54308b0029b3ff4e/PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum.lean#L350-L450",
+        "verification": "https://github.com/google-deepmind/formal-papers/blob/c563da3cfb34c6d5f92a43ef54308b0029b3ff4e/PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum.lean#L350-L450"
+      },
+      "companion_links": [],
+      "scope_note": "Stationary one-dimensional result; the pinned proof is incorporated in PaperLib. Integration is not peer review.",
+      "related_hexagon": []
+    },
+    {
+      "id": "hexagon:2612.04493v1",
+      "hexagon_id": "2612.04493",
+      "version": 1,
+      "slug": "tetranacci-rauzy-closed-three-ball",
+      "citekey": "LiuLiu261204493",
+      "title": "The Tetranacci Rauzy Tile Is a Closed Three-Ball",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-19",
+      "published_at": "2026-12-19T22:53:28.504Z",
+      "abstract": "We prove that the original central Rauzy tile of the substitution $1\\mapsto12$, $2\\mapsto13$, $3\\mapsto14$, $4\\mapsto1$ is homeomorphic to the standard closed three-ball. The central geometric observation is a two-face principle. Contraction and reflection of actual target contacts prevent a sufficiently fine whole cell from meeting two disjoint old whole faces. After a compatible drawing makes the old faces small, any two points of the entire fine boundary trace can be compared through a point of intersection of their two old faces. This comparison point may lie outside the fine cell, and its trace need not be connected. One relative compression then makes the complete boundary contacts small while placing a prescribed interior compact set in whole cells disjoint from the root boundary. The adaptive stage maps converge uniformly to a map with exact whole-cell target images. A separate interior localization, with permanent agreement on compact interior sets, produces a limit whose restriction to the closed source ball is a homeomorphism onto the auxiliary coloured tile. An explicit affine inverse returns from that tile to the original central tile. The finite label calculations, local PL attachments, and compatible subdivisions are proved in the appendices. We also identify the normalization of Durand and Messaoudi and deduce that the boundary in their coordinates is a two-sphere.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.04493v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.04493v1",
+      "pdf_sha256": "0b5f6ecd01d8694cf0a6a9da6dae2e64b9d92a2d8894123f2fdf9df0813691a5",
+      "pdf_bytes": 804321,
+      "pdf_pages": 90,
+      "doi": null,
+      "catalog_claim": "The central tile for the substitution 1 → 12, 2 → 13, 3 → 14, 4 → 1 is homeomorphic to a closed three-dimensional ball.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/68bf4a44a1b91812d1e5e2a57aba3aa5ff54e867/works/tetranacci-rauzy-closed-three-ball/README.md",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/68bf4a44a1b91812d1e5e2a57aba3aa5ff54e867/works/tetranacci-rauzy-closed-three-ball/verification/RauzyN4/OriginalClosedThreeBallCertified.lean",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/68bf4a44a1b91812d1e5e2a57aba3aa5ff54e867/works/tetranacci-rauzy-closed-three-ball/verification"
+      },
+      "companion_links": [],
+      "scope_note": "Standalone classical Tetranacci result; the catalog GitHub deposit is source-only (Lean 4.33.1), while Hexagon provides the paper.",
+      "related_hexagon": [
+        "2612.05036v1"
+      ]
+    },
+    {
+      "id": "hexagon:2612.04542v1",
+      "hexagon_id": "2612.04542",
+      "version": 1,
+      "slug": "erdos-193",
+      "citekey": "LiuLiu261204542",
+      "title": "Five step types suffice for Erdős Problem 193",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-20",
+      "published_at": "2026-12-20T00:54:54.174Z",
+      "abstract": "We construct an injective infinite walk in \\(\\mathbb Z^3\\) using exactly five fixed nonzero increments and having no collinear triple. We also verify the classical obstruction for at most three increments. Thus the minimum number of step types is either four or five. The construction expands a Gaussian-integer walk into fixed blocks on five symbols. Two integer tags separate cuts with different local data, while a valuation argument handles repeated tags. The argument covers unequal gaps between the three times. Both bounds have a machine-checked Lean 4 proof.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.04542v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.04542v1",
+      "pdf_sha256": "1d912842d2dd0b9c992456fbe83bb1a41779faa6d32b77bef5f7123b417e1fe6",
+      "pdf_bytes": 355126,
+      "pdf_pages": 4,
+      "doi": null,
+      "catalog_claim": "Five fixed integer steps suffice; three do not. This release proves a minimum of either four or five.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "external-source",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/erdos-193-five-step/blob/047cb481c572fade06afa8fe6a9471058c9864c7/README.md",
+        "proof": "https://github.com/smilexiaoyu/erdos-193-five-step/tree/047cb481c572fade06afa8fe6a9471058c9864c7/project",
+        "verification": "https://github.com/smilexiaoyu/erdos-193-five-step/blob/047cb481c572fade06afa8fe6a9471058c9864c7/README.md"
+      },
+      "companion_links": [],
+      "scope_note": "The published bound is 4 to 5 step types; the four-step case is not decided by this version.",
+      "related_hexagon": []
+    },
+    {
+      "id": "hexagon:2612.04597v1",
+      "hexagon_id": "2612.04597",
+      "version": 1,
+      "slug": "rational-base-fourier-and-repetitions",
+      "citekey": "LiuLiu261204597",
+      "title": "Fourier cancellation, pattern frequencies, and repetitions in rational bases",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-20",
+      "published_at": "2026-12-20T02:33:07.523Z",
+      "abstract": "Let \\(s(n)\\) be the digit sum of the ordinary integer \\(n\\) in the rational base \\(p/q\\), with \\(p>q\\ge2\\) coprime. Outside the exact resonance \\(\\omega^{p-q}=1\\), the sum of \\(\\omega^{s(n)}e^{2\\pi i\\theta n}\\) over an interval of length \\(L\\) is \\(O_{p,q}(L^{1-c_{p,q}|1-\\omega^{p-q}|^2})\\), uniformly in the location of the interval, \\(\\theta\\), and the unit complex number \\(\\omega\\). This gives the precise congruence law for digit sums on fixed arithmetic progressions. A finite absorbing carry process gives rational joint frequencies modulo \\(m\\) at arbitrary fixed offsets, with a power-saving error uniform in the starting point. Independently, a descent on periods in the first-difference word shows that both versions of the base-\\(3/2\\) Thue–Morse word have critical exponent \\(5\\). For Dekking's original word this proves Shallit's conjecture, including fractional repetitions.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.04597v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.04597v1",
+      "pdf_sha256": "2213cc9173e7986388b568847f0108ec33dacfbf7e38a7f67fe04ac67cba1b5f",
+      "pdf_bytes": 438080,
+      "pdf_pages": 10,
+      "doi": null,
+      "catalog_claim": "Uniform Fourier cancellation and rational joint digit-sum laws in coprime rational bases; critical exponent 5 for both base-3/2 Thue–Morse words.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/c07e3cb6571e7c22e9f356fefa55e83a4413e707/works/rational-base-fourier-and-repetitions/paper/rational-base-fourier.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/59d085a26cefce06ef067eb5b90d41f0006e37d2/works/rational-base-fourier-and-repetitions/verification/README.md",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/59d085a26cefce06ef067eb5b90d41f0006e37d2/works/rational-base-fourier-and-repetitions/verification/README.md"
+      },
+      "companion_links": [],
+      "scope_note": "The cited public verification is pinned separately from the paper. No claim about prime or square inputs.",
+      "related_hexagon": []
+    },
+    {
+      "id": "hexagon:2612.04955v1",
+      "hexagon_id": "2612.04955",
+      "version": 1,
+      "slug": "s-adic-pisot-35-counterexample",
+      "citekey": "LiuLiu261204955",
+      "title": "A Binary Counterexample to the Original S-adic Pisot Conjecture",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-20",
+      "published_at": "2026-12-20T17:58:30.084Z",
+      "abstract": "We give a counterexample to Conjecture 3.5 of Berthé, Steiner and Thuswaldner in its original formulation allowing infinitely many substitutions. Our primitive, algebraically irreducible, recurrent binary directive has balanced base language, and its incidence matrices are powers of a single unimodular Pisot matrix. Nevertheless a Rauzy subtile and a distinct lattice translate overlap on an interval of positive length. Separately, we determine the measurable eigenvalues and prove that their eigenfunctions do not span L². The example does not address the finite-substitution-set version. For one explicit directive, the geometric obstruction is formalized in a real-line coordinate model in Lean.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.04955v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.04955v1",
+      "pdf_sha256": "cad0be41f0f024c87c9d48005e177f7958fd8ffd89f0b3b0f0a230295ff97c3c",
+      "pdf_bytes": 352207,
+      "pdf_pages": 6,
+      "doi": null,
+      "catalog_claim": "An explicit binary directive violates degree-one Rauzy tiling in the original 2019 formulation.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "external-source",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/s-adic-pisot-counterexample/blob/263c7b5abffb309491efbb5004d0ebb5a8339500/Sadic-Pisot.tex",
+        "proof": "https://github.com/smilexiaoyu/s-adic-pisot-counterexample/blob/263c7b5abffb309491efbb5004d0ebb5a8339500/SadicPisot/Digits.lean",
+        "verification": "https://github.com/smilexiaoyu/s-adic-pisot-counterexample/blob/263c7b5abffb309491efbb5004d0ebb5a8339500/README.md"
+      },
+      "companion_links": [],
+      "scope_note": "The Lean verification concerns the explicit geometric counterexample; the separate spectral argument is not claimed as a Lean theorem.",
+      "related_hexagon": []
+    },
+    {
+      "id": "hexagon:2612.04990v1",
+      "hexagon_id": "2612.04990",
+      "version": 1,
+      "slug": "pentanacci-rauzy-nonball",
+      "citekey": "LiuLiu261204990",
+      "title": "The Pentanacci Rauzy Tile Is Not a Closed Four-Ball",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-20",
+      "published_at": "2026-12-20T19:08:49.543Z",
+      "abstract": "We exhibit a point of the original central Rauzy tile of the classical Pentanacci substitution at which the interior splits locally into two separated parts. We determine all infinite addresses of the point using a finite exact certificate. Invariance of domain then rules out a closed four-ball neighborhood and, in particular, a homeomorphism between the whole tile and a closed four-ball. The address calculation and topological obstruction are formalized in Lean 4.36.0.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.04990v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.04990v1",
+      "pdf_sha256": "9ce221c08c339f1d11b08f09d58f785309825c986501b87e2122154212e14cb6",
+      "pdf_bytes": 285260,
+      "pdf_pages": 4,
+      "doi": null,
+      "catalog_claim": "At an explicit boundary point the original central tile has no closed four-ball neighborhood; the tile is not homeomorphic to a closed four-ball.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d40cf00f27ae9ac300891d3858efe9542f906cf1/works/pentanacci-rauzy-nonball/paper/Pentanacci-Rauzy-Nonball.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d40cf00f27ae9ac300891d3858efe9542f906cf1/works/pentanacci-rauzy-nonball/verification/RauzyNonball/Pentanacci.lean",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d40cf00f27ae9ac300891d3858efe9542f906cf1/works/pentanacci-rauzy-nonball/verification/README.md"
+      },
+      "companion_links": [],
+      "scope_note": "Standalone classical Pentanacci result; no assertion that its boundary is not a three-sphere.",
+      "related_hexagon": [
+        "2612.05036v1"
+      ]
+    },
+    {
+      "id": "hexagon:2612.05023v1",
+      "hexagon_id": "2612.05023",
+      "version": 1,
+      "slug": "hexanacci-rauzy-nonball",
+      "citekey": "LiuLiu261205023",
+      "title": "The Boundary of the Hexanacci Rauzy Tile Is Not a Four-Sphere",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-20",
+      "published_at": "2026-12-20T20:38:12.257Z",
+      "abstract": "The boundary of the classical Hexanacci central Rauzy tile is not homeomorphic to S^4. At an explicit boundary point, two separated parts of the tile's interior and the exterior all accumulate. An exact integer certificate shows that the point has just two infinite addresses and that the corresponding depth-six cylinders cannot be joined near the point inside the tile's interior. We use the naturality of Cech--Alexander duality to show that the boundary has no four-dimensional manifold chart there, without assuming local flatness. The same witness rules out a closed five-ball neighborhood in the tile by invariance of domain. Lean 4.36.0 verifies the non-spherical boundary conclusion by a separate integral-homology argument, as well as the original local separation and non-ball conclusion.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.05023v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.05023v1",
+      "pdf_sha256": "02c0096746a942036272af03e4e0fa7eb0937cab4ef337925617f13f962ff466",
+      "pdf_bytes": 316816,
+      "pdf_pages": 6,
+      "doi": null,
+      "catalog_claim": "The original central tile’s boundary is not homeomorphic to a four-sphere, and the tile is not a closed five-ball.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/675e29cf350d4069edfc7911c4c7d03bf5de25e1/works/hexanacci-rauzy-nonball/paper/Hexanacci-Boundary.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/675e29cf350d4069edfc7911c4c7d03bf5de25e1/works/hexanacci-rauzy-nonball/verification-boundary/README.md",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/675e29cf350d4069edfc7911c4c7d03bf5de25e1/works/hexanacci-rauzy-nonball/verification-boundary/README.md"
+      },
+      "companion_links": [
+        {
+          "en": "Original non-ball PDF",
+          "zh": "原非闭球论文 PDF",
+          "url": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/6bb189ad1cb8c2ddc6da0f213b1cf10a94a161cb/works/hexanacci-rauzy-nonball/paper/Hexanacci-Nonball.pdf"
+        },
+        {
+          "en": "Original non-ball Lean 4.36.0 source",
+          "zh": "原非闭球定理 Lean 4.36.0 源码",
+          "url": "https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/6bb189ad1cb8c2ddc6da0f213b1cf10a94a161cb/works/hexanacci-rauzy-nonball/verification"
+        }
+      ],
+      "scope_note": "The indexed paper is the boundary paper, not the earlier non-ball note. The Lean local-chart endpoint is existential.",
+      "related_hexagon": [
+        "2612.05036v1"
+      ]
+    },
+    {
+      "id": "hexagon:2612.05036v1",
+      "hexagon_id": "2612.05036",
+      "version": 1,
+      "slug": "classical-n-bonacci-rauzy-ball-classification",
+      "citekey": "LiuLiu261205036",
+      "title": "Closed-Ball and Boundary-Sphere Classification of Classical n-bonacci Central Rauzy Tiles",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-20",
+      "published_at": "2026-12-20T21:28:08.752Z",
+      "abstract": "For the classical n-bonacci substitution, the original central Rauzy tile is homeomorphic to a closed (n−1)-ball exactly for n = 2, 3, 4. Its ambient boundary is homeomorphic to S^(n−2) for exactly the same orders. For each n ≥ 5 we construct a point approached by two separated parts of the interior and by the exterior. The essential combinatorial step is to account for every address of that point. For n ≥ 10, a fixed column deletion sends any additional address to an additional address at the preceding order; seven exact base cases exclude all such addresses. The resulting cut has depth at most ten throughout the negative range. Invariance of domain obstructs the filled ball, while natural Čech–Alexander duality obstructs the boundary sphere, without assuming a locally flat embedding. The two classification statements have Lean verification.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.05036v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.05036v1",
+      "pdf_sha256": "7e7cccc65b77b2a38fd71545797f07a3bdb52489d60fcddda28dff2d8d84cda4",
+      "pdf_bytes": 454730,
+      "pdf_pages": 13,
+      "doi": null,
+      "catalog_claim": "The classical central tile is a closed (n−1)-ball and its ambient boundary is a sphere S^(n−2), each exactly for n = 2, 3, 4.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/5878d80823bc424dcfdfa08ef04256843d242467/works/classical-n-bonacci-rauzy-ball-classification/paper/Classical-n-bonacci-Ball-and-Boundary.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/5878d80823bc424dcfdfa08ef04256843d242467/works/classical-n-bonacci-rauzy-ball-classification/verification-boundary/README.md",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/5878d80823bc424dcfdfa08ef04256843d242467/works/classical-n-bonacci-rauzy-ball-classification/verification-boundary/README.md"
+      },
+      "companion_links": [
+        {
+          "en": "Lean 4.33.1 whole-tile source",
+          "zh": "Lean 4.33.1 瓦片本体源码",
+          "url": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d04c216adda5a5bf38bbc433bff40c7dd28cc46b/works/classical-n-bonacci-rauzy-ball-classification/verification/README.md"
+        }
+      ],
+      "scope_note": "The combined classification uses different pinned toolchains for boundary and whole-tile endpoints; earlier notes and specializations are related works, not new versions of this record.",
+      "related_hexagon": [
+        "2612.04493v1",
+        "2612.04990v1",
+        "2612.05023v1"
+      ]
+    },
+    {
+      "id": "hexagon:2612.05053v1",
+      "hexagon_id": "2612.05053",
+      "version": 1,
+      "slug": "kolakoski-local-discrepancy-interval-moments",
+      "citekey": "LiuLiu261205053",
+      "title": "Local Discrepancy and Divergent Interval Moments in the Classical Kolakoski Sequence",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-20",
+      "published_at": "2026-12-20T21:38:19.941Z",
+      "abstract": "For the classical Kolakoski sequence \\(K=122112122\\ldots\\), let \\(D(n)\\) be the excess of ones over twos in its first \\(n\\) letters. We prove that every threshold is exceeded by some interval of uniformly bounded length at a set of starting positions of positive lower density. This gives uniform obstructions to bounded-distance matchings of opposite letters. We also prove divergence of the rectangular interval averages of \\(\\log(2+|D(i+\\ell)-D(i)|)\\), taking the upper limit over starting positions before the full limit over the range of lengths. The same divergence follows for every real power \\(p>0\\), including average absolute discrepancy. A hypothetical logarithmic bound produces an invariant law from genuine prefixes and an integer coboundary with integrable logarithm. Corrected finite grids preserve the full decorated law without a first-moment assumption. Local prediction and a weighted finite count contradict the number of distinguishable displacements. Both main theorems and their corollaries have complete Lean 4.36.0 proofs on the same constructed word.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.05053v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.05053v1",
+      "pdf_sha256": "872dd8647afa6771896e5a140d2ef38777a26da61535b5c3e607f3455b59d06f",
+      "pdf_bytes": 437567,
+      "pdf_pages": 28,
+      "doi": null,
+      "catalog_claim": "Proves frequent local discrepancies above any threshold and divergent logarithmic and positive-power interval moments; the half-density conjecture is not resolved.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/68397f83e5411002437a8c367093db52cb984528/works/kolakoski-local-discrepancy-interval-moments/paper/Kolakoski-Local-Discrepancy-Interval-Moments.pdf"
+      },
+      "companion_links": [],
+      "scope_note": "Paper-only public deposit at this baseline; the catalog reports Lean checks, but no public Lean proof object is linked. The half-density conjecture is unresolved by this paper.",
+      "related_hexagon": []
+    },
+    {
+      "id": "hexagon:2612.05310v1",
+      "hexagon_id": "2612.05310",
+      "version": 1,
+      "slug": "burcroff-winsor-lyndon-extension",
+      "citekey": "LiuLiu261205310",
+      "title": "An Eventually Periodic Extension Theorem for Generalized Lyndon Words",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-21",
+      "published_at": "2026-12-21T07:38:15.301Z",
+      "abstract": "We prove the extension conjecture of Burcroff and Winsor: every finite generalized Lyndon word of length at least two is a prefix of an infinite generalized Lyndon word. The alphabet and the sequence of position-dependent total orders are arbitrary. The extension is explicit and eventually periodic. We choose a rotation with the longest common prefix with the input word, and repeat the suffix starting at that cut. The repetition preserves the first discrepancy of every original rotation and reduces every positive shift of the extension to one of those comparisons.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.05310v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.05310v1",
+      "pdf_sha256": "5f65efaf19637a216887a4287967a1baff4348087b9013329551edc90d67d99a",
+      "pdf_bytes": 314174,
+      "pdf_pages": 3,
+      "doi": null,
+      "catalog_claim": "Proves the Burcroff–Winsor extension conjecture for arbitrary alphabets and position-dependent orders.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/10a22bb62c673ce3c5a1f54615156c952d777ad2/works/burcroff-winsor-lyndon-extension/paper/Burcroff-Winsor-Extension-Theorem.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/10a22bb62c673ce3c5a1f54615156c952d777ad2/works/burcroff-winsor-lyndon-extension/verification/README.md",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/10a22bb62c673ce3c5a1f54615156c952d777ad2/works/burcroff-winsor-lyndon-extension/verification/README.md"
+      },
+      "companion_links": [],
+      "scope_note": "The Lean endpoint is the original conjecture at a fixed definition; the displayed period and uniform first-discrepancy bounds are justified in the paper, not separately claimed as verified Lean declarations.",
+      "related_hexagon": []
+    },
+    {
+      "id": "hexagon:2612.05330v1",
+      "hexagon_id": "2612.05330",
+      "version": 1,
+      "slug": "periodic-ar-transcendence",
+      "citekey": "LiuLiu261205330",
+      "title": "Transcendence of Periodic-Directive Arnoux–Rauzy Words over Algebraic Bases",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-21",
+      "published_at": "2026-12-21T08:23:16.006Z",
+      "abstract": "Let \\(u\\) be the standard Arnoux–Rauzy word generated by a periodic directive in which every letter of a finite alphabet of size at least two appears in the period. For every nonconstant integer coding \\(d\\) and every complex algebraic base \\(\\beta\\) with \\(|\\beta|>1\\), we prove that the series \\(\\sum_{j\\ge 0}d(u_j)\\beta^{-(j+1)}\\) converges absolutely and is transcendental over \\(\\mathbb Q\\). The coding may identify letters or take negative values. The proof uses a weighted Pisot contraction and positioned tiling coincidences to obtain sparse differences of the word with a shift. A normalized word evaluation rules out simultaneous cancellation; two surviving intervals then give the non-vanishing needed for a fixed-base Subspace Theorem argument. The main theorem is formalized in Lean 4.36.0.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.05330v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.05330v1",
+      "pdf_sha256": "f5f7ad828b91450dbb8593cda1353f37bd7d6747f63241730919850c6ca6b73a",
+      "pdf_bytes": 598939,
+      "pdf_pages": 27,
+      "doi": null,
+      "catalog_claim": "Every nonconstant integer coding of a covering periodic Arnoux–Rauzy directive gives a transcendental value in every complex algebraic base of modulus greater than one. The coding need not be injective.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/f510b30e3fdba6b816a66bd8cdfb68877afff5ee/works/periodic-ar-transcendence/paper/Periodic-AR-Transcendence-Revised.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/f510b30e3fdba6b816a66bd8cdfb68877afff5ee/works/periodic-ar-transcendence/verification/Papers/periodic_ar_algebraic_transcendence/Main.lean",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/f510b30e3fdba6b816a66bd8cdfb68877afff5ee/works/periodic-ar-transcendence/verification"
+      },
+      "companion_links": [],
+      "scope_note": "The submission edition and frozen proof package are linked separately; editorial repackaging is not a new Lean replay.",
+      "related_hexagon": []
+    }
+  ]
+}

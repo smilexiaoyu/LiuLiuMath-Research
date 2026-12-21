@@ -1,0 +1,32 @@
+[
+  {
+    "id": "LiuLiu261204047",
+    "type": "article",
+    "title": "Four Integers Suffice for an Infinite Additive-Square-Free Word",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.04047v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.04047v1",
+    "language": "en"
+  }
+]

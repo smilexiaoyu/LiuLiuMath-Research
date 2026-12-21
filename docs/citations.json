@@ -1,0 +1,362 @@
+[
+  {
+    "id": "LiuLiu261204047",
+    "type": "article",
+    "title": "Four Integers Suffice for an Infinite Additive-Square-Free Word",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.04047v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.04047v1",
+    "language": "en"
+  },
+  {
+    "id": "LiuLiu261204443",
+    "type": "article",
+    "title": "Pure discrete spectrum for irreducible Pisot substitutions",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          19
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.04443v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.04443v1",
+    "language": "en"
+  },
+  {
+    "id": "LiuLiu261204493",
+    "type": "article",
+    "title": "The Tetranacci Rauzy Tile Is a Closed Three-Ball",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          19
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.04493v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.04493v1",
+    "language": "en"
+  },
+  {
+    "id": "LiuLiu261204542",
+    "type": "article",
+    "title": "Five step types suffice for Erdős Problem 193",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          20
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.04542v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.04542v1",
+    "language": "en"
+  },
+  {
+    "id": "LiuLiu261204597",
+    "type": "article",
+    "title": "Fourier cancellation, pattern frequencies, and repetitions in rational bases",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          20
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.04597v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.04597v1",
+    "language": "en"
+  },
+  {
+    "id": "LiuLiu261204955",
+    "type": "article",
+    "title": "A Binary Counterexample to the Original S-adic Pisot Conjecture",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          20
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.04955v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.04955v1",
+    "language": "en"
+  },
+  {
+    "id": "LiuLiu261204990",
+    "type": "article",
+    "title": "The Pentanacci Rauzy Tile Is Not a Closed Four-Ball",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          20
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.04990v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.04990v1",
+    "language": "en"
+  },
+  {
+    "id": "LiuLiu261205023",
+    "type": "article",
+    "title": "The Boundary of the Hexanacci Rauzy Tile Is Not a Four-Sphere",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          20
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.05023v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.05023v1",
+    "language": "en"
+  },
+  {
+    "id": "LiuLiu261205036",
+    "type": "article",
+    "title": "Closed-Ball and Boundary-Sphere Classification of Classical n-bonacci Central Rauzy Tiles",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          20
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.05036v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.05036v1",
+    "language": "en"
+  },
+  {
+    "id": "LiuLiu261205053",
+    "type": "article",
+    "title": "Local Discrepancy and Divergent Interval Moments in the Classical Kolakoski Sequence",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          20
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.05053v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.05053v1",
+    "language": "en"
+  },
+  {
+    "id": "LiuLiu261205310",
+    "type": "article",
+    "title": "An Eventually Periodic Extension Theorem for Generalized Lyndon Words",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          21
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.05310v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.05310v1",
+    "language": "en"
+  },
+  {
+    "id": "LiuLiu261205330",
+    "type": "article",
+    "title": "Transcendence of Periodic-Directive Arnoux–Rauzy Words over Algebraic Bases",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          21
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.05330v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.05330v1",
+    "language": "en"
+  }
+]
