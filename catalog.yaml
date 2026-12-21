@@ -23,7 +23,8 @@
         "lean": "4.36.0",
         "english_pdf": true,
         "frozen": true
-      }
+      },
+      "hexagon_preprint": "2612.05310v1"
     },
     {
       "id": "pisot-substitution",
