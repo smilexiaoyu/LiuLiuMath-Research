@@ -279,7 +279,8 @@
         "document": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/464c51b1c25b05bbb07331b8f6670e20ea016559/Prism-Verification/paper/Prism-EN.pdf",
         "proof": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/464c51b1c25b05bbb07331b8f6670e20ea016559/Prism-Verification/project/Adic/Full.lean",
         "verification": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/464c51b1c25b05bbb07331b8f6670e20ea016559/Prism-Verification/README.md"
-      }
+      },
+      "hexagon_preprint": "2612.06192v1"
     },
     {
       "id": "s-adic-pisot-noncommuting",
@@ -297,7 +298,8 @@
         "document": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/fb3cfc6c21cf450e79482daf455fe3bcfefa5234/Prism-Verification/noncommuting-finite/release/Proof-ZH.md",
         "proof": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/fb3cfc6c21cf450e79482daf455fe3bcfefa5234/Prism-Verification/noncommuting-finite/release/Higher/Main.lean",
         "verification": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/fb3cfc6c21cf450e79482daf455fe3bcfefa5234/Prism-Verification/noncommuting-finite/README.md"
-      }
+      },
+      "hexagon_preprint": "2612.06188v1"
     },
     {
       "id": "tetranacci-rauzy-closed-three-ball",

@@ -2,6 +2,10 @@
 
 **Chunqing Liu and Chuyu Liu**
 
+## Published preprint
+
+[Hexagon 2612.06192v1](https://hexagonmath.org/2612.06192v1) · [Official PDF](https://hexagonmath.org/pdf/2612.06192v1) · [Citation record](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.06192/). Published 2026-12-22 (UTC).
+
 ## English manuscript
 
 [Nine-page PDF](paper/v1/manuscript.pdf) · [LaTeX](paper/v1/main.tex) · [pdfLaTeX ZIP](paper/v1/source.zip) · [Research page](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/s-adic-pisot-common-matrix/). The manuscript is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the [fixed Lean sources](https://github.com/smilexiaoyu/price-s-adic-pisot/tree/464c51b1c25b05bbb07331b8f6670e20ea016559/Prism-Verification) are separately licensed under Apache-2.0.

@@ -2,6 +2,10 @@
 
 **Chunqing Liu and Chuyu Liu**
 
+## Published preprint
+
+[Hexagon 2612.06188v1](https://hexagonmath.org/2612.06188v1) · [Official PDF](https://hexagonmath.org/pdf/2612.06188v1) · [Citation record](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.06188/). Published 2026-12-22 (UTC).
+
 ## English manuscript
 
 [Research page](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/s-adic-pisot-noncommuting/), [six-page PDF](paper/v1/manuscript.pdf), [LaTeX](paper/v1/main.tex), [pdfLaTeX ZIP](paper/v1/source.zip). Paper: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Separate [fixed Lean 4.36.0 sources](https://github.com/smilexiaoyu/price-s-adic-pisot/tree/fb3cfc6c21cf450e79482daf455fe3bcfefa5234/Prism-Verification/noncommuting-finite/release): Apache-2.0.
