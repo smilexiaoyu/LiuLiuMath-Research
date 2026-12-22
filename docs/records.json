@@ -686,6 +686,50 @@
         "2612.04047v1",
         "2612.05827v1"
       ]
+    },
+    {
+      "id": "hexagon:2612.06143v1",
+      "hexagon_id": "2612.06143",
+      "version": 1,
+      "slug": "higher-dimensional-pisot-79",
+      "citekey": "LiuLiu261206143",
+      "title": "A Planar Counterexample to the Homological Pisot Substitution Conjecture",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-22",
+      "published_at": "2026-12-22T19:08:14.834Z",
+      "abstract": "We construct a primitive, aperiodic, face-to-face planar substitution on 24 labelled rectangles with four underlying shapes. Its expansion is the scalar Pisot unit 9 + 4√5 in both directions. The full tiling space has integral first Čech cohomology ℤ⁴, so its rational first cohomology has exactly the generalized degree of the expansion. Nevertheless, the indicator of an explicit rectangle cylinder is outside the closed span of the joint translation eigenfunctions. This disproves the homological Pisot prediction for rational dimension and for integral rank. We also show directly that every nonempty fibre of the Barge–Gambaudo geometric realization contains at least three tilings. The example is a diagonal quotient of two copies of a nonabelian cover of the Fibonacci flow. In degree one the quotient retains only the cohomology of the two uncoloured factors, whereas the relative colour still detects noncommuting symmetries in the translation representation.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.06143v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.06143v1",
+      "pdf_sha256": "6f7cf3d802746b8ee75cb313fdd1b0088ac3467744808cb483cdf9d1779555f9",
+      "pdf_bytes": 385393,
+      "pdf_pages": 7,
+      "doi": null,
+      "catalog_claim": "A substitution on 24 marked rectangles has integral first Čech cohomology of rank four but not pure discrete translation spectrum. Every nonempty fibre of its geometric realization contains at least three tilings.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d5923eb3001a31878be5ebd7284288ea54a1b158/works/higher-dimensional-pisot-79/paper/main.tex",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d5923eb3001a31878be5ebd7284288ea54a1b158/works/higher-dimensional-pisot-79/verification-bg3/BGOriginalConjectureThree.lean",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d5923eb3001a31878be5ebd7284288ea54a1b158/works/higher-dimensional-pisot-79/verification-bg3/lean-source.zip"
+      },
+      "companion_links": [],
+      "scope_note": "The geometric-realization obstruction concerns complete fibres, not exact multiplicity three. Published as a preprint.",
+      "related_hexagon": [
+        "2612.04443v1",
+        "2612.06012v1",
+        "2612.06023v1"
+      ]
     }
   ]
 }

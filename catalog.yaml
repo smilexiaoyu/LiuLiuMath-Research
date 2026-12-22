@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.5",
+  "catalog_version": "0.5.6",
   "works": [
     {
       "id": "six-integer-diameter-93",
@@ -194,7 +194,8 @@
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-79/README.md",
         "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-79/verification/src/OriginalEndpoints.lean#L34",
         "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-79/verification"
-      }
+      },
+      "hexagon_preprint": "2612.06143v1"
     },
     {
       "id": "periodic-ar-transcendence",

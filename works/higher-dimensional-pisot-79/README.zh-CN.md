@@ -2,6 +2,8 @@
 
 **Chunqing Liu and Chuyu Liu** · [English](README.md)
 
+公开预印本: [Hexagon 2612.06143v1](https://hexagonmath.org/2612.06143v1) · [PDF](https://hexagonmath.org/pdf/2612.06143v1).
+
 [七页英文稿](../../docs/research/higher-dimensional-pisot-79/manuscript-v1.pdf) · [TeX](paper/main.tex) · [Lean 4.36.0 固定源码](verification-bg3/lean-source.zip) · [最终定理](verification-bg3/BGOriginalConjectureThree.lean) · [校验清单](release-sha256.txt)
 
 24 种带标记矩形给出反例：整系数一阶 Čech 上同调为 ℤ⁴，但平移谱不是纯离散谱；几何实现的每个非空纤维至少含三个铺砌。 膨胀为 (9+4√5)I₂，广义次数为四。反例分别否定 Akiyama 等人猜想 7.9、Barge–Gambaudo 猜想 5 的同调秩预测，以及后者猜想 3 的一般纤维数为一预测。结论针对整个非空纤维，不断言精确重数为三，也不涉及本质上同调。论文给出这一具体几何实现的障碍，不重新证明 Barge–Gambaudo 的一般定理 2。

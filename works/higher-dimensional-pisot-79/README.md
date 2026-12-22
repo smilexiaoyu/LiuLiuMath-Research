@@ -2,6 +2,8 @@
 
 **Chunqing Liu and Chuyu Liu** · [中文](README.zh-CN.md)
 
+Published preprint: [Hexagon 2612.06143v1](https://hexagonmath.org/2612.06143v1) · [PDF](https://hexagonmath.org/pdf/2612.06143v1).
+
 ## Manuscript and source
 
 - [Author manuscript (PDF, 7 pages)](../../docs/research/higher-dimensional-pisot-79/manuscript-v1.pdf) · [pdfLaTeX source](paper/main.tex).
