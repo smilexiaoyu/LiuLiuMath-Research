@@ -358,5 +358,35 @@
     "version": "1",
     "URL": "https://hexagonmath.org/2612.05330v1",
     "language": "en"
+  },
+  {
+    "id": "LiuLiu2026Diameter9946",
+    "type": "article",
+    "title": "Breaking the 10,000 Barrier: Infinite Additive-Square-Free Words on Four Integers of Diameter 9,946",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.05827v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.05827v1",
+    "language": "en"
   }
 ]

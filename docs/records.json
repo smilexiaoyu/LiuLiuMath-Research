@@ -513,6 +513,54 @@
       "companion_links": [],
       "scope_note": "The submission edition and frozen proof package are linked separately; editorial repackaging is not a new Lean replay.",
       "related_hexagon": []
+    },
+    {
+      "id": "hexagon:2612.05827v1",
+      "hexagon_id": "2612.05827",
+      "version": 1,
+      "slug": "four-integer-diameter-9946",
+      "citekey": "LiuLiu2026Diameter9946",
+      "title": "Breaking the 10,000 Barrier: Infinite Additive-Square-Free Words on Four Integers of Diameter 9,946",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-22",
+      "published_at": "2026-12-22T05:28:25.424Z",
+      "abstract": "An additive square consists of two adjacent blocks of the same positive length and the same sum. The paper constructs an infinite word with no such blocks using exactly four integers. An explicit infinite additive-square-free word uses all four integers {1, 137, 9912, 9947} and has alphabet diameter 9,946. This is an upper bound, not a claim of optimality.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.05827v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.05827v1",
+      "pdf_sha256": "0f7e34dee2530ffc4e01169bff4476d364a60b188e65d0390e3c006ed9b17ae2",
+      "pdf_bytes": 328633,
+      "pdf_pages": 3,
+      "doi": null,
+      "catalog_claim": "An explicit infinite additive-square-free word uses all four integers {1, 137, 9912, 9947} and has alphabet diameter 9,946. This is an upper bound, not a claim of optimality.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d3f77257adb90414375ca9288b7fd8cb9078ba7e/evidence/four-integer-diameter-9946/README.md#paper",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d3f77257adb90414375ca9288b7fd8cb9078ba7e/evidence/four-integer-diameter-9946/README.md#formalization",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d3f77257adb90414375ca9288b7fd8cb9078ba7e/evidence/four-integer-diameter-9946/README.md#verification"
+      },
+      "companion_links": [
+        {
+          "en": "Paper and fixed proof downloads",
+          "zh": "论文与固定证明下载",
+          "url": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d3f77257adb90414375ca9288b7fd8cb9078ba7e/evidence/four-integer-diameter-9946/README.md"
+        }
+      ],
+      "scope_note": "The theorem gives the upper bound 9,946, not an optimality result. Lean 4.36.0 verifies the same infinite word by a separate geometric proof.",
+      "related_hexagon": [
+        "2612.04047v1"
+      ]
     }
   ]
 }
