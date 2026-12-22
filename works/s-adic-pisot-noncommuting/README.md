@@ -1,6 +1,10 @@
-# Noncommuting S-adic Pisot spectra under fixed-block contraction
+# Pure Discrete Spectrum for Noncommuting S-adic Systems under Fixed-Block Contraction
 
 **Chunqing Liu and Chuyu Liu**
+
+## English manuscript
+
+[Research page](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/s-adic-pisot-noncommuting/), [six-page PDF](paper/v1/manuscript.pdf), [LaTeX](paper/v1/main.tex), [pdfLaTeX ZIP](paper/v1/source.zip). Paper: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Separate [fixed Lean 4.36.0 sources](https://github.com/smilexiaoyu/price-s-adic-pisot/tree/fb3cfc6c21cf450e79482daf455fe3bcfefa5234/Prism-Verification/noncommuting-finite/release): Apache-2.0.
 
 ## Result
 

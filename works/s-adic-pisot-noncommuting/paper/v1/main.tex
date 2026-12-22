@@ -1,0 +1,192 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=27mm,right=27mm,top=25mm,bottom=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\pop}{\operatorname{ab}}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\Hit}{\operatorname{Hit}}
+\newcommand{\Cross}{\operatorname{Cross}}
+\newcommand{\one}{\mathbf 1}
+\title{Pure Discrete Spectrum for Noncommuting $S$-adic Systems\\ under Fixed-Block Contraction}
+\author{Chunqing Liu \and Chuyu Liu}
+\date{}
+\hypersetup{pdftitle={Pure Discrete Spectrum for Noncommuting S-adic Systems under Fixed-Block Contraction},pdfauthor={Chunqing Liu and Chuyu Liu}}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give a finite matrix criterion for pure discrete spectrum of every two-sided $S$-adic shift obtained by switching among a finite family of incidence matrices. We require every ordered product of one fixed length to be positive and its second-compound column norm to be strictly smaller than its minimum column sum. This inequality gives absolute contraction transverse to a varying frequency vector. A finite table of labelled coincidences then allows a coincidence from a temporarily periodic block to be transferred back to the given directive. The criterion requires neither recurrence nor determinant one. We give a noncommuting three-letter example for which both individual matrices fail the test but all products of length two pass.
+\end{abstract}
+
+\noindent\textbf{Keywords.} $S$-adic shifts; pure discrete spectrum; incidence matrices; second compound; overlap coincidence.
+
+\noindent\textbf{2020 Mathematics Subject Classification.} 37B10, 37A30.
+
+\section{Introduction and main theorem}
+For a nonerasing substitution $\sigma$ on a finite alphabet $A$, its incidence matrix has column $\pop(\sigma(a))$ at $a$, where $\pop$ is the column of letter counts. For a directive $\boldsymbol\sigma=(\sigma_s)_{s\ge0}$, write
+\begin{equation}
+ B_{s,n}=\sigma_s\circ\cdots\circ\sigma_{s+n-1},
+ \qquad P_{s,n}=M_s\cdots M_{s+n-1},\qquad M_s=M_{\sigma_s}.
+ \label{eq:block}
+\end{equation}
+Empty products are identities, and the rightmost substitution is applied first. Let $\mathcal L_s$ consist of the factors of all $B_{s,n}(a)$. We use the two-sided shift $X_{\boldsymbol\sigma}$ of all sequences in $A^{\Z}$ whose windows belong to $\mathcal L_0$.
+
+Arnoux, Mizutani and Sellami asked how geometric and dynamical results for a common incidence matrix could extend to varying matrices \cite[Section~6.2]{AMS}. Berth\'e, Steiner and Thuswaldner obtained pure discrete spectrum and toral models under additional conditions in several important families \cite{BST,BST2}. The PRICE result in \cite{PRICE} uses recurrence and balance along return layers and gives a geometric conclusion. The counterexample in \cite{binary} concerns the broader initial-language balance formulation. Here the hypotheses are different: bounded-length products give a uniform contraction rate, but the directive itself is completely unrestricted. We prove a spectral conclusion, not a toral realization or a general $S$-adic Pisot conjecture.
+
+Choose an ordering of $A$. For an integer matrix $P$, let $C_2(P)$ be its second compound, whose entries are the $2\times2$ minors with increasing row and column pairs. Put
+\begin{equation}
+ c(P)=\|C_2(P)\|_1,\qquad
+ m(P)=\min_{a\in A}\sum_{i\in A}P_{ia}.
+ \label{eq:criterion}
+\end{equation}
+The matrix norm here is the largest absolute column sum. Reordering the alphabet merely permutes, and changes signs of, compound rows and columns, so $c(P)$ is invariant.
+
+\begin{samepage}
+\begin{theorem}\label{thm:main}
+Let $|A|\ge2$ and let $(F_j)_{j\in J}$ be a finite family of nonsingular integer matrices. Suppose that for some $L\ge1$, every ordered length-$L$ product $P$ of members of the family is strictly positive and satisfies $c(P)<m(P)$. Then for every directive whose incidence matrices lie in this family, the two-sided shift $X_{\boldsymbol\sigma}$ has a unique invariant Borel probability measure and pure discrete spectrum for that measure.
+\end{theorem}
+Here a family member need not be realized at a layer; every actual incidence matrix is nonnegative. Neither a particular order inside a substitution image nor a restriction on switching is part of the theorem. Pure discrete spectrum means that the complex eigenfunctions of the Koopman operator span a dense subspace of the full $L^2$ space.
+\end{samepage}
+
+\section{Reduction to positive blocks}
+Group the directive into substitutions $\delta_s=B_{sL,L}$. Its blocks satisfy $B^\delta_{s,n}=B_{sL,nL}$. To see that grouping preserves the language, note that all products of actual incidence matrices are nonsingular. Thus every letter occurs in some image at any deeper level: a missing letter would give a zero row. Every image beginning at $sL$ is therefore a factor of some image ending at a level divisible by $L$. The reverse inclusion follows from the block identity. Hence the original and grouped shifts, including their invariant measures, are the same.
+
+It suffices to treat the case where all $M_s$ are positive, belong to a finite family, and satisfy $c(M_s)<m(M_s)$. Fix an integer $K$ bounding the column sums and a number $0\le q<1$ such that $c(M_s)\le q m(M_s)$ for every $s$.
+
+\section{Absolute transverse contraction}
+There are probability columns $f_s$ and numbers $r_s>0$ satisfying $M_sf_{s+1}=r_sf_s$. Indeed, choose a probability column at the end of any finite chain and normalize each image going backwards. Closedness and compactness of the product of the probability simplices then give an infinite chain. For $v\in\R^A$ put $\pi_fv=v-(\one^Tv)f$ and
+\begin{equation}
+ W(v,f)=\sum_{i<j}|v_if_j-v_jf_i|.
+ \label{eq:wedge}
+\end{equation}
+The compound identity and the induced norm give $W(Mv,Mf)\le c(M)W(v,f)$. With $g=f_{s+1}$ and $f=f_s$ the multiplier $r_s=\one^TM_sg$ is at least $m(M_s)$, so $W(M_sv,f_s)\le q W(v,g)$. For a probability column $g$ one has $W(v,g)\le\|v\|_1$ and $|\pi_gv|_\infty\le W(v,g)$, the latter by expanding each coordinate using $\sum_i g_i=1$. Iteration yields
+\begin{equation}
+ |\pi_{f_s}P_{s,n}v|_\infty\le q^n\|v\|_1.
+ \label{eq:decay}
+\end{equation}
+This does not divide the left side by the length of the image.
+
+\begin{lemma}\label{lem:pisot}
+Every nonempty product of the positive matrices in the reduced directive has irreducible Pisot characteristic polynomial.
+\end{lemma}
+\begin{proof}
+The second-compound norm is submultiplicative, and for nonnegative matrices $m(MN)\ge m(M)m(N)$ by summing each column. Thus the strict inequality in \eqref{eq:criterion} survives multiplication. A product $P$ is positive and nonsingular, with simple Perron root $\beta\ge m(P)>c(P)$ and $\beta>1$. If $v$ is a complex eigenvector for another root $\mu$, its wedge with the positive Perron vector $f$ is nonzero. Applying the complex absolute column norm to this wedge gives $\beta|\mu|\le c(P)$, hence $|\mu|<1$. A nontrivial factorization over $\mathbb Q$ would, by Gauss's lemma and simplicity of $\beta$, give a monic integral factor not containing $\beta$. Its nonzero constant term would have absolute value less than one, which is impossible.
+\end{proof}
+
+A factor of an image decomposes at each level into two partial images and a middle run of complete images. If it lies in one image, use only the one partial piece. Each partial piece has length at most $K$. Expanding recursively, applying \eqref{eq:decay} to the pieces at each depth, and allowing one terminal letter, gives
+\begin{equation}
+ |\pi_{f_s}\pop(w)|_\infty\le D:=(2K+1)/(1-q)\qquad(w\in\mathcal L_s).
+ \label{eq:balance}
+\end{equation}
+Since $M_s$ has entries between 1 and $K$, the compatible columns also satisfy $f_s(i)\le K f_s(j)$ for all $i,j$.
+
+\section{Finite overlap data and a uniform coincidence}
+For a substitution $U$, say $\Hit(U;i,j,z)$ if there are prefixes $x,y$ before occurrences of the same letter in $U(i),U(j)$ with
+\begin{equation}
+ \pop(x)=M_U z+\pop(y).
+ \label{eq:hit}
+\end{equation}
+This treats $z$ as the displacement of the start of parent $j$ relative to parent $i$. An actual positive overlap with bottom-length row $h=\one^T P_{0,t}$ means
+\begin{equation}
+ h(e_i-z)>0,\qquad h(z+e_j)>0 .
+ \label{eq:cross}
+\end{equation}
+All rows used in this condition are positive, even when $t=0$.
+
+For a vector to straddle zero means that it has a nonpositive and a nonnegative coordinate. If an integer vector $z$ straddles zero and $|\pi_fz|_\infty\le 1+2D$ for a compatible frequency $f$, then $|z|_\infty\le R_*=(1+K)(1+2D)$. Indeed, writing $z=hf+e$ with $h=\one^Tz$, choose a coordinate whose sign opposes $h$ and bound $|h|f_i$ by $|e_i|$ there; the frequency ratio bounds it at every coordinate. Thus whenever $x,y\in\mathcal L_s$ and $|\pi_{f_s}v|_\infty\le1$, the straddling vector $v+\pop(y)-\pop(x)$ belongs to the finite pool
+\begin{equation}
+ \mathcal P=\{z\in\Z^A:|z|_\infty\le R_*\}.
+ \label{eq:pool}
+\end{equation}
+Both \eqref{eq:hit} and \eqref{eq:cross} imply straddling: a strictly positive displacement in every coordinate is too large to be a prefix before a letter of the first parent after a nonnegative incidence matrix is applied, and the second inequality excludes the reversed case. More explicitly, integer strict positivity gives $z\ge e_i$, and integer strict negativity gives $-z\ge e_j$.
+
+We use the stationary overlap implication in its labelled lattice form: if $T$ is primitive irreducible Pisot, and the intervals of types $i,j$ at separation $\ell z$ overlap with positive length for the positive Perron length row $\ell$, then $\Hit(T^k;i,j,z)$ for some $k$. The stationary paper gives the overlap framework \cite[Section~5.3]{stationary}; for the exact labelled statement with arbitrary lattice displacement used here, see \href{https://github.com/smilexiaoyu/price-s-adic-pisot/blob/fb3cfc6c21cf450e79482daf455fe3bcfefa5234/Prism-Verification/project/PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/OverlapCoincidence.lean}{the fixed overlap source}, declaration \texttt{exists\_common\_descendant\_of\_overlap}. We use the labelled statement with an integral displacement, not a claim that an arbitrary close pair has a coincidence.
+
+\begin{lemma}\label{lem:uniform}
+There is an $N$ depending only on $q,K,|A|$ such that for every starting layer $s$ there exists $p\le N$ for which every $z\in\mathcal P$ and pair $i,j$ satisfying \eqref{eq:cross} at $t=s+p$ satisfies $\Hit(B_{s,p};i,j,z)$.
+\end{lemma}
+\begin{proof}
+Choose $k\ge1$ so that $q^k |A|(1+R_*)<1$. For every cut $p$ the truth values $\Hit(B_{s,p};i,j,z)$ form a finite Boolean table indexed by $A^2\times\mathcal P$. If there are $r$ possible tables, two cuts among $0,k,\ldots,rk$ have identical tables, say $a$ and $a+m$ with $m\ge k$. Let $T=B_{s+a,m}$ and let $V=M_T$.
+
+Suppose \eqref{eq:cross} holds at the later cut. In either endpoint vector $v=e_i-z$ or $v=z+e_j$, the inequality has the form $\one^T P_{0,s+a}Vv>0$. Hence $Vv$ has a positive coordinate. By \eqref{eq:decay}, every coordinate of $Vv-(\one^TVv)f_{s+a}$ has absolute value less than one. If $\one^TVv<0$, then the positive integer coordinate is at least one and violates this bound. Thus all coordinates of $Vv$ exceed $-1$, and are nonnegative integers. Since one is positive, $\ell Vv>0$ for the positive Perron row $\ell$ of $V$. Dividing by its Perron eigenvalue gives $\ell v>0$. The two Perron inequalities give the stationary positive overlap for $T$, which is irreducible Pisot by Lemma~\ref{lem:pisot}. The stationary implication now supplies a hit under $T^h$.
+
+We prove by induction on $h$ that any such power hit for a triple in the pool belongs to the common table. A hit under the identity remains a hit under the genuine prefix block. Otherwise decompose its witnessing descendant at the first application of $T$. Its two parent prefixes $x,y$ in $T(i),T(j)$ give new letter labels and displacement $z'=Vz+\pop(y)-\pop(x)$. The remaining power hit forces this vector to straddle zero. Estimate \eqref{eq:decay} on $Vz$, followed by \eqref{eq:balance} for the two prefixes, puts $z'$ in the same pool at layer $s+a$. The induction hypothesis puts the new triple in the table for cut $a$. Applying the actual prefix block $B_{s,a}$ to the common descendants of the two selected occurrences in $T$ gives a hit for the old triple at cut $a+m$, which also belongs to the common table. The desired cut is $a+m\le rk$.
+\end{proof}
+
+\section{Exact integer returns and the spectral criterion}
+For fixed $t$, write $P=P_{0,t}$ and $Pf_t=rf_0$. Put $u=f_t/r$. If the coordinates of $ku$ are all sufficiently close to integers, choose $v\in\Z^A$ with $v-ku$ small enough that
+\begin{equation}
+ |\one^TPv-k|<1,\qquad |\pi_{f_t}v|_\infty\le1 .
+ \label{eq:round}
+\end{equation}
+The first inequality is an equality to zero since both terms are integers. The set of nonnegative integers satisfying the simultaneous closeness condition contains a Bohr neighborhood of zero, meaning the return set to a neighborhood of zero in a fixed finite-dimensional torus under a translation. This conclusion is for those $k$, not for all integers.
+
+Fix $s$ and the cut $p$ from Lemma~\ref{lem:uniform}, and set $t=s+p$. In any expanded word $B_{0,t}(U)$ consider a window of length $W+k$ beginning at $b$, where $W$ is at least twice the largest length of a $B_{0,t}$ letter image. The positions $b+\lfloor W/2\rfloor$ and $b+\lfloor W/2\rfloor+k$ belong to respective parent images $i,j$. Let $x,y$ be the prefixes of $U$ before the two parents. Translate the second expanded parent back by $k$. In bottom coordinates the two parent intervals then share a position strictly before either right endpoint, so they have positive length overlap. Their layer-$t$ displacement is
+\begin{equation}
+ z=-v+\pop(y)-\pop(x),\qquad \one^TP_{0,t}v=k .
+ \label{eq:offset}
+\end{equation}
+The overlap gives \eqref{eq:cross}. If $U\in\mathcal L_t$, its prefixes are legal, and \eqref{eq:round} and the pool estimate put $z$ in $\mathcal P$. The winning table at cut $p$ therefore supplies prefixes $e,g$ in $B_{s,p}(i),B_{s,p}(j)$ just before a common descendant letter, with $\pop(e)=P_{s,p}z+\pop(g)$. Consequently the two bottom prefixes
+\begin{equation}
+ X=B_{0,s}(B_{s,p}(x)e),\qquad
+ Y=B_{0,s}(B_{s,p}(y)g)
+ \label{eq:prefixes}
+\end{equation}
+satisfy $\pop(Y)-\pop(X)=P_{0,t}v$. In particular the starts of the equal $B_{0,s}$ images differ by exactly $k$. The first image is wholly inside the length-$W$ window, since it is inside the parent chosen at the midpoint.
+
+Here is the scale control needed to use this placement. For a positive integer $R$, choose the first $s$ for which every $B_{0,s}$ image has length at least $2R$. At any positive level the column lengths are mutually comparable within factor $K$, because the rightmost matrix has entries in $[1,K]$. Before the threshold their maximum is at most $2KR$; one more layer multiplies the maximum by at most $K$. The chosen cut adds at most $N$ further layers, so one can take $W=CR$ for a fixed integer $C>1$ large enough independently of $R$. Length growth follows from positivity and $|A|\ge2$.
+
+Thus for each $R$ there is a Bohr neighborhood of integers $k$ such that every legal block of length at least $CR+k$ contains equal length-$R$ words at positions $jR$ and $jR+k$ for some $0\le j<C$. Indeed the preceding argument gives equal supertiles of length at least $2R$; a length-$R$ interval beginning on the $R$-grid lies inside the first supertile and is carried to the other. To apply the placement to a factor of a letter image, extend that image to any sufficiently high level, which is possible by positivity, and use the factor's start as $b$.
+
+We recall why this gap property gives the spectral conclusion. For $k$ in a suitable Bohr neighborhood of zero, let a mismatch be a position at which $x$ and its shift by $k$ differ. Put $\theta=(C-1)/C$. By induction on $m$, for all $k$ in some Bohr neighborhood of zero, every interval of length $C^m$ in every $x$ has at most $C^m\theta^m$ mismatches. The bound starts trivially at $m=0$. At the next step use the old bound on each of the $C$ consecutive subintervals and the gap property to make one subinterval entirely free of mismatches. Intersect the two relevant Bohr neighborhoods; the intersection is again a Bohr neighborhood.
+
+Every such set of nonnegative shifts is syndetic. Indeed, on the compact closure of the cyclic subgroup generated by the translation vector, finitely many translates of the return neighborhood cover the closure. In particular, at a fixed mismatch tolerance and block length $R=C^m$, all sufficiently large $n$ can be written $n=k+r$ with such a $k$ and with $r$ in a fixed finite set of integers. If $x,y$ agree on the bounded union of the intervals $[r,r+R)$ for these $r$, then their coordinates in every sufficiently late interval $[n,n+R)$ disagree in at most $2R\theta^m$ places. Applying this to finitely many coordinate offsets also controls averages of any continuous function, by uniform approximation by cylinder functions. Consequently for each continuous function $g$ and each tolerance, sufficiently close starting points have Birkhoff averages of $g$ at distance at most that tolerance in the upper limit.
+
+The shift is nonempty by compactness and growing images. It is minimal since each fixed legal factor occurs in every image at a sufficiently high level, and the lengths of all images at that fixed level are bounded; hence every sufficiently long legal factor contains it. Now take points generic for any two ergodic invariant probabilities. Some forward iterate of the first point is as close as desired to the second. Shifting the first point does not change its limiting averages, so the preceding comparison makes the two integrals of every continuous $g$ equal. Existence of an invariant probability and ergodic decomposition give uniqueness.
+
+For this invariant measure, integrate the block mismatch estimate and use invariance to bound the one-coordinate mismatch probability by $\theta^m$. For a cylinder function the union bound over its finitely many coordinates gives arbitrarily small $L^2$ differences between the function and its shift by $k$ on a Bohr neighborhood. Syndeticity then gives total boundedness of its Koopman orbit. Cylinder functions are dense in $L^2$, and the vectors of a unitary operator having relatively compact orbits are precisely its closed pure point subspace. This proves the spectral conclusion. In the fixed source, the gap estimate and these dynamical implications are implemented by \texttt{Sadic.gaps}, \texttt{Nonunit.Gaps.mean} and \texttt{Mean.pure}. We have thus proved Theorem~\ref{thm:main}.
+
+\section{An example that needs two layers}
+Use the two matrices
+\begin{equation}
+ M=\begin{pmatrix}1&2&0\\2&2&2\\1&0&1\end{pmatrix},
+ \qquad
+ N=\begin{pmatrix}2&1&3\\3&3&3\\0&1&0\end{pmatrix}.
+ \label{eq:example}
+\end{equation}
+Here $\det M=2$, $\det N=3$, and the top-left entries of $MN$ and $NM$ are respectively $8$ and $7$. Both matrices contain zeros; their second-compound norms are respectively $8$ and $12$, larger than their minimum column sums $3$ and $5$. All four ordered two-step products are strictly positive, with the following values.
+\begin{center}
+\begin{tabular}{lrr}
+Product & $c(P)$ & $m(P)$\\\hline
+$M^2$ & 10 & 11\\
+$MN$ & 18 & 19\\
+$NM$ & 14 & 16\\
+$N^2$ & 24 & 25
+\end{tabular}
+\end{center}
+The theorem therefore applies to every directive and to every choice of the image words with these column counts. For two letters the second compound has one entry, the determinant, so the same criterion at $L=1$ is $|\det P|<m(P)$.
+
+\section{Formalization and scope}
+The \href{https://github.com/smilexiaoyu/price-s-adic-pisot/tree/fb3cfc6c21cf450e79482daf455fe3bcfefa5234/Prism-Verification/noncommuting-finite/release}{frozen Lean 4.36.0 development} proves Theorem~\ref{thm:main} as \texttt{Sadic.finite\_alphabet}, on the original legal shift. Its positivity and strict bound are quantified over every ordered length-$L$ product; the bound is given column by column. The exact example is \texttt{Sadic.Example.all\_orders}; its arithmetic tests are in \texttt{Higher/Regression.lean}. Core steps are in \texttt{Grouping}, \texttt{Transport}, \texttt{Pisot}, \texttt{Pool}, \texttt{Uniform}, \texttt{Returns}, \texttt{Placement} and \texttt{Gaps} under \texttt{Higher/}. The endpoint does not assume the frequency track, balancedness, coincidence or any spectral conclusion. The results about grouping and alphabet relabelling identify the actual input shift, not only a factor.
+
+The accompanying reproducibility archive records a clean build of 308 local modules and 49 axiom checks; the recorded export was accepted by Lean and Nanoda. These are historical checks of the fixed source, not a new build for this manuscript.
+
+\paragraph{Use of AI.} The authors used OpenAI ChatGPT to assist with mathematical research, formalization, and manuscript preparation.
+
+\paragraph{Licensing.} The manuscript is distributed under CC BY 4.0. The separate Lean source is licensed under Apache-2.0.
+
+\begin{thebibliography}{9}
+\bibitem{AMS} P. Arnoux, M. Mizutani and T. Sellami, \emph{Random product of substitutions with the same incidence matrix}, Theoret. Comput. Sci. \textbf{543} (2014), 68--78. \href{https://doi.org/10.1016/j.tcs.2014.06.002}{doi:10.1016/j.tcs.2014.06.002}.
+\bibitem{BST} V. Berth\'e, W. Steiner and J. M. Thuswaldner, \emph{Geometry, dynamics, and arithmetic of $S$-adic shifts}, Ann. Inst. Fourier \textbf{69} (2019), 1347--1409. \href{https://doi.org/10.5802/aif.3273}{doi:10.5802/aif.3273}.
+\bibitem{BST2} V. Berth\'e, W. Steiner and J. M. Thuswaldner, \emph{Multidimensional continued fractions and symbolic codings of toral translations}, J. Eur. Math. Soc. \textbf{25} (2023), 4997--5057. \href{https://doi.org/10.4171/JEMS/1300}{doi:10.4171/JEMS/1300}.
+\bibitem{PRICE} C. Liu and C. Liu, \emph{Degree One for Recurrent $S$-adic Rauzy Coverings: The PRICE Form of the $S$-adic Pisot Conjecture}, \href{https://hexagonmath.org/2612.06174v1}{Hexagon 2612.06174v1}, 2026.
+\bibitem{binary} C. Liu and C. Liu, \emph{A Binary Counterexample to the Original $S$-adic Pisot Conjecture}, \href{https://hexagonmath.org/2612.04955v1}{Hexagon 2612.04955v1}, 2026.
+\bibitem{stationary} C. Liu and C. Liu, \emph{Pure discrete spectrum for irreducible Pisot substitutions}, \href{https://hexagonmath.org/2612.04443v1}{Hexagon 2612.04443v1}, 2026.
+\end{thebibliography}
+\end{document}

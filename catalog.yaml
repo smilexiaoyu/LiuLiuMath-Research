@@ -283,8 +283,8 @@
     },
     {
       "id": "s-adic-pisot-noncommuting",
-      "title": "Noncommuting S-adic Pisot spectra under fixed-block contraction",
-      "title_zh": "非交换 S-adic Pisot 谱定理：固定块收缩",
+      "title": "Pure Discrete Spectrum for Noncommuting S-adic Systems under Fixed-Block Contraction",
+      "title_zh": "固定分块收缩下非交换 S-adic 系统的纯离散谱",
       "authors": [
         "Chunqing Liu",
         "Chuyu Liu"
