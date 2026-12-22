@@ -3,6 +3,30 @@
   "catalog_version": "0.5.4",
   "works": [
     {
+      "id": "six-integer-diameter-93",
+      "hexagon_preprint": "2612.06083v1",
+      "title": "An Infinite Additive-Square-Free Word on Six Integers of Diameter 93",
+      "title_zh": "直径为 93 的六整数无限加法平方规避词",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "An infinite additive-square-free word uses exactly 0, 1, 10, 14, 31, and 93. The diameter 93 is an upper bound, not a minimum.",
+      "claim_zh": "构造恰用 0、1、10、14、31、93 的无限加法平方规避词；直径 93 是上界，未证明最优。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/0b3467aef25a159825e90f5b2a382bbcfce23533/works/six-integer-diameter-93/paper/main.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/0b3467aef25a159825e90f5b2a382bbcfce23533/works/six-integer-diameter-93/verification/src/D93.lean",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/0b3467aef25a159825e90f5b2a382bbcfce23533/works/six-integer-diameter-93/verification/README.md"
+      },
+      "release_materials": {
+        "lean": "4.36.0",
+        "english_pdf": true,
+        "frozen": true
+      }
+    },
+    {
       "id": "burcroff-winsor-lyndon-extension",
       "title": "An Eventually Periodic Extension Theorem for Generalized Lyndon Words",
       "title_zh": "广义 Lyndon 词的最终周期延拓定理",

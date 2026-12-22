@@ -448,5 +448,35 @@
     "version": "1",
     "URL": "https://hexagonmath.org/2612.06023v1",
     "language": "en"
+  },
+  {
+    "id": "LiuLiu261206083",
+    "type": "article",
+    "title": "An Infinite Additive-Square-Free Word on Six Integers of Diameter 93",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.06083v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.06083v1",
+    "language": "en"
   }
 ]
