@@ -1,6 +1,10 @@
-# The unimodular PRICE-type S-adic Pisot theorem
+# Degree One for Recurrent S-adic Rauzy Coverings: The PRICE Form of the S-adic Pisot Conjecture
 
 **Chunqing Liu and Chuyu Liu**
+
+## English research manuscript
+
+[Read the paper](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/s-adic-pisot-price/) · [PDF](paper/v5/manuscript.pdf) · [LaTeX source](paper/v5/main.tex) · [pdfLaTeX ZIP](paper/v5/source.zip). The manuscript and PDF are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the separate [fixed Lean development](https://github.com/smilexiaoyu/price-s-adic-pisot/tree/d2c3a22df13dd44da0e3c0468823c7d31f669667) is Apache-2.0.
 
 ## Result
 

@@ -246,8 +246,8 @@
     },
     {
       "id": "s-adic-pisot-price",
-      "title": "The unimodular PRICE-type S-adic Pisot theorem",
-      "title_zh": "幺模 PRICE 型 S-adic Pisot 定理",
+      "title": "Degree One for Recurrent S-adic Rauzy Coverings: The PRICE Form of the S-adic Pisot Conjecture",
+      "title_zh": "递归 S-adic Rauzy 覆盖的单重性：S-adic Pisot 猜想的 PRICE 形式",
       "authors": [
         "Chunqing Liu",
         "Chuyu Liu"

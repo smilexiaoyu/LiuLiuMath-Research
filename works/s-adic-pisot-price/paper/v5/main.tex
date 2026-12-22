@@ -1,0 +1,372 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=27mm,right=27mm,top=25mm,bottom=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\numberwithin{equation}{section}
+\usepackage[hidelinks]{hyperref}
+\pdfgentounicode=1
+\linespread{1.07}
+\pagestyle{plain}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\emergencystretch}{2em}
+\newcommand{\sect}[2]{\section{#2}}
+\newcommand{\hd}[1]{\textbf{#1.}\enspace}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\T}{\mathbb T}
+\newcommand{\A}{\mathcal A}
+\newcommand{\Lcal}{\mathcal L}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\pa}{\mathop{\rm ab}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\B}{\mathcal B}
+\newcommand{\I}{\mathcal I}
+\newcommand{\M}{\mathcal M}
+\newcommand{\CC}{\mathcal C}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\im}{\mathop{\rm im}}
+\newcommand{\sm}{\smallskip}
+\newcommand{\bp}{\par\bigskip}
+\title{Degree One for Recurrent $S$-adic Rauzy Coverings\\[3pt]\large The PRICE Form of the $S$-adic Pisot Conjecture}
+\author{Chunqing Liu \and Chuyu Liu}
+\date{}
+\hypersetup{pdftitle={Degree One for Recurrent S-adic Rauzy Coverings: The PRICE Form of the S-adic Pisot Conjecture},pdfauthor={Chunqing Liu and Chuyu Liu}}
+\begin{document}
+\maketitle
+\hd{Abstract}We consider arbitrary finite alphabets and unimodular directive sequences. We prove measurable conjugacy to a torus translation under conditions (P), (R), (I), (C) of Berth\'e, Steiner and Thuswaldner [1, Definition 5.8]. This implies the PRICE formulation recorded by Steiner [2, p.~30]. The proof uses neither a prescribed recurrent left vector nor a quantitative rate of contraction.
+
+The difficulty with varying substitutions is that the length functional and the shapes used to compare paths both vary. We choose nested returns on which the normalized lengths converge to a functional separating all lattice points. At these cuts, entire configurations of lattice edges have a measurable limit. Comparing long pieces with identical crossing edges at the ends produces cycles whose inflated mass is sublinear. A first-moment calculation along a continuous torus flow proves that these cycles have full rank. A bounded-height division argument then rules out a multiple covering.
+
+\medskip
+\hd{Keywords}$S$-adic shifts; Rauzy fractals; lattice tilings; pure discrete spectrum; Property PRICE.
+
+\hd{2020 Mathematics Subject Classification}37B10, 37A30, 52C22.
+
+\bp
+\section{Main theorem}Let $d\ge2$ and use the conventions and hypotheses of Section 1.1. Put $h=(1,\ldots,1)$, $H=\ker h$, $\Gamma=H\cap\Z^d$, and let $f_0$ be the column of letter frequencies normalized by $hf_0=1$. For the Rauzy subtiles $R_i^0$ defined in Section 4,
+\begin{equation}
+ \sum_{i=1}^d\ \sum_{\gamma\in\Gamma}
+       \ind_{R_i^0}(y+\gamma)=1\quad\text{for almost every }y\in H.
+\end{equation}
+The one-sided and two-sided shifts are uniquely ergodic. With their invariant probabilities both are measurably conjugate to $y\mapsto y+e_j-f_0$ on $H/\Gamma$ with Haar probability, for any $j$. In particular its Koopman spectrum is pure point.
+
+\medskip
+\subsection{The precise hypotheses}
+Let $\A=\{1,\ldots,d\}$ and let $\sigma_n$ be nonerasing substitutions on $\A$ for $n\ge0$. Write $\sigma_{[s,t)}=\sigma_s\cdots\sigma_{t-1}$, with the rightmost map acting first. The column $\pa(w)$ records letter counts. The matrix $M_{s,t}$ of $\sigma_{[s,t)}$ has columns $\pa(\sigma_{[s,t)}(i))$. Write $M_t=M_{0,t}$ and use identity matrices for empty products. We assume $|\det M_{n,n+1}|=1$ for every $n$. The set of substitutions may be infinite.
+
+Let $\Lcal^s$ consist of the factors of the words $\sigma_{[s,t)}(i)$ for $t\ge s$, $i\in\A$. Let $X$ be the one-sided shift of words whose factors belong to $\Lcal^0$. The conditions below use \emph{the same} strictly increasing sequences of positive integers $n_k,\ell_k$.
+
+\hd{(P) Positivity}For a fixed integer $b\ge1$ and a fixed strictly positive matrix $B$ we have $M_{\ell_k-b,\ell_k}=B$ for all $k$.
+
+\hd{(R) Recurrence}For $0\le j<\ell_k$ we have $\sigma_{n_k+j}=\sigma_j$. In particular the order of letters within images agrees.
+
+\hd{(I) Algebraic irreducibility}For every fixed $s$ and every sufficiently large $t$ depending on $s$, the characteristic polynomial of $M_{s,t}$ is irreducible over $\mathbb Q$.
+
+\hd{(C) Balance at the ends of returns}There is $C<\infty$ such that for every $k$ and every pair of words $u,w\in\Lcal^{n_k+\ell_k}$ of equal length,
+\begin{equation}
+                \norm{\pa(u)-\pa(w)}_\infty\le C .
+\end{equation}
+
+Full PRICE adds (E), the existence of a nonzero nonnegative vector $v$ with $M_{n_k}^{\mathsf T}v/\norm{M_{n_k}^{\mathsf T}v}\to v$. Our proof constructs its own limiting height row along different cuts. It does not assert that this row satisfies (E) along the original returns. By [1, Lemmas 5.7 and 5.9], one may recover (E) by passing to a common subsequence of the witnesses for (P), (R), (I), and (C). Thus not prescribing (E) does not enlarge the class of directives; the conclusion proved here is degree one.
+
+\hd{Scope}The conclusion concerns the deterministic shift of this directive sequence. The PRICE formulation in [2, p.~30] asks for measurable conjugacy to a torus translation under Property PRICE. In contrast, [1, Conjecture~3.5] asks for tiling and conjugacy with balance only at the initial language, alongside primitivity, algebraic irreducibility and recurrence. Our proof uses return-layer balance; it does not establish the latter implication. For a binary counterexample to that original formulation, see [3]. For the stationary irreducible Pisot setting, see [4]. No inference about all balanced directives, nonunimodular directives or arbitrary directives with a negative second Lyapunov exponent is intended. For one letter a nonerasing unimodular substitution is the identity and the associated constant-word system is a point, if included by convention.
+
+\bp
+\sect{2}{Compatible words, discrepancy and frequencies}
+Infinitely many disjoint copies of $B$ occur. All other matrices are nonnegative integral with no zero row or column. Thus for fixed $s$ the products $M_{s,t}$ become positive, and their minimum column sums tend to infinity. Indeed each further copy of $B$ multiplies the minimum by at least $d$.
+
+Choose compatible right-infinite words $w^s=\sigma_s(w^{s+1})$ by compactness in the product of the one-sided word spaces. Every finite set of compatibility equations is solvable by starting above its largest index. Every prefix of $w^s$ lies in the image of the first letter of $w^t$ for large $t$. Conversely each word of $\Lcal^s$ occurs in every sufficiently high letter image by positivity. Decomposing $w^s$ into the finitely many possible blocks at any such fixed level proves bounded gaps. These words realize the full languages, and their orbit closures are minimal.
+
+\hd{Frequencies}At a balanced level $q=n_k+\ell_k$, fix a letter. The maximum and minimum of its counts in words of length $m$ are subadditive and superadditive, respectively. Their difference is bounded by $C$, so division by $m$ gives a common limit by Fekete's lemma. The extreme counts enclose $m$ times this limit. Doing this for each letter gives a probability column $f_q$ with
+\begin{equation}
+         \norm{\pa(u)-f_q|u|}_\infty\le C \qquad (u\in\Lcal^q).
+\end{equation}
+For $s<q$, a factor at level $s$ consists of a run of whole $q$-blocks with at most two partial blocks. The latter have bounded total length for fixed $s,q$. The whole blocks have count $M_{s,q}\pa(u)$, within bounded distance of $|u|M_{s,q}f_q$. Projecting along this last direction to $H$ gives bounded discrepancy at $s$. Thus all levels have frequencies, necessarily compatible and positive by bounded gaps. Write
+\begin{equation}
+ \pi_s=I-f_s h,\qquad L_s=hM_s f_s,\qquad
+ M_{s,t} f_t=(L_t/L_s) f_s,\qquad L_t\longrightarrow\infty.
+\end{equation}
+In particular $L_0=1$ and $\sup_{u\in\Lcal^s}\norm{\pi_s\pa(u)}<\infty$ for each $s$.
+
+\hd{Independence}If a nonzero integral row $a$ kills $f_0$, the rows $aM_t$ are bounded by base discrepancy, integral and nonzero. One row occurs infinitely often. Fix its first occurrence $s$ and take arbitrarily large later occurrences $t$. Then $aM_s$ is fixed by right multiplication by $M_{s,t}$, contrary to (I) since $d\ge2$. All $f_s$ also have rationally independent coordinates by invertibility over $\mathbb Q$.
+
+\bp
+\sect{3}{Uniformly small projected blocks}
+For each fixed $s$ we need the following uniform form of contraction from [1, Proposition 4.3]. We include the argument to specify the exact use of recurrence.
+\begin{equation}
+ \eps_{s,t}:=\sup_{u\in\Lcal^t}\norm{\pi_s M_{s,t}\pa(u)}
+       \longrightarrow0\qquad(t\longrightarrow\infty).
+ \label{eq:contraction}
+\end{equation}
+In particular $\pi_s M_{s,t}\to0$ as a linear map, by testing letters. It suffices to prove \eqref{eq:contraction} for $s=0$. Indeed $A_{s,t}=\pi_s M_{s,t}|_H$ is invertible, since $M_{s,t}$ carries the line through $f_t$ onto the line through $f_s$. We have
+\begin{equation}
+ \pi_sM_{s,t}=A_{s,t}\pi_t,\qquad
+ \pi_0 M_t=A_{0,s}\pi_s M_{s,t}.
+\end{equation}
+Write $K$ for the compact closure of the projected prefix counts of $w^0$. If $i_t$ starts $w^t$, let $S_t$ consist of the projected prefix counts of $\sigma_{[0,t)}(i_t)$. Then $S_t\subset K$ and $d_{\rm H}(S_t,K)\to0$ by growth. For any prefix $p i_t$ of $w^t$,
+\begin{equation}
+                   \pi_0 M_t\pa(p)+S_t\subset K .
+\end{equation}
+A translate $v+S_t\subset K$ satisfies $\norm v\le d_{\rm H}(S_t,K)$, by taking maxima in the unit direction of $v$. Here we use Euclidean distance. Thus the offsets of \emph{all} such returns tend uniformly to zero.
+
+Take a subsequence of the $n_k$ on which $w^{n_k}\to w^*$ in the word topology. Each fixed prefix eventually lies in a single image $\sigma_{[0,\ell_k)}(j)$ by (R) and growth. Hence $w^*\in X$. Prefix counts immediately before occurrences of its initial letter span $\R^d$. Otherwise a nonzero integral row annihilates all of them, and by division by their unbounded lengths also annihilates $f_0$. A fixed basis of these prefix counts is eventually realized at $n_k$ immediately before the same initial letter. The preceding offset estimate gives $\pi_0 M_{n_k}\to0$ on this subsequence.
+
+Choose $p_0$ with $M_{p_0}>0$. The same initial letter occurs in every $\sigma_{[0,p_0)}(j)$, so at these returns all gaps are bounded uniformly by twice the maximum of the block lengths. Any prefix differs from one before that letter by a bounded suffix. Consequently all prefix offsets at $n_k$ tend uniformly to zero. Every prefix at any deeper level inflates to a prefix there. This proves convergence along the full sequence. Taking differences gives \eqref{eq:contraction} for factors.
+
+\bp
+\sect{4}{Subtiles and a one-sided return estimate}
+Normalize Lebesgue measure $\mu$ on $H$ by $\operatorname{covol}(\Gamma)=1$. The coordinates $z=u+t f_s$, $u\in H$, give ordinary volume $d\mu(u)\,dt$ on $\R^d$, since a lattice basis of $\Gamma$ extends by $e_d$ and $f_s-e_d\in H$. Thus unimodularity gives
+\begin{equation}
+                  |\det A_{s,t}|=L_s/L_t.
+\end{equation}
+For a compatible word tower as in Section 2 put
+\begin{equation}
+       R_i^s=\overline{\{\,\pi_s\pa(p):p i
+                          \text{ is a prefix of }w^s\,\}}\subset H .
+\end{equation}
+These are compact and $K=\bigcup_i R_i^0$. These sets are independent of the compatible tower. Indeed, a fixed prefix ending with $i$ in a second tower lies at the start of a single sufficiently deep letter image. Locate that image in the first tower by taking an occurrence of the parent letter. The preceding complete blocks change the projected prefix by at most $\eps_{s,t}$ from \eqref{eq:contraction}. Let $t$ tend to infinity and reverse the roles. We use a single tower below. For $s<t$ the exact union is
+\begin{equation}
+ R_i^s=\bigcup_{j,\ p i u=\sigma_{[s,t)}(j)}
+           \big(\pi_s\pa(p)+ A_{s,t}R_j^t\big).
+ \label{eq:tile-union}
+\end{equation}
+Indeed the prefix before $i$ decomposes into whole images and $p$. The converse follows by occurrence, and closure commutes with these finite unions.
+
+\hd{Return estimate}For each fixed $s$ we claim that, as $k\to\infty$,
+\begin{equation}
+ f_{n_k+s}\to f_s,\qquad
+ \sup_{x\in R_i^{n_k+s}}\operatorname{dist}(x,R_i^s)\to0 .
+ \label{eq:return-estimate}
+\end{equation}
+Write $t=\ell_k$, $n=n_k+s$, $q=n_k+t$, $Q=M_{s,t}=M_{n,q}$, $b'=hQ$, and $g=f_q$. By (P), $Q$ ends in $B$ for large $k$, so the ratio of largest to smallest entry of $b'$ is uniformly bounded. Since $f_n=Qg/(b'g)$,
+\begin{equation}
+  \norm{f_n-f_s}\max_j b'_j
+       =\frac{\norm{\pi_s Qg}\max_j b'_j}{b'g}\longrightarrow0
+\end{equation}
+by \eqref{eq:contraction}. It follows also that $\pi_n Q=\pi_s Q+(f_s-f_n)b'\to0$.
+
+A prefix before $i$ in $w^n$ has count $Q\pa(v)+\pa(p)$ where $v$ is a prefix at level $q$ and $p i$ starts some $\sigma_{[s,t)}(j)$. Its first contribution after projection is $\pi_n Q\pi_q\pa(v)=o\eqref{eq:contraction}$ uniformly by (C). Replacing $\pi_n$ by $\pi_s$ on $\pa(p)$ costs $o\eqref{eq:contraction}$ by the length bound $\max b'_j$. Choose any occurrence of $j$ in $w^t$ with preceding prefix $u$. Then $\pi_s Q\pa(u)+\pi_s\pa(p)\in R_i^s$, and the first term is uniformly small by \eqref{eq:contraction}. This proves \eqref{eq:return-estimate}, including after closure. The reverse inclusion up to a vanishing error follows by using the same partial prefixes in the other direction, since each $j$ also occurs in $w^q$. Only \eqref{eq:return-estimate} is needed below.
+
+\bp
+\sect{5}{Volume rigidity and edge conservation}
+Write $V_i^s=\mu(R_i^s)$ and $r=\max_i V_i^0/f_{0,i}$. The image of $K$ in $H/\Gamma$ is the whole torus. Indeed a length-$m$ prefix projects modulo $\Gamma$ to $m(e_d-f_0)$. This orbit is dense by the character criterion. A character is represented by an integer row $a$ with $a_d=0$, and $af_0\in\Z$ implies $(a-(af_0)h)f_0=0$, hence $a=0$. In particular $r>0$.
+
+Set $v_i^s=V_i^s/f_{s,i}$. Equation \eqref{eq:tile-union} gives
+\begin{equation}
+ v_i^s\le\sum_j \frac{(M_{s,t})_{ij}f_{t,j}}{(M_{s,t}f_t)_i}\,v_j^t .
+\end{equation}
+The weights sum to one. By \eqref{eq:return-estimate} and outer continuity of volume on compact sets, $\limsup_k v_i^{n_k}\le v_i^0$. Sending $t=n_k$ to infinity shows $v_i^s\le r$ for every $s,i$. A maximizing row at level zero has all weights positive for every sufficiently large $t$. Hence every $v_j^t=r$ at all such levels. The same limsup inequality now forces $v_i^0=r$ for all $i$. For intermediate levels equality follows because $M_t$ has no zero column.
+
+Thus $V_i^s=r f_{s,i}$, and all unions \eqref{eq:tile-union} are disjoint in measure, counting every occurrence. Moreover \eqref{eq:return-estimate} gives convergence of indicators in $L^1$ at each fixed offset. Indeed the mass outside $R_i^s$ tends to zero and the two masses converge to the same number.
+
+\hd{Marked paths}At phase $y\in H$ mark $(z,j)$, oriented from $z\in\Z^d$ to $z+e_j$, at level $t$ if $\pi_t z+y\in R_j^t$. Replace this edge by the path from $M_{s,t}z$ spelling $\sigma_{[s,t)}(j)$. Its children are exactly the level-$s$ marks at $A_{s,t}y$, over all marked parents, each once almost everywhere. Indeed a child at $M_{s,t}z+\pa(p)$ has projected phase $\pi_s\pa(p)+A_{s,t}(\pi_t z+y)$. Conversely \eqref{eq:tile-union} selects its unique occurrence and unimodularity recovers an integral $z$. All exceptions form a countable union of null sets.
+
+At a fixed fine vertex $v$, outgoing minus incoming count can be nonzero only at a parent endpoint. For type $j$ the parent then starts at $M_{s,t}^{-1}v$ or $M_{s,t}^{-1}v-e_j$. The total measure of such \emph{fine} phases is at most $2rL_s/L_t$. Sending $t\to\infty$ proves conservation almost everywhere at every vertex simultaneously.
+
+\bp
+\sect{6}{A limit with separating heights}
+The return in \eqref{eq:return-estimate} holds for each fixed offset. We now use one offset at a time. Start at $b_0=0$. After $b_l$ has been fixed choose $k$ so large that
+\begin{equation}
+             b_{l+1}=n_k+b_l,\qquad \ell_k\ge b_l,
+             \qquad M_{b_{l+1}}=M_{n_k}M_{b_l}.
+\end{equation}
+The last equality is a consequence of (R). Make the $L^1$ distance of each new indicator to its predecessor at most $2^{-l}$ and require each new compact set to lie in the $2^{-l}$ neighborhood of its predecessor. These choices are possible by Sections 4 and 5.
+
+We can simultaneously require that $f_{b_l}$ converge to an interior probability vector $f$ with rationally independent entries. Enumerate the nonzero integral rows. At step $l$ take a closed relative ball around $f_{b_l}$ inside the open simplex, of radius at most $2^{-l}$, missing the first $l$ rational hyperplanes. Place the ball inside the preceding ball's interior and choose the next frequency in its interior. Section 2 and \eqref{eq:return-estimate} justify the induction. The nested balls have a unique common point.
+
+The tiles remain in a fixed bounded set. By $L^1$ completeness and almost everywhere subsequential convergence, the limiting functions are indicators of bounded measurable sets $R_i$ of mass $r f_i$. Fix bounded Borel representatives. Write $\pi=I-fh$ and $A_n=A_{0,n}$. The rows $g_n=hM_n/L_n$ are nonnegative with $g_n f_n=1$. They are bounded along the cuts. Pass to a subsequence with $g_n\to\lambda$, so $\lambda f=1$. From now on $n$ runs only over these cuts.
+
+\hd{Separation}For $0\ne v\in\Z^d$, $M_n v=f_0(h M_n v)+o\eqref{eq:contraction}$ by \eqref{eq:contraction}. The integer $h M_n v$ is eventually nonzero, since otherwise the nonzero integer column $M_n v$ would approach zero on a subsequence. Positivity of $f_0$ now forces all entries of $M_n v$ to have the same strict sign at each large cut.
+
+Fix one such cut $b$ and a sign $\eta$ with $\eta M_b v\ge\ind$ entrywise. Every later cut has $M_n=N M_b$ with $N\ge0$ by the nested suffix property. For $D=\max_i(M_b\ind)_i$,
+\begin{equation}
+       \eta h M_n v\ge h N\ind,\qquad
+       L_n=hN M_b f_n\le D hN\ind .
+\end{equation}
+Hence $\eta\lambda v\ge1/D$. Thus $\lambda$ is injective on the lattice and $\lambda_i=\lambda e_i>0$ for every $i$. The quantitative lower bound is essential when passing to the limit.
+
+\bp
+\sect{7}{The integer measured by crossings}
+At the limit mark $(z,i)$ if $\pi z+y\in R_i$. For any finite list of edges the indicators of their marks converge in $L^1$ in the phase variable on each bounded ball. This follows from convergence of the tile indicators and continuity of translations in $L^1$, since $\pi_n z\to\pi z$. The claim includes every specified pattern of presences and absences by the union bound. In particular conservation passes to the limit at each vertex, hence at all vertices simultaneously off a null set.
+
+An edge crosses time $t$ when $\lambda z\le t<\lambda z+\lambda_i$. For bounded phases and bounded times the candidate starts are finite. Indeed both $\pi z$ and $\lambda z$ are bounded, and
+\begin{equation}
+               z=\pi z+f(\lambda z-\lambda\pi z).
+\end{equation}
+For a conserved phase the number of marked crossings is constant in time. Its change from $a$ to $b$ is the sum of outgoing minus incoming counts at the relevant vertices with $a<\lambda z\le b$.
+
+On $\T^d=\R^d/\Z^d$ use the two bounded observables
+\begin{equation}
+ \begin{split}
+ E_i(x,z)&=\ind_{R_i}(\pi(z+x))\,
+                \ind_{(-\lambda_i,0]}(\lambda(z+x)),\\
+ N(x)&=\sum_{z,i}E_i(x,z),\qquad
+ F(x)=\sum_{z,i}E_i(x,z)\,\pi(z+x).
+ \end{split}
+\end{equation}
+Integer shifts of $x$ simply reindex the sums. Put $x=y-f(t+\lambda y)$. Then $\pi(z+x)=\pi z+y$ and $\lambda(z+x)=\lambda z-t$. This change of variables has absolute Jacobian one for $d\mu(y)\,dt$, by the coordinates of Section 4 and $\lambda f=1$. Unfolding a unit cell yields
+\begin{equation}
+       \int_{\T^d} N=\sum_i\lambda_i\mu(R_i)=r,\qquad
+       U:=\int_{\T^d} F=\sum_i\lambda_i\int_{R_i} u\,d\mu(u).
+\end{equation}
+The continuous flow $x\mapsto x-tf$ is ergodic by the Fourier character criterion. Its time-one map is never ergodic here, since $hf=1$ makes the nonconstant character $e^{2\pi\mathrm i h x}$ invariant. By the continuous-time ergodic theorem the time averages equal these integrals for almost every initial $x$. Lifting to $\R^d$ and using Fubini gives a generic time origin on almost every phase line. Boundedness permits shifting that origin by any fixed amount. By conservation the crossing count is therefore $r$ at every time for almost every $y$. In particular $r$ is a positive integer.
+
+Exactly the same count at level zero with $(f_0,h,\pi_0,R_i^0)$ applies by Section 5. At time $1/2$ the starts satisfy $hz=0$. Thus the indexed covering in the main assertion has multiplicity $r$ almost everywhere.
+
+\bp
+\sect{8}{What a second crossing would cost}
+A finite real chain $C$ is a finitely supported array $C_{z,i}$ on oriented coordinate edges. A reversed traversal has coefficient $-1$ on the corresponding positive edge. Its boundary is the signed sum of ends minus starts. A cycle is a chain with zero boundary.
+
+Write $\I_n$ for the linear map replacing $(z,i)$ by the path from $M_n z$ along $\sigma_{[0,n)}(i)$. Call $C$ \emph{slow} if
+\begin{equation}
+                  \norm{\I_n C}_1 / L_n \longrightarrow 0 ,
+       \qquad \norm{C}_1=\sum_{z,i}|C_{z,i}|.
+\end{equation}
+The subsequence in this definition is the one fixed in Section 6. The definition concerns cancellation at exactly the same lattice edge.
+
+\hd{Claim}If $r>1$ there is a cycle that is not slow.
+
+Fix $t\notin\lambda\Z^d$ and a bounded ball of phases in $H$ of positive measure. Almost every phase has at least two marked crossings at $t$. Thus two fixed distinct edges, say $(z,i)$ and $(w,j)$, cross $t$ and are jointly marked on a set of positive measure. Take a closed interval $J$ of positive length strictly inside both open crossing intervals.
+
+At every sufficiently large cut the same pair is jointly marked on a set of positive measure by finite-pattern convergence. Choose a phase there for which the inflation rule of Section 5 holds. The two substituted paths have no common oriented edge. Otherwise a marked child would have two parents or occurrences. This conclusion is a property of those two paths alone.
+
+Construct a fixed cycle $C$ by traversing $(z,i)$, joining its end to $w+e_j$ through the coordinatewise maximum of the two ends, traversing $(w,j)$ backwards and returning from $w$ to $z$ through the coordinatewise minimum of the starts. Take monotone coordinate steps on each leg of the connectors.
+
+Since $\lambda_i>0$ for all $i$, the upper connector lies strictly above $J$ and the lower one strictly below $J$. These are strict inequalities at finitely many vertices. They persist with $g_n$ in place of $\lambda$. A projected height $g_n v$ is exactly the height $h M_n v/L_n$ after inflation, and each substituted coordinate step is monotone in $h$ in its direction of traversal. Therefore both connectors miss the interval $L_n J$ in base height. Both distinguished paths cross it in unit steps without sharing an edge. Consequently
+\begin{equation}
+                   \norm{\I_n C}_1\ge 2|J|L_n-O\eqref{eq:contraction}.
+\end{equation}
+This proves the claim. The rest of the argument shows that every cycle is slow.
+
+\bp
+\sect{9}{Comparing configurations and cutting words}
+Fix a bounded open ball $\B\subset H$ of positive measure. For fixed $D>0$ let $\Delta_n(y,y')$ count disagreements of the full level-zero configurations at $A_n y,A_n y'$ over edge starts $|hz|\le D L_n$. We claim
+\begin{equation}
+                 \int_{\B^2}\Delta_n(y,y')\,d\mu(y)\,d\mu(y')=o(L_n).
+ \label{eq:configuration-difference}
+\end{equation}
+Put $\delta=y'-y$, and in the summand at $z$ set $u=\pi_0 z+A_n y$. Then $d\mu(y)=L_n\,d\mu(u)$. For fixed $u$ the multiplicity of this substitution is uniformly bounded. Write $z=M_n w$, $w\in\Z^d$. The restrictions give
+\begin{equation}
+       \pi_n w\in A_n^{-1}u-\B,\qquad |g_n w|\le D .
+\end{equation}
+For the difference $v$ of two such $w$'s both $\pi_n v$ and $g_n v$ are bounded. Since $hv=g_n v-g_n\pi_n v$ and the rows $g_n$ are bounded, the possible $w$'s have bounded diameter. This bounds their number independently of $u,n$. The integral in \eqref{eq:configuration-difference} is therefore at most
+\begin{equation}
+ C_D L_n\sum_i\int_{\B-\B}
+   \norm{\ind_{R_i^0}(\cdot+A_n\delta)-\ind_{R_i^0}}_1\,d\mu(\delta).
+\end{equation}
+Now $A_n\to0$ by \eqref{eq:contraction} and translations are continuous in $L^1$. This proves \eqref{eq:configuration-difference} for pairs averaged over the ball.
+
+\hd{Matching the ends}Choose $a$ with $a+m\notin\lambda\Z^d$ for every integer $m\ge0$. For fixed integer $m>0$ write $b=a+m$. In the limit configuration record the chain $D_m(y)$ of marks starting at $a<\lambda z<b$ and both lists of marked edges crossing $a$ and $b$, including their locations. For phases in $\B$ only finitely many edges enter this record.
+
+Consider any two positive-measure records with the same two crossing lists. Their start-selected chains have a difference $C$ which is closed. Indeed take conserved representatives. In the full difference every edge crossing either boundary has zero coefficient. Restricting the remaining difference to the middle preserves conservation at each vertex.
+
+\hd{Transfer to finite levels}For this fixed $m$ there is a common finite pool of candidates at all large cuts. A marked parent has bounded $\pi_n z$. If its inflated path meets the base window $aL_n<hz'<bL_n$, then $g_n z$ is bounded because the normalized length is $g_n e_i$. Thus $z$ is bounded as above. If selected instead by the limiting cut or its crossing lists, use $\lambda z=\lambda\pi_n z+(\lambda f_n)hz$ and $\lambda f_n\to1$.
+
+\bp
+\sect{10}{From matching ends to full transverse rank}
+On the finite pool from Section 9, comparison of both endpoint heights with $a,b$ eventually gives exactly the same answers for $g_n$ and $\lambda$. Prescribe the recorded marks and absences for the relevant edges in this pool. By Section 7 each of the two records is realized at the finite levels on phase sets of measure bounded below by a positive constant depending on the records and $m$.
+
+Take a pair of phases from these sets, outside the null exceptions to inflation. Paths of all parents crossing a boundary cancel in their entirety in the difference. Every other contributing path is completely inside the window or completely outside, by monotonicity. Thus $\I_n C$ is exactly the difference of the full base configurations restricted to edge starts in the base window. In particular its norm is bounded by $\Delta_n(y,y')$ for $D>|a|+|b|+1$. Integrate over the product of the two phase sets and apply \eqref{eq:configuration-difference}. We obtain $\norm{\I_n C}_1=o(L_n)$. So \emph{every such difference is a slow cycle}. The lower bounds on the phase measures may depend on $m$, which stays fixed throughout the limit in $n$.
+
+\hd{Transverse moments}For a chain $D$ put
+\begin{equation}
+                   T(D)=\sum_{z,i}D_{z,i}\lambda_i\pi z\ \in H .
+\end{equation}
+On the line $x=y-f(t+\lambda y)$ the sum of $\pi z$ over crossing edges is $F(x)-yN(x)$. By Section 7, integration from $a$ to $a+m$ gives
+\begin{equation}
+              m^{-1} T(D_m(y))\longrightarrow U-r y
+                   \quad\text{for almost every }y\in\B .
+ \label{eq:moment-span}
+\end{equation}
+Indeed a full crossing contributes $\lambda_i\pi z$. The total discrepancy from edges meeting the ends is bounded independently of $m$. For any endpoint $t$ the candidate starts over the whole ball have bounded $\pi z$ and $\lambda z\in[t-\max_i\lambda_i,t]$. They lie in a translate of a fixed bounded set, so their number is uniformly bounded. Their $\pi z$ are uniformly bounded as well.
+
+It follows that the pair of endpoint lists takes at most $K_*$ values, with $K_*$ independent of $m$. Suppose some nonzero linear form $\ell$ on $H$ annihilates $T$ on every slow cycle. Then $m^{-1}\ell T(D_m(y))$ has at most $K_*$ values on the positive-measure records for each $m$. Discard the null records for all integer $m$ at once. Choose $K_*+1$ remaining generic phases with distinct limits $\ell(U-r y)$, possible since each level set has measure zero. For large $m$ their scalar averages are pairwise distinct, a contradiction. Thus transverse moments of slow cycles span $H$.
+
+\bp
+\sect{11}{From first moments to all cycles}
+Identify the chain module with $\mathcal R^d$, where $\mathcal R=\R[X_1^{\pm1},\ldots,X_d^{\pm1}]$ and $C_i(X)=\sum_z C_{z,i}X^z$. Its boundary row is $\partial=(X_1-1,\ldots,X_d-1)$. The slow chains form a submodule. Indeed inflation of a translate by $u$ is translation of the inflated chain by $M_n u$, which preserves its norm.
+
+For a cycle the net displacement is zero, so $C_i\eqref{eq:contraction}=0$ for each $i$. Put
+\begin{equation}
+       m_i(C)=\left.\frac{d}{dt}C_i(e^{t\lambda_1},\ldots,e^{t\lambda_d})
+            \right|_{t=0}=\sum_z C_{z,i}\lambda z .
+\end{equation}
+Telescoping the function $z\mapsto(\lambda z)z$ over the cycle gives
+\begin{equation}
+ 0=\sum_{z,i} C_{z,i}\big((\lambda z)e_i+\lambda_i z+\lambda_i e_i\big).
+\end{equation}
+The last terms sum to zero. Hence $m(C)=-\sum_{z,i}C_{z,i}\lambda_i z$ and $T(C)=-\pi m(C)$. Applying $\lambda$ gives $\lambda m(C)=-\lambda m(C)$, so $m(C)\in\ker\lambda$. The map $\pi:\ker\lambda\to H$ is an isomorphism since $\lambda f=1$.
+
+Select $d-1$ slow cycles with independent transverse moments and put them in the first $d-1$ columns of a matrix $W$ over $\mathcal R$. Append the constant column $e_d$. Evaluate along the exponential curve above and divide the first $d-1$ columns by $t$. The limit has columns $m(C^{(j)})$ and $e_d$. Its determinant is nonzero by independence and $\lambda_d>0$. Therefore $P=\det W$ is a nonzero Laurent polynomial.
+
+For any cycle $C$ write $w=\operatorname{adj}(W) C$. Then $Ww=PC$. Applying $\partial$ yields $(X_d-1)w_d=0$. Since $\mathcal R$ is a domain, $w_d=0$, so $PC$ is slow.
+
+\hd{Removing the multiplier}Write $P=\sum p_u X^u$ over its finite support. Choose the unique $q$ of least $\lambda$-height. If this is the only term the claim follows by a translation. Otherwise there exists $\delta>0$ such that for all large cuts and all $u\ne q$ in the support,
+\begin{equation}
+                     h M_n(u-q)/L_n=g_n(u-q)\ge\delta .
+\end{equation}
+Here we used separation in Section 6 for the finitely many differences.
+
+\bp
+\subsection{Division and the dynamical conclusion}
+Set $E_n=\I_n C$ and let $\tau_v$ translate a chain by $v$. Then
+\begin{equation}
+             Q_n=p_q^{-1}\tau_{-M_n q}\I_n(PC)
+                = E_n+\sum_{u\ne q}(p_u/p_q)\tau_{M_n(u-q)} E_n .
+\end{equation}
+All starts in $E_n$ have heights in $[-D L_n,D L_n]$ for fixed $D$, since $C$ has finite support, the $g_n$ are bounded and inflated paths are monotone. Let $s_k$ be the mass of $E_n$ at starts of height strictly below $(-D+k\delta)L_n$. Then $s_0=0$, and the triangle inequality and the height gap give
+\begin{equation}
+               s_{k+1}\le \norm{Q_n}_1+
+                       \Big(\sum_{u\ne q}|p_u/p_q|\Big)s_k.
+\end{equation}
+After any fixed integer $k>2D/\delta$ the left side includes the whole chain. We get $\norm{E_n}_1\le C_{P,C}\norm{\I_n(PC)}_1=o(L_n)$. This proves that every cycle is slow. Section 8 now excludes $r>1$. Since $r$ is a positive integer, $r=1$.
+
+\hd{Coding}Write $T_X$ for the shift. For $x\in X$ let $p_t(x)$ be its length-$t$ prefix. There exists a lift $u\in K$ satisfying
+\begin{equation}
+               u+\pi_0\pa(p_t(x))\in R^0_{x_t}\quad(t\ge0).
+\end{equation}
+For a shift of $w^0$ take its projected starting prefix count. Pass to a limit using compactness of $K$ and closedness of the conditions. For $w^0$ itself any lift satisfies $u+K\subset K$, forcing $u=0$. If $x$ admits two lifts, shift $x$ along a sequence converging to $w^0$ by minimality. The transported lifts stay in $K$ and retain their difference. A common subsequential limit makes both lifts of $w^0$, hence the difference is zero.
+
+The resulting function is continuous by its closed graph in $X\times K$. Modulo $\Gamma$ it intertwines the shift with addition of $e_j-f_0$ for any $j$ and is onto by density. An invariant probability exists by compactness, and every such probability projects to Haar by unique ergodicity of the translation. Degree one determines the symbol at almost every phase. After removing all integer time translates of the null exceptional set, every symbol is determined by a measurable rule on a full-measure set. This gives unique ergodicity and measurable conjugacy, also for the two-sided extension by using all earlier phases. Characters give pure point spectrum. \hfill$\square$
+
+\bp
+\sect{12}{Dependencies and verification scope}
+\hd{Mathematical inputs}Sections 2 and 3 adapt [1, Lemma 4.2 and Proposition 4.3]. Sections 4 and 5 give direct arguments in the fixed hyperplane $H$ for the geometric consequences we need. Compare [1, Propositions 5.6, 5.12, 7.3 and 7.5]. Section 11 also gives the coding argument directly, cf.\ [1, Proposition 8.5]. The proof uses standard compactness, Lebesgue integration, the character criterion on a torus and the pointwise ergodic theorem for a continuous measure-preserving flow.
+
+\hd{Relation to earlier work}For earlier results in the two-letter setting, see [5]. For the stationary finite-height division estimate, see [4, Lemma~3.4]. Sections 6--11 give the argument for varying substitutions, including a complete proof of the needed division estimate. We make no claim of originality for the general division device. The question was also motivated by earlier discussions of the A.~McRoberts project.
+
+\hd{Formal verification}
+The standalone Lean 4.36.0 development proves the joint geometric and spectral result at
+\texttt{Price.Directive.PRIC.complete}, and its PRICE specialization at
+\texttt{Price.Directive.price\_s\_adic\_pisot}.
+The formal endpoint includes an indexed lattice tiling and measurable realizations of both symbolic shifts for the same Haar torus translation, with unique invariant probabilities and pure point spectra. The spectral statement with the hypotheses expanded is \texttt{Price.Directive.pric\_explicit}.
+The 91-file source snapshot and its verification logs are recorded in the archived source bundle. The recorded 196 audited roots use no axioms beyond the standard Lean axioms of propositional extensionality, classical choice, and quotient soundness. The archive records six successful local checks of the same exported proof;
+the macOS replay was run with sandboxing disabled.
+Lean verifies the stated endpoints. Its finite-record and diagonal-height variation argument is not a line-by-line formalization of the continuous-flow first-moment argument presented here.
+
+\hd{Use of AI}The authors used ChatGPT to assist with mathematical research, formalization, and manuscript preparation.
+
+\hd{Licensing}This manuscript is distributed under CC BY 4.0. The accompanying Lean source is licensed under Apache-2.0.
+
+\medskip
+\section*{References}\par
+\small
+[1] V. Berth\'e, W. Steiner and J. M. Thuswaldner.
+\href{https://www.numdam.org/article/AIF_2019__69_3_1347_0.pdf}{\emph{Geometry, dynamics, and arithmetic of $S$-adic shifts}}.
+Ann. Inst. Fourier \textbf{69} (2019), 1347--1409.
+\href{https://doi.org/10.5802/aif.3273}{doi:10.5802/aif.3273}.
+
+[2] W. Steiner. \href{https://www.irif.fr/~steiner/hdr.pdf}{\emph{Numeration systems: automata, combinatorics, dynamical systems, number theory}}. Habilitation, Universit\'e de Paris, 2021, p.~30.
+
+[3] C. Liu and C. Liu. \href{https://hexagonmath.org/2612.04955v1}{\emph{A binary counterexample to the original $S$-adic Pisot conjecture}}. Hexagon preprint 2612.04955v1, 2026.
+
+[4] C. Liu and C. Liu. \href{https://hexagonmath.org/2612.04443v1}{\emph{Pure discrete spectrum for irreducible Pisot substitutions}}. Hexagon preprint 2612.04443v1, 2026.
+
+[5] V. Berth\'e, M. Minervino, W. Steiner and J. M. Thuswaldner.
+\emph{The $S$-adic Pisot conjecture on two letters}.
+Topology Appl. \textbf{205} (2016), 47--57.
+\href{https://doi.org/10.1016/j.topol.2016.01.019}{doi:10.1016/j.topol.2016.01.019}.
+
+
+\end{document}
