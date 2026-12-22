@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.2",
+  "catalog_version": "0.5.3",
   "works": [
     {
       "id": "burcroff-winsor-lyndon-extension",
@@ -73,6 +73,7 @@
     },
     {
       "id": "four-integer-diameter-9946",
+      "hexagon_preprint": "2612.05827v1",
       "title": "Breaking the 10,000 Barrier: Infinite Additive-Square-Free Words on Four Integers of Diameter 9,946",
       "title_zh": "突破一万：直径 9,946 的四整数无限加法平方规避词",
       "authors": [

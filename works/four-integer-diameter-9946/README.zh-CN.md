@@ -6,7 +6,7 @@ Chunqing Liu、Chuyu Liu
 
 Lean 主定理为 `Four.D9946.Theorem.breaking10000`，以独立的几何证明验证同一个无限词；计算复现包对应论文的有限证书。
 
-[固定 GitHub Release](https://github.com/smilexiaoyu/LiuLiuMath-Research/releases/tag/four-integer-diameter-9946-v1) · [研究网站论文页](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/four-integer-diameter-9946/)
+[Hexagon 已发表预印本 2612.05827v1](https://hexagonmath.org/2612.05827v1) · [固定 GitHub Release](https://github.com/smilexiaoyu/LiuLiuMath-Research/releases/tag/four-integer-diameter-9946-v1) · [研究网站论文页](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/four-integer-diameter-9946/)
 
 - [论文 PDF](https://github.com/smilexiaoyu/LiuLiuMath-Research/releases/download/four-integer-diameter-9946-v1/D9946-Manuscript.pdf)
 - [pdfLaTeX 源码压缩包](https://github.com/smilexiaoyu/LiuLiuMath-Research/releases/download/four-integer-diameter-9946-v1/D9946-LaTeX-Source.zip)

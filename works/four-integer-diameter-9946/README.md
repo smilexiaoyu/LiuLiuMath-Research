@@ -6,7 +6,7 @@ An explicit infinite additive-square-free word uses all four integers {1, 137, 9
 
 The Lean endpoint is `Four.D9946.Theorem.breaking10000`. Its separate geometric proof verifies the same infinite word; the computational companion reproduces the paper certificate. Neither the theorem nor the formalization establishes the minimum possible diameter.
 
-[Versioned GitHub Release](https://github.com/smilexiaoyu/LiuLiuMath-Research/releases/tag/four-integer-diameter-9946-v1) · [Research website record](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/four-integer-diameter-9946/)
+[Published Hexagon preprint 2612.05827v1](https://hexagonmath.org/2612.05827v1) · [Versioned GitHub Release](https://github.com/smilexiaoyu/LiuLiuMath-Research/releases/tag/four-integer-diameter-9946-v1) · [Research website record](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/four-integer-diameter-9946/)
 
 - [Manuscript PDF](https://github.com/smilexiaoyu/LiuLiuMath-Research/releases/download/four-integer-diameter-9946-v1/D9946-Manuscript.pdf)
 - [pdfLaTeX source ZIP](https://github.com/smilexiaoyu/LiuLiuMath-Research/releases/download/four-integer-diameter-9946-v1/D9946-LaTeX-Source.zip)

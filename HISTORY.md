@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.3
+
+- Linked the published [diameter 9,946 preprint](https://hexagonmath.org/2612.05827v1) from the bilingual catalog and its website record. The deposited paper and verification files are unchanged.
+
 ## Catalog v0.5.2
 
 - Added the [diameter 9,946 research preprint](works/four-integer-diameter-9946/README.md), with paper, runnable computational companion, and verified Lean 4.36.0 source in a [versioned Release](https://github.com/smilexiaoyu/LiuLiuMath-Research/releases/tag/four-integer-diameter-9946-v1). The new result is an upper bound, not an optimality claim.
