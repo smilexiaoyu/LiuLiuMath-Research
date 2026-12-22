@@ -151,7 +151,8 @@
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-76/README.md",
         "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-76/verification/Formal/AFullFinal.lean#L27",
         "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-76/verification"
-      }
+      },
+      "hexagon_preprint": "2612.06023v1"
     },
     {
       "id": "higher-dimensional-pisot-79",

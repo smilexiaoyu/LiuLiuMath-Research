@@ -601,6 +601,48 @@
       "companion_links": [],
       "scope_note": "Norm-power divisibility; direct divisibility by the norm fails. Preprint publication is not journal peer review.",
       "related_hexagon": []
+    },
+    {
+      "id": "hexagon:2612.06023v1",
+      "hexagon_id": "2612.06023",
+      "version": 1,
+      "slug": "higher-dimensional-pisot-76",
+      "citekey": "LiuLiu261206023",
+      "title": "An Aperiodic Four-Prototile Counterexample to the Higher-Dimensional Pisot Substitution Conjecture",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-22",
+      "published_at": "2026-12-22T15:08:18.902Z",
+      "abstract": "We construct a primitive planar substitution on four translation-inequivalent prototiles that disproves Conjecture 7.6 of Akiyama, Barge, Berthé, Lee and Siegel. The expansion is diagonal, with eigenvalues 1 + √2 and (1 + √5)/2; it has the Pisot property, and the characteristic polynomial of the incidence matrix is irreducible over the rationals. The full legal hull has finite local complexity and every tiling has trivial translation stabilizer. Nevertheless, a genuine return produces an interior overlap whose descendants have distinct anchors at every depth: their horizontal discrepancy is a unit modulo 2ℤ[1 + √2]. We derive non-pure-discreteness of the planar translation spectrum both from overlap coincidence and, directly, by separating translates of a single indicator function in L² for every invariant probability measure.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.06023v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.06023v1",
+      "pdf_sha256": "af83b1c366bcf98864d77d777f6af8405f82a6c7eba838cd519447ecaa401aa4",
+      "pdf_bytes": 383037,
+      "pdf_pages": 7,
+      "doi": null,
+      "catalog_claim": "Four planar prototiles give a completely aperiodic legal hull whose translation spectrum is not pure discrete.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-76/README.md",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-76/verification/Formal/AFullFinal.lean#L27",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-76/verification"
+      },
+      "companion_links": [],
+      "scope_note": "A counterexample to Conjecture 7.6, not to the one-dimensional irreducible Pisot conjecture. Publication is as a preprint.",
+      "related_hexagon": [
+        "2612.04443v1"
+      ]
     }
   ]
 }

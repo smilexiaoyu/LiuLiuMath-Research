@@ -27,10 +27,9 @@ class or the homological Conjecture 7.9.
 
 ## English manuscript
 
-[Manuscript PDF](../../docs/research/higher-dimensional-pisot-76/manuscript-v1.pdf) · [pdfLaTeX](paper/v1/main.tex) · [Complete source ZIP](paper/v1/manuscript-v1-source.zip) · [Project website](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/higher-dimensional-pisot-76/). This is the authors’ seven-page research manuscript. No Hexagon identifier is claimed for this document. Paper and TeX: CC BY 4.0; the fixed Lean sources retain their separate Apache-2.0 licence.
+[Manuscript PDF](../../docs/research/higher-dimensional-pisot-76/manuscript-v1.pdf) · [pdfLaTeX](paper/v1/main.tex) · [Complete source ZIP](paper/v1/manuscript-v1-source.zip) · [Project website](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/higher-dimensional-pisot-76/). This is the authors’ seven-page research manuscript. The public preprint is [Hexagon 2612.06023v1](https://hexagonmath.org/2612.06023v1), published 22 December 2026. Paper and TeX: CC BY 4.0; the fixed Lean sources retain their separate Apache-2.0 licence.
 
 ## Citation
 
-Cite the authors and the title above with the fixed source snapshot linked in
-the public catalog. This is a Lean verification release, not a claim of
+[Versioned bibliographic record](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.06023/) · [BibTeX](../../docs/papers/2612.06023/citation.bib). The fixed source snapshot is linked in the public catalog. This is a Lean verification release, not a claim of
 independent mathematical peer review.

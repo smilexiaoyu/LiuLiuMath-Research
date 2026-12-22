@@ -418,5 +418,35 @@
     "version": "1",
     "URL": "https://hexagonmath.org/2612.06012v1",
     "language": "en"
+  },
+  {
+    "id": "LiuLiu261206023",
+    "type": "article",
+    "title": "An Aperiodic Four-Prototile Counterexample to the Higher-Dimensional Pisot Substitution Conjecture",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.06023v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.06023v1",
+    "language": "en"
   }
 ]
