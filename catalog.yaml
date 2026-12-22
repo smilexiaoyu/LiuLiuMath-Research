@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.1",
+  "catalog_version": "0.5.2",
   "works": [
     {
       "id": "burcroff-winsor-lyndon-extension",
@@ -68,6 +68,31 @@
           "en": "Cited in PaperLib documentation",
           "zh": "PaperLib 文档引用",
           "url": "https://github.com/google-deepmind/formal-papers/blob/a3e4347d2b7bb56d2ce731b661b1faa28e080304/PaperLib/Combinatorics/Words/AdditiveSquare.lean#L49-L56"
+        }
+      ]
+    },
+    {
+      "id": "four-integer-diameter-9946",
+      "title": "Breaking the 10,000 Barrier: Infinite Additive-Square-Free Words on Four Integers of Diameter 9,946",
+      "title_zh": "突破一万：直径 9,946 的四整数无限加法平方规避词",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "An explicit infinite additive-square-free word uses all four integers {1, 137, 9912, 9947} and has alphabet diameter 9,946. This is an upper bound, not a claim of optimality.",
+      "claim_zh": "构造一个使用 1、137、9912、9947 全部四个整数的无限加法平方规避词，字母表直径为 9,946。这是上界，不主张最优。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d3f77257adb90414375ca9288b7fd8cb9078ba7e/evidence/four-integer-diameter-9946/README.md#paper",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d3f77257adb90414375ca9288b7fd8cb9078ba7e/evidence/four-integer-diameter-9946/README.md#formalization",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d3f77257adb90414375ca9288b7fd8cb9078ba7e/evidence/four-integer-diameter-9946/README.md#verification"
+      },
+      "companion_links": [
+        {
+          "en": "Paper and fixed proof downloads",
+          "zh": "论文与固定证明下载",
+          "url": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d3f77257adb90414375ca9288b7fd8cb9078ba7e/evidence/four-integer-diameter-9946/README.md"
         }
       ]
     },
