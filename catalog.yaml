@@ -265,14 +265,14 @@
     },
     {
       "id": "s-adic-pisot-common-matrix",
-      "title": "Common-matrix S-adic Pisot: explicit geometric realization",
-      "title_zh": "共同矩阵 S-adic Pisot：显式几何实现",
+      "title": "Geometric Conjugacy and Tilings for Common-Matrix S-adic Pisot Shifts",
+      "title_zh": "共同矩阵 S-adic Pisot 移位的几何共轭与铺砌",
       "authors": [
         "Chunqing Liu",
         "Chuyu Liu"
       ],
-      "claim": "Arbitrary switching with a common irreducible Pisot matrix gives mixed real and non-Archimedean realization, including the non-unimodular case.",
-      "claim_zh": "共享同一不可约 Pisot 矩阵时，任意规则切换仍有实数–非阿基米德几何实现，涵盖非幺模情形。",
+      "claim": "For every directive with the same primitive irreducible Pisot matrix, the shifts have a measurable compact-group realization and the labelled prefix pieces give a lattice tiling, including the non-unimodular case.",
+      "claim_zh": "对共享同一原始不可约 Pisot 矩阵的任意指令，移位可测共轭于紧群平移，带标签的前缀片构成格铺砌；不要求指令再现或矩阵幺模。",
       "proof_state": "lean-formalized",
       "upstream_state": "external-source",
       "links": {
