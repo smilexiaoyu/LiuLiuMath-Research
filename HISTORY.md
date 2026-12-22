@@ -3,6 +3,11 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.4 (2026-12-22 index update)
+
+- Indexed the [coincidence-rank results](works/coincidence-rank-conjecture/README.md): the original norm-power theorem and the counterexample to exponent one. Evidence remains in the fixed public source repository.
+- Added website links for that entry and the two already-indexed higher-dimensional Pisot counterexamples. The 13 Hexagon preprint records and all deposited proofs and manuscripts are unchanged.
+
 ## Catalog v0.5.3
 
 - Linked the published [diameter 9,946 preprint](https://hexagonmath.org/2612.05827v1) from the bilingual catalog and its website record. The deposited paper and verification files are unchanged.

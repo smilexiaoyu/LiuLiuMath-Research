@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.3",
+  "catalog_version": "0.5.4",
   "works": [
     {
       "id": "burcroff-winsor-lyndon-extension",
@@ -115,6 +115,24 @@
         "verification": "https://github.com/smilexiaoyu/erdos-193-five-step/blob/047cb481c572fade06afa8fe6a9471058c9864c7/README.md"
       },
       "hexagon_preprint": "2612.04542v1"
+    },
+    {
+      "id": "coincidence-rank-conjecture",
+      "title": "Coincidence rank for one-dimensional homological Pisot substitutions",
+      "title_zh": "一维同调 Pisot 代换的重合秩猜想",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "The coincidence rank divides a positive power of the absolute inflation norm; a primitive aperiodic 72-letter example shows that exponent one does not suffice.",
+      "claim_zh": "重合秩整除膨胀因子绝对范数的某个正整数次幂；一个本原、非周期的 72 字母例子表明一次幂不够。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "external-source",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/coincidence-rank-conjecture/blob/05bcdcf2bfb3b0e9e15c6a366b3c17fd63b6f13f/README.md",
+        "proof": "https://github.com/smilexiaoyu/coincidence-rank-conjecture/blob/05bcdcf2bfb3b0e9e15c6a366b3c17fd63b6f13f/LiuLiuMath/CRC/Resolution.lean",
+        "verification": "https://github.com/smilexiaoyu/coincidence-rank-conjecture/blob/05bcdcf2bfb3b0e9e15c6a366b3c17fd63b6f13f/ReviewCRC.lean"
+      }
     },
     {
       "id": "higher-dimensional-pisot-76",
