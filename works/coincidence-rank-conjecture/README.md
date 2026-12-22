@@ -23,9 +23,9 @@ counterexample to the original BBJS statement.
 ### Paper and reproducible materials
 
 - [English paper (PDF, v4)](../../docs/research/coincidence-rank-conjecture/manuscript-v4.pdf) · [LaTeX](paper/v4/main.tex) · [Complete source archive](paper/v4/manuscript-v4-source.zip) · [Finite witness](paper/v4/anc/tiny.txt)
-- [Research website](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/coincidence-rank-conjecture/). This is the authors' research manuscript and not a claim of a Hexagon record or peer review.
+- [Research website](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/coincidence-rank-conjecture/). The paper is publicly available as [Hexagon preprint 2612.06012v1](https://hexagonmath.org/2612.06012v1); publication as a preprint is not journal peer review.
 - The paper and TeX are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The authors designate their Lean source separately as Apache-2.0; source revision and theorem endpoints are linked above. The Lean theorems concern the actual positive-roof suspension. Its identification with labelled interval tilings is proved on paper.
 
 ### 中文摘要
 
-一维同调 Pisot 代换的重合秩整除膨胀因子绝对范数的某个正整数次幂。更强的一次整除一般不成立：本稿给出一个 72 字母例子，其重合秩为 9、绝对范数为 7005，最小可取指数为 2。正文与完整编译源码见上；此处展示研究稿，不代表期刊评审或 Hexagon 发表记录。
+一维同调 Pisot 代换的重合秩整除膨胀因子绝对范数的某个正整数次幂。更强的一次整除一般不成立：本稿给出一个 72 字母例子，其重合秩为 9、绝对范数为 7005，最小可取指数为 2。正文与完整编译源码见上；已公开为 [Hexagon 预印本 2612.06012v1](https://hexagonmath.org/2612.06012v1)，不代表期刊同行评审。

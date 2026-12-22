@@ -388,5 +388,35 @@
     "version": "1",
     "URL": "https://hexagonmath.org/2612.05827v1",
     "language": "en"
+  },
+  {
+    "id": "LiuLiu261206012",
+    "type": "article",
+    "title": "The Coincidence Rank Conjecture for Homological Pisot Substitutions",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.06012v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.06012v1",
+    "language": "en"
   }
 ]

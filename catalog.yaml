@@ -132,7 +132,8 @@
         "document": "https://github.com/smilexiaoyu/coincidence-rank-conjecture/blob/05bcdcf2bfb3b0e9e15c6a366b3c17fd63b6f13f/README.md",
         "proof": "https://github.com/smilexiaoyu/coincidence-rank-conjecture/blob/05bcdcf2bfb3b0e9e15c6a366b3c17fd63b6f13f/LiuLiuMath/CRC/Resolution.lean",
         "verification": "https://github.com/smilexiaoyu/coincidence-rank-conjecture/blob/05bcdcf2bfb3b0e9e15c6a366b3c17fd63b6f13f/ReviewCRC.lean"
-      }
+      },
+      "hexagon_preprint": "2612.06012v1"
     },
     {
       "id": "higher-dimensional-pisot-76",
