@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.4",
+  "catalog_version": "0.5.5",
   "works": [
     {
       "id": "six-integer-diameter-93",
@@ -180,10 +180,10 @@
     },
     {
       "id": "higher-dimensional-pisot-79",
-      "title": "Higher-dimensional homological Pisot Conjecture 7.9: a planar counterexample",
-      "title_zh": "高维同调 Pisot 猜想 7.9：二维反例",
-      "claim": "A planar substitution on 24 marked rectangles has the predicted Čech cohomology dimension, but its translation spectrum is not pure discrete.",
-      "claim_zh": "24 种带标记的二维矩形瓦片给出同调反例：Čech 上同调维数达到猜想要求，但平移谱不是纯离散。",
+      "title": "A Planar Counterexample to the Homological Pisot Substitution Conjecture",
+      "title_zh": "同调 Pisot 代换猜想的一个平面反例",
+      "claim": "A substitution on 24 marked rectangles has integral first Čech cohomology of rank four but not pure discrete translation spectrum. Every nonempty fibre of its geometric realization contains at least three tilings.",
+      "claim_zh": "24 种带标记矩形给出反例：整系数一阶 Čech 上同调为 ℤ⁴，但平移谱不是纯离散谱；几何实现的每个非空纤维至少含三个铺砌。",
       "authors": [
         "Chunqing Liu",
         "Chuyu Liu"

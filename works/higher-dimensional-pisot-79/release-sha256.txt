@@ -1,0 +1,4 @@
+81f7f81bdc8f92c09f16ee654f5279a2cc3ea04ce454269b349a454967cd0910  docs/research/higher-dimensional-pisot-79/manuscript-v1.pdf
+04348b6e5014a63e52929dd5efc14b3c2488689a39f72301a6761750321b6f93  works/higher-dimensional-pisot-79/paper/main.tex
+1599827d1cd745e736fe04027412ac807b77a3db437c3f2bf3802c643c149db5  works/higher-dimensional-pisot-79/verification-bg3/lean-source.zip
+75dc8a94539d1b188d83bcf14852b99deaea794d4914dc35bd18414ccf951e9e  works/higher-dimensional-pisot-79/verification-bg3/BGOriginalConjectureThree.lean

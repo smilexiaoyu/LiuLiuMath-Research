@@ -1,0 +1,186 @@
+% Copyright 2026 Chunqing Liu and Chuyu Liu. Manuscript/PDF: CC BY 4.0.
+\documentclass[11pt,letterpaper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,mathtools,microtype}
+\usepackage[margin=1.1in]{geometry}
+\usepackage[hidelinks,breaklinks]{hyperref}
+\hypersetup{pdftitle={A Planar Counterexample to the Homological Pisot Substitution Conjecture},pdfauthor={Chunqing Liu and Chuyu Liu},pdfsubject={The cohomology and translation spectrum of a planar substitution tiling. CC BY 4.0.},pdfkeywords={substitution tiling; Pisot family; Cech cohomology; pure discrete spectrum; finite group cover}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}\newcommand{\Z}{\mathbb Z}\newcommand{\Q}{\mathbb Q}\newcommand{\C}{\mathbb C}
+\newcommand{\Om}{\Omega}\newcommand{\HH}{\check H}
+\newcommand{\pp}{\mathrm{pp}}\newcommand{\one}{\mathbf 1}
+\title[A planar counterexample to the homological Pisot conjecture]{A Planar Counterexample to the Homological Pisot Substitution Conjecture}
+\author{Chunqing Liu}\author{Chuyu Liu}\date{}
+\subjclass[2020]{Primary 37B52; Secondary 52C23, 55N05, 37A30}
+\keywords{Substitution tiling, Pisot family, \v{C}ech cohomology, pure discrete spectrum, finite group cover}
+\begin{document}
+\begin{abstract}
+We construct a primitive, aperiodic, face-to-face planar substitution on 24 labelled rectangles with four underlying shapes. Its expansion is the scalar Pisot unit \(9+4\sqrt5\) in both directions. The full tiling space has integral first \v{C}ech cohomology \(\Z^4\), so its rational first cohomology has exactly the generalized degree of the expansion. Nevertheless, the indicator of an explicit rectangle cylinder is outside the closed span of the joint translation eigenfunctions. This disproves the homological Pisot prediction for rational dimension and for integral rank. We also show directly that every nonempty fibre of the Barge--Gambaudo geometric realization contains at least three tilings. The example is a diagonal quotient of two copies of a nonabelian cover of the Fibonacci flow. In degree one the quotient retains only the cohomology of the two uncoloured factors, whereas the relative colour still detects noncommuting symmetries in the translation representation.
+\end{abstract}
+\maketitle
+\section{Introduction}
+For a primitive tiling substitution \(\Phi\), let \(\Om\) consist of \emph{all} tilings whose finite patches occur in supertiles, with the local matching topology. We consider translation of \(\Om\), not iteration of \(\Phi\). In dimension \(n\), Conjecture~7.9 of Akiyama, Barge, Berth\'e, Lee and Siegel \cite[\S7.4]{survey} asks whether the following conditions imply pure discrete translation spectrum: finite local complexity (FLC), unimodularity, the Pisot property of the expansion \(\Lambda\), and
+\[
+      \dim_{\Q}\HH^1(\Om;\Q)=d(\Lambda).
+\]
+Here \(d(\Lambda)=\sum J_i d_i\), where the eigenvalues of \(\Lambda\) are grouped by algebraic conjugacy, \(d_i\) is the degree of the class and \(J_i\) is the largest algebraic multiplicity in that class. Unimodularity here means that every expansion eigenvalue is an algebraic unit; it does not assert that \(\det_{\R}\Lambda=\pm1\). Barge and Gambaudo \cite[Conjecture~5]{bg} formulate the question using the rank of ordinary integral first cohomology and a Pisot-family expansion. In dimension one the coincidence-rank divisibility theorem of Liu and Liu \cite[Theorem~1]{crc} gives rank one for a homological Pisot substitution whose expansion is a unit. The irreducible one-dimensional theorem \cite{irreducible} instead assumes irreducibility of the incidence polynomial. In the plane, the four-prototile example of \cite{fourtiles} refutes that incidence criterion (Conjecture~7.6 of \cite{survey}); it does not supply the required cohomology computation. Here the homological criterion itself fails, even for a scalar expansion.
+\begin{theorem}\label{th:main}
+There is a primitive FLC substitution on \(24\) labelled rectangles, with expansion \(\Lambda=\lambda I_2\), \(\lambda=9+4\sqrt5\), such that:
+\begin{enumerate}
+\item Every legal tiling is aperiodic. The planar action on the full hull \(\Om\) has a unique invariant probability \(\nu\).
+\item \(\HH^1(\Om;\Z)\cong\Z^4\), and \(\dim_\Q\HH^1(\Om;\Q)=4=d(\Lambda)\). On rational first cohomology the characteristic polynomial of the substitution is \((t^2-18t+1)^2\).
+\item In \(L^2(\Om,\nu;\C)\) the indicator of a single marked rectangle cylinder is outside the closed linear span of the joint \(\R^2\)-eigenfunctions.
+\end{enumerate}
+\end{theorem}
+The choice of quotient is important. A nonabelian finite cover can carry symmetries incompatible with pure discrete spectrum, but can also acquire extra one-dimensional cohomology. G\"ahler, Jianlong Liu and Sadun \cite[Theorem~1.4, \S5 and Example~5.3]{covers} construct finite regular covers of the Fibonacci tiling space, in particular \(S_3\)-covers, and identify the obstruction to pure discrete spectrum for nonabelian deck groups. We use that one-dimensional construction explicitly; it is not the new part of the counterexample. Instead of taking the product of the two uncoloured factors, we remember the \emph{relative} group element between their colours. The resulting quotient has the same rational first cohomology as the uncoloured product, but a conditional integral recovers the spectral obstruction from an observable on the quotient itself.
+
+\section{An interval substitution and its six-sheeted cover}
+Put \(\varphi=(1+\sqrt5)/2\), let \(\ell_A=\varphi,\ \ell_B=1\), and set
+\[
+ \tau(A)=BAA,\qquad \tau(B)=BA,\qquad \theta=\tau^3,\qquad
+ C=\begin{pmatrix}13&8\\8&5\end{pmatrix}.
+\]
+\(C\) is the incidence matrix of \(\theta\); each image has physical length \(\lambda\ell_i\), with \(\lambda=\varphi^6\). This is a proper presentation of the Fibonacci system: if \(\sigma(A)=AB,\ \sigma(B)=A\), then \(\sigma^2(i)A=A\tau(i)\) on both letters. Alternatively the two displayed rules for \(\tau\) suffice for all arguments below. In particular all \(\theta\)-images begin with \(B\) and end with \(A\).
+
+Write \(G=S_3\), \(e\) for its identity and \(s_A=(12),\ s_B=(23)\). Multiply permutations by composition, with the rightmost factor applied first. For \(\theta(i)=i_1\cdots i_m\) set \(P_0=e,\ P_r=s_{i_1}\cdots s_{i_r}\). One has \(P_m=s_i\), as follows directly from the two words
+\[
+ \theta(A)=\mathtt{BABAABABAABAABABAABAA},\qquad
+ \theta(B)=\mathtt{BABAABABAABAA}.
+\]
+An interval \((i,g)\) of length \(\ell_i\) has left group value \(g\) and right group value \(g s_i\). Inflate it and read its children from left to right as
+\begin{equation}\label{eq:lift}
+  (i_1,gP_0)\,(i_2,gP_1)\cdots(i_m,gP_{m-1}).
+\end{equation}
+The endpoint identity makes the new interval path end at the original right group value. Denote the full coloured and uncoloured translation hulls by \(X\) and \(Y\), respectively.
+
+A finite coloured word occurs if and only if its uncoloured word is legal and its consecutive endpoint values agree. Indeed, embed an occurrence of the uncoloured word in a supertile; the colour at its first letter determines the parent colour by inverting the prefix product. All subsequent colours are forced. It follows that each tiling in \(Y\) has exactly six lifts. The deck transformations \(L_h(i,g)=(i,hg)\) act freely and transitively on each fibre and commute with both inflation and real translation. The edge containing the origin need not be chosen continuously for this argument: specifying any one interval of the uncoloured tiling determines all six possible lifts, including at a vertex.
+
+For clarity we verify primitivity without a numerical matrix test. In the following table permutations are written by their three images in order. The entries are the zero-based positions of the first occurrences of \((i,g)\) in the image of \((A,e)\); they are obtained by the prefix rule \eqref{eq:lift}.
+\[
+\begin{array}{c|rrrrrr}
+ g&123&132&213&231&312&321\\\hline
+ A&8&1&9&4&6&3\\
+ B&0&7&15&18&2&5
+\end{array}
+\]
+All twelve types occur in the image of every \(A\)-parent, by left translation. Every first image contains an \(A\)-letter. Thus all twelve occur in the second image of any letter. The uncoloured primitive system has irrational letter-frequency ratio \(\varphi\), given by the Perron vector of \(C\). No legal word, hence no interval tiling with labelled lengths, is periodic. The coloured extension is aperiodic as well. The standard frequency theorem for primitive FLC substitution tilings gives minimality and unique ergodicity \cite[\S2]{survey}; write \(\mu\) for the invariant probability of \(X\). Its support is all of \(X\), and every \(L_h\) preserves \(\mu\) by uniqueness.
+
+We shall need actual recognizability, also easy here. In every legal word a \(B\) begins a \(\tau\)-block; the run from that \(B\) to just before the next is either \(BAA\) or \(BA\). This determines both the cuts and the parents. The decoded parent sequence is legal: any finite segment of parents, together with flanking child blocks, occurs in a high supertile, whose \(\tau\)-cuts at those \(B\)'s cannot differ from the decoded cuts. Repeating this procedure three times recognizes the \(\theta\)-supertiles. For \eqref{eq:lift} the parent's group value is that of its first child, and adjacent decoded parents agree at endpoints. This gives the inverse of inflation on the physical hull (including the offset of the origin, divided by \(\lambda\)).
+
+\section{A planar quotient realized by a geometric rule}
+A prototile has label \((i,j,k)\in\{A,B\}^2\times G\) and support \([0,\ell_i]\times[0,\ell_j]\). Given \(\theta(i)=i_1\cdots i_m,\ \theta(j)=j_1\cdots j_n\), write \(P_r,Q_s\) for their prefix products. After inflation by \(\lambda I_2\), the cell at column \(r\), row \(s\) has label and lower left corner
+\begin{equation}\label{eq:grid}
+ \left(i_r,j_s,P_{r-1}^{-1}kQ_{s-1}\right),
+ \qquad \left(\sum_{u<r}\ell_{i_u},\,\sum_{v<s}\ell_{j_v}\right).
+\end{equation}
+Thus the rectangles fill the expanded supports face-to-face. The colours belong to the tile types; the four unlabelled supports alone do not encode this rule. In a product of two coloured interval tilings put \(k=g^{-1}h\) on the product of an interval coloured \(g\) horizontally and one coloured \(h\) vertically. Denote this grid map by \(q\).
+\begin{proposition}\label{prop:grid}
+The map \(q\) induces a translation-equivariant homeomorphism
+\[
+       (X\times X)/\Delta G\ \longrightarrow\ \Om ,
+\]
+where \(G\) acts by simultaneous left multiplication and \(\Om\) is the full legal hull of \eqref{eq:grid}.
+\end{proposition}
+\begin{proof}
+Taking relative group elements commutes with subdivision by \eqref{eq:lift}; in particular it gives precisely~\eqref{eq:grid} at each depth. Any finite window in \(X\times X\) lies inside a product of two legal interval patches. Both patches occur in interval supertiles of a common depth: each can be embedded at all sufficiently large levels, by primitivity. The two occurrences can be placed independently, in the product of their parents. This proves legality of every image. Conversely a finite window of any legal grid occurs inside one rectangle supertile, which lifts to the product of two coloured interval supertiles by choosing representatives of the parent relative colour. These interval supertiles extend to complete tilings: place each parent in a two-sided legal tiling (primitivity), then inflate. Translate the two tilings to align the occurrence. Taking windows of radii tending to infinity, compactness of \(X\times X\) and continuity of \(q\) give surjectivity.
+
+A grid recovers both uncoloured interval tilings by projection of its edge lines and reading their types. If two lifts give the same grid, then \(g_r^{-1}h_s=(g'_r)^{-1}h'_s\) for every column \(r\) and row \(s\). Thus \(g'_r g_r^{-1}=h'_s h_s^{-1}\) is independent of both indices. This describes exactly one diagonal orbit. Local agreement of the two factors, up to independent small shifts, gives local agreement of the grids up to the corresponding planar shift. Compactness and the Hausdorff local matching topology finish the proof.
+\end{proof}
+
+The primitivity calculation for \eqref{eq:lift} gives every pair of interval types and colours in a second product supertile. Passing to relative colours gives every one of the 24 types in the second image of every rectangle. Finitely many interval words of each bounded length, and finitely many colours, give FLC; projecting to \(Y\times Y\) rules out every nonzero planar period. Inverse inflation on \(X\) is equivariant for \(G\), so the quotient description also proves recognizability on \(\Om\). The primitive FLC rule has a unique invariant probability, necessarily \(\nu=q_*(\mu\times\mu)\). In particular the topological and spectral calculations below concern the same full, repetitive tiling space.
+
+\section{What first cohomology retains}
+Let \(K\) be the finite graph with one vertex per \(g\in G\) and oriented edges \(e_i(g):g\longrightarrow g s_i\). The two generators connect the graph. Define \(F:K\to K\) by replacing each edge by its path in \eqref{eq:lift}, rescaling distances along the path by \(\lambda\). It fixes the vertices by the endpoint identity and commutes with the left \(G\)-action. This action on \(K\) is free: the two oppositely traversable intervals starting at \(g\) and \(g s_i\) are different oriented cells, not an edge identified with its reverse.
+\begin{lemma}\label{lem:inverse}
+If \(L=(K\times K)/\Delta G\) and \(f\) is induced by \(F\times F\), then
+\[
+      X\cong\varprojlim(K,F),\qquad
+      \Om\cong\varprojlim(L,f).
+\]
+Under these identifications inflation induces the natural substitution homeomorphism of the inverse limit, with cohomological action induced by \(F\) and \(f\), respectively.
+\end{lemma}
+\begin{proof}
+Record the marked position of the origin in its interval in each successive desubstitution of a tiling. At a cut the two edge readings give the same vertex. Thus we obtain a continuous map to the inverse limit; the marking follows the physical interval metric before successive rescalings. The vertex gluings reflect legal adjacencies: \(AA,AB,BA\) occur in \(\theta(A)\), and for each fixed intermediate vertex their three lifts connect all four incident half-edges. Group matching never identifies distinct vertices.
+
+Every point of \(K\) is read in some complete tiling, since each type is legal. Every finite compatible string is therefore read in a tiling, by realizing its highest coordinate and applying inflation; compactness gives surjectivity on the inverse limit. For injectivity, away from vertices the level-\(m\) coordinate determines the entire level-\(m\) supertile at the correct offset. The child \emph{immediately outside} its left end at the next finer level is always \((A,g s_A^{-1})\), where \(g\) is that end's value; the corresponding child at the right end \(g s_i\) is \((B,g s_i)\). This follows because every substitution word ends in \(A\) and begins in \(B\). At an exact vertex with group value \(u\), the last and first children in the adjacent supertiles are likewise \((A,u s_A^{-1})\) and \((B,u)\), independent of the ambiguous parent edges. Inflating these children \(m-1\) more times gives a forced collar; in all cases an interval of radius at least \(\lambda^{m-1}\min(\ell_A,\ell_B)\) about the origin is determined. Its radius tends to infinity. The map is a continuous bijection between compact Hausdorff spaces.
+
+For the second assertion, take products and then diagonal orbits, using Proposition~\ref{prop:grid}. An inverse-limit point of orbits has compatible representatives: after fixing one at level zero, adjust any representative at the next level by the group element that gives the chosen image, and continue. If two compatible sequences have the same orbits, the group elements relating them agree at successive levels by equivariance and freeness. The induced continuous bijection is again a homeomorphism. The coordinate construction intertwines the shift of the inverse-limit coordinates with actual inflation.
+\end{proof}
+
+Since \(K\) is connected, \(H^1(K\times K;\Q)=H^1(K;\Q)\oplus H^1(K;\Q)\), via the two projections. The quotient map is a regular finite covering: the action is free, cellular and preserves cell orientations. Rational cellular cochains on the quotient identify with invariant cochains. Taking invariants is exact over \(\Q\), by averaging an arbitrary lift over \(G\). It follows that
+\begin{equation}\label{eq:invars}
+ H^1(L;\Q)=H^1(K;\Q)^G\oplus H^1(K;\Q)^G .
+\end{equation}
+On \(K\), invariant zero-cochains are constant, so their coboundaries vanish. An invariant one-cochain is arbitrary and constant on each of the two edge orbits. As there are no two-cells, the two letter counts are thus a basis of \(H^1(K;\Q)^G\). In the four count coordinates (horizontal \(A,B\); vertical \(A,B\)) the matrix of \(f^*\) is \(C\oplus C\), since an \(i\)-edge is read as its actual substitution word. Here \(C=C^{\mathsf T}\). All four classes survive the direct limit: \(\det C=65-64=1\). By continuity of \v{C}ech cohomology on compact inverse limits, Lemma~\ref{lem:inverse} now gives \(\HH^1(\Om;\Q)\cong\Q^4\) and the asserted characteristic polynomial.
+
+The integer result is not an application of averaging over \(\Z\). The finite connected CW complex \(L\) has \(H^1(L;\Z)\cong\operatorname{Hom}(H_1(L;\Z),\Z)\) by the universal coefficient theorem; it is free of rank four by \eqref{eq:invars}. The actual integral endomorphism \(f^*\), after tensoring with \(\Q\), is the one just computed. Its determinant is therefore \(1\) in \emph{any} integral basis, regardless of whether the four count classes form an integral basis. Hence \(f^*\) is an integral automorphism and
+\begin{equation}\label{eq:int}
+     \HH^1(\Om;\Z)
+       \cong\varinjlim\big(H^1(L;\Z), f^*\big)\cong\Z^4 .
+\end{equation}
+
+\section{What the translation representation sees}
+For an abelian translation action write \(\mathcal H_{\pp}\) for the closed linear span of the eigenfunctions for its continuous characters in complex \(L^2\). On an ergodic probability flow, each nonzero eigenspace for a fixed character has dimension one: the modulus of an eigenfunction is constant almost everywhere, and dividing two eigenfunctions for the same character gives an invariant function. Consequently two bounded operators commuting with the flow commute with each other on \(\mathcal H_{\pp}\), since they act by scalars on each eigenspace.
+
+On \(X\) the group unitaries \(V_h f=f\circ L_{h^{-1}}\) commute with translation. Let \(D\) be the event that the origin is strictly in the middle third of an interval of type \((A,e)\); put \(D_g=L_gD,\ f_g=\one_{D_g}\) and \(c=\mu(D)>0\). Positivity follows from full support and openness; the six translates are disjoint. With \(a=s_A,\ b=s_B\) one obtains
+\[
+    V_aV_b f_e=f_{ab},\qquad V_bV_a f_e=f_{ba},\qquad
+    \|f_{ab}-f_{ba}\|_2^2=2c.
+\]
+Thus \(f_e\notin\mathcal H_{\pp}(X)\). This conclusion alone would not rule out pure discrete spectrum for a quotient.
+
+In the actual rectangular hull let \(E\) be the event that the origin lies in the product of the open middle thirds of a rectangle \((A,A,e)\). The test for relative colour \(e\) means equality of the two absolute colours, so
+\begin{equation}\label{eq:cylinder}
+      q^*\one_E(x,y)=\sum_{g\in G} f_g(x)f_g(y).
+\end{equation}
+For \(H\in L^2(X\times X,\mu\times\mu)\) put \((TH)(x)=\int_D H(x,y)\,d\mu(y)\). This defines a bounded complex-linear operator to \(L^2(X,\mu)\) of norm at most \(\sqrt c\) by Cauchy--Schwarz and Fubini. It intertwines the horizontal real translation with translation on \(X\). Since \(\nu=q_*(\mu\times\mu)\), pullback \(q^*\) is an isometry intertwining planar translations. A joint planar eigenfunction is therefore carried by \(Tq^*\) to zero or a horizontal eigenfunction. Continuity gives \(Tq^*\mathcal H_{\pp}(\Om)\subseteq\mathcal H_{\pp}(X)\). But \eqref{eq:cylinder} and disjointness give \(Tq^*\one_E=c f_e\), which does not belong there. This proves the spectral assertion of Theorem~\ref{th:main}. In particular we assert failure of pure discrete spectrum, not absence of eigenvalues.
+
+\section{Consequences for the Pisot conjectures}
+The minimal polynomial of \(\lambda\) is \(t^2-18t+1\); its other root \(9-4\sqrt5\) lies strictly between zero and one. Hence \(\lambda\) is an algebraic unit and the two size-one blocks of \(\Lambda=\lambda I_2\) satisfy the Jordan--Pisot condition: there is no other conjugate of modulus at least one that would require a corresponding block. There is exactly one conjugacy class present, of degree two and multiplicity two, so \(d(\Lambda)=2\cdot2=4\). This finishes the proof of Theorem~\ref{th:main} and disproves the rational-dimension prediction of \cite[Conjecture~7.9]{survey}.
+
+The same rule is a unimodular Pisot-family substitution in the terminology of Barge and Gambaudo: the prototiles are labelled polyhedra meeting along whole faces, the tiling is nonperiodic and FLC, and its physical substitution is recognizable. Equation~\eqref{eq:int} meets their ordinary integral-rank hypothesis. Thus their Conjecture~5 is false as well. Corollary~7 of \cite{bg} already excludes the universal validity of their Conjecture~3. We give a stronger conclusion: in this very example, its geometric realization has no singleton fibre.
+
+\subsection*{The geometric realization}
+Write \(H=\HH^1(\Om;\Z)\), \(U=\Phi^*|_H\), and \(p(t)=t^2-18t+1\). The rational computation \(U_{\Q}\sim C\oplus C\) gives \(p(U)=0\) over \(\Z\), since \(H\) is torsion-free. Moreover \(U\) is unimodular, and neither root of \(p\) has modulus one. Thus \(H_{\rm hyp}=H\): the full group itself has the required properties and contains the return subgroup in the definition of \cite[Theorem~2]{bg}. In an arbitrary integral basis of \(H\), let \(M\) be the matrix of \(U\) and let \(A=M^{\mathsf T}\) act on \(\mathbb T^4=(\R/\Z)^4\).
+
+\begin{proposition}\label{prop:three}
+If a continuous \(F:\Om\to\mathbb T^4\) satisfies \(F\Phi=AF\), then every fibre meeting its image contains at least three distinct tilings. In particular the generic whole-fibre degree \(r'\) of the map \(G'\) in \cite[Theorem~2, Conjecture~3]{bg} is at least three.
+\end{proposition}
+\begin{proof}
+Let \(P:X\to X\) be physical inflation on the coloured interval hull, \(\Psi=P\times P\), and \(f=Fq\), where \(q:X^2\to\Om\) is the grid map. The homeomorphism \(P\) commutes with the deck transformations \(L_g\), so that \(f\Psi=Af\). For \(g\in S_3\) form the continuous displacement on the \emph{product}
+\[
+ d_g(x,y)=f(L_gx,y)-f(x,y).
+\]
+We do not require \(L_g\times 1\) to descend to the diagonal quotient.
+
+First, \(d_g\) has a real lift coordinate by coordinate. In degree one the two projections give the integral decomposition of \(\HH^1(X^2;\Z)\) into two copies of \(\HH^1(X;\Z)\). Indeed \(X=\varprojlim(K,F_K)\) with \(F_K\) the graph map of Lemma~\ref{lem:inverse}; the decomposition holds naturally on the connected finite graphs at each stage by the degree-one product formula, hence on the inverse limit. For a coordinate of \(f\), write its pulled-back circle class as \((u,v)\). Diagonal invariance gives \((L_g^*u,L_g^*v)=(u,v)\), so pulling back by \(L_g\times1\) already fixes this class. The coordinate class of \(d_g\) is therefore zero. On a compact Hausdorff space the obstruction to lifting a circle-valued function to a continuous real function is its integral first \v{C}ech class: local logarithms differ by integral cocycles, and vanishing means these differences are a coboundary after refinement, so the adjusted logarithms glue. This argument requires no local path connectivity.
+
+Next, \(A+A^{-1}=18I\) and \(d_g\Psi=A d_g\). For any coordinate and any continuous real lift \(h\) of that coordinate,
+\[
+ h\circ\Psi+h\circ\Psi^{-1}-18h
+\]
+is a continuous integer-valued function on \(X^2\). This product is connected: \(X\) is the closure of a real translation orbit by minimality. Hence the displayed function is constant. Taking oscillations on compact \(X^2\) gives \(18\,\operatorname{osc}(h)\le2\,\operatorname{osc}(h)\); every coordinate of \(d_g\) is constant.
+
+The resulting constants \(g\mapsto d_g\) form a homomorphism into the abelian group \(\mathbb T^4\), by the difference identity for \(d_{gh}\). Thus the three elements of \([S_3,S_3]=A_3\) give zero displacement. The tilings \(q(L_gx,y)\), \(g\in A_3\), are distinct: diagonal equivalence with second coordinate fixed forces its deck transformation to be the identity, and the first-coordinate action is free. All three lie over \(F(q(x,y))\). The map \(G'\) of \cite[Theorem~2]{bg} satisfies precisely this semiconjugacy, so its whole fibres are not generically singletons.
+\end{proof}
+
+No equality \(r'=3\) is asserted. The argument concerns ordinary integral cohomology and the geometric realization of Theorem~2, not the later conjectures formulated using essential cohomology.
+
+\section*{Formal verification and data}
+The \href{https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-79/verification}{fixed Lean source and verification receipt} refer to the geometric rectangle rule above. In the namespace \texttt{Pisot79.Native} the statement \texttt{original\_rule\_and\_space\_certificate} combines primitivity at depth two, finiteness of anchored patches, rational first \v{C}ech dimension four, and non-density of the complex joint eigenspan on the original legal hull. The measure there is the constructed translation-invariant probability, with a separate uniqueness theorem. The formal cohomology comparison preserves the four count classes; it proves the rational assertion for the full hull, not just for a finite matrix. The archived Lean~4.36.0 run checked 72 project modules at trust level zero against frozen dependencies. A separate Lean~4.36.0 verification uses open-cover integer cocycles and actual inverse-image pullback on the full geometric hull. Its endpoint \texttt{original\_BG3\_counterexample} in \texttt{Pisot79BG.BargeGambaudo3} proves the geometric hypotheses, integral rank four, the equality \(H_{\rm hyp}=H\), and Proposition~\ref{prop:three} in every integral basis. It also constructs an intertwining torus map with essential coordinates. It neither assumes Corollary~7 nor reproves all existence and finite-degree assertions of \cite[Theorem~2]{bg}. The proof of the integral rank in this verification works through integral circle classes on the diagonal cover, rather than requiring the four rational count classes above to form an integral basis.
+
+\section*{Use of AI}
+OpenAI ChatGPT assisted with manuscript preparation and comparison with the mathematical and formal sources. Human review and understanding cover part, not all, of this contribution.
+
+\begin{thebibliography}{9}
+\bibitem{survey} S. Akiyama, M. Barge, V. Berth\'e, J.-Y. Lee and A. Siegel, \emph{On the Pisot substitution conjecture}, in \emph{Mathematics of Aperiodic Order}, Progr. Math. \textbf{309}, Birkh\"auser, 2015, 33--72. \href{https://doi.org/10.1007/978-3-0348-0903-0_2}{DOI: 10.1007/978-3-0348-0903-0\_2}.
+\bibitem{bg} M. Barge and J.-M. Gambaudo, \emph{Geometric realization for substitution tilings}, Ergodic Theory Dynam. Systems \textbf{34} (2014), 457--482. \href{https://doi.org/10.1017/etds.2012.142}{DOI: 10.1017/etds.2012.142}. Conjecture and corollary numbers refer to \href{https://arxiv.org/abs/1111.6641v1}{arXiv:1111.6641v1}.
+\bibitem{crc} Chunqing Liu and Chuyu Liu, \emph{The coincidence rank conjecture for homological Pisot substitutions}, Hexagon preprint \href{https://hexagonmath.org/2612.06012v1}{2612.06012v1} (2026).
+\bibitem{irreducible} Chunqing Liu and Chuyu Liu, \emph{Pure discrete spectrum for irreducible Pisot substitutions}, Hexagon preprint \href{https://hexagonmath.org/2612.04443v1}{2612.04443v1} (2026).
+\bibitem{fourtiles} Chunqing Liu and Chuyu Liu, \emph{An aperiodic four-prototile counterexample to the higher-dimensional Pisot substitution conjecture}, Hexagon preprint \href{https://hexagonmath.org/2612.06023v1}{2612.06023v1} (2026).
+\bibitem{covers} F. G\"ahler, J. Liu and L. Sadun, \emph{Covers of tiling spaces}, \href{https://arxiv.org/abs/2606.14276v1}{arXiv:2606.14276v1} (2026).
+\end{thebibliography}
+\end{document}
