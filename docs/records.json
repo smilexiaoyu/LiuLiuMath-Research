@@ -533,7 +533,7 @@
       ],
       "publication_date": "2026-12-22",
       "published_at": "2026-12-22T05:28:25.424Z",
-      "abstract": "An additive square consists of two adjacent blocks of the same positive length and the same sum. The paper constructs an infinite word with no such blocks using exactly four integers. An explicit infinite additive-square-free word uses all four integers {1, 137, 9912, 9947} and has alphabet diameter 9,946. This is an upper bound, not a claim of optimality.",
+      "abstract": "There is an infinite word on \\(\\{1,137,9912,9947\\}\\) in which adjacent nonempty blocks of equal length have unequal sums. Its alphabet has diameter \\(9{,}946\\). The proof reduces possible equal sums to an exact finite relation on triples of cuts in a substitutive source word. The completeness of this relation gives a computer-assisted certificate for all block lengths.",
       "language": "en",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "record_url": "https://hexagonmath.org/2612.05827v1",
