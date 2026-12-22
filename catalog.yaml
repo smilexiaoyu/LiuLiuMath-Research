@@ -118,8 +118,8 @@
     },
     {
       "id": "coincidence-rank-conjecture",
-      "title": "Coincidence rank for one-dimensional homological Pisot substitutions",
-      "title_zh": "一维同调 Pisot 代换的重合秩猜想",
+      "title": "The Coincidence Rank Conjecture for Homological Pisot Substitutions",
+      "title_zh": "同调 Pisot 代换的重合秩猜想",
       "authors": [
         "Chunqing Liu",
         "Chuyu Liu"

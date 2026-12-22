@@ -1,4 +1,4 @@
-# Coincidence rank for one-dimensional homological Pisot substitutions
+# The Coincidence Rank Conjecture for Homological Pisot Substitutions
 
 **Chunqing Liu and Chuyu Liu**
 
@@ -20,5 +20,12 @@ counterexample to the original BBJS statement.
 - [Joint Lean 4.36.0 theorem `LiuLiuMath.CRC.resolution`](https://github.com/smilexiaoyu/coincidence-rank-conjecture/blob/05bcdcf2bfb3b0e9e15c6a366b3c17fd63b6f13f/LiuLiuMath/CRC/Resolution.lean)
 - [Lean statements for the measured rank, aperiodicity and exact exponents](https://github.com/smilexiaoyu/coincidence-rank-conjecture/blob/05bcdcf2bfb3b0e9e15c6a366b3c17fd63b6f13f/ReviewCRC.lean)
 
-This entry indexes existing public verification sources. It does not deposit
-a manuscript or claim PaperLib inclusion or independent peer review.
+### Paper and reproducible materials
+
+- [English paper (PDF, v4)](../../docs/research/coincidence-rank-conjecture/manuscript-v4.pdf) · [LaTeX](paper/v4/main.tex) · [Complete source archive](paper/v4/manuscript-v4-source.zip) · [Finite witness](paper/v4/anc/tiny.txt)
+- [Research website](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/coincidence-rank-conjecture/). This is the authors' research manuscript and not a claim of a Hexagon record or peer review.
+- The paper and TeX are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The authors designate their Lean source separately as Apache-2.0; source revision and theorem endpoints are linked above. The Lean theorems concern the actual positive-roof suspension. Its identification with labelled interval tilings is proved on paper.
+
+### 中文摘要
+
+一维同调 Pisot 代换的重合秩整除膨胀因子绝对范数的某个正整数次幂。更强的一次整除一般不成立：本稿给出一个 72 字母例子，其重合秩为 9、绝对范数为 7005，最小可取指数为 2。正文与完整编译源码见上；此处展示研究稿，不代表期刊评审或 Hexagon 发表记录。

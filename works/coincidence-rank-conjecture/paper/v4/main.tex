@@ -1,0 +1,284 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amssymb,mathtools,microtype,enumitem,booktabs}
+\usepackage[margin=1.12in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{tocdepth}{1}
+\title[Coincidence rank for homological Pisot substitutions]{The Coincidence Rank Conjecture for Homological Pisot Substitutions}
+\author{Chunqing Liu}\author{Chuyu Liu}
+\date{}
+\subjclass[2020]{Primary 37B52; Secondary 37B10, 52C23}
+\keywords{Homological Pisot substitution, coincidence rank, tiling flow, maximal equicontinuous factor, \v Cech cohomology}
+\begin{document}
+\begin{abstract}
+For a one-dimensional homological Pisot substitution with expansion \(\lambda\), we prove that its coincidence rank divides a power of the absolute algebraic norm of \(\lambda\). The argument records the rank in the boundary of a chain whose right tail has value one and detects that tail in a finite augmentation quotient. Direct divisibility by the norm fails: we construct a primitive aperiodic substitution on \(72\) letters with norm \(7005\), rational first \v Cech dimension one and coincidence rank nine. Thus the least permissible exponent for this example is two.
+\end{abstract}
+\maketitle
+\section{The two divisibility laws}\label{the-two-divisibility-laws}
+
+A finite-to-one maximal equicontinuous factor need not be almost everywhere one-to-one. The homological Pisot hypothesis asks for exactly as many independent rational cohomology classes as the algebraic degree of the expansion. The question is what this restriction says about the number of sheets of the factor. Barge, Bruin, Jones and Sadun conjectured that its prime divisors must already divide the norm of the expansion \cite{bbjs}. A different formula in \cite[Conjecture 3]{barge} asks for divisibility by the norm itself. We distinguish the printed statements, without attributing an intended strengthening to either source.
+
+Let \(\sigma\) be a primitive substitution on a nonempty finite alphabet. Give the letter \(a\) length \(\ell_a>0\), where \(\ell(\sigma a)=\lambda\ell_a\), and assume \(\lambda>1\) is Pisot. Let \(X_\sigma\) consist of all two-sided sequences whose factors occur in iterates of a letter. Let \(\Omega_\sigma\) be its real suspension of roof \(\ell_{x_0}\), with the right endpoint over \(x\) identified with the left endpoint over \(Sx\). Equivalently the letters are labelled intervals, translated in real time. Denote the maximal equicontinuous factor by \(\pi:\Omega_\sigma\to Y\). Set \(D=|p_\lambda(0)|\), where \(p_\lambda\) is the monic minimal polynomial over \(\mathbb Q\). We call the substitution homological Pisot when \[
+ \dim_{\mathbb Q}\check H^1(\Omega_\sigma;\mathbb Q)=\deg p_\lambda .
+\]
+
+For clarity, the identification with labelled interval tilings uses no change of time. Represent \([x,s]\) by the tiling whose \(0\)th tile starts at \(-s\), adding successive roof lengths in either direction. The two descriptions at a vertex give the same labelled tiling. Conversely read the half-open tile covering zero, the surrounding word, and the offset from its start. A local agreement of words and a small change of offset give a local agreement of tilings up to that translation. Thus the forward map is continuous; the compact-to-Hausdorff bijection is a homeomorphism and intertwines real translation. Half-open intervals specify the reading convention, not a different tiling space.
+
+\begin{theorem}\label{thm:crc}For every homological Pisot substitution, the minimum cardinality \(c\) of a fibre of \(\pi\) is finite and is the fibre cardinality for Haar-almost every phase. There is an integer \(k\ge1\) for which \(c\mid D^k\).\end{theorem}
+
+\begin{theorem}\label{thm:once}There is a primitive aperiodic substitution on \(72\) letters with expansion \(7005\), rational first \v Cech dimension one, and coincidence rank nine. It satisfies \(9\mid 7005^k\) precisely for \(k\ge2\) among nonnegative integers \(k\).\end{theorem}
+
+Theorem \ref{thm:crc} has no incidence-irreducibility hypothesis. For a unit expansion it gives \(c=1\). BBJS already obtained power divisibility in algebraic degree one \cite[Theorem 2]{bbjs}; algebraic degree is not the exponent \(k\). The example in Theorem \ref{thm:once} lies in that previously known case. For rank two and odd norm, Barge obtained the lower bound \(2d-1\) on the first rational cohomology dimension \cite[Theorem 22]{barge}; in degree \(d>1\) this rules out the homological case. The relation between minimum rank, coincidence rank and almost-everywhere fibre size is studied by Barge and Kellendonk \cite{bk}. The divisibility assertion here concerns general degree and general rank, not the existence of the almost-everywhere multiplicity in isolation.
+
+Our earlier result \cite{liuliu} gives pure discrete spectrum for Pisot substitutions with irreducible incidence polynomial. The homological hypothesis in Theorem~\ref{thm:crc} imposes no such condition. Indeed, in the example of Theorem~\ref{thm:once} the incidence polynomial has degree \(72\) and the integer root \(7005\), so it is reducible over \(\mathbb Q\).
+
+The integral argument keeps the multiplicity as a boundary rather than trying to eliminate it. A family of \(c\) locally separated sheets contributes boundary \(c\) but only one unit in each eventual-coincidence class on its right tail. Repeated inflation sends cycles deeper into the augmentation filtration. An integral tail test then recovers divisibility. The example reverses the design problem: nine states survive dynamically, while an exact potential identity collapses the eventual image of graph cycles to a single rational line.
+
+\section{Proper recoding of the suspension}
+
+Choose one marker \(a\). A return symbol is a word \(r\) avoiding \(a\) with \(ara\) legal. Its decoding is \(ar\). Uniform recurrence bounds its length. At a suitable high iterate \(\tau=\sigma^n\) choose an interior occurrence \(\tau(a)=PaQ\). Read from this cut in one marker image to the corresponding cut in the next. For the new substitution \(R\) and decoding \(d\), the word identity is \[
+ P d(R(i))=\tau(d(i))P .
+\] To see why the return substitution can be chosen positive and proper, take an iterate with a marker far from both ends, with the preceding and following pieces long compared with a common recurrence bound for the finitely many marked words \(ara\). Such an occurrence exists by uniform recurrence and unbounded growth. Starting at this marker, the next return word and the last return word before the matching cut in the next marker image are fixed by \(aQ\) and \(P a\), respectively; the intervening block contains every marked return word. This proves positivity and properness. Decoding sends each factor of an \(R\)-iterate with its terminal marker to a legal factor of a \(\tau\)-iterate, by the cut identity. Conversely the decoded hull is nonempty, compact and invariant under real translation, so contains every tiling of the minimal original hull. Reading between its consecutive markers uniquely recovers all return words.
+
+The same general morphism lemma handles two operations. A legal word map scaling all lengths by a positive factor \(s\) gives a continuous map of suspensions intertwining the flows with time multiplier \(s\). The proof constructs the two-sided concatenation, tracks its cuts and glues the maps at the seam. For decoding \(s=1\). Every marker in the image is the start of a return tile, and the next marker determines the symbol uniquely. Thus decoding is injective. Compactness and minimality give surjectivity. For substitution \(s=\lambda_R\), producing the inflation map \(\Phi\).
+
+A global positive period makes the flow equicontinuous, since a compact interval of times gives the whole family. The identity then exhibits rank one. This removes the periodic case before recognizability is used.
+
+\section{Recognition by stabilizing offsets}\label{recognition-by-stabilizing-offsets}
+
+Unique composition also follows from Solomyak's recognizability theorem for nonperiodic self-similar tilings of finite local complexity \cite{sol}. We give the offset argument for these interval substitutions. Work in the positive proper recoding and abbreviate its expansion to \(\rho\). Choose \(j\) such that \(\rho^j\min\ell>\max\ell\). For letters \(a,b,c\), let \(F_n(a,b,c)\) record the offsets of a copy of the word \(R^n(a)\) inside the expansion of an adjacent \(bc\) by \(n+j\) levels. Measure from the left end of the expanded \(b\) and divide by \(\rho^n\). Restrict the starting offset to the first expanded tile. The following facts explain why recognition is finite at this step.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  The offsets lie in the bounded interval \([0,\rho^j\ell(b)]\). The extra tile \(c\) leaves room for the entire target word. Its presence at that offset is independent of the surrounding tiling.
+\item
+  An occurrence gives another after inflation, hence \(F_n\subseteq F_{n+1}\).
+\item
+  Let \(e\) be the common initial letter. Every twice substituted letter contains any prescribed \(d\) followed by a letter. Thus for \(n\ge3\) the order-\(n\) word contains \(R^{n-2}(d)\) followed by at least \(R^{n-3}(e)\). Suppose two copies occur in one tiling separated by \(0<p<\rho^{n-3}\ell(e)\). In an arbitrary tiling, choose an order-\((n-2)\) parent by surjectivity. At every point in an expanded \(d\), translating by \(p\) still lands in the part covered by the displayed comparison. Uniqueness of the half-open tile covering a point transfers the label and start by \(p\). This gives a global positive period. Consequently the scaled offsets in the union of all levels have separation at least \(\ell(e)/\rho^3\). For two different levels first pass to a common higher level.
+\end{enumerate}
+
+Every such union is finite, so all triples stabilize simultaneously by some \(N\). Given \(\Phi x=\Phi y\), write \(x=\Phi^N z\) and \(y=\Phi^{N+j}w\). The image of each tile of \(z\) occurs in the common tiling at an offset in \(F_{N+1}\) with respect to a suitable pair in \(w\). Stabilization gives the same offset in \(F_N\). Consequently every tile of \(x\) occurs in \(y\) at the same position with the same label, hence \(x=y\).
+
+\section{Recovering the coincidence rank from finite patches}\label{recovering-the-coincidence-rank-from-finite-patches}
+
+Write \(T_t\) for translation of the origin by \(t\), so that a start at \(u\) moves to \(u-t\). The maximal factor is a minimal rotation on a compact metrizable abelian group: close the translations in the compact group of isometries and divide by the stabilizer of one point. In particular its metric can be chosen translation invariant. By the universal property applied to the rescaled action and to its inverse, inflation induces a homeomorphism of this factor. Thus both \(T_t\) and \(\Phi^n\) biject whole fibres onto whole fibres.
+
+\smallskip\noindent\emph{Discreteness in a window.}
+Let \(L=\sum_a\mathbb Z\ell_a\). Up to a common scaling the positive Perron eigenvector has entries in \(K=\mathbb Q(\rho)\): the eigenspace is one-dimensional, and row reduction can be performed over \(K\). Fix this scaling and an integer \(b>0\) with \(bL\subset\mathbb Z[\rho]\). A descendant vertex of a tile starting at \(u\) has coordinate
+\[
+ \rho^n u+\sum_{j=0}^{n-1}\rho^j p_j ,
+\]
+where the \(p_j\) are prefix lengths of one-step images; use the right-hand tile to read a vertex when necessary. For a fixed finite set of starts in \(L\) all nonidentity conjugates of these coordinates are bounded, uniformly in \(n\), by geometric series. Let \(\Delta\) consist of differences of two vertices in one legal tiling. Each finite patch between such vertices is contained in a supertile; subtracting the two corresponding prefix lengths shows that all internal coordinates of \(\Delta\) are bounded too. A set in \(b^{-1}\mathbb Z[\rho]\) with bounded nonidentity conjugates is uniformly discrete on the physical line: for a nonzero difference \(v\), the nonzero integer \(|N_{K/\mathbb Q}(bv)|\) is at least one, whereas every factor except \(b|v|\) is bounded. Apply this both to \(\Delta-\Delta\) and to differences of descendant starts from a fixed finite list. No discreteness of the unrestricted length group is asserted.
+
+\smallskip\noindent\emph{Equal phases align vertices.}
+For every \(\epsilon>0\), points \(x,y\) of equal phase admit arbitrarily small perturbations having translates within \(\epsilon\) of one another. Here is a proof in the needed direction. A time average gives an invariant probability \(\mu\) on the compact hull; minimality gives full support. Set \(W(x)=\{z:\inf_t d(T_t x,T_t z)<\epsilon\}\). Its graph is open; the measure of a section is lower semicontinuous by inner regularity. Invariance and minimality make \(\mu(W(x))\) constant. The function \(m(x,y)=\mu(W(x)\cap W(y))\) is continuous: both it and the measure of the union are lower semicontinuous, and their sum is constant. Moreover \(m\) is diagonally invariant. For fixed \(z\), \(x\mapsto m(x,z)\) has equicontinuous translates, by uniform continuity of \(m\) and the identity \(m(T_t x,z)=m(x,T_{-t}z)\). Such an observable factors through the maximal equicontinuous factor: the closure of its orbit is compact in the uniform norm, and evaluation on that orbit gives an equicontinuous factor. Hence \(m(x,y)=m(x,x)\). Every neighbourhood of \(x\) intersects \(W(x)\) in a positive-measure set and so meets \(W(y)\). This proves the perturbation claim.
+
+Suppose now that the specified vertices in \(x,y\) have coordinates \(u,v\). Carry their labelled tiles into the perturbations, with errors tending to zero. At an arbitrarily close pair of translates, choose vertices at distance tending to zero, as allowed by the local matching topology and the bounded tile lengths. Undo the common translation and make the two small independent shifts restoring the specified starts to \(u,v\). The two new vertices \(w,z\) then satisfy \(w-z\to0\). Each value \((u-w)-(v-z)\) belongs to \(\Delta-\Delta\). Its limit \(u-v\) is attained, by the discreteness just proved. In particular \(u-v\in L\). The common vertex obtained when \(w=z\) belongs to the two \emph{perturbed} realizations; an actual common vertex in the original tilings is not required.
+
+\smallskip\noindent\emph{A uniform bound.}
+Let \(\delta\) separate distinct elements of \(\Delta-\Delta\). Bin the interval \([-\max\ell,0]\) into finitely many intervals of diameter less than \(\delta\). Code a tiling by the bin of the start of its tile covering zero (left endpoint included), its letter, and the following letter. Within a single fibre, identical bins give identical starts by the preceding paragraph, since \(0\in\Delta-\Delta\). Let \(H\) be the number of codes. If a fibre contained \(H+1\) points, fix their minimum mutual distance \(\eta>0\). Choose \(R>0\) such that agreement on \([-R,R]\) implies distance \(<\eta\), and choose \(\rho^n\min\ell>3R\). Pull the list back by the common homeomorphism \(T_{2R}\Phi^n\); it is still in one fibre. Two preimages have equal codes, so the expanded two tiles agree from a point at most zero to a point at least \(\rho^n\min\ell\). The translated images agree on \([-R,R]\), a contradiction. Thus all fibres are finite with a uniform bound. Let \(c\) be their minimum size.
+
+\smallskip\noindent\emph{Width is at least \(c\).}
+A list of positioned tiles with starts in \(L\) is \emph{separated on} \(J\) if each covers the nonempty open interval \(J\) and, over every \(t\in J\), no two rows ever have the same labelled descendant tile at \(\rho^nt\). Tiles are read half-open. For each integer \(k>0\), the set of phases possessing \(c\) preimages mutually at distance at least \(1/k\) is compact, by projection of a compact set. These sets cover the phase group. Baire gives a nonempty open set \(U\) and one scale \(\epsilon>0\) on it. Every phase visits \(U\) by a shift of magnitude at most \(B\), by minimality and compactness. In a fibre with precisely \(c\) points, no two tilings can share a positioned tile at any level: a shared tile can be inflated again to contain an arbitrarily large common central patch. Recenter it at its midpoint, then shift by at most \(B\) to visit \(U\). The list is still the whole \(c\)-point fibre, so is \(\epsilon\)-separated, whereas the two tilings are arbitrarily close. Choose a point avoiding all vertices of the original finite list. Its covering tiles have a common open interval and, after one common translation putting the first start at zero, starts in \(L\) by the equal-phase argument. These \(c\) rows are separated.
+
+\smallskip\noindent\emph{Width is at most \(c\).}
+Realize each tile of a separated list of size \(d\) in its own legal tiling \(x_i\), with prescribed start \(u_i\in L\). First anchor all starts at zero. Properness provides a common first letter in every image; after \(n\) levels the anchored images agree on a right interval whose length tends to infinity. Recentring at its midpoint and using isometry in the factor shows that their phases approach each other. The same observation at the two ends of a single tile of type \(a\) in one tiling shows that translation by \(\rho^n\ell_a\) approaches the identity on the phase group. Indeed the two anchored tilings differ by the single translation \(\ell_a\) before inflation, and displacement in the invariant metric is constant across phases. By addition and inversion this holds for each fixed \(u\in L\). Restoring the \(u_i\) therefore leaves the inflated phases asymptotically equal.
+
+Fix a phase \(z_0\) with \(c\) preimages. For radius \(1/j\), let \(B_j\) bound the translation needed to visit the corresponding ball about \(z_0\). Take \(n_j\) increasing so fast that the phase errors tend to zero and \(B_j<\rho^{n_j}|J|/4\). Recenter the inflated list at the midpoint of \(\rho^{n_j}J\) and then translate by at most \(B_j\) to bring its first phase into that ball. On a common subsequence the list converges to \(d\) tilings over \(z_0\). Two equal limits would give, near the origin, identically labelled tiles with relative start displacement tending to zero: read a point in the interior of a tile of the common limit. In the original inflated coordinates this is a difference of descendant starts from the fixed initial list (the common translation cancels). The remaining distance to the ends of \(\rho^{n_j}J\) goes to infinity. The uniform gap in the first paragraph makes the starts equal for large \(j\), contradicting separation on \(J\). Thus the limits are distinct and \(d\le c\).
+
+\section{From the minimum to almost every fibre}\label{from-the-minimum-to-almost-every-fibre}
+
+The following step does not use the homological dimension assumption. Write \(T_t\) for the induced real action on the maximal equicontinuous factor \(Y\), with a compatible invariant metric. The uniform closure \(G\) of \(\{T_t:t\in\mathbb R\}\) is a compact abelian group of isometries: compactness follows by equicontinuity and compactness of \(Y\), and a uniformly convergent subsequence of the inverse isometries supplies the inverse of every limit. For \(y_0\in Y\), the orbit \(Gy_0\) is closed and contains the dense real orbit. Evaluation therefore identifies \(Y\) with the compact abelian quotient \(G/\operatorname{Stab}_G(y_0)\). If \(\mu\) is an invariant probability on \(Y\), then for each continuous \(f\) the function \(g\mapsto\int f(gy)\,d\mu(y)\) is continuous and constant on the dense real subgroup, hence on \(G\). Thus \(\mu\) is normalized Haar measure on the quotient, and is unique. For the phase inflation \(U\) with \(UT_t=T_{\rho t}U\), one has \((T_s)_*U_*\mu=U_*(T_{s/\rho})_*\mu=U_*\mu\) for every real \(s\). Uniqueness gives \(U_*\mu=\mu\); by scaling, \(U\) preserves every invariant finite measure.
+
+For a finite fibre, the distance between distinct points is bounded away from zero. The sets of phases having two distinct preimages closer than \(1/(k+1)\) are Borel and decrease to the empty set. For any sequence of measure-preserving maps the measure of phases eventually in the \(k\)-th bad set is at most its measure. Hence, almost everywhere, there is some positive separation scale visited infinitely often.
+
+Apply this to all sequences consisting of a fixed number of inflations, a rational translation, and further inflation. There are countably many choices. If two distinct members of a typical fibre ever shared a tile, a rational point in its interior could be translated to zero. Further inflation would force the two points arbitrarily close, violating repeated separation. Consequently the whole fibre gives separated rows and has size at most \(c\), and the minimum gives the reverse inequality. A conjugacy of maximal factors transports this conclusion to the original flow.
+
+\section{From complete families to integral cycles}\label{from-complete-families-to-integral-cycles}
+
+Write \(L\) for the group generated by the lengths in the proper presentation and \(R=\mathbb Z[L]\); write \(X^v\) for translation by \(v\), \(\epsilon:R\to\mathbb Z\) for augmentation, and \(I=\ker\epsilon\). As a finitely generated subgroup of the real line, \(L\) is a free abelian group. In particular \(R\) is a Noetherian Laurent polynomial ring. All products and divisibilities below take place over the integers.
+
+Consider a marked tile with start in \(L\) and observation time \(t\) in its half-open support. The colour of a mark is its eventual-coincidence class: two marks at the same time are equivalent if their descendants at some common generation coincide as labelled, positioned tiles over the expanded observation time. Equality persists under further inflation, so the relation is transitive. Translation by \(v\in L\) bijects the colours at \(t\) with those at \(t+v\). Inflation injects the colours at \(t\) into those at \(\rho t\): an equality at any level after inflation is already an eventual equality before inflation.
+
+There are exactly \(c\) colours at a residual set of times. Indeed a width-\(c\) list supplies \(c\) independent colours on an open interval \(J\). For arbitrary \(t\), fix \(u\in L\), \(u>0\); for large \(n\), \((t+ku)/\rho^n\in J\) for some integer \(k\). Inflating and translating back gives at least \(c\) colours at \(t\). On the other hand fix a list of \(c+1\) placed letters. The set on which it is separated is nowhere dense: if its closure contained an open interval, separation at points arbitrarily close from the right would imply separation at every interior point of that interval. Indeed a failure of coverage or a common descendant at finite level persists on a right neighbourhood by the half-open convention. This would contradict the upper bound on width. There are only countably many lists. Remove these exceptional sets and endpoints, also removing all their inverse images under words in \(L\)-translations and the two maps \(t\mapsto\rho^{\pm1}t\). What remains is a dense invariant set of regular times with exactly \(c\) colours. On it, inflation on colours is bijective by equal finite cardinalities, even if \(\rho L\ne L\). The width-\(c\) list is consequently \emph{complete} (one mark of every colour) at every regular time of \(J\).
+
+More explicitly, a single tile contributes 1 precisely at the regular marks of its own colour on its half-open interval, and 0 elsewhere. A finite tile chain records both its boundary in \(R\) (left endpoint minus right endpoint) and its incidence function on marked colours. Its translates generate a finitely generated \(R\)-module \(E\). In particular \[
+ \partial E=I:
+\] the boundaries generate the differences \(1-X^{\ell_a}\), and the \(\ell_a\) generate \(L\). For a complete family, keep its incidence function to the left of a cut in its interval and give it value one at every regular colour on the right of the cut; keep the sum of the left endpoints as boundary. The augmentation of this boundary is \(c\). We defer this finite adjustment until after matching two rays.
+
+Here are the exact common cuts needed below. Write \(G\) for one inflation. The read coordinate of an inflated chain is obtained by reading at the preceding colour (well-defined on the invariant regular set); its boundary coordinate sends \(X^v\) to \(X^{\rho v}\). Expand the interval of completeness and move it by an integral multiple of \(u\in L\), \(u>0\), until it contains \([0,R_0]\) for \(R_0>\max\ell_a\). Call the resulting packet \(Q\) and denote its ray cut at zero by \(h_0\), not yet boundary-corrected. If two packets have overlapping intervals of completeness, choose a regular point in the interior of the overlap. Matching their \(c\) colours gives a permutation of the rows. At some common generation all matched crossing tiles are literally identical. At that generation discard the finite prefixes up to the left endpoints of the crossing tiles. Subtracting a prefix subtracts its ordinary finite tile-chain, including its telescoping endpoint boundary. The remaining rays agree: before the crossing tiles their incidence is zero, over the common crossing their marks agree, and after the common cut each has incidence one per colour. More explicitly one can cut at the common observation time itself; completeness makes moving a cut within its interval leave the ray unchanged. The residual boundary in either case is the same multiset of starts of the matched crossing tiles. The original rays thus differ by a finite chain after this inflation.
+
+Apply this first to \(Q,GQ\), whose intervals overlap the positive axis. For some \(j\), \(h_*=G^jh_0\) satisfies \(Gh_*-h_*\in E\). Compare the level-\(j\) packet with its translates by the \emph{original} length generators \(\ell_a\); their intervals still overlap, since their lengths exceed \(R_0\). For a common \(n>0\), \(G^n(1-X^{\ell_a})h_*\in E\) for every \(a\), and \(G^nh_*-h_*\in E\) by telescoping. Correct \(h_*\) by an element of \(E\) to have boundary precisely \(c\); this is possible since \(\epsilon(\partial h_*)=c\) and \(\partial E=I\). Write \(h\) for the corrected ray, \(F=G^n\), and \(A(X^v)=X^{\rho^n v}\). Because the listed differences generate \(I\), the module \(N=E+Rh\) is preserved and \[
+ F(E)\subset E,\qquad F(Ih)\subset E,\qquad
+ \partial F=A\partial,\qquad F(ax)=A(a)F(x).
+\] Translation of a complete tail has the same right value. Write this value as \(\tau(x)\); then \(\tau(ax)=\epsilon(a)\tau(x)\) and \(\tau(F^n h)=1\).
+
+Second, the \v Cech dimension hypothesis gives a common block for which \begin{equation}\label{eq:cycle}
+            F(E\cap\ker\partial)\subset IE.
+\end{equation} To be explicit, rescale each suspension segment linearly to unit length for this cohomology calculation only. The resulting mapping torus covers the circle; pull back two arcs covering that circle and with intersection the disjoint union of two arcs. Their inverse images retract onto two copies of the zero-dimensional transversal \(X\), and those of their intersection onto two further copies. Rational \v Cech \(H^0(X)\) is the space of locally constant rational functions, and \(H^1(X)=0\) by disjoint clopen refinements. The degree-zero difference map in Mayer--Vietoris identifies one pair of copies by the identity and the other by the shift. Its cokernel is therefore \(C_{\rm lc}(X,\mathbb Q)/(1-S^*)C_{\rm lc}(X,\mathbb Q)\); it is exactly \(\check H^1\) of the mapping torus. A letter weight maps to the function of the zero letter in this quotient. Thus a null letter weight is a difference of two successive values of one locally constant rational potential, depending on a finite collar. The high proper supertile boundaries have common such collars on both sides, since a common suffix and prefix grow unboundedly under repeated inflation. Summing the weight across each such supertile telescopes to zero. A single depth works for a finite basis of the kernel of the map from letter weights. Hence the rank of a sufficiently high incidence power is at most the \v Cech dimension \(d\).
+
+Let \(P:\mathbb Z^{\mathcal A}\to L\) send a population to its length and write \(M\) for this power of the incidence matrix. Then \(P\) is onto and \(PM=BP\), where \(B\) acts by a positive power of the expansion. Since \(B\) is injective, \(\operatorname{rank}M\ge\operatorname{rank}L\). The rational span of \(L\) contains a nonzero length and all its expansion multiples, so \(\operatorname{rank}L\ge d\) (the expansion and its powers generate the same field, as shown below). Equality of these ranks gives \(\ker P=\ker M\), first rationally and then on integers. Hence the expanded population depends integrally only on total length. For a finite chain of zero boundary the total signed length is zero: take the first moment of its formal endpoint sum. Its expanded counts consequently vanish. Group the expanded terms by letter in the module of translated tiles. The coefficient of each letter has augmentation zero, proving \eqref{eq:cycle}. Increasing the common block preserves these properties.
+
+Let \(K=\ker(\partial:N\to R)\). If \(z=e+ah\in K\), then \(cz=ce-(\partial e)h\). Since \(\partial e\in I\), the first block puts \(cFz\) in \(E\). It is a cycle; by \eqref{eq:cycle}, \(cF^2z\in IE\). The \(R\)-linear map \(p(x)=cx-(\partial x)h\) takes \(N\) to \(K\) and is multiplication by \(c\) on cycles. Applying \(p\) and iterating, using \(A(I)\subset I\), gives \begin{equation}\label{eq:descent}
+ c^2F^2K\subset IK,\qquad c^{2m}F^{2m}K\subset I^m K.
+\end{equation}
+
+\section{Detecting the tail at finite depth}\label{detecting-the-tail-at-finite-depth}
+
+The module \(N\) is torsion-free over \(R\). For the boundary coordinate this follows from the domain property. For the observation coordinate, a nonzero finite linear combination of ordered translations cannot annihilate a nonzero function with left-bounded support: taking the smallest translation with nonzero coefficient isolates its translate near the infimum of the support. Translation acts bijectively on colours and shifts their real times by that translation. A finite torsion-free module over a domain embeds in a finite free module \(P_0\): pass to the fraction field, choose coordinates, and clear the finitely many denominators of a generating set. Fix an embedding \(j:N\hookrightarrow P_0\).
+
+The quotient \(R/I^m\) has no additive torsion. Indeed, in Laurent coordinates substitute \(X_i=1+T_i\) and truncate at total degree \(m\); inverses expand as finite geometric sums. Thus the monomials of total degree less than \(m\) form an integral basis. From \eqref{eq:descent} we obtain \begin{equation}\label{eq:saturation}
+                j(F^{2m}K)\subset I^mP_0 .
+\end{equation}
+
+Fix a positive length \(u\in L\) and put \(q_0=1-X^u\). If \(q_0x=cy\), then \(c\mid\tau(x)\): read the equality along the translates of any regular observation mark by \(nu\). The left side is a first difference. It starts from zero on the left and eventually has accumulated sum \(\tau(x)\); each difference is a multiple of \(c\). There is an \(m\) at which the same conclusion holds whenever only \(j(q_0x-cy)\in I^m P_0\) is known. Indeed set \(g(x,y)=j(q_0x-cy)\). Artin--Rees \cite[Chapter~10]{am} applied to \(\operatorname{im}g\subset P_0\) gives \(I^m P_0\cap\operatorname{im}g\subset I\operatorname{im}g\) for sufficiently large \(m\). We can subtract a member of \(I(N\oplus N)\) from \((x,y)\) so that \(g\) vanishes. This subtraction does not change the first tail, since \(\epsilon(I)=0\).
+
+For \(a\in I\) take \(e\in E\) with \(\partial e=a\). Then \(z=ah-ce\in K\). If \(A^{2m}a=q_0 b\), \eqref{eq:saturation} gives \[
+       j\big(q_0 bF^{2m}h-cF^{2m}e\big)\in I^mP_0.
+\] The finite-depth test implies \(c\mid\epsilon(b)\). If \(\rho\) is the proper presentation's expansion and \(D_\rho=|p_\rho(0)|\), its minimal polynomial gives \(D_\rho L\subset\rho L\). Write \(Bv=\rho^s v\). Choose \(v\in L\) with \(B^{2m}v=D_\rho^{2ms}u\). Taking \(a=1-X^v\), the geometric sum \(b=1+X^u+\cdots+X^{(D_\rho^{2ms}-1)u}\) has augmentation \(D_\rho^{2ms}\). This proves the required power divisibility. Finally, if \(\rho=\lambda^n\), distinct conjugates of \(\lambda\) cannot map to \(\lambda^n\) under the \(n\)-th power unless they too have modulus \(\lambda\), excluded by the Pisot condition. Hence \(\mathbb Q(\rho)=\mathbb Q(\lambda)\) and \(D_\rho=D^n\). An exponent zero, if obtained, may be increased to one. This proves Theorem \ref{thm:crc}.
+
+\section{A degree-one obstruction to direct divisibility}\label{a-degree-one-obstruction-to-direct-divisibility}
+
+We give an exact substitution and compute its maximal factor and first cohomology separately. The words in the supplement are mathematical data, not numerical approximations. In particular, the count of internal states alone would not show that the maximal factor forgets them.
+
+\subsection{The word data and a finite criterion}
+
+Use the type set \(T=\{0,\ldots,7\}\) and state set \(V=\{0,\ldots,8\}\). Let \(P_0=1\) and \(P_t=(0\ 1\ t+1)\) for \(1\leq t\leq7\). A word \(w=b_0\cdots b_{m-1}\) acts by \(P_w=P_{b_{m-1}}\cdots P_{b_0}\). In particular the first letter acts first.
+
+Let \(w_t\) be line \(t+1\) of the file \(\mathsf{tiny.txt}\) in the accompanying data, with its digits read as individual type symbols. Write \(\sigma(t)=w_t\). For an initial state \(i\), define \(i_0=i\), \(i_{k+1}=P_{b_k}i_k\). The substitution studied here is the following substitution on 72 letters.
+
+\[
+  \varphi(t,i)=(b_0,i_0)(b_1,i_1)\cdots(b_{q-1},i_{q-1}),
+  \qquad b_0\cdots b_{q-1}=w_t .
+\]
+
+All tiles have length one. In the graph \(\Gamma\) with vertex set \(V\), the letter \((t,i)\) is an oriented edge from \(i\) to \(P_t i\). Use the same indexing for the basis vectors \(e_{t,i}\) of the edge chain group \(E=\mathbb Z^{72}\). Let \(f_i\) denote the vertex basis. Define
+
+\[
+ B e_{t,i}=f_{P_t i}-f_i,\qquad s(e_{t,i})=1 .
+\]
+
+Thus \(B\) is the graph boundary and \(s\) measures signed length. Let \(M\) be the incidence matrix, with column \((t,i)\) counting the letters of \(\varphi(t,i)\).
+
+The argument applies to any eight words satisfying these conditions.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  They have common length \(q\) with \(3\mid q\) and \(9\nmid q\).
+\item
+  Each starts with \(00\), ends with \(0\), and has no occurrence of \(00\) starting after its first position.
+\item
+  For every \(t\), \(P_{w_t}=P_t\).
+\item
+  Every entry of \(M\) is positive.
+\item
+  For some \(u,h_0,\ldots,h_8\in E\), the following identities hold for all 72 letters. \begin{equation}\label{eq:potential}
+     M^2 e_{t,i}=u+h_{P_t i}-h_i.
+\end{equation}
+\end{enumerate}
+
+Condition 3 gives \(BM=B\), since the substituted path has the same endpoints. Also \(sM=q s\). It follows from \eqref{eq:potential} that
+
+\begin{equation}\label{eq:collapse}
+                    M^2 x=s(x)u\quad (Bx=0).
+\end{equation}
+
+The integer-arithmetic verifier in the fixed source takes \(u=M^2e_{0,0}\), \(h_0=0\), \(h_1=M^2e_{1,0}-u\) and \(h_k=h_1+M^2e_{k-1,1}-u\) for \(2\leq k\leq8\). These formulas use paths in a spanning tree from vertex zero. They also show that \eqref{eq:collapse} implies \eqref{eq:potential}, by closing the edge \((t,i)\) with the two tree paths and applying \eqref{eq:collapse}. Thus the test checks exactly the claimed collapse on graph cycles.
+
+The fixed data have \(q=7005\). The file has eight lines, indexed in order from \(0\) to \(7\); together they determine the substitution without a search. The counts of the eight types in its first line are \(219,1008,1242,900,909,882,936,909\), in that order. The smallest entry of \(M\) is 23. The integer-arithmetic verifier in the fixed source reconstructs \(M\) from the words and tests all 5,184 entries of \eqref{eq:potential} directly.
+
+\subsection{The two shifts and their addresses}\label{the-two-shifts-and-their-addresses}
+
+Let \(X\) and \(X_0\) be the two-sided substitution shifts of \(\varphi\) and \(\sigma\). Use the left shift \(S\). A word is legal when it occurs in an iterate of a letter. Positivity gives primitivity of both substitutions. For completeness, a legal word occurring in the \(k\)-th iterate of some letter occurs in the \((k+1)\)-st iterate of every letter. Every legal word of length at least \(2q^{k+1}\) contains such a complete iterate. The two shifts are nonempty by compactness, taking limits around the centers of longer and longer iterates. Therefore every legal word occurs in each point of its shift, with bounded gaps. Both shifts are minimal.
+
+Each legal lifted word is a graph path. This follows by induction from condition 3. Moreover, lifting a base word through \(\varphi^n\) simply propagates the starting state along \(\sigma^n\). Every legal base word has a legal lift for every choice of its initial state. Indeed, choose one occurrence in some \(\sigma^n(t)\). The state at that occurrence is a permutation of the starting state of the whole word. It can therefore be prescribed. On a bi-infinite base sequence one state at position zero determines all other states in both directions. Every finite segment of the resulting lift is legal by the same argument. Consequently the type-forgetting map \(p:X\to X_0\) has exactly nine points in every fibre.
+
+Every point has a decomposition into substituted words with a single phase. In fact, the union of the \(q\) shifts of the substitution image is a nonempty compact shift-invariant subset, hence the entire shift. In a concatenation of the base words, the occurrences of \(000\) begin exactly one position before the word boundaries. Condition 2 gives both directions of this assertion. Thus the boundaries are unique. Condition 3 makes the eight base words distinct. In the lift the first state determines the initial state of the parent letter. This proves uniqueness of the parent sequence and of the phase for either shift. The decomposition depends continuously on the point, by compactness and uniqueness. Iteration gives unique decompositions at every level, compatible under \(p\).
+
+Write \(a_n(x)\in\{0,\ldots,q^n-1\}\) for the position of the origin within its level \(n\) word, with \(a_0=0\). The addresses satisfy
+
+\[
+ a_{n+1}\equiv a_n\pmod {q^n},\qquad
+ a_n(Sx)\equiv a_n(x)+1\pmod {q^n}.
+\]
+
+They give a continuous factor map \(\alpha:X\to
+\mathbb Z_q=\varprojlim\mathbb Z/q^n\mathbb Z\) and likewise \(\alpha_0:X_0\to\mathbb Z_q\), with \(\alpha=\alpha_0 p\). Each is onto by minimality of addition by one on the odometer. In particular neither shift has periodic points.
+
+Both substitutions have height one. In the one-sided fixed point prolonged from \((0,0)\), this letter occurs at positions zero and one. The gcd of its positive return positions is therefore one. The same argument applies to type zero in the base.
+
+\subsection{The odometer is the maximal equicontinuous factor}\label{the-odometer-is-the-maximal-equicontinuous-factor}
+
+We give a direct argument to rule out additional finite or infinite equicontinuous coordinates.
+
+Let \(\pi:X\to Y\) be any equicontinuous factor, with induced map \(R\) on \(Y\). Equip \(Y\) with an invariant compatible metric \(d\), obtained by taking the supremum over all iterates of any bounded compatible metric. Equicontinuity gives compatibility. The factor is minimal, so the continuous \(R\)-invariant function \(y\mapsto d(y,R^{q^n}y)\) is constant. Denote its value by \(\delta_n\).
+
+Put \(L=q^n\), \(m=\lfloor(L-1)/2\rfloor\), and let \(\epsilon_n\) be the supremum of distances between images of pairs agreeing on \([-m,m]\). Uniform continuity gives \(\epsilon_n\to0\). Writing \(a=(0,0)\), the word \(aa\) is legal. Hence \(\varphi^n(a)\varphi^n(a)\) is legal. Comparing the two positions at offset \(m\) within these consecutive copies gives \(\delta_n\leq\epsilon_n\).
+
+Now suppose \(\alpha(x)=\alpha(x')\). At each level \(n\) shift both points by \(m-a_n(x)\) to center their containing words. Write these words as \(\varphi^n(b),\varphi^n(b')\). Positivity puts both \(b,b'\) in a single \(\varphi(d_0)\), where \(d_0\) is any fixed letter. In a bi-infinite occurrence of \(\varphi^{n+1}(d_0)\) the corresponding centers differ by \(kL\) with \(|k|\le q-1\). Comparison with those two centers and metric invariance give
+
+\[
+        d(\pi x,\pi x')\le 2\epsilon_n+(q-1)\delta_n\longrightarrow0 .
+\]
+
+Thus every equicontinuous factor factors continuously through \(\alpha\). Since the odometer itself is equicontinuous, it is the maximal equicontinuous factor.
+
+The tiling flow \(\Omega\) is the unit suspension of \(X\), with \((x,1)\sim(Sx,0)\). Its maximal equicontinuous factor is the suspension of the odometer, the compact abelian group
+
+\[
+  \mathcal S_q=(\mathbb Z_q\times\mathbb R)/
+                   \langle(1,-1)\rangle .
+\]
+
+Indeed an equicontinuous flow factor restricts on the zero transversal to an equicontinuous factor of \(S\) onto its image under time one. The preceding argument gives factorization there, and translation extends it to the suspension. Conversely \(\mathcal S_q\) is itself an equicontinuous flow under translation in the real coordinate.
+
+\subsection{Exactly nine in a generic fibre}\label{exactly-nine-in-a-generic-fibre}
+
+For Haar almost every address \(a=(a_n)\), both \(a_n\) and \(q^n-1-a_n\) tend to infinity, and the digit \((a_{n+1}-a_n)/q^n\) is zero for infinitely many \(n\). These properties also hold on a dense \(G_\delta\) set. This follows from independent uniform digits for Haar measure and from the freedom to extend every finite digit prefix. The two distances to the ends are nondecreasing, and a bounded one would force an eventually constant extreme digit.
+
+At each such zero digit the entire containing level \(n\) base word is \(\sigma^n(0)\), since every \(\sigma(t)\) starts in zero. Its position relative to the origin is prescribed by \(a_n\). These common intervals exhaust every finite window along the indicated subsequence. Hence \(\alpha_0^{-1}(a)\) is a singleton on this set. The nine possible initial states then give exactly nine distinct points of \(\alpha^{-1}(a)\). They differ at every position, since the letter actions are bijective. Thus they are pairwise distal. Haar measure in the suspension is obtained from Haar measure on the odometer and Lebesgue measure on \([0,1)\), so the same fibre count holds for the tiling flow. Every address has a base preimage, hence at least nine lifts; a generic fibre realizes this minimum.
+
+For clarity, even the maximal number of pairwise nonproximal points in any one fibre is nine. There are always nine distal lifts of one base sequence. Given ten points of the same address, the first level \(n-1\) subword of their synchronized level \(n\) words is \(\varphi^{n-1}(0,i)\) for one of nine states \(i\). At every \(n\) some pair shares that entire subword. A fixed pair does so along an infinite subsequence. Translating to its centers exhibits proximality. This argument also applies with a common suspension phase.
+
+\subsection{The graph computes the actual tiling cohomology}\label{the-graph-computes-the-actual-tiling-cohomology}
+
+The connected graph \(\Gamma\) from the word construction above has a map \(F:\Gamma\to\Gamma\) fixing the nine vertices and sending each edge linearly along its substitution path, at speed \(q\). Condition 3 makes this continuous. For a tiling represented by \([x,r]\), \(0\le r<1\), let \(e_n(x)\) denote the parent edge of the containing level \(n\) word. Define \(z_n([x,r])\) to be the point of \(e_n(x)\) at coordinate
+
+\[
+                         (a_n(x)+r)/q^n .
+\]
+
+At a boundary the two descriptions give the same vertex, since the parent sequence is a graph path. Together with continuous recognition this gives continuous maps on the suspension. They obey \(Fz_{n+1}=z_n\). Every \(z_n\) is onto, since every parent edge occurs and the origin can be placed anywhere in its substituted word. Thus the resulting map to \(\varprojlim(\Gamma,F)\) is onto. Indeed any condition on finitely many coordinates can be met by realizing the largest specified coordinate of the given inverse-limit point. The image is compact.
+
+To see injectivity, a level \(n\) word with initial state \(i\) and terminal state \(j\) starts with \(\varphi^{n-1}(0,i)\) and ends with \(\varphi^{n-1}(0,j)\). These equalities use the identity action of type zero, the prescribed endpoints and the first and last letters of the base word. Thus at a boundary of state \(i\) the words on both sides are determined for distance \(q^{n-1}\) by \(i\) alone. At an interior point the containing word is known, and its endpoints also determine that same amount of the adjacent words. It follows that \(z_n\) determines the tiling on the open interval of radius \(q^{n-1}\) about the origin, including its tile positions. Equality of every coordinate therefore implies equality of the two tilings. Compactness now gives a homeomorphism
+
+\[
+                         \Omega\simeq\varprojlim(\Gamma,F).
+\]
+
+\v Cech cohomology of this inverse limit is the direct limit of the graph cohomologies under \(F^*\). In this setting one can see continuity directly from open covers. A finite open cover of the limit admits a finite refinement by basic open cylinders, all of which can be taken at one common level. Surjectivity at that level makes the corresponding open sets a cover of the graph with the same nerve. Such pullback covers are cofinal, and passage to a later level pulls them back by an iterate of \(F\).
+
+On the connected graph, \(H_1(\Gamma;\mathbb Q)=\ker B_{\mathbb Q}\) and \(F_*\) on this vector space is the restriction of \(M\). Graph cohomology in degree one is its dual. By \eqref{eq:collapse}, the image of the square on cycles lies in the line spanned by \(u\). It has rank one, since \(e_{0,0}\) is a cycle and \(s(u)=q^2\). Every further power also has rank one, because \(sM^n=q^n s\). Duality gives the same stabilized rank for \(F^*\), hence the rational direct limit has dimension one.
+
+Finally \(M\) is positive and has constant column sum \(q\), so its Perron eigenvalue is \(q\). An integer greater than one is a degree-one Pisot number. The preceding computation proves the required homological condition on the tiling space itself. Together with the maximal factor and fibre calculations this yields the asserted counterexample to exponent one.
+
+\section{Source and verification}\label{source-and-verification}
+
+The complete formal sources and compact witness are fixed in \cite{code}. The main formal conclusion is stated for the physical suspension with the time given by the positive tile lengths. The identification with labelled closed-interval tilings used in the geometric exposition is a time-preserving model identification. No claim of an independent formalization of that identification, or of an additional spectral theorem, is needed here. The verifier in the fixed source (\texttt{Counterexample/check9.py}, with input \texttt{Nine/tiny.txt}) tests the finite integer identities only; it does not substitute for the infinite-volume arguments above.
+\smallskip\noindent\emph{Provenance and licence.} This contribution combines human-written and AI-generated material. Some, but not all, parts have been checked and understood by a human. The manuscript text and its PDF are licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}; the authors designate their Lean code separately under Apache-2.0. Third-party components retain their respective licences.
+\begin{thebibliography}{9}
+\bibitem{bbjs} M. Barge, H. Bruin, L. Jones and L. Sadun, \emph{Homological Pisot substitutions and exact regularity}, Israel J. Math. \textbf{188} (2012), 281--300; \href{https://arxiv.org/abs/1001.2027}{arXiv:1001.2027}.
+\bibitem{barge} M. Barge, \emph{Factors of Pisot tiling spaces and the coincidence rank conjecture}, Bull. Soc. Math. France \textbf{143} (2015), no. 2, 357--381; \href{https://doi.org/10.24033/bsmf.2691}{doi:10.24033/bsmf.2691}.
+\bibitem{bk} M. Barge and J. Kellendonk, \emph{Proximality and pure point spectrum for tiling dynamical systems}, Michigan Math. J. \textbf{62} (2013), 793--822; \href{https://arxiv.org/abs/1108.4065}{arXiv:1108.4065}.
+\bibitem{liuliu} C. Liu and C. Liu, \emph{Pure discrete spectrum for irreducible Pisot substitutions}, Hexagon preprint \href{https://hexagonmath.org/2612.04443v1}{2612.04443v1} (2026).
+\bibitem{sol} B. Solomyak, \emph{Nonperiodicity implies unique composition for self-similar translationally finite tilings}, Discrete Comput. Geom. \textbf{20} (1998), 265--279; \href{https://doi.org/10.1007/PL00009386}{doi:10.1007/PL00009386}.
+\bibitem{am} M. F. Atiyah and I. G. Macdonald, \emph{Introduction to Commutative Algebra}, Addison-Wesley, Reading, MA, 1969.
+\bibitem{code} C. Liu and C. Liu, \emph{Coincidence rank: proof sources and finite witness}, fixed public source revision \href{https://github.com/smilexiaoyu/coincidence-rank-conjecture/tree/05bcdcf2bfb3b0e9e15c6a366b3c17fd63b6f13f}{\texttt{05bcdcf}}.
+\end{thebibliography}
+\end{document}
