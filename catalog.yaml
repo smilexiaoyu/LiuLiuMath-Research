@@ -260,7 +260,8 @@
         "document": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/d2c3a22df13dd44da0e3c0468823c7d31f669667/README.md",
         "proof": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/d2c3a22df13dd44da0e3c0468823c7d31f669667/Price/Main.lean",
         "verification": "https://github.com/smilexiaoyu/price-s-adic-pisot/blob/d2c3a22df13dd44da0e3c0468823c7d31f669667/README.md"
-      }
+      },
+      "hexagon_preprint": "2612.06174v1"
     },
     {
       "id": "s-adic-pisot-common-matrix",

@@ -2,6 +2,8 @@
 
 **Chunqing Liu and Chuyu Liu**
 
+Published preprint: [Hexagon 2612.06174v1](https://hexagonmath.org/2612.06174v1) · [Official PDF](https://hexagonmath.org/pdf/2612.06174v1).
+
 ## English research manuscript
 
 [Read the paper](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/s-adic-pisot-price/) · [PDF](paper/v5/manuscript.pdf) · [LaTeX source](paper/v5/main.tex) · [pdfLaTeX ZIP](paper/v5/source.zip). The manuscript and PDF are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the separate [fixed Lean development](https://github.com/smilexiaoyu/price-s-adic-pisot/tree/d2c3a22df13dd44da0e3c0468823c7d31f669667) is Apache-2.0.
