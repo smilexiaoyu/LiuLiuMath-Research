@@ -7,6 +7,7 @@ Chunqing Liu、Chuyu Liu 的数学成果公开目录。
 
 | 成果 | 本版本证明了什么 | 证据状态 |
 | --- | --- | --- |
+| [直径为 93 的六整数无限加法平方规避词](works/six-integer-diameter-93/README.zh-CN.md) | 构造恰好用 0、1、10、14、31、93 的无限加法平方规避词。 | [英文稿](works/six-integer-diameter-93/paper/main.pdf) · [Lean 证明](works/six-integer-diameter-93/verification/) |
 | [广义 Lyndon 词的最终周期延拓定理](works/burcroff-winsor-lyndon-extension/README.zh-CN.md) | 对任意字母表及逐位置全序，证明 Burcroff–Winsor 原延拓猜想。 | [Hexagon 预印本 2612.05310v1](https://hexagonmath.org/2612.05310v1) · [英文 PDF](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/10a22bb62c673ce3c5a1f54615156c952d777ad2/works/burcroff-winsor-lyndon-extension/paper/Burcroff-Winsor-Extension-Theorem.pdf) · [Lean 4.36.0 冻结源码](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/10a22bb62c673ce3c5a1f54615156c952d777ad2/works/burcroff-winsor-lyndon-extension/verification/README.md) |
 | [一般不可约 Pisot 代换](works/pisot-substitution/README.md) | 任意有限非空字母表上的不可约 Pisot 代换：双向移位与正 Perron 瓦长实悬挂流均有纯离散谱。 | [Hexagon 预印本 2612.04443v1](https://hexagonmath.org/2612.04443v1) · Lean；已被 PaperLib 收录 |
 | [四整数加法平方规避](works/four-integer-avoidance/README.md) | 四个正整数足够构造无限加法平方规避词，三个整数不够。本条不主张数值直径最优。 | [Hexagon 预印本 2612.04047v1](https://hexagonmath.org/2612.04047v1) · Lean；证明在独立仓库 · [PaperLib 文档引用](https://github.com/google-deepmind/formal-papers/blob/a3e4347d2b7bb56d2ce731b661b1faa28e080304/PaperLib/Combinatorics/Words/AdditiveSquare.lean#L49-L56) |

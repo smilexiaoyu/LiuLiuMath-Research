@@ -1,0 +1,71 @@
+{
+  "status": "source and archive hashes compared with existing successful Lean build; no new Lean run",
+  "result": {
+    "alphabet": [
+      0,
+      1,
+      10,
+      14,
+      31,
+      93
+    ],
+    "all_positive_half_lengths": true,
+    "all_start_positions": true,
+    "minimum_proved": false
+  },
+  "comparison": {
+    "baseline": "Shallit arXiv:2611.24441v1, section 2, equation (1)",
+    "baseline_diameter": "21611468576045250133451476147952179397077802435104125806379131973366225156600298491",
+    "new_diameter": 93,
+    "diameter_ratio": "2.323813825381209691768975929887331117965E+80",
+    "five_letter_reference": "Gabrić and Shallit arXiv:2611.24441v2"
+  },
+  "paper_sha256": "e187291d67b9fbdf3d09ee4dff740a5ecd4b8ce597007ad2482e21a264824f40",
+  "pdf_sha256": "d2ce59e1e1232c405827f09deb859605fdce954205b42078692229063859fc3e",
+  "frozen_original_tex_sha256": "ff843738d33904616659c7310229c6d4228bea60e5bfc65ff8a476a28f80efa6",
+  "toolchain": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "compiler_version": "4.36.0",
+  "final_theorems": [
+    "SixIntegers.D93.exact_alphabet",
+    "SixIntegers.D93.all_lengths"
+  ],
+  "final_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "original_module_builds": {
+    "Source97Core": {
+      "source_sha256": "1a8c0212da6ddaae2ce077b2792dd05510d1df34492be5c90a573048b1e4fa77",
+      "olean_sha256": "173423bc75eb3bb31f666496ded1fbe31d9fb717f636b064f6a21f735c76ae23",
+      "exit_code": 0,
+      "seconds": 44.322474292,
+      "stdout": "'SixIntegers.Source97.value' depends on axioms: [propext]\n'SixIntegers.Source97.prefix_recurrence' depends on axioms: [propext, Quot.sound]\n'SixIntegers.Source97.square_descends' depends on axioms: [propext, Quot.sound]\n'SixIntegers.Source97.no_square' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "D93InnerCore": {
+      "source_sha256": "b67305c7d295fb8465303b41af02c3af5666d3b2224759649c4fa22acec40c84",
+      "olean_sha256": "f42728b46b09c320e7b8e0cf94dd80365c26da6becb8b6cfda7782c127fe6128",
+      "exit_code": 0,
+      "seconds": 35.794530458,
+      "stdout": "'SixIntegers.D93Inner.no_square' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "D93Inner": {
+      "source_sha256": "1038c9d2fbb197896ecc34c54cdf4644e5e49c39ca57f27eaaede05024174b9f",
+      "olean_sha256": "aadff32630a0c12decf49b040b2fd9591110bacae7a869d4a10c6d80c1c8bebf",
+      "exit_code": 0,
+      "seconds": 3.515577709,
+      "stdout": "'SixIntegers.D93Inner.inner_step' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "D93": {
+      "source_sha256": "fae7e39816662ca029094e3a539785807f18caef676650f2eadd6abbecdec6d1",
+      "olean_sha256": "1352447526034027faf8cb1b679d058aa38727e4b78d226687254648ea747615",
+      "exit_code": 0,
+      "seconds": 4.600243209,
+      "stdout": "'SixIntegers.D93.exact_alphabet' depends on axioms: [propext, Quot.sound]\n'SixIntegers.D93.all_lengths' depends on axioms: [propext, Quot.sound]\n"
+    }
+  },
+  "python_replay": {
+    "Independent-Audit.py": "Source 27 x 97, reachable 26 mod 12 tests 9312\nRing 49, 17 slots, mod 31 tests 2352\nTrack 0 mod 6 tests 2460\nTrack 1 mod 6 tests 2460\nOutput 26 x 735, prefix checks with seams 19500\nPASS, each row has alphabet 0 1 10 14 31 93\n",
+    "Certificate.py": "PASS. 9312 source phases, 2352 outer phases, 2460+2460 middle phases.\nAll 27 source letters and 15*17 transitions per letter checked.\nFirst 49 terms realize [0, 1, 10, 14, 31, 93] of diameter 93.\n"
+  },
+  "appendix_stdout": "0 [0, 2, 3, 5, 5, 0, 3, 5, 0, 2, 2, 3, 5, 0] [0, 28, 24, 26, 52, 38]\n9 [1, 2, 4, 5, 5, 1, 4, 5, 1, 2, 2, 4, 5] [0, 16, 30, 18, 30, 38]\n10 [2, 3, 5, 5, 0, 2, 5, 0, 2, 2, 3, 5, 0] [0, 38, 10, 24, 50, 10]\n"
+}
