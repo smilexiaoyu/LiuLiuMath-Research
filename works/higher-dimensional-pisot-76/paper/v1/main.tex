@@ -1,0 +1,238 @@
+% Copyright Chunqing Liu and Chuyu Liu. Manuscript and PDF: CC BY 4.0.
+\documentclass[11pt,letterpaper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,mathtools,microtype}
+\usepackage[margin=1.10in]{geometry}
+\usepackage[hidelinks,breaklinks]{hyperref}
+\hypersetup{pdftitle={An Aperiodic Four-Prototile Counterexample to the Higher-Dimensional Pisot Substitution Conjecture},pdfauthor={Chunqing Liu and Chuyu Liu},pdfsubject={Self-affine substitution tilings and their translation spectrum. Manuscript and PDF licensed CC BY 4.0.},pdfkeywords={self-affine tiling; Pisot family; substitution; pure discrete spectrum; overlap coincidence; aperiodic order}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}
+\newcommand{\RR}{\mathbb R}\newcommand{\ZZ}{\mathbb Z}\newcommand{\QQ}{\mathbb Q}
+\newcommand{\CC}{\mathbb C}\newcommand{\Om}{\Omega_\Phi}
+\newcommand{\intr}{\operatorname{int}}\newcommand{\charp}{\operatorname{char}}
+\newcommand{\Ph}{\Phi}\newcommand{\diam}{\operatorname{diam}}
+\newcommand{\boxb}[2]{B_\infty(#1,#2)}
+\title[A four-prototile counterexample]{An Aperiodic Four-Prototile Counterexample to the Higher-Dimensional Pisot Substitution Conjecture}
+\author{Chunqing Liu}\author{Chuyu Liu}
+\date{}
+\subjclass[2020]{Primary 37B52; Secondary 52C23, 37A30}
+\keywords{Self-affine tiling, Pisot family, substitution, pure discrete spectrum, overlap coincidence, aperiodic order}
+\begin{document}
+\begin{abstract}
+We construct a primitive planar substitution on four translation-inequivalent prototiles that disproves Conjecture~7.6 of Akiyama, Barge, Berth\'e, Lee and Siegel. The expansion is diagonal, with eigenvalues \(1+\sqrt2\) and \((1+\sqrt5)/2\); it has the Pisot property, and the characteristic polynomial of the incidence matrix is irreducible over \(\QQ\). The full legal hull has finite local complexity and every tiling has trivial translation stabilizer. Nevertheless, a genuine return produces an interior overlap whose descendants have distinct anchors at every depth: their horizontal discrepancy is a unit modulo \(2\ZZ[1+\sqrt2]\). We derive non-pure-discreteness of the planar translation spectrum both from overlap coincidence and, directly, by separating translates of a single indicator function in \(L^2\) for every invariant probability measure.
+\end{abstract}
+\maketitle
+
+\section{The question}
+For a primitive tiling substitution of finite local complexity, Akiyama, Barge, Berth\'e, Lee and Siegel ask whether the Pisot property of the expansion, together with the irreducibility of the characteristic polynomial of the substitution matrix, forces pure discrete translation spectrum \cite[\S7.4, Conjecture~7.6]{survey}. In dimension one both the expansion and the incidence matrix arise from a single stretching factor; for the irreducible one-dimensional case see \cite{liu}. In higher dimensions it is necessary to distinguish the linear map expanding physical space from the matrix counting tiles. Our example leaves the latter unchanged when the rows of a product substitution are displaced, but changes what happens when two copies of an inflated patch overlap.
+
+Here finite local complexity (FLC) means finiteness up to translation of patches of each bounded diameter. We use the Pisot property of \cite[\S7.1]{survey}: eigenvalues are algebraic integers and, if the real Jordan block \(J[\lambda,r]\) occurs with multiplicity \(k\), every algebraic conjugate of \(\lambda\) of modulus at least one has the corresponding block with the same multiplicity. Our blocks have size one and are real. Conjecture~7.6 does not require the expanding eigenvalues to be algebraic conjugates of one another; that is the additional hypothesis [A2] in \cite[\S7.2]{survey}. We make no claim here about the cohomological hypotheses of Conjecture~7.9.
+
+\begin{theorem}\label{th:main}
+There is a primitive self-affine tile substitution \(\Phi\) in \(\RR^2\), on four translation-inequivalent prototiles, with expansion and incidence characteristic polynomial
+\[
+ Q=\operatorname{diag}\bigl(1+\sqrt2,(1+\sqrt5)/2\bigr),\qquad
+ f(t)=t^4-2t^3-7t^2-2t+1 .
+\]
+The expansion has the Pisot property and \(f\) is irreducible over \(\QQ\).
+The full legal tiling space \(\Om\) is nonempty and FLC. No tiling in \(\Om\) admits a nonzero translation period. The space carries an invariant Borel probability measure, and for \emph{every} such measure the planar translation action does not have pure discrete spectrum.
+\end{theorem}
+
+The two directional substitutions in the construction are the silver-mean and Fibonacci substitutions. The four-prototile Fibonacci direct product variations classified in \cite{product} have a common measure-theoretic isomorphism type. Our construction is not one of those variations: its expansion is anisotropic and uses two different quadratic fields. We double all horizontal lengths, then place a horizontal displacement of one on a single vertical branch. Descendants in the same row have the same shear. A suitable return makes the residual displacement odd, and inflation multiplies it by a unit. This is the obstruction: the incidence matrix does not see it. Section~\ref{s:wit} gives the return explicitly. Section~\ref{s:spec} gives two proofs of its spectral consequence, one by the overlap criterion of Akiyama and Lee \cite{overlap}, the other directly on the full physical hull.
+
+\section{Four prototiles and their subdivision}
+Put \(\alpha=1+\sqrt2,\ \beta=(1+\sqrt5)/2\). Write primes for quadratic conjugation in the appropriate field. Thus
+\[
+ \alpha^2=2\alpha+1,\quad \beta^2=\beta+1,\qquad
+ |\alpha'|<1/2,\quad |\beta'|<2/3.
+\]
+Set \(\sigma(A)=AAB,\ \sigma(B)=A\), with lengths \(\ell_A=\alpha,\ell_B=1\); and \(\tau(C)=CD,\ \tau(D)=C\), with heights \(h_C=\beta,h_D=1\). Each occurrence in the vertical substitution specifies an edge, carrying a vertical digit \(d\) and a horizontal shear digit \(c\):
+\[
+ (C\to C):(d,c)=(0,0),\qquad
+ (C\to D):(\beta,0),\qquad (D\to C):(0,1).
+\]
+For an infinite path \(\omega\) beginning at \(j\in\{C,D\}\), define
+\[
+ Y(\omega)=\sum_{r\ge1}\beta^{-r}d_r,\qquad
+ H(\omega)=\sum_{r\ge1}\alpha^{-r}c_r,\qquad
+ K_{ij}=\{(s+H(\omega),Y(\omega)):0\le s\le2\ell_i\}.
+\]
+The last set ranges over all paths beginning at \(j\); in particular, neither address is discarded at a subdivision endpoint. The digit rule for parent \(ij\) is this: if an occurrence of \(i'\) in \(\sigma(i)\) has undoubled prefix length \(x\), and an edge \(j\to j'\) carries \((d,c)\), place \(K_{i'j'}\) at \((2x+c,d)\). Table~\ref{tab:rule} lists all rows. Translation of a parent by \(t\) translates its children by \(Qt\).
+\begin{table}[ht]\centering
+\caption{Rows in the subdivision of \(QK_{ij}\). The order in the last two columns is the order of corresponding tiles.}\label{tab:rule}
+\begin{tabular}{@{}cccl@{}}\toprule
+Parent & Bottom height & Child types & Horizontal anchors\\\midrule
+\(AC\)& \(0\)& \(AC,AC,BC\)& \(0,2\alpha,4\alpha\)\\
+       & \(\beta\)& \(AD,AD,BD\)& \(0,2\alpha,4\alpha\)\\
+\(AD\)& \(0\)& \(AC,AC,BC\)& \(1,2\alpha+1,4\alpha+1\)\\
+\(BC\)& \(0\)& \(AC\)& \(0\)\\
+       & \(\beta\)& \(AD\)& \(0\)\\
+\(BD\)& \(0\)& \(AC\)& \(1\)\\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{lemma}\label{l:tiles}
+Each \(K_{ij}\) is compact, is the closure of its nonempty interior, and has area \(2\ell_ih_j\) and boundary of area zero. The four supports are distinct up to translation. The rule in Table~\ref{tab:rule} covers \(QK_{ij}\) exactly, with disjoint child interiors.
+\end{lemma}
+\begin{proof}
+The uniformly convergent series are continuous on the compact path space. The intervals in the two vertical rules cover \(\beta[0,h_j]\) with disjoint interiors, since \(\beta^2=\beta+1\). Iterating gives an address at every height. With \(b=(\alpha-1)^{-1}<1\) we have \(0\le H\le b\), so
+\[
+ [b,2\ell_i]\times[0,h_j]\ \subseteq K_{ij}
+ \ \subseteq[0,2\ell_i+b]\times[0,h_j].
+\]
+In particular \(z_*=(3/2,1/2)\) is interior to all four tiles and all supports lie in \([0,6]\times[0,2]\).
+
+Away from the countable union of subdivision endpoints there is a unique vertical address. Given any \(r\), heights in a neighborhood then share its first \(r\) digits. Their shears differ by at most \(b\alpha^{-r}\). Thus every strict horizontal interior point in this fibre is interior in the plane. For an arbitrary address, take nonendpoint heights in the interiors of its successive cylinders and horizontal parameters in \((0,2\ell_i)\) tending to the prescribed \(s\). The corresponding points converge to the given one, including at double addresses. This proves regular closedness. Almost every level has a single interval fibre of length \(2\ell_i\), with at most two boundary points; Fubini gives both area assertions. Vertical extent distinguishes \(C\) from \(D\); at a fixed height type, area distinguishes \(A\) from \(B\). A bounded nonempty support cannot be invariant under a nonzero translation, so its anchor is uniquely determined.
+
+Removing the first digit gives \(\beta Y=d+Y_{\rm tail}\) and \(\alpha H=c+H_{\rm tail}\). The horizontal intervals for \(\sigma(A)\) have consecutive endpoints \(0,2\alpha,4\alpha,4\alpha+2=2\alpha^2\); for \(\sigma(B)\) there is one interval of length \(2\alpha\). These facts give equality of the union with \(QK_{ij}\), including the endpoints. The sum of the child areas is \(2(\alpha\ell_i)(\beta h_j)=\operatorname{area}(QK_{ij})\). Interior overlap would give a positive-area intersection and violate this equality.
+\end{proof}
+
+\begin{lemma}\label{l:matrix}
+The rule is primitive; its incidence matrix has determinant one and characteristic polynomial \(f\). The map \(Q\) has the Pisot property.
+\end{lemma}
+\begin{proof}
+In order \(AC,AD,BC,BD\), columns counting parents, the matrix and its square are
+\[
+ M=\begin{pmatrix}2&2&1&1\\2&0&1&0\\1&1&0&0\\1&0&0&0\end{pmatrix},
+ \qquad M^2=\begin{pmatrix}10&5&4&2\\5&5&2&2\\4&2&2&1\\2&2&1&1\end{pmatrix}.
+\]
+Here \(M^2>0\), and expanding \(\det(tI-M)\) gives \(f\). Since \(f(1)=-9,\ f(-1)=-1\), there is no rational linear factor. A monic quadratic factorization over \(\QQ\) would, by Gauss's lemma, be
+\((t^2+at+\epsilon)(t^2+bt+\epsilon)\) with integral \(a,b\) and \(\epsilon=\pm1\). Comparing the cubic and linear coefficients gives \(a+b=-2,\ \epsilon=1\); hence \(ab=-9\) and \((a+1)^2=10\), impossible. Finally the two distinct real size-one Jordan blocks of \(Q\) have multiplicity one. The minimal polynomials \(t^2-2t-1\) and \(t^2-t-1\) have their respective other roots strictly inside the unit circle. This verifies the full conjugate-block condition.
+\end{proof}
+
+\section{The full hull}
+A tile is a translate of a prototile; its anchor is the translation vector. A finite patch is legal if a common translate occurs in an iterated supertile. We use \(\Om\) for all tilings covering \(\RR^2\) with disjoint tile interiors and only legal finite patches. All distances and diameters below use the maximum norm.
+
+For later use, write \(X_s\) for the undoubled prefix lengths in \(\sigma^n(i)\) and \(Y_r\) for the prefix heights in \(\tau^n(j)\). In the \(n\)-fold subdivision, writing \(i_s,j_r\) for the corresponding letters, the tiles are precisely
+\begin{equation}\label{rows}
+ K_{i_sj_r}+(2X_s+H_r,Y_r).
+\end{equation}
+Here \(H_r\) starts at zero and is updated along the vertical path by \(H_{\rm child}=\alpha H_{\rm parent}+c\). Formula~\eqref{rows} follows by induction on the digit rule. The \(Y_r\) are strictly increasing: knowing the row height determines the entire finite vertical path, and therefore the shear.
+
+\begin{lemma}\label{l:exist}
+There is a legal full-plane tiling \(T\) fixed by \(\Phi^3\). For every \(S\in\Om\), every \(w\in\RR^2\) and every \(k\ge0\), \(S\) contains a complete \(k\)-supertile whose support contains \(w\). Every legal patch occurs relatively densely in every \(S\).
+\end{lemma}
+\begin{proof}
+The row of index two (starting at zero) in \(\tau^3(C)=CDCCD\) has type \(C\), bottom \(\beta^2\), and shear \(1\). In \(\sigma^3(A)\) the occurrence of \(A\) of index four has prefix \(3\alpha+1\). Thus \(\Phi^3(K_{AC})\) contains \(K_{AC}+d_0\), \(d_0=(6\alpha+3,\beta^2)\). Define
+\[
+ q=(Q^3-I)^{-1}d_0=\left(\frac{6\alpha+3}{5\alpha+1},\frac{\beta}{2}\right).
+\]
+Since \(1<q_x<2,\ 0<q_y<\beta\), this is an interior point. The identity \(d_0-Q^3q=-q\) makes the patches \(\Phi^{3n}(K_{AC}-q)\) nested. Their supports exhaust the plane because both directions expand and an open neighborhood of zero is contained in \(K_{AC}-q\). The union is the required legal tiling.
+
+To prove the second assertion, take all tiles of \(S\) meeting the closed box of radius \(6\alpha^k+1\) about \(w\). There are finitely many: each tile has uniformly bounded support and contains a translate of the same open ball, and these balls have disjoint interiors. By legality and primitivity embed this entire patch into a supertile of level at least \(k\). The image of \(w\) is covered by a \(k\)-component. Its diameter is at most \(6\alpha^k\), so the component is contained in the interior of the selected window. Every tile of the component belongs to the embedded patch. Indeed, an interior point of such a tile is covered by a tile from the embedded patch. A regular closed support meeting the interior of another has an interior point there; distinct tiles in one supertile cannot have intersecting interiors. Translating back gives the assertion. Finally any given patch occurs in some supertile, and \(M^2>0\) places a copy inside every sufficiently high supertile. The second assertion gives a uniform bound on gaps. In particular the languages of \(\Phi\) and \(\Phi^3\) agree, and the translation orbit closure of \(T\) is \(\Om\).
+\end{proof}
+
+\begin{lemma}\label{l:star}
+The hull has FLC and every one of its tilings is aperiodic. For each \(S\in\Om\), the set \(\Xi(S)\) of displacements between equal-type tiles is Meyer: it is relatively dense and \(\Xi(S)-\Xi(S)\) is uniformly discrete.
+\end{lemma}
+\begin{proof}
+Let \(L=\ZZ[\alpha]\times\ZZ[\beta]\) and \((x,y)^*=(x',y')\). Every digit is in \(L\), with conjugate coordinates of modulus less than \(3\) and \(2/3\), respectively. A path anchor is a finite sum of inflated digits. Conjugating and summing two contracting geometric progressions bounds the conjugate coordinates in modulus by \(6,2\). Given two tiles of any \(S\), embed their pair in a supertile; the common translation disappears on taking differences. Hence every difference \(v\) of anchors satisfies
+\begin{equation}\label{eq:star}
+ v\in L,\qquad |v_x'|\le12,\qquad |v_y'|\le4 .
+\end{equation}
+This does not assert that absolute anchors of an arbitrarily translated tiling belong to \(L\). For \(x=a+b\alpha\), the equation \(b=(x-x')/(\alpha-\alpha')\) bounds \(b\) and then \(a\) when \(x,x'\) are bounded; the same holds for \(\beta\). Thus only finitely many anchor differences can occur in a bounded window, which gives FLC. If \(v\) is a period of \(S\), all the vectors \(nv\), \(n\ge1\), occur as differences of anchors. Equation~\eqref{eq:star} forces both conjugate coordinates of \(v\) to vanish, whence \(v=0\) by injectivity of the embeddings.
+
+Relative density of \(\Xi(S)\) follows by fixing one tile and applying Lemma~\ref{l:exist} to its type. Elements of \(\Xi(S)-\Xi(S)\) have conjugate bounds \(24,8\); differences of two such elements have bounds \(48,16\). A nonzero \(\xi=a+b\gamma\), with \(\gamma=\alpha\) or \(\beta\), satisfies \(|\xi\xi'|\ge1\): its norm is the nonzero integer \(a^2+kab-b^2\), with \(k=2\) or \(1\), respectively. Distinct points of \(\Xi(S)-\Xi(S)\) are therefore separated by at least \(1/48\).
+\end{proof}
+
+Give \(\Om\) the local matching topology: arbitrarily small translations are allowed before matching arbitrarily large windows. It is compact. Indeed, in any sequence choose a tile meeting the origin; its anchor lies in a bounded set. Pass to a subsequence on which these anchors converge and the types agree. After anchoring the chosen tile at zero, FLC allows diagonal extraction of patches on increasing windows. Their union covers the plane with disjoint interiors and is legal. Translating back gives a limit in \(\Om\). The translation action is continuous. Averaging the orbit of \(T\) over increasing squares and taking a weak limit gives an invariant probability: for each fixed translation the relative area of the symmetric difference of a square and its translate tends to zero. In particular the measure quantifier in Theorem~\ref{th:main} is not vacuous.
+
+\section{A genuine return with no coincident descendants}\label{s:wit}
+Use the level-five patch \(W=\Phi^5(K_{AC})\). The following four anchors in \(W\) all have type \(AC\):
+\begin{equation}\label{eq:anchors}
+\begin{aligned}
+ a&=(1,\beta+1),& b&=(\alpha,2\beta+1),\\
+ c&=(4\alpha+2,4\beta+3),& d&=(5\alpha+2,5\beta+3).
+\end{aligned}
+\end{equation}
+For reproducibility, Table~\ref{tab:path} gives their paths and the seed of Lemma~\ref{l:exist}. In each coordinate the child index in the respective word starts at zero, including a zero for a forced edge. To evaluate a digit, first multiply the current anchor by \(Q\), then add the displacement in Table~\ref{tab:rule}. In integer pairs representing \(x+y\gamma\), multiplication by \(\gamma\) sends \((x,y)\) to \((y,x+ky)\); this checks every entry without rounding.
+\begin{table}[ht]\centering
+\caption{Exact root-to-leaf paths, starting at \(AC\).}\label{tab:path}
+\begin{tabular}{@{}lcc@{}}\toprule
+Anchor&Horizontal path&Vertical path\\\midrule
+\(d_0\)&011&010\\
+\(a\)&00000&00010\\
+\(b\)&00000&00100\\
+\(c\)&00001&01010\\
+\(d\)&00000&10000\\\bottomrule
+\end{tabular}
+\end{table}
+The zero digit places \(K_{AC}\) in \(\Phi(K_{AC})\), so \(W\) occurs up to translation in the order-six patch defining \(T\). Put
+\[
+ u=b-a=(\alpha-1,\beta),\qquad d-u-c=(1,0).
+\]
+Thus \(u\) is an actual return, certified by the pair \(a,b\); the distinct pair \(c,d\), after translating the second by \(-u\), gives a physical overlap between \(K_{AC}\) and \(K_{AC}+(1,0)\). Their interiors both contain \(P=(2,3)\times(0,\beta)\).
+
+\begin{proposition}\label{p:parity}
+At every depth \(n\ge0\) the two parents of this overlap have no descendants with equal anchors after the displacement has been inflated by \(Q^n\).
+\end{proposition}
+\begin{proof}
+Translate the first parent to the origin. The second then starts at \((1,0)\). Equal vertical coordinates of descendant anchors would place them in the same row of \(\tau^n(C)\), because the row heights are strictly increasing. Formula~\eqref{rows} cancels the entire shear of this common row. Equal horizontal coordinates would require \(\alpha^n+2z=0\) for some \(z\in\ZZ[\alpha]\). But \(\alpha(\alpha-2)=1\); multiplying by \(\alpha^{-n}\) would put \(1\) in \(2\ZZ[\alpha]\), contrary to uniqueness of coefficients in the basis \(1,\alpha\). This even excludes equality of anchors with different types.
+\end{proof}
+
+\section{From a persistent overlap to translation spectrum}\label{s:spec}
+\subsection{The overlap criterion}
+For the repetitive self-affine fixed tiling \(T\) of \(\Psi=\Phi^3\), the overlap criterion \cite[Theorem~2.5]{overlap} states that, when its return set is Meyer, pure point dynamical spectrum on its orbit closure is equivalent to overlap coincidence. The latter requires a common inflation depth at which every genuine return overlap contains a coincidence. Lemmas~\ref{l:exist} and~\ref{l:star} verify repetitivity and the Meyer condition, and show that the hull is the full legal space. Proposition~\ref{p:parity} excludes a coincidence in our overlap for every \(\Phi\)-depth and hence every \(\Psi\)-depth. This proves failure of pure discreteness for the invariant probability of the primitive FLC tiling system; for unique ergodicity in this setting see \cite[\S2.2]{survey}. We next prove the stronger measure-by-measure statement without invoking the criterion or unique ergodicity.
+
+\subsection{A separated family of translates in physical \texorpdfstring{\(L^2\)}{L2}}
+Write \(A_tS=S-t,\ U_tf=f\circ A_t\), and let \(\Lambda(S)\) consist of the anchors of \emph{all} tiles of \(S\). Define \(t_n=Q^nu,\ \rho=1/100\), and
+\[
+ f(S)={\bf1}_{\{\Lambda(S)\cap \boxb{0}{\rho}\ne\varnothing\}} .
+\]
+Here all balls are open unless stated otherwise. The event is open in the local matching topology: an anchor already in the open box stays there under a sufficiently small matching translation. Thus \(f\) belongs to \(L^2(\Om,\mu;\CC)\) for every invariant probability \(\mu\).
+
+Set \(z=(5/2,1/2)\), so \(\boxb{z}{1/2}\subset P\). In an occurrence \(s+\Phi^n(W)\) define the two centers
+\[
+ g=s+Q^n(a+z),\qquad h=s+Q^n(c+z).
+\]
+On the first box \(g+Q^n\boxb{0}{1/2}\), the two level-\(n\) parents in \(S,S-t_n\) carry \emph{identical} descendant patches by the pair \(a,b\). On the second box \(h+Q^n\boxb{0}{1/2}\), the two corresponding parent interiors overlap, but their descendant anchors cannot coincide by the pair \(c,d\). Both box statements involve the same \(u\). Put \(C=6\alpha^7\). For any \(w\in\RR^2\), matching and mismatching centers can be chosen so that
+\begin{equation}\label{reach}
+ \max\{\|Q^{-n}(g-w)\|_\infty,\ \|Q^{-n}(h-w)\|_\infty\}\le C .
+\end{equation}
+Moreover, for \(x\in\Lambda(S)\) and \(y\in\Lambda(S-t_n)\),
+\begin{equation}\label{cross}
+ x\ne y\quad\Longrightarrow\quad \|y-x\|_\infty\ge 1/24 .
+\end{equation}
+For \eqref{reach}, Lemma~\ref{l:exist} gives an \((n+7)\)-supertile containing \(w\). Its level-two ancestral subdivision contains an \(AC\) by \(M^2>0\), so it contains a copy of \(\Phi^n(W)\). After applying \(Q^{-n}\), the whole parent has diameter at most \(6\alpha^7\). For \eqref{cross}, equal patches descending from \(a,b\) supply a pair of equal-type anchors differing by \(t_n\) in each \(S\). Thus \(y-x\) is the difference of two displacements satisfying \eqref{eq:star}, with conjugate bounds \(24,8\). The integer norm argument in Lemma~\ref{l:star} gives the claim.
+
+Choose a finite strict \(1/8\)-net \(F\) inside the closed box of radius \(C\) about zero, and a finite strict \(\rho\)-net \(E\) inside the closed box of radius \(6\). We show that for \(n\ge10\) and \(m\ge n+30\)
+\begin{equation}\label{separation}
+ \|U_{t_m}f-U_{t_n}f\|_2^2\ge (|F|^2|E|)^{-1}.
+\end{equation}
+Since \(\alpha<3\) and \(\beta>3/2\), we have \(C\beta^{n-m}<1/8\) and \(8\beta^{-n}<1/4\). Also \(\|Q^{-l}\|_\infty=\beta^{-l}\) for \(l\ge0\).
+
+Fix \(S\). Choose a matching center \(g_m\) at scale \(m\) near zero as in \eqref{reach}, and \(i\in F\) so that \(w_0=Q^mi\) satisfies \(\|Q^{-m}(w_0-g_m)\|_\infty<1/8\). At scale \(n\), choose a mismatching center \(h_n\) near \(w_0\), and \(j\in F\) so that \(w_1=w_0+Q^nj\) satisfies \(\|Q^{-n}(w_1-h_n)\|_\infty<1/8\). As \(\|j\|_\infty\le C\), also \(\|Q^{-m}(w_1-g_m)\|_\infty<1/4\). Thus \(w_1\) lies inside the matching parent; take a descendant covering it and denote its anchor by \(x\). The identical patch puts \(x\) in both \(\Lambda(S)\) and \(\Lambda(S-t_m)\). All supports lie in the radius-six box, hence \(\|x-w_1\|_\infty\le6\).
+
+We claim \(x\notin\Lambda(S-t_n)\). The common interior mark \(x+z_*\) from Lemma~\ref{l:tiles} lies inside the mismatching box: its scaled distance from \(h_n\) is less than \(1/8+8\beta^{-n}<1/2\). The tile at \(x\) in \(S\) must therefore descend from the \(c\)-parent. Indeed, the parent patch covers an open neighborhood of that mark; a distinct tile with the mark in its interior would intersect a child interior, by regular closedness. Any tile anchored at \(x\) in \(S-t_n\), even of a different type, would have the very same interior mark and would have to descend from the \(d\)-parent. Proposition~\ref{p:parity} rules this out.
+
+Choose \(k\in E\) with \(\|k-(x-w_1)\|_\infty<\rho\) and set \(\ell=Q^mi+Q^nj+k\). There is an anchor of \(S-t_m\) within \(\rho\) of \(\ell\), namely \(x\). There is no anchor of \(S-t_n\) there: it would be distinct from \(x\), at distance less than \(2\rho<1/24\), contradicting \eqref{cross}. Thus \(f(A_{\ell}A_{t_m}S)\ne f(A_{\ell}A_{t_n}S)\). Although our choices may depend on \(S\), the variable translations belong to one fixed finite list for this pair \(m,n\). With \(D_{mn}=\{S:f(A_{t_m}S)\ne f(A_{t_n}S)\}\) we have the measurable cover
+\[
+ \Om=\bigcup_{(i,j,k)\in F\times F\times E}
+ A_{Q^mi+Q^nj+k}^{-1}D_{mn}.
+\]
+Subadditivity and translation invariance give \(1\le |F|^2|E|\mu(D_{mn})\), which is \eqref{separation}.
+
+Consequently the subsequence \(U_{t_{10+30r}}f\), \(r\ge0\), is separated by a fixed positive distance. If joint eigenfunctions for continuous characters of \(\RR^2\) spanned a dense subspace, every \(L^2\)-orbit would be totally bounded: the orbit of a finite eigenfunction sum lies in the continuous image of a finite torus, and an \(L^2\)-approximation by such a sum is uniform over translations because the action is unitary. This contradicts \eqref{separation} and completes Theorem~\ref{th:main}. In particular the conclusion is non-purity, not the absence of eigenvalues or a classification of the continuous spectral component.
+
+\section*{Proof and data}
+The \href{https://github.com/smilexiaoyu/LiuLiuMath-Research/tree/a21066dbd4168be2a9a9a30b53a22c22a229db5a/works/higher-dimensional-pisot-76/verification}{fixed verification source} records the geometric, incidence, Jordan, full-hull, aperiodicity and physical \(L^2\) claims of Theorem~\ref{th:main}; its entrance is \texttt{Formal/AFullFinal.lean}, theorem \texttt{aperiodic\_pisot76\_counterexample} in the namespace \texttt{Aperiodic76.Concrete}. The direct \(L^2\) proof, not the external overlap equivalence, supplies the formal spectral conclusion. The archived Lean~4.36.0 build reports 35 project modules checked at trust level zero. The small exact calculation of Table~\ref{tab:path} is independent of that build and is not a substitute for the infinite-depth or spectral argument. The paper concerns a single four-prototile rule in dimension two, not a construction asserted in every dimension.
+
+\section*{Use of AI}
+OpenAI ChatGPT assisted with English drafting and with comparison of the manuscript against the mathematical and formal source materials. Human review and understanding cover part, not all, of the contribution.
+
+\begin{thebibliography}{9}
+\bibitem{survey} S. Akiyama, M. Barge, V. Berth\'e, J.-Y. Lee and A. Siegel,
+\emph{On the Pisot substitution conjecture}, in \emph{Mathematics of Aperiodic Order}, Progr. Math. \textbf{309}, Birkh\"auser, 2015, 33--72.
+\href{https://www.irif.fr/~berthe/Articles/AkiyamaBargeBertheLeeSiegel.pdf}{Author manuscript}.
+\bibitem{liu} Chunqing Liu and Chuyu Liu, \emph{Pure discrete spectrum for irreducible Pisot substitutions}, Hexagon preprint
+\href{https://hexagonmath.org/2612.04443v1}{2612.04443v1} (2026).
+\bibitem{product} M. Baake, F. G\"ahler and J. Maz\'a\v{c},
+\emph{Fibonacci direct product variation tilings}, \emph{J. Math. Phys.} \textbf{63} (2022), 082702. \href{https://doi.org/10.1063/5.0091099}{DOI: 10.1063/5.0091099}.
+\bibitem{overlap} S. Akiyama and J.-Y. Lee,
+\emph{Algorithm for determining pure pointedness of self-affine tilings},
+\emph{Adv. Math.} \textbf{226} (2011), 2855--2883. \href{https://arxiv.org/abs/1003.2898}{arXiv:1003.2898}.
+\end{thebibliography}
+\end{document}

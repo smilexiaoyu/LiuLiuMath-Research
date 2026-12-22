@@ -137,8 +137,8 @@
     },
     {
       "id": "higher-dimensional-pisot-76",
-      "title": "Higher-dimensional Pisot Conjecture 7.6: an aperiodic counterexample",
-      "title_zh": "高维 Pisot 猜想 7.6：完全非周期反例",
+      "title": "An Aperiodic Four-Prototile Counterexample to the Higher-Dimensional Pisot Substitution Conjecture",
+      "title_zh": "高维 Pisot 代换猜想的完全非周期四原型瓦片反例",
       "claim": "Four planar prototiles give a completely aperiodic legal hull whose translation spectrum is not pure discrete.",
       "claim_zh": "四种二维原型瓦片构成反例：每个合法铺砌都无非零平移周期，但平移谱不是纯离散。",
       "authors": [

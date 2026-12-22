@@ -1,4 +1,4 @@
-# Higher-dimensional Pisot Conjecture 7.6: an aperiodic counterexample
+# An Aperiodic Four-Prototile Counterexample to the Higher-Dimensional Pisot Substitution Conjecture
 
 **Chunqing Liu and Chuyu Liu**
 
@@ -24,6 +24,10 @@ class or the homological Conjecture 7.9.
   checked project modules using the pinned dependency builds, with only the
   three standard Lean axioms for the endpoint. The Python witness checker
   checks finite combinatorial data, not the whole theorem.
+
+## English manuscript
+
+[Manuscript PDF](../../docs/research/higher-dimensional-pisot-76/manuscript-v1.pdf) · [pdfLaTeX](paper/v1/main.tex) · [Complete source ZIP](paper/v1/manuscript-v1-source.zip) · [Project website](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/higher-dimensional-pisot-76/). This is the authors’ seven-page research manuscript. No Hexagon identifier is claimed for this document. Paper and TeX: CC BY 4.0; the fixed Lean sources retain their separate Apache-2.0 licence.
 
 ## Citation
 
