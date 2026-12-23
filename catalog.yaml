@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.7",
+  "catalog_version": "0.5.8",
   "works": [
     {
       "id": "five-integers-additive-square-free-diameter-124",
@@ -23,7 +23,8 @@
         "lean": "4.36.0",
         "english_pdf": true,
         "frozen": true
-      }
+      },
+      "hexagon_preprint": "2612.06613v1"
     },
     {
       "id": "six-integer-diameter-93",
