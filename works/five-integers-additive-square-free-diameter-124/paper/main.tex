@@ -1,0 +1,406 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={An Additive-Square-Free Word on Five Integers of Diameter 124},pdfauthor={Chunqing Liu and Chuyu Liu}}
+\raggedbottom
+\setcounter{tocdepth}{1}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\numberwithin{equation}{section}
+\DeclareMathOperator{\diam}{diam}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\title[Five integers of diameter 124]{An Additive-Square-Free Word on Five Integers of Diameter 124}
+\author{Chunqing Liu}\author{Chuyu Liu}
+\date{}
+\subjclass[2020]{68R15}
+\keywords{additive square, combinatorics on words, morphic construction, integer alphabet, finite certificate}
+\begin{document}
+\begin{abstract}
+We construct an infinite additive-square-free word with alphabet
+$\{0,6,101,116,124\}$. The coding uses blocks of equal sum but unequal
+length. A congruence for the number of letters excludes the two
+nontrivial configurations left by the equal-sum test; a descent in a
+uniform substitution handles coincident offsets. For the resulting
+sequence of five labels, the diameter $124$ is sharp under every
+injective integer relabeling. In fact, its first $8192$ labels already
+force this lower bound. This last assertion concerns the given label
+sequence, not all words on five integers.
+\end{abstract}
+\maketitle
+\section{Introduction}
+An \emph{additive square} consists of two adjacent nonempty blocks
+having the same length and the same sum. For example, $14\,23$ is
+one even though its two blocks have different letter counts. Brown and
+Freedman asked the corresponding question about equal consecutive sums
+in a bounded sequence of positive integers \cite{BF}.
+Gabri\'c and Shallit constructed an infinite additive-square-free word
+on the five integers $0,1,B,B^2,B^3$, where $B=654\cdot85^{22}+1$
+\cite[Theorem 1]{GS}. Their word is $2$-automatic; here we compare
+alphabet diameters, without claiming the same automaticity. The ratio
+of their explicit diameter to ours is $B^3/124\simeq4.95\times10^{133}$;
+this is a comparison with that construction, not a lower bound.
+Four integers suffice \cite{four}, and an explicit four-letter construction has diameter $9946$ \cite{fourD}.
+Allowing six instead gives a different extremal problem; a
+six-letter example has diameter $93$ \cite{six}.
+
+Let $D_5$ denote the least value of $\max A-\min A$ over five-element
+sets $A\subset\Z$ that occur as the \emph{entire} alphabet of an
+infinite additive-square-free word. The result below supplies a bound
+on $D_5$ and gives an exact answer to a different question in which one
+holds the sequence of labels fixed.
+\begin{theorem}\label{t:main}
+There is an explicit infinite word $u$ on labels $0,\ldots,4$ such that:
+\begin{enumerate}
+\item The assignment $(6,0,101,116,124)$ produces an
+additive-square-free word, and all five values occur. In particular
+$D_5\le124$.
+\item If an injective assignment $\lambda:\{0,\ldots,4\}\to\Z$
+makes even the first $8192$ labels of $u$ additive-square-free, then
+$\diam(\operatorname{im}\lambda)\ge124$.
+\end{enumerate}
+\end{theorem}
+The two parts use finite computation in opposite ways. To exclude an
+additive square of \emph{arbitrary} half-length, we show that it would
+descend to a shorter square in a fixed source word. By contrast, a
+single finite prefix suffices to prevent a relabeling of the \emph{same}
+word. A longer search on that label sequence cannot improve the bound.
+The construction below and the data in Appendix~\ref{s:data} specify
+the word without reference to a search procedure.
+
+\section{Descent for a prefix coordinate}
+For an integer sequence $Y$ indexed by the nonnegative integers set
+\begin{equation}\label{eq:delta}
+\Delta_hY(n)=Y(n)-2Y(n+h)+Y(n+2h).
+\end{equation}
+If $P(n)=\sum_{j<n}x_j$, the source word $x$ contains an additive
+square at $(n,h)$ precisely when $h>0$ and $\Delta_hP(n)=0$.
+
+\begin{lemma}\label{l:desc}
+Suppose $x$ takes values in $E=\{0,\ldots,13\}$ and
+\begin{equation}\label{eq:des}
+Y(qn+r)=Cn+mP(n)+F_r(x_n)\qquad(0\le r<q),
+\end{equation}
+where $q\ge2$, $m>0$ and $C$ is an integer. Assume the following
+finite conditions.
+\begin{enumerate}
+\item In each column $r$, every $F_r(a)$ equals $H_r$ or $L_r+ma$.
+If neither formula holds throughout that column, require
+$m\nmid 2(H_r-L_r)$.
+\item Set $K_r=\{F_r(a)\bmod m:a\in E\}$ and extend by
+$K_{jq+r}=jC+K_r$ modulo $m$. For $0\le r<q$ and $0<d<q$,
+no choice $v_j\in K_{r+jd}$ satisfies $v_0-2v_1+v_2=0\bmod m$.
+\end{enumerate}
+If $\Delta_hY(qn+r)=0$ for $h>0$, then $h=qv$ and
+$\Delta_vP(n)=0$ or $\Delta_vP(n+1)=0$.
+\end{lemma}
+\begin{proof}
+Write $h=qv+d$. Reduction of \eqref{eq:des} modulo $m$ cancels the
+term $C(n+jv)$ at the three cuts; the remaining carries are precisely
+those in $K_{r+jd}$. Thus $d=0$. The three cuts now lie in a single
+column. If both formulas are present there, using different branches
+would leave one of $\pm(H_r-L_r)$ or $\pm2(H_r-L_r)$ modulo $m$.
+All are nonzero. A common constant branch leaves
+$m\Delta_vP(n)=0$; a common affine branch leaves
+$m\Delta_vP(n+1)=0$, since $P(n)+x_n=P(n+1)$.
+\end{proof}
+
+\subsection*{The source} Let $S$ be the $153$-uniform substitution on
+$E$ in Appendix~\ref{s:data} and $x=S^\infty(13)$; the last image
+starts in $13$. The image of $a$ has sum $702+45a$. Taking $F_r(a)$
+to be the sum of its first $r$ entries gives \eqref{eq:des} for
+$Y=P$, $q=153$, $C=702$ and $m=45$. In each column we take
+$H_r=F_r(13)$ and $L_r=F_r(0)$. Of the $153$ columns, $68$ use
+one formula throughout; the other $85$ pass the nondivisibility test.
+For condition (2), loop over $(r,d)$ and the Cartesian product of the
+three indicated residue sets: none of $87\,108$ choices gives zero.
+These finite checks use only the substitution in the appendix.
+A square of least positive half-length $h$ would therefore yield one with half-length $h/153$ by Lemma~\ref{l:desc}. This proves $x$ is additive-square-free.
+
+\section{From equal sums to variable lengths}\label{s:rows}
+Our encoding uses positive weights $W=(7,1,102,117,125)$ indexed,
+in that order, by the output labels. There are two identities
+\begin{equation}\label{eq:swaps}
+117=7+7+1+102,\qquad 125=7+1+117 .
+\end{equation}
+The right-hand sides cost respectively three and two additional
+letters, but leave the sum unchanged. We shall arrange these length
+changes in a fixed order. Which changes actually occur in a row is
+determined by one source letter and its row type as follows.
+
+For $i=15n+b$ and $0\le y<14$ define
+\begin{equation}\label{eq:phases}
+Q_y(i)=162n+18P(n)+f_y(b,x_n),\qquad Q_{14}(i)=Q_0(i+1).
+\end{equation}
+To get $f_y(b,a)$ from the tables, choose bank $H$ if
+$(b,y)\le\mathrm{cut}[a]$ lexicographically, bank $L$ otherwise.
+For its $y$th index pair $(k,z)$ and its entry $M_{kb}$ set
+\begin{equation}\label{eq:lookup}
+f_y(b,a)=6b+z+M_{kb}+18a\,\mathbf{1}_{\text{bank }L}.
+\end{equation}
+No blank entry is selected. Write $V_y(i)=Q_{y+1}(i)-Q_y(i)$.
+With $y$ in natural order its two possible values are $0$ and $d_y$,
+where
+\begin{equation}
+(d_y)=(2,3,2,3,3,2,3,3,2,3,3,3,3,2).
+\end{equation}
+The permutation of these changes matters. Put
+\begin{align}
+\pi&=(0,1,2,7,6,4,5,3,8,11,10,12,13,9),\\
+T_t(i)&=Q_0(i)+\sum_{j<t}V_{\pi_j}(i) \qquad(0\le t\le14).
+\label{eq:T}
+\end{align}
+In particular $T_0=Q_0$ and $T_{14}(i)=Q_0(i+1)$.
+To check the intermediate $T_t$, write $T_t(15n+b)$ as
+$162n+18P(n)+\widetilde f_t(b,x_n)$ using \eqref{eq:T}.
+For $Q_{14}$ the local table is $f_0(b+1,a)$ for $b<14$, and
+$162+18a$ for $b=14$, as $f_0(0,a)=0$. Apply the two finite tests
+of Lemma~\ref{l:desc} to each local table, with $q=15,C=162,m=18$.
+All columns pass condition (1) and none of the $19\,026$ choices
+in condition (2) gives zero. Since $x$ is additive-square-free, this gives
+\begin{equation}\label{eq:safe}
+\Delta_hT_t(i)\ne0 \qquad (i\ge0,\ h\ge1,\ 0\le t\le14).
+\end{equation}
+
+\subsection*{The output row} Read the following string of labels,
+joining the three lines. Each bracket denotes one variable group; all
+digits outside brackets are individual fixed groups.
+\begin{verbatim}
+[013]03424[1020]40302[301]32[0210]1402[0120]2421
+[2010]41[013]20304[2010]414324012141213212[031]
+[2010]24032[0210]42404[1020]1432[031]2141[0120]43041
+\end{verbatim}
+Index the brackets from $t=0$. In row $i$, retain all digits of bracket
+$t$ if $V_{\pi_t}(i)\ne0$. Otherwise replace a four-digit bracket
+by label $3$ and a three-digit bracket by label $4$. The equalities
+\eqref{eq:swaps} show that every row has total weight $D=6923$.
+There are $B=82$ groups. The length of row $i$ is
+$B+Q_0(i+1)-Q_0(i)$. Concatenating the rows gives the promised
+infinite label word $u$.
+
+\section{The two exceptional cut triples}\label{s:cuts}
+The all-long row gives a set $C_*$ of $119$ prefix weights, including
+zero and excluding $D$. Each actual cut in the infinite word has
+unique weight coordinate $Di+s$ with $s\in C_*$, since the short
+groups only delete internal cuts; a cut at the end of a row belongs
+to the next row. For an offset $s$, let $t_s$ count the variable
+groups strictly before its group, and let $c_s$ count all groups
+strictly before its group plus its depth in that group in the all-long
+row. If the cut is internal, its group is necessarily long.
+Telescoping the lengths of earlier rows and adding completed length
+changes inside this row gives the cut's \emph{letter} coordinate
+\begin{equation}\label{eq:cut}
+Bi+c_s+T_{t_s}(i)-Q_0(0).
+\end{equation}
+This is the reason to use two coordinates: equal sums alone
+leave exceptional triples, while equal lengths impose another congruence.
+
+For each $s$ and $0\le b<15$, form the residue set $R_s(b)$ consisting
+of $\widetilde f_{t_s}(b,a)\bmod18$ for $a\in E$ whose row
+$(b,a)$ actually contains $s$. For three cuts with offsets $s_0,s_1,s_2$
+and rows $i,j,k$, equal sums imply that
+\begin{equation}\label{eq:d}
+d=i-2j+k=(2s_1-s_0-s_2)/D\quad\text{is integral}.
+\end{equation}
+If the blocks also have equal length, \eqref{eq:cut} implies
+\begin{align}
+r_* &=-Bd-c_{s_0}+2c_{s_1}-c_{s_2}\pmod {18},\\
+r_* &\in\bigcup_{b,e=0}^{14}
+  \big(R_{s_0}(b)-2R_{s_1}(e)+R_{s_2}(2e-b+d\bmod15)\big).
+\label{eq:exclude}
+\end{align}
+This union may treat source letters as independent; it is used only
+as a superset of the actual residues.
+
+For clarity, the entire off-diagonal test is given below. For all
+$119\cdot118$ ordered pairs $s_0\ne s_1$ compute the least
+residue $s_2=(2s_1-s_0)\bmod D$. Discard it unless it is in
+$C_*$. Up to reversal two triples remain. The final column is the
+right-hand side of \eqref{eq:exclude}, computed from the $210$ row
+types and read modulo $18$.
+\begin{center}\small
+\begin{tabular}{@{}lrrl@{}}\toprule
+$(s_0,s_1,s_2)$ & $d$ & $r_*$ & Residue superset\\\midrule
+$(4443,4553,4663)$ & $0$ & $1$ & $0,2,3,5,6,8,9,11,12,14,15,17$\\
+$(5123,1779,5358)$ & $-1$ & $17$ & $0,1,3,4,6,7,9,10,12,13,15,16$\\\bottomrule
+\end{tabular}
+\end{center}
+In both cases the required residue is absent. Reversal leaves the
+test unchanged. If $s_0=s_1$ then congruence forces $s_2=s_1$
+as well. Thus any additive square would have a single common offset.
+Its three weight coordinates are then in strict arithmetic progression
+because all weights are positive and both blocks are nonempty.
+The three row indices are consequently $i,i+h,i+2h$ with $h>0$.
+Taking the second difference of their letter coordinates in
+\eqref{eq:cut} gives $\Delta_hT_{t_s}(i)=0$, contrary to
+\eqref{eq:safe}. Finally subtract one from each weight. Equal-length
+blocks change their sums by the same amount, and each of the five labels
+occurs among the fixed groups of every row. This proves
+Theorem~\ref{t:main}(1).
+
+\section{An obstruction to reducing the diameter by relabeling}
+Let $N=8192$, and denote the number of occurrences of label $j$ in
+$u_0\cdots u_{t-1}$ by $A_j(t)$. The finite prefix is obtained by
+iterating $S$ from $13$ until sufficiently many rows have been generated
+by Section~\ref{s:rows}, and stopping at the $N$th label. For each
+$i\ge0,h\ge1,i+2h\le N$ take the balanced vector
+\begin{equation}\label{eq:parikh}
+ v(i,h)=\bigl(A_j(i)-2A_j(i+h)+A_j(i+2h)\bigr)_{0\le j<5}.
+\end{equation}
+An assignment $w\in\Z^5$ makes these two blocks equal in sum if and
+only if $v(i,h)\cdot w=0$. No vector $v(i,h)$ is zero, by
+Theorem~\ref{t:main}(1); thus we may divide by the greatest common divisor of the
+coordinates and make the first nonzero coordinate positive.
+This leaves its forbidden hyperplane unchanged. Enumerating the
+$\lfloor N^2/4\rfloor=16\,777\,216$ block pairs in \eqref{eq:parikh}
+gives $123\,489$ distinct primitive hyperplanes.
+
+\begin{proposition}\label{p:cover}
+Every injective $w\in\Z^5$ of diameter at most $123$ lies on one of
+these $123\,489$ hyperplanes.
+\end{proposition}
+\begin{proof}[Proof by finite enumeration]
+Set $D'=123$. Subtract $w_4$ and, if necessary, change all signs.
+Because the vectors are balanced and $w_0\ne w_4$, it suffices to
+check $w=(a,b,c,e,0)$ with $a>0$. Enumerate $a=1,\ldots,D'$.
+Extend $(0,a)$ first by $b$ and then by $c$: for a current tuple
+with minimum $l$ and maximum $r$, the possible next entries are
+precisely the unused integers in $[r-D',l+D']$. Apply the same rule
+to obtain the candidate set for $e$. For each primitive vector
+write $p=v_0a+v_1b+v_2c$. If $v_3=0=p$, delete every candidate
+for $e$; if $v_3\ne0$ and $v_3$ divides $-p$, delete $-p/v_3$.
+Ignore deletions outside the candidate set and stop checking a
+triple as soon as its set is empty. All $3\,631\,452$ triples have
+empty candidate sets.
+
+An independent enumeration normalizes only by translation: the
+unique minimum is zero and its label is chosen in five ways.
+Assign distinct values from $1$ through $123$ to three of the other
+labels, and remove all forbidden values of the fourth by the same
+linear test. Reconstructing the normals directly from the label
+prefix, this checks $5\cdot123\cdot122\cdot121=9\,078\,630$ triples
+without a reflection symmetry. No assignment survives.
+The appendix and these rules specify both finite computations.
+\end{proof}
+Part (2) of Theorem~\ref{t:main} follows from
+Proposition~\ref{p:cover}. The diameter $124$ is attained by the
+assignment in part (1). The obstruction applies to the given label order (and to any word
+containing its obstructing factor), not to arbitrary five-letter words.
+In particular, it leaves open whether $D_5<124$.
+
+\subsection*{Computational material}
+The supplementary file \texttt{clock.json} transcribes the numerical
+data printed below. The certificate checks the finite hypotheses in
+Sections 2--4 and the obstruction in Section 5. The reduction in Sections 2--4, not an extrapolation from a long output
+prefix, gives avoidance for all starting positions and positive lengths.
+\subsection*{Provenance and AI use}
+The source substitution, initial phase tables, and descent criterion
+come from earlier work by the two authors on a six-letter
+construction. The numerical data are reused under CC BY 4.0. We
+reproduce them to specify the construction independently. The phase
+order, variable-length output coding and cut tests specify the
+five-letter example of this paper. OpenAI ChatGPT assisted with
+construction searches, the preparation of verification code, and
+drafting and revising the exposition. The manuscript and numerical
+tables are distributed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+
+\begin{thebibliography}{9}
+\bibitem{BF}
+T.~C. Brown and A.~R. Freedman,
+\emph{Arithmetic progressions in lacunary sets},
+Rocky Mountain J. Math. \textbf{17} (1987), no.~3, 587--596.
+\href{https://doi.org/10.1216/RMJ-1987-17-3-587}{doi:10.1216/RMJ-1987-17-3-587}.
+\bibitem{GS}
+D. Gabri\'c and J. Shallit, \emph{An additive-square-free word on five integers},
+\href{https://arxiv.org/abs/2611.24441v2}{arXiv:2611.24441v2} (2026).
+\bibitem{four}
+Chunqing Liu and Chuyu Liu, \emph{Four integers suffice for an infinite additive-square-free word},
+\href{https://hexagonmath.org/2612.04047v1}{Hexagon 2612.04047v1} (2026).
+\bibitem{fourD}
+Chunqing Liu and Chuyu Liu, \emph{Breaking the 10,000 barrier: infinite additive-square-free words on four integers of diameter 9,946},
+\href{https://hexagonmath.org/2612.05827v1}{Hexagon 2612.05827v1} (2026).
+\bibitem{six}
+Chunqing Liu and Chuyu Liu, \emph{An infinite additive-square-free word on six integers of diameter 93},
+\href{https://hexagonmath.org/2612.06083v1}{Hexagon 2612.06083v1} (2026).
+\end{thebibliography}
+
+\appendix
+\section{Substitution and phase data}\label{s:data}
+The source image $S(a)$ is written in base-$16$ digits as a string
+of labels, not as an integer; the row labels are also hexadecimal. Concatenate the three successive
+groups of $51$ digits in each entry. Bank entries marked by a dot are
+unused. All tuple coordinates, row numbers and column numbers start
+at zero. These data and the bracket string in Section~\ref{s:rows}
+are the entire input to the construction.
+\par\smallskip\noindent\begin{minipage}{.97\linewidth}\textbf{Source images 0--6.}
+\par\begin{footnotesize}\begin{verbatim}
+ 0  324340410313210703243404103b37107032434041ad6371070
+    324340410313210703243404103b8210703243459b5dbdc6aca
+    8c9d9a9b5d682107032434041031dc6aca8c9d9541ad6371070
+ 1  dc9d95410313210703243404103b37107032434041ad6371070
+    324340410313210703243404103b8210703243459b5dbdc6aca
+    8c9d9a9b5d682107032434041031dc6aca8c9d9541ad6371070
+ 2  dc9d9a9ba3b8210703243404103b37107032434041ad6371070
+    324340410313210703243404103b8210703243459b5dbdc6aca
+    8c9d9a9b5d682107032434041031dc6aca8c9d9541ad6371070
+ 3  dc9d9a9ba3bdcbac53243404103b37107032434041ad6371070
+    324340410313210703243404103b8210703243459b5dbdc6aca
+    8c9d9a9b5d682107032434041031dc6aca8c9d9541ad6371070
+ 4  dc9d9a9ba3bdcbaca8c9d954103b37107032434041ad6371070
+    324340410313210703243404103b8210703243459b5dbdc6aca
+    8c9d9a9b5d682107032434041031dc6aca8c9d9541ad6371070
+ 5  dc9d9a9ba3bdcbaca8c9d9a96031dc6ac532434041ad6371070
+    324340410313210703243404103b8210703243459b5dbdc6aca
+    8c9d9a9b5d682107032434041031dc6aca8c9d9541ad6371070
+ 6  dc9d9a9ba3bdcbaca8c9d9a96031dc6aca8c9d9541ad6371070
+    324340410313210703243404103b8210703243459b5dbdc6aca
+    8c9d9a9b5d682107032434041031dc6aca8c9d9541ad6371070
+\end{verbatim}\end{footnotesize}\end{minipage}\par
+\par\smallskip\noindent\begin{minipage}{.97\linewidth}\textbf{Source images 7--13.}
+\par\begin{footnotesize}\begin{verbatim}
+ 7  dc9d9a9ba3bdcbaca8c9d9a96031dc6aca8c9d9a9b5dbdc6570
+    324340410313210703243404103b8210703243459b5dbdc6aca
+    8c9d9a9b5d682107032434041031dc6aca8c9d9541ad6371070
+ 8  dc9d9a9ba3bdcbaca8c9d9a96031dc6aca8c9d9a9b5dbdc6aca
+    8c9840410313210703243404103b8210703243459b5dbdc6aca
+    8c9d9a9b5d682107032434041031dc6aca8c9d9541ad6371070
+ 9  dc9d9a9ba3bdcbaca8c9d9a96031dc6aca8c9d9a9b5dbdc6aca
+    8c9d9a9b5813210703243404103b8210703243459b5dbdc6aca
+    8c9d9a9b5d682107032434041031dc6aca8c9d9541ad6371070
+ a  dc9d9a9ba3bdcbaca8c9d9a96031dc6aca8c9d9a9b5dbdc6aca
+    8c9d9a9b5d6876ac53243404103b8210703243459b5dbdc6aca
+    8c9d9a9b5d682107032434041031dc6aca8c9d9541ad6371070
+ b  dc9d9a9ba3bdcbaca8c9d9a96031dc6aca8c9d9a9b5dbdc6aca
+    8c9d9a9b5d6876aca8c9d954103b8210703243459b5dbdc6aca
+    8c9d9a9b5d682107032434041031dc6aca8c9d9541ad6371070
+ c  dc9d9a9ba3bdcbaca8c9d9a96031dc6aca8c9d9a9b5dbdc6aca
+    8c9d9a9b5d6876aca8c9d9a9b5dbd710703243459b5dbdc6aca
+    8c9d9a9b5d682107032434041031dc6aca8c9d9541ad6371070
+ d  dc9d9a9ba3bdcbaca8c9d9a96031dc6aca8c9d9a9b5dbdc6aca
+    8c9d9a9b5d6876aca8c9d9a9b5dbdc6acad243459b5dbdc6aca
+    8c9d9a9b5d682107032434041031dc6aca8c9d9541ad6371070
+\end{verbatim}\end{footnotesize}\end{minipage}\par
+\par\smallskip\noindent\begin{minipage}{.97\linewidth}\textbf{Phase data.} Entries of the cut table are in source-label order. Each bank has four rows; its index list contains the fourteen pairs $(k,z)$ in phase order.
+\begin{footnotesize}\begin{verbatim}
+cut   (1,2) (2,2) (3,2) (3,8) (5,2) (6,2) (6,8)
+      (8,2) (9,2) (9,8) (11,2) (12,2) (13,2) (13,8)
+H rows
+  0  21  45  66  84 108 129 153 180 201 219 243 264 288   .
+  0  21  45  66  84 108 129 156 180 201 219 243 264 288   .
+  0  21  45  63  84 108 129 156 180 198 219 243 264   .   .
+  0  24  45  63  87 108 132 159 180 198 222 243 267   .   .
+H idx (0,0) (0,0) (1,0) (1,2) (1,5) (1,8) (1,10)
+      (1,13) (1,16) (1,16) (1,19) (2,22) (2,25) (3,25)
+L rows
+  .   .   0   3   9  12  12  18  27  30  36  39  39  45  48
+  .   0   6   9  15  15  18  24  33  36  42  42  45  51  54
+  .   0   6   9  15  15  18  27  33  36  42  42  45  51  54
+  .   0   3   9  12  12  18  27  30  36  39  39  45  48  54
+L idx (0,20) (0,22) (1,19) (1,21) (1,21) (2,21) (2,21)
+      (2,21) (2,21) (2,21) (3,24) (3,24) (3,24) (3,24)
+\end{verbatim}\end{footnotesize}
+\end{minipage}\par\smallskip\noindent The SHA-256 of the $8192$ labels as ASCII digits with no newline is\par\noindent{\footnotesize\ttfamily ffe5152c73c70939f6375489cdac9bc5c9ecfb51ba2054d850f19c8c59056a18}.
+
+\end{document}
