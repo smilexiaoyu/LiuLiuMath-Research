@@ -1,0 +1,48 @@
+{
+  "id": "repository:arithmetic-tensor-geometry-exact-catalysis-galois-orbits",
+  "title": "Exact Catalysis and Galois Orbits in Arithmetic Tensor Geometry",
+  "authors": [
+    {
+      "given": "Chunqing",
+      "family": "Liu"
+    },
+    {
+      "given": "Chuyu",
+      "family": "Liu"
+    }
+  ],
+  "repository_posted_date": "2026-12-25",
+  "abstract": "Let E be a number field of degree d ≥ 2 with normal closure M and put G = Gal(M/ℚ). In E let R be an order with multiplication tensor A. Scaling the output by α ∈ R gives Cα, where m = NE/ℚ(α) > 0. We study exact conversion of one copy of A⊕(d−1) ⊕ mA into Cα⊕d. Each of the three maps has denominator dividing D, and the catalyst must be returned entry by entry.\nFix a splitting denominator H as in (1.5). A conversion induces one equivariant matching that satisfies the closed-walk inequalities simultaneously at all finite places away from H. Under the hypotheses of Theorem 2.1, integer potentials give an integral realization. Suppose that at a good prime p ∤ H exactly one embedding gives α positive valuation and vp(m) > 3vp(D). Among the Galois orbits of primitive summands of the catalyst over M, at least one is free. Each effective auxiliary dimension is therefore at least |G| = [M:ℚ]. Equality at one site forces the rational center to be isomorphic to M. If also (m,H) = 1, H ∣ D and conversion is feasible, a witness attaining this bound at one site exists exactly when G contains a d-cycle on the embeddings. Under these same assumptions, if there is no such cycle, the minimum width is 3|G|/2 or at least 2|G|. The former occurs exactly when d is even and the action admits a regular subgroup of type C2 × Cd/2.\nIn the notation of (1.7), assume (m,H) = 1, HU ∣ D, W > 1, concentration at every p ∣ W, and a d-cycle. One witness of minimum format then attains the bounds on every determinantal divisor. In Section 6 one β defines s tasks. Assume the cycle, coprimality and spacing hypotheses there and concentration at every p ∣ t, where t = NE/ℚ(β) > 1. The minimum width is |G| for each task and |G|ds−1 for a shared catalyst.",
+  "language": "en",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "record_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-exact-catalysis-galois-orbits/",
+  "pdf_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-exact-catalysis-galois-orbits/manuscript.pdf",
+  "pdf_sha256": "d5a3a11887268fdbcac2619f840f5a395721246a6e0500670a474649955f0381",
+  "pdf_bytes": 398281,
+  "pdf_pages": 30,
+  "msc": [
+    "15A69",
+    "11R32",
+    "11R04"
+  ],
+  "keywords": [
+    "Arithmetic tensor geometry (ATG)",
+    "exact catalysis",
+    "tensor restriction",
+    "normal closure",
+    "Galois orbits",
+    "equivariant matching",
+    "Smith normal form"
+  ],
+  "hexagon_id": null,
+  "doi": null,
+  "proof_state": "lean-formalized",
+  "independent_replay_passed": 2,
+  "independent_replay_total": 6,
+  "evidence_links": {
+    "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/58abe6b1954315a8ca54c1eb1e2b2f4137381b41/works/arithmetic-tensor-geometry-exact-catalysis-galois-orbits/paper/main.pdf",
+    "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/58abe6b1954315a8ca54c1eb1e2b2f4137381b41/works/arithmetic-tensor-geometry-exact-catalysis-galois-orbits/verification/ATGFinalAll.lean",
+    "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/58abe6b1954315a8ca54c1eb1e2b2f4137381b41/works/arithmetic-tensor-geometry-exact-catalysis-galois-orbits/verification/README.md"
+  },
+  "citekey": "LiuLiuATGExactCatalysis2026"
+}

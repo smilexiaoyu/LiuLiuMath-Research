@@ -3,6 +3,11 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.9 (2026-12-25 repository manuscript)
+
+- Added [Exact Catalysis and Galois Orbits in Arithmetic Tensor Geometry](works/arithmetic-tensor-geometry-exact-catalysis-galois-orbits/README.md), fixed English mathematical manuscript with 688-source Lean 4.36.0 proof bundle and exact paper correspondence. Ordinary Lean checking passed; two of six independent proof-closure replays accepted, four outstanding. The separate external preprint identifier is not yet assigned.
+- The new repository manuscript has its own academic metadata page and a public full-text PDF. Existing 21 Hexagon records and all prior works are unchanged.
+
 ## Catalog v0.5.4 (2026-12-22 index update)
 
 - Indexed the [coincidence-rank results](works/coincidence-rank-conjecture/README.md): the original norm-power theorem and the counterexample to exponent one. Evidence remains in the fixed public source repository.

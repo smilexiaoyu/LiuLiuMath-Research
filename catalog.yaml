@@ -1,7 +1,34 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.8",
+  "catalog_version": "0.5.9",
   "works": [
+    {
+      "id": "arithmetic-tensor-geometry-exact-catalysis-galois-orbits",
+      "title": "Exact Catalysis and Galois Orbits in Arithmetic Tensor Geometry",
+      "title_zh": "算术张量几何中的精确催化与伽罗华轨道",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Under the stated arithmetic hypotheses, simultaneous Galois-equivariant matching characterizes exact catalytic conversion; free primitive-summand orbits govern width bounds and sharp cyclic and two-orbit cases, including determinant and shared-catalyst costs.",
+      "claim_zh": "在论文给定算术条件下，同时伽罗华等变匹配刻画精确催化转换；本原分量自由轨道控制宽度下界及循环与双轨道等号情形，并得到行列式因子和共用催化代价结果。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/58abe6b1954315a8ca54c1eb1e2b2f4137381b41/works/arithmetic-tensor-geometry-exact-catalysis-galois-orbits/paper/main.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/58abe6b1954315a8ca54c1eb1e2b2f4137381b41/works/arithmetic-tensor-geometry-exact-catalysis-galois-orbits/verification/ATGFinalAll.lean",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/58abe6b1954315a8ca54c1eb1e2b2f4137381b41/works/arithmetic-tensor-geometry-exact-catalysis-galois-orbits/verification/README.md"
+      },
+      "release_materials": {
+        "lean": "4.36.0",
+        "english_pdf": true,
+        "frozen": true
+      },
+      "evidence_label": {
+        "en": "Lean 4.36.0; ordinary checks passed, two of six independent replays accepted",
+        "zh": "Lean 4.36.0；普通验证通过，独立六核中两路通过"
+      }
+    },
     {
       "id": "five-integers-additive-square-free-diameter-124",
       "title": "An Additive-Square-Free Word on Five Integers of Diameter 124",
