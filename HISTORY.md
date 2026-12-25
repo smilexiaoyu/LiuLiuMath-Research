@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.10 (2026-12-25 published preprint)
+
+- Linked the published [ATG preprint 2612.07845v1](https://hexagonmath.org/2612.07845v1), verified official PDF and source identity, and added its canonical paper page and citation records. The pinned manuscript and Lean verification source remain unchanged. There are now 22 Hexagon preprint records; ordinary Lean checking passed and independent closure replay remains two of six.
+
 ## Catalog v0.5.9 (2026-12-25 repository manuscript)
 
 - Added [Exact Catalysis and Galois Orbits in Arithmetic Tensor Geometry](works/arithmetic-tensor-geometry-exact-catalysis-galois-orbits/README.md), fixed English mathematical manuscript with 688-source Lean 4.36.0 proof bundle and exact paper correspondence. Ordinary Lean checking passed; two of six independent proof-closure replays accepted, four outstanding. The separate external preprint identifier is not yet assigned.

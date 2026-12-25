@@ -34,7 +34,7 @@
     "equivariant matching",
     "Smith normal form"
   ],
-  "hexagon_id": null,
+  "hexagon_id": "2612.07845",
   "doi": null,
   "proof_state": "lean-formalized",
   "independent_replay_passed": 2,
@@ -44,5 +44,13 @@
     "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/58abe6b1954315a8ca54c1eb1e2b2f4137381b41/works/arithmetic-tensor-geometry-exact-catalysis-galois-orbits/verification/ATGFinalAll.lean",
     "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/58abe6b1954315a8ca54c1eb1e2b2f4137381b41/works/arithmetic-tensor-geometry-exact-catalysis-galois-orbits/verification/README.md"
   },
-  "citekey": "LiuLiuATGExactCatalysis2026"
+  "citekey": "LiuLiu261207845",
+  "hexagon_version": 1,
+  "hexagon_record_url": "https://hexagonmath.org/2612.07845v1",
+  "hexagon_published_at": "2026-12-25T16:23:58.086Z",
+  "hexagon_publication_date": "2026-12-25",
+  "published_pdf_url": "https://hexagonmath.org/pdf/2612.07845v1",
+  "published_pdf_sha256": "bd1ed0ceb6c38df02af9fa766cd81eaf49e3a2accf57c224ea853cdf6d5febdb",
+  "published_pdf_bytes": 383778,
+  "canonical_article_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.07845/"
 }

@@ -899,6 +899,45 @@
       },
       "companion_links": [],
       "scope_note": "Sharpness is proved for the fixed label sequence only; no global minimum for five-element integer alphabets is asserted."
+    },
+    {
+      "id": "hexagon:2612.07845v1",
+      "hexagon_id": "2612.07845",
+      "version": 1,
+      "slug": "arithmetic-tensor-geometry-exact-catalysis-galois-orbits",
+      "citekey": "LiuLiu261207845",
+      "title": "Exact Catalysis and Galois Orbits in Arithmetic Tensor Geometry",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-25",
+      "published_at": "2026-12-25T16:23:58.086Z",
+      "abstract": "Let $E$ be a number field of degree $d\\ge2$ with normal closure $M$ and put $G=\\operatorname{Gal}(M/\\mathbb{Q})$.\nIn $E$ let $R$ be an order with multiplication tensor $A$. Scaling the output by $\\alpha\\in R$ gives $C_\\alpha$, where $m=N_{E/\\mathbb{Q}}(\\alpha)>0$.\nWe study exact conversion of one copy of $A^{\\oplus(d-1)}\\oplus mA$ into $C_\\alpha^{\\oplus d}$. Each of the three maps has denominator dividing $D$, and the catalyst must be returned entry by entry.\n\nFix a splitting denominator $H$ as in (1.5). A conversion induces one equivariant matching that satisfies the closed-walk inequalities simultaneously at all finite places away from $H$. Under the hypotheses of Theorem 2.1, integer potentials give an integral realization.\nSuppose that at a good prime $p\\nmid H$ exactly one embedding gives $\\alpha$ positive valuation and $v_p(m)>3v_p(D)$. Among the Galois orbits of primitive summands of the catalyst over $M$, at least one is free. Each effective auxiliary dimension is therefore at least $|G|=[M:\\mathbb{Q}]$. Equality at one site forces the rational center to be isomorphic to $M$.\nIf also $(m,H)=1$, $H\\mid D$ and conversion is feasible, a witness attaining this bound at one site exists exactly when $G$ contains a $d$-cycle on the embeddings.\nUnder these same assumptions, if there is no such cycle, the minimum width is $3|G|/2$ or at least $2|G|$. The former occurs exactly when $d$ is even and the action admits a regular subgroup of type $\\mathrm{C}_2\\times \\mathrm{C}_{d/2}$.\n\nIn the notation of (1.7), assume $(m,H)=1$, $HU\\mid D$, $W>1$, concentration at every $p\\mid W$, and a $d$-cycle. One witness of minimum format then attains the bounds on every determinantal divisor.\nIn Section 6 one $\\beta$ defines $s$ tasks. Assume the cycle, coprimality and spacing hypotheses there and concentration at every $p\\mid t$, where $t=N_{E/\\mathbb{Q}}(\\beta)>1$. The minimum width is $|G|$ for each task and $|G|d^{s-1}$ for a shared catalyst.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.07845v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.07845v1",
+      "pdf_sha256": "bd1ed0ceb6c38df02af9fa766cd81eaf49e3a2accf57c224ea853cdf6d5febdb",
+      "pdf_bytes": 383778,
+      "pdf_pages": 30,
+      "doi": null,
+      "catalog_claim": "Under the stated arithmetic hypotheses, simultaneous Galois-equivariant matching characterizes exact catalytic conversion; free primitive-summand orbits govern width bounds and sharp cyclic and two-orbit cases, including determinant and shared-catalyst costs.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/58abe6b1954315a8ca54c1eb1e2b2f4137381b41/works/arithmetic-tensor-geometry-exact-catalysis-galois-orbits/paper/main.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/58abe6b1954315a8ca54c1eb1e2b2f4137381b41/works/arithmetic-tensor-geometry-exact-catalysis-galois-orbits/verification/ATGFinalAll.lean",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/58abe6b1954315a8ca54c1eb1e2b2f4137381b41/works/arithmetic-tensor-geometry-exact-catalysis-galois-orbits/verification/README.md"
+      },
+      "companion_links": [],
+      "scope_note": "Ordinary Lean 4.36.0 verification passed; two of six independent same-export proof-closure replays accepted and four remain outstanding. Hexagon dissemination is not peer review."
     }
   ]
 }

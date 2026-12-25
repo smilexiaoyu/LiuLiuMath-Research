@@ -9,6 +9,6 @@ Exact catalytic tensor conversion over number-field orders is governed by simult
 - [Formal verification](verification/README.md), and [complete 688-file Lean source (two archive parts)](verification/README.md).
 - [Exact paper correspondence](verification/PAPER-LEAN-58.tsv); [verification status](verification/verification-status.json).
 
-An ordinary Lean 4.36.0 import verification and standard-three-axiom audit passed; two independent same-export replays passed and four remain outstanding (one technical stack abort). No independent reviewer endorsement or publication at an external archive is implied. Preprint-deposit link will be updated only after the archive assigns it.
+An ordinary Lean 4.36.0 import verification and standard-three-axiom audit passed; two independent same-export replays passed and four remain outstanding (one technical stack abort). Published as [Hexagon 2612.07845v1](https://hexagonmath.org/2612.07845v1) on 2026-12-25 (UTC); [official PDF](https://hexagonmath.org/pdf/2612.07845v1). Dissemination is not independent peer review.
 
 Mathematical text: CC BY 4.0. Lean code: Apache-2.0.

@@ -1,5 +1,5 @@
 {
-  "id": "LiuLiuATGExactCatalysis2026",
+  "id": "LiuLiu261207845",
   "type": "article",
   "title": "Exact Catalysis and Galois Orbits in Arithmetic Tensor Geometry",
   "author": [
@@ -21,8 +21,10 @@
       ]
     ]
   },
-  "genre": "Repository manuscript",
-  "archive": "LiuLiuMath Research",
-  "URL": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-exact-catalysis-galois-orbits/",
+  "genre": "Preprint",
+  "archive": "Hexagon",
+  "archive_location": "hexagon:2612.07845v1",
+  "version": "1",
+  "URL": "https://hexagonmath.org/2612.07845v1",
   "language": "en"
 }

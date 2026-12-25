@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.9",
+  "catalog_version": "0.5.10",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-exact-catalysis-galois-orbits",
@@ -27,7 +27,8 @@
       "evidence_label": {
         "en": "Lean 4.36.0; ordinary checks passed, two of six independent replays accepted",
         "zh": "Lean 4.36.0；普通验证通过，独立六核中两路通过"
-      }
+      },
+      "hexagon_preprint": "2612.07845v1"
     },
     {
       "id": "five-integers-additive-square-free-diameter-124",
