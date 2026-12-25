@@ -1,0 +1,88 @@
+{
+  "lean": "leanprover/lean4:v4.36.0",
+  "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "leanMacSha256": "a4c5d3dfc1672faf014e59bd17724035259ff0d22a4ffbdf5a75e142f564817e",
+  "packages": {
+    "plausible": {
+      "rev": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+      "repo": "https://github.com/leanprover-community/plausible",
+      "blobs": {
+        "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154",
+        "lakefile.toml": "cd53ec7948ae135e2fc0a3180e3b8c09bfc63b70",
+        "lake-manifest.json": "7cbf64a0846c63a0bb6fc001a4bd0f4ac04c2251"
+      }
+    },
+    "LeanSearchClient": {
+      "rev": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+      "repo": "https://github.com/leanprover-community/LeanSearchClient",
+      "blobs": {
+        "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154",
+        "lakefile.toml": "ad1d0ac11df8f2f383366c2cc8dfc7581520be7c",
+        "lake-manifest.json": "d35842e496c7454fa8d74bef7aec17e8677d56dc"
+      }
+    },
+    "importGraph": {
+      "rev": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+      "repo": "https://github.com/leanprover-community/import-graph",
+      "blobs": {
+        "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154",
+        "lakefile.toml": "0c51b911f18e011a004b830ba1f26b2152dfbd8b",
+        "lake-manifest.json": "41c26e83931fc5e91a13e4d595ccbf104fef4dbb"
+      }
+    },
+    "proofwidgets": {
+      "rev": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+      "repo": "https://github.com/leanprover-community/ProofWidgets4",
+      "blobs": {
+        "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154",
+        "lakefile.lean": "4a194a8cd3c5bd44d32e4352fa0b072e82efe181",
+        "lake-manifest.json": "f3d250716b1ffb8430acbd64b642e0307671061d"
+      }
+    },
+    "aesop": {
+      "rev": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+      "repo": "https://github.com/leanprover-community/aesop",
+      "blobs": {
+        "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154",
+        "lakefile.toml": "4d9a1dc487f52779ee80b7c274eb88f136e908e9",
+        "lake-manifest.json": "3ff0deb6c3e348e059892acfd46d85bfd385b03a"
+      }
+    },
+    "Qq": {
+      "rev": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+      "repo": "https://github.com/leanprover-community/quote4",
+      "blobs": {
+        "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154",
+        "lakefile.toml": "1814352b329fd3ccaed8bf4b9e1bb778771edb63",
+        "lake-manifest.json": "4b43f7ccc9dab593f2f4a9a50d02ac2303f3b03a"
+      }
+    },
+    "batteries": {
+      "rev": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "repo": "https://github.com/leanprover-community/batteries",
+      "blobs": {
+        "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154",
+        "lakefile.toml": "18abb8a007ca335e88775a0ea996f324ef8f9940",
+        "lake-manifest.json": "60712393038aab858602073f47facfda8829537b"
+      }
+    },
+    "Cli": {
+      "rev": "50810f72af7618bee62fe9800dc26e806c188703",
+      "repo": "https://github.com/leanprover/lean4-cli",
+      "blobs": {
+        "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154",
+        "lakefile.toml": "0fe8cbfe7a383355b12a3b5d5b5d4ec60a08a473",
+        "lake-manifest.json": "72ac2ef9796f9a1b55a00ea6dd0edcb1dcac8198"
+      }
+    },
+    "mathlib": {
+      "rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "repo": "https://github.com/leanprover-community/mathlib4",
+      "blobs": {
+        "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154",
+        "lakefile.lean": "627970913747f65a32e28feb5400212dae25af59",
+        "lake-manifest.json": "cfae335763cd8a978c9ea420c6c3998abf70acab"
+      }
+    }
+  }
+}
