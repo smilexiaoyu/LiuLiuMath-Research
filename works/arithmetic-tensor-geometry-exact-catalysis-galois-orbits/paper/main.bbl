@@ -1,0 +1,125 @@
+\begin{thebibliography}{18}
+\bibitem{milne2020}
+James~S. Milne.
+\newblock Algebraic number theory, 2020.
+\newblock \url{https://www.jmilne.org/math/CourseNotes/ANT.pdf}.
+\newblock Version 3.08, July 19, 2020.
+
+\bibitem{strassen}
+Volker Strassen.
+\newblock The asymptotic spectrum of tensors.
+\newblock \emph{Journal f{\"u}r die reine und angewandte Mathematik},
+  384:\penalty0 102--152, 1988.
+\newblock \doi{10.1515/crll.1988.384.102}.
+
+\bibitem{openaiATG2026}
+{OpenAI}.
+\newblock Arithmetic tensor geometry.
+\newblock OpenAI Math Release preprint, 2026.
+\newblock \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf}{Original release (PDF)}.
+\newblock December 11 edition.
+
+\bibitem{adelic}
+{OpenAI}.
+\newblock Simultaneous adelic comparison and arithmetic tensor geometry.
+\newblock OpenAI Math Release preprint, 2026.
+\newblock \href{https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf}{Original release (PDF)}.
+\newblock December 14 edition.
+
+\bibitem{jp}
+Daniel Jonathan and Martin~B. Plenio.
+\newblock Entanglement-assisted local manipulation of pure quantum states.
+\newblock \emph{Physical Review Letters}, 83:\penalty0 3566--3569, 1999.
+\newblock \doi{10.1103/PhysRevLett.83.3566}.
+
+\bibitem{chen}
+Lin Chen, Eric Chitambar, Runyao Duan, Zhengfeng Ji, and Andreas Winter.
+\newblock Tensor rank and stochastic entanglement catalysis for multipartite
+  pure states.
+\newblock \emph{Physical Review Letters}, 105:\penalty0 200501, 2010.
+\newblock \doi{10.1103/PhysRevLett.105.200501}.
+
+\bibitem{fritz2017}
+Tobias Fritz.
+\newblock Resource convertibility and ordered commutative monoids.
+\newblock \emph{Mathematical Structures in Computer Science}, 27\penalty0
+  (6):\penalty0 850--938, 2017.
+\newblock \doi{10.1017/S0960129515000444}.
+
+\bibitem{daftuar}
+Sumit Daftuar and Matthew Klimesh.
+\newblock Mathematical structure of entanglement catalysis.
+\newblock \emph{Physical Review A}, 64:\penalty0 042314, 2001.
+\newblock \doi{10.1103/PhysRevA.64.042314}.
+
+\bibitem{fritz2024}
+Tobias Fritz.
+\newblock Characterizing the asymptotic and catalytic stochastic orders on
+  topological abelian groups.
+\newblock \emph{Bernoulli}, 30\penalty0 (4):\penalty0 2932--2954, 2024.
+\newblock \doi{10.3150/23-BEJ1700}.
+
+\bibitem{diao}
+ZiBo Diao.
+\newblock The tensor spectrum of stabilizer states and the failure of
+  cancellation.
+\newblock Hexagon preprint 2612.01744v1, 2026.
+\newblock \href{https://hexagonmath.org/pdf/2612.01744v1\#page=8}{PDF, p.~8}.
+
+\bibitem{bhargava}
+Manjul Bhargava.
+\newblock Higher composition laws {I}: {A} new view on {Gauss} composition, and
+  quadratic generalizations.
+\newblock \emph{Annals of Mathematics}, 159\penalty0 (1):\penalty0 217--250,
+  2004.
+\newblock \doi{10.4007/annals.2004.159.217}.
+
+\bibitem{alasmari}
+Fahad Alasmari.
+\newblock Arithmetic tensor geometry: {A} sharp local--global principle for
+  integral restrictions of diagonal tensors.
+\newblock Hexagon preprint 2612.04054v1, 2026.
+\newblock \href{https://hexagonmath.org/pdf/2612.04054v1\#page=2}{PDF, p.~2}.
+
+\bibitem{centers2023}
+Hua-Lin Huang, Huajun Lu, Yu~Ye, and Chi Zhang.
+\newblock Centers of multilinear forms and applications.
+\newblock \emph{Linear Algebra and its Applications}, 673:\penalty0 160--176,
+  2023.
+\newblock \doi{10.1016/j.laa.2023.05.012}.
+
+\bibitem{clrs}
+Thomas~H. Cormen, Charles~E. Leiserson, Ronald~L. Rivest, and Clifford Stein.
+\newblock \emph{Introduction to Algorithms}.
+\newblock MIT Press, Cambridge, MA, third edition, 2009.
+\newblock \href{https://mitpress.mit.edu/9780262033848/introduction-to-algorithms/}{ISBN 9780262033848}.
+
+\bibitem{stacks}
+{The Stacks Project Authors}.
+\newblock Schemes {\'e}tale over a point, {Lemma} 58.2.2.
+\newblock The Stacks Project, Tag 03QR, 2026.
+\newblock \url{https://stacks.math.columbia.edu/tag/03QR}.
+\newblock Accessed 25 December 2026.
+
+\bibitem{idempotents}
+{The Stacks Project Authors}.
+\newblock Locally nilpotent ideals, {Lemma} 10.32.6.
+\newblock The Stacks Project, Tag 00J9, 2026.
+\newblock \url{https://stacks.math.columbia.edu/tag/00J9}.
+\newblock Accessed 25 December 2026.
+
+\bibitem{zariskiidempotents}
+{The Stacks Project Authors}.
+\newblock Zariski pairs, {Lemma} 15.10.2.
+\newblock The Stacks Project, Tag 09XF, 2026.
+\newblock \url{https://stacks.math.columbia.edu/tag/09XF}.
+\newblock Accessed 25 December 2026.
+
+\bibitem{stanley2016}
+Richard~P. Stanley.
+\newblock {Smith} normal form in combinatorics.
+\newblock \emph{Journal of Combinatorial Theory, Series A}, 144:\penalty0
+  476--495, 2016.
+\newblock \doi{10.1016/j.jcta.2016.06.013}.
+
+\end{thebibliography}

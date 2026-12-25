@@ -1,0 +1,161 @@
+\section{Shared exact catalysis and orbit multiplicities}\label{s:common}
+
+Throughout this section suppose $G$ acts on $\om$ with a $d$-cycle $h$. As in \sect{s:cost} write $n=|G|$ and $f=n/d=[M:E]$. Take $\beta\in R$ with $t=N_{E/\Q}\beta>1$ and $(t,H)=1$. Assume that at every $p\mid t$ the valuations of $\beta$ are concentrated.
+Use this same $\beta$ for all tasks. Given $s\ge1$ and positive integers $k_1,\ldots,k_s$, let task $j$ be the conversion in \eqref{eq:family} with
+\begin{equation}\label{eq:numbered-display-common-01}
+       \alpha_j=\beta^{3dk_j},\qquad m_j=t^{3dk_j},\qquad
+       D_j=H t^{(d-1)k_j}.
+\end{equation}
+The tasks are executed separately. Each may use its own site maps, but all must return the same $K$. Write $\mu_{\mathrm{com}}$ for the minimum of $\max_i n_i$ over shared witnesses. For each task $U_j=t^{(d-1)k_j}$ and $W_j=t^{3k_j}$. Thus by \thref{t:cost} the separate minimum is $n$.
+
+Every order contains infinitely many such $\beta$. Choose a generator of $E$, say $\theta\in R$. Let $l$ range over positive common multiples of $H$ and the nonzero integers $|N_{M/\Q}(\tau\theta-\nu\theta)|$ for $\tau\ne\nu$, and take $\beta=(1+l\theta)^2$.
+A prime ideal containing both $\tau\beta,\nu\beta$ would exclude $l$ but contain $\tau\theta-\nu\theta$, hence its norm, which divides $l$. This is impossible. The norm $N_{E/\Q}(1+l\theta)$ is one modulo $l$ and its square tends to infinity with $l$, as required.
+
+\subsection{Exact cost for separated weights}
+
+\begin{thm}[Common width, determinantal divisors and height]\label{t:joint}
+Under the standing assumptions of this section, suppose
+\begin{equation}\label{eq:spacing}
+            k_j>(d-1)\sum_{i<j}k_i\qquad(2\le j\le s).
+\end{equation}
+Then each shared witness has effective dimension at least $N=fd^s=nd^{s-1}$ at every site, and $\mu_{\mathrm{com}}=N$.
+List all the integer digit sums $\sum_j u_j k_j$ with $0\le u_j<d$ in increasing order as $0=w_0<\cdots<w_{d^s-1}=L$, where $L=(d-1)\sum_j k_j$. Put
+\begin{equation}\label{eq:numbered-display-common-02}
+       P_f(r)=\sum_{v=0}^{r-1} w_{\lfloor v/f\rfloor}\qquad (0\le r\le N).
+\end{equation}
+All determinantal divisors in the following bounds are positive. The divisibility holds for every $N\times N\times N$ shared witness. The height minimum is taken over shared witnesses of this same format.
+\begin{equation}\label{eq:jointcost}
+ \begin{aligned}
+     t^{3P_f(r)}&\mid\Delta_{i,r}(K)
+                   &&(1\le i\le3,\ 1\le r\le N),\\
+     \frac{t^{3L/2}}{\sqrt N}&\le \min_K\|K\|_\infty\le B_M\,t^{3L/2}.
+ \end{aligned}
+\end{equation}
+There is one shared witness meeting the height upper bound and attaining equality in every determinantal bound. At each site its Smith invariant factors are $t^{3w_0},\ldots,t^{3w_{d^s-1}}$, each repeated $f$ times.
+The constant $B_M$ depends only on the normal closure and is independent of the number of tasks. In particular, if $k_j=d^{j-1}$, then $w_u=u$, $L=d^s-1$ and $P_f(r)=L_f(r)$, using the sum in \eqref{eq:repeated-profile} to extend $L_f$ to $r=N$.
+\end{thm}
+
+\begin{proof}
+\emph{A common maximizing set.}
+Let $S$ be the primitive summands of a shared witness. Fix $p\mid t$ and $\PP\mid p$ and write $a=3v_p(t)$. Task $j$ has deficit $ak_j$ and norm valuation $dak_j$. All tasks have the same embedding of positive valuation $\tau_*$. Put $J=G_{\tau_*}$, so $|J|=f$.
+In each task fix the heavy source embedding $\tau_*$ and denote the successor and target embedding by $T_j,\ell_j$. Both maps are $J$-equivariant. The action of $J$ on $S$ is free.
+Indeed, if $u\in J$ fixes a state, iterate any $T_j$ from that state. Every state and label visited is fixed by $u$. The eventual cycle uses every label, since otherwise some row of \eqref{eq:rows} would increase around it. Hence $u$ fixes $\om$ pointwise and $u=1$.
+
+All tasks use the same valuation rows $c_g$. Put
+\begin{equation}\label{eq:numbered-display-common-03}
+        B(z)=\sum_{g\in G}c_g(z),\qquad
+        x(z)=\frac1f\sum_{u\in J}c_u(z).
+\end{equation}
+Since $c_g(vz)=c_{gv}(z)$, the function $B$ is constant on $G$-orbits and $x$ on $J$-orbits. On each edge exactly $f$ rows satisfy $g\ell_j(z)=\tau_*$. Thus the lower bounds for the increments in \eqref{eq:rows} sum to $n ak_j-fdak_j=0$.
+Hence $B(T_jz)\ge B(z)$. The function $B$ has a nonempty maximizing set $S_0$, stable under $G$ and all $T_j$. On this set the nonnegative slacks of the rows sum to zero at each step. Thus every row is tight. For $u\in J$, the condition $u\ell_j(z)=\tau_*$ is equivalent to $\ell_j(z)=\tau_*$, so
+\begin{equation}\label{eq:jump}
+  x(T_jz)-x(z)=
+   \begin{cases}
+      ak_j,&\ell_j(z)\ne\tau_*,\\
+      -(d-1)ak_j,&\ell_j(z)=\tau_* .
+   \end{cases}
+   \qquad(z\in S_0).
+\end{equation}
+
+\emph{Digit sums and stabilizer orbits.}
+Let $x_0=\min_{z\in S_0}x(z)$. Starting at a minimizer we can reach, using only positive increments, all values
+\begin{equation}\label{eq:digits}
+         x_0+a\sum_{j=1}^s u_jk_j,\qquad u_j\in\{0,\ldots,d-1\}.
+\end{equation}
+Indeed, once the first $j-1$ digits have been chosen, write $u=\sum_{i<j}u_i k_i$. By $k_1>0$ and \eqref{eq:spacing} we have $u<k_j$.
+Starting there, follow $T_j$. After $q$ consecutive increases with $0\le q\le d-2$, a negative increment would take $x$ down to $x_0+a(u+(q-d+1)k_j)<x_0$. Hence the first $d-1$ steps must be increases, and we can choose any digit in position $j$. The highest position at which two digit strings differ has weight greater than all possible cancellation by lower digits, so the sums are distinct.
+Each value occupies at least one $J$-orbit, of size $f$. This counts states under the embedding stabilizer. A full Galois orbit can contain several such $J$-orbits. Thus
+\begin{equation}\label{eq:numbered-display-common-04}
+                    s_i(K)\ge |S|\ge |S_0|\ge fd^s .
+\end{equation}
+
+\emph{Content of a whole group.}
+In format $N\times N\times N$ we have $S_0=S$. Each primitive summand is pure, and each value $x_0+aw$ corresponds to just one $J$-orbit $A_w$. For each digit sum $w$ put
+\begin{equation}\label{eq:numbered-display-common-05}
+  Z_w=\sum_{z\in A_w} K_z,\qquad
+  b(w)=\min_{u,v,l}\ord_\PP((Z_w)_{uvl}).
+\end{equation}
+By the primitive direct sum, each $Z_w$ is nonzero with flattening ranks at most $f$. Here $x$ identifies the orbit only. The valuation $b(w)$ already accounts for any cancellation in the sum.
+For any positive step in the construction of \eqref{eq:digits}, say $w\to w+k_j$, the map $T_j$ carries $A_w$ equivariantly into $A_{w+k_j}$. Its image is the entire target orbit and both orbits have $f$ points, so the restriction is bijective. The source embedding is fixed at $\tau_*$ and every target embedding in the group differs from $\tau_*$.
+
+As in \eqref{eq:group-block}, apply the three site maps to $m_j Z_w$ in the source. Read the coordinates of each target block for embeddings $\nu\ne\tau_*$, multiply the respective outputs by the local units $\nu(\alpha_j)^{-1}$ and sum. By the bijection the result is exactly $D_j^3Z_{w+k_j}$. Since $p\nmid H$, the prime $p$ is unramified in $M$ and the split blocks are integral at $\PP$. Comparing contents gives
+\begin{equation}\label{eq:numbered-display-common-06}
+       b(w+k_j)\ge b(w)+ak_j,\qquad b(w)\ge b(0)+aw .
+\end{equation}
+The second inequality follows by summing along a path of positive increments. Thus $Z_0$ alone has the lowest valuation. Where it attains $b(0)$ the other groups cannot cancel it. Integrality of $K=\sum_w Z_w$ yields $b(0)\ge0$.
+
+Expand a minor of order $r$ in columns by groups. Terms taking more than $f$ columns from one group vanish. The others have valuation at least $a P_f(r)$. Running through $p\mid t$ gives the divisibility in \eqref{eq:jointcost}.
+Full row rank makes the determinantal divisors positive. Complementing each digit to $d-1-u_j$ sends $w$ to $L-w$, so $P_f(N)=NL/2$. Hadamard's inequality on any nonzero full-row minor gives $t^{3NL/2}\le N^{N/2}\|K\|_\infty^N$, proving the height lower bound.
+
+\emph{A shared matching construction.}
+Using all left cosets of $\langle h\rangle$, take
+\begin{equation}\label{eq:numbered-display-common-07}
+  S=\coprod_{C\in G/\langle h\rangle} C^s
+   =\{(g,gh^{b_2},\ldots,gh^{b_s}):g\in G,\ b_j\in\Z/d\Z\}.
+\end{equation}
+The diagonal left action of $G$ is free. Fixing the relative exponents $(b_2,\ldots,b_s)$ gives one Galois orbit. Thus there are $d^{s-1}$ free orbits, each of size $n$, and $|S|=fd^s=N$.
+For task $j$, act on the outer block, the embedding and coordinate $j$ by the matching in \sect{s:cost}. Leave the other coordinates unchanged. A heavy edge right-multiplies only coordinate $j$ by $h$. Ordinary edges fix all coordinates. The matching and its inverse preserve membership in a common left coset, so restriction gives an equivariant bijection.
+
+For $p\mid t$ and $\PP\mid p$ use the potentials of \eqref{eq:steps} for task $j$, denoted by $c^{(j)}_\PP$, with step $ak_j$. Set
+\begin{equation}\label{eq:numbered-display-common-08}
+                 c_\PP(z)=\sum_{j=1}^s c^{(j)}_\PP(z_j).
+\end{equation}
+Use zero elsewhere. The potentials are equivariant. On each edge of task $j$ only term $j$ can change, so all inequalities \eqref{eq:potential} hold simultaneously. The sufficiency proof of \thref{t:matching} supplies a shared witness of width $N$, attaining the lower bound.
+
+\emph{Attaining the determinantal and height bounds.}
+Within each left coset $C$ the coordinates independently traverse an $h$-cycle. Thus on $C^s$ the potential takes each of $aw_0,\ldots,aw_{d^s-1}$ once. Over all states each value occurs $f$ times.
+Each free $G$-orbit $O$ contributes a copy of $M$ with lattices $\OO_M$ and $\Lambda_O$. As in the local calculation of \sect{s:cost} the potential is constant on orbits of the decomposition group $D_\PP$. The corresponding local degree equals the orbit size $|D_\PP|$.
+Hence the local Smith exponents at all three sites count the potentials with multiplicity over all states. This does not require $p$ to split completely in $M$. For $p\nmid t$ the lattices coincide. This gives the claimed determinantal divisors and Smith sequences.
+
+Fix a $G$-orbit $O$. Each coordinate projection maps $O$ bijectively to $G$, so
+\begin{equation}\label{eq:numbered-display-common-09}
+ v_p([\Lambda_O:\OO_M])=\sum_{z\in O}c_\PP(z)
+      =af\binom d2\sum_j k_j=\frac{anL}{2}\qquad(p\mid t).
+\end{equation}
+Thus $[\Lambda_O:\OO_M]=t^{3nL/2}$. Choose bases orbit by orbit using \lemref{l:short}. Each multiplication tensor has height at most $B_M t^{3L/2}$. Concatenating the bases gives their direct sum as the shared tensor, whose height is the largest of the individual heights. This proves the height upper bound in \eqref{eq:jointcost}.
+\end{proof}
+
+In the two cubic fields of \sect{ss:cubic}, take $\beta=3-\theta$ and $k_1=1,k_2=3$.
+Here $t=29$, the valuations are concentrated at $29$, and $3>2\cdot1$ gives \eqref{eq:spacing}.
+The digit sums $u_1+3u_2$ run through $0,\ldots,8$ once each.
+By \thref{t:joint} the separate and shared widths are $n$ and $3n$, respectively. Thus the width rises from three to nine in the cyclic field and from six to eighteen in the nonnormal field.
+
+\subsection{Consecutive weights in quadratic fields}
+
+In a quadratic field there are families of distinct tasks for which the common width grows linearly with the number of tasks. Retain $\beta,t,\alpha_j,D_j$ from the beginning of this section.
+
+\begin{prop}[Common width in a quadratic field]\label{p:jointquad}
+Under the standing assumptions let $d=2$, $1=k_1<\cdots<k_s$ and $k_{j+1}\le2k_j$ for $1\le j<s$. The minimum common width is $N=2k_s$. In format $N\times N\times N$ the bounds \eqref{eq:jointcost} and simultaneous equality in the determinantal bounds still hold,
+now with $w_u=u$ for $0\le u<N$, $P_1(r)=\binom r2$ and $L=N-1$. In particular, for $k_j=j$ the common width is exactly $2s$.
+\end{prop}
+
+\begin{proof}
+Fix $p\mid t$ and again write $a=3v_p(t)$. Before invoking \eqref{eq:spacing} the maximizing-set argument already gave \eqref{eq:jump}, now with increments $\pm a k_j$. Measure offsets from the minimum $x_0$ in units of $a$.
+The first task forces $0,1$. Once $0,\ldots,2k_j-1$ occur, so do $0,\ldots,k_{j+1}-1$. From each of the latter values a negative jump for the next task would go below the minimum. Hence $k_{j+1},\ldots,2k_{j+1}-1$ occur as well. Induction gives $N$ distinct values. In minimum format each occurs once. The preceding induction reaches each new offset by positive steps, so the same argument with the grouped tensors gives the determinantal and height lower bounds.
+
+Put $m_0=k_s$ and take $S=\{0,\ldots,2m_0-1\}$, with the nontrivial automorphism $\sigma$ acting by $\bar z=2m_0-1-z$. Identify $\om=\{1,\sigma\}$. Each $p\mid t$ splits completely. Choose $\PP\mid p$ with $v_\PP(\beta)>0$ and use $a=3v_p(t)$ to set
+\begin{equation}\label{eq:numbered-display-common-10}
+           c_\PP(z)=az,\qquad c_{\sigma\PP}(z)=a\bar z .
+\end{equation}
+Set the other potentials to zero. All tasks use these same equivariant potentials.
+Number the target blocks $0,1$. For $z<m_0$ send the source embeddings $1,\sigma$ respectively to blocks $0,1$. For $z\ge m_0$ interchange the target blocks. For task $k=k_j$ specify the target embedding and state by
+\begin{equation}\label{eq:numbered-display-common-11}
+\begin{array}{c|c|c}
+  &\text{Source state}&(\nu,z')\\ \hline
+ \text{Heavy}&0\le z<m_0&(\sigma,z+k)\\
+ \text{Heavy}&m_0\le z<2m_0&(1,z-k)\\ \hline
+ \text{Ordinary}&0\le z<k&(\sigma,z)\\
+ \text{Ordinary}&k\le z<m_0&(1,z-k)\\
+ \text{Ordinary}&m_0\le z<2m_0-k&(\sigma,z+k)\\
+ \text{Ordinary}&2m_0-k\le z<2m_0&(1,z).
+\end{array}
+\end{equation}
+Conjugating both the source embedding and the state leaves the target block fixed and sends $(\nu,z')$ to $(\sigma\nu,\overline{z'})$. In each target block the states received by embedding $\sigma$ fall into the intervals $[0,k)$, $[k,m_0+k)$ and $[m_0+k,2m_0)$, without repetitions. Symmetry handles embedding $1$, proving equivariant bijectivity. Empty intervals contribute nothing.
+
+At $\PP$ the target weight has valuation $2ak\onet_{\nu=1}$. The heavy source weight $N_{E/\Q}(\alpha_j)$ has valuation $2ak$, and $3v_p(D_j)=ak$. Thus the edge weights for the heavy and ordinary blocks are respectively
+\begin{equation}\label{eq:numbered-display-common-12}
+              ak-2ak\onet_{\nu=1},\qquad -ak-2ak\onet_{\nu=1}.
+\end{equation}
+The heavy potential increments in the lower and upper halves are respectively $ak$ and $-ak$, equal to the edge weights. Ordinary increments are at least $-ak$ and their weights at most $-ak$. Symmetry gives the same conclusion at $\sigma\PP$.
+Even when tasks change at every step of a closed walk, the total weight is bounded above by the total change of the same potential, which is zero. The sufficiency proof of \thref{t:matching} gives a shared witness of width $N$. On each two-point orbit the potentials sum to $a(N-1)$ and over all states they are $0,a,\ldots,(N-1)a$. Choose short bases orbit by orbit and compute the local determinantal divisors as in the last two parts of the proof of \thref{t:joint}.
+\end{proof}

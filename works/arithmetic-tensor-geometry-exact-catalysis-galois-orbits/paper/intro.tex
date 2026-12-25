@@ -1,0 +1,99 @@
+\section{Introduction}\label{s:intro}
+
+Evaluating either of the following polynomials at $3$ gives $29$.
+\begin{equation}\label{eq:numbered-display-intro-01}
+ f_+(x)=x^3+x^2-2x-1,\qquad f_-(x)=x^3+2.
+\end{equation}
+For each polynomial choose a root $\theta$. In the basis $1,\theta,\theta^2$ write $A$ for the multiplication table. Multiplying each output by $\alpha=(3-\theta)^7$ gives $C_\alpha$. We wish to convert the direct sum of $A,A,29^7 A$ into the direct sum of three copies of $C_\alpha$.
+Over the rationals we can correct each output separately. Now require the denominators of all three maps to divide \mbox{$42\cdot29^2$}. We may enlarge each site by an auxiliary space, provided that exactly the same auxiliary tensor occurs on both sides.
+
+The least auxiliary dimension at each site is three for the first polynomial and six for the second. At $29$ both examples have one valuation equal to $7$ and two equal to zero. Why do identical valuation data give different dimensions? The splitting fields have degrees three and six.
+The link is a Galois orbit. At a good prime, concentration and a positive deficit force a free orbit of primitive summands of the catalyst over the splitting field. Each summand uses at least one dimension at each site. \sect{s:examples} gives the two computations.
+
+\subsection{Exact conversion of a single copy}
+
+We write $\N$ for the positive integers and call the three factors of a tensor of order three its \emph{sites}. For a bilinear map $f$, our convention for the coefficient tensor is $f(e_a,e_b)=\sum_c T_{abc}e_c$. Thus the action on $T$ by $(F_1,F_2,F_3)$ represents the bilinear map $F_3f(F_1^{\mathrm T}x,F_2^{\mathrm T}y)$.
+Direct sums use simultaneous blocks at all three sites. The product $\tens$ pairs the indices at each site.
+
+For integer tensors $X,Y$ of the same format and $D\in\N$, call an integer tensor $0\ne K\in\Z^{n_1}\otimes\Z^{n_2}\otimes\Z^{n_3}$ a \emph{catalyst at denominator $D$} if there are three square integer matrices of the appropriate sizes such that
+\begin{equation}\label{eq:exact}
+ (F_1\otimes F_2\otimes F_3)(X\tens K)=D^3(Y\tens K).
+\end{equation}
+The tensor $K$ and the three matrices form a \emph{witness}. Each matrix may mix the original and auxiliary indices. Dividing each $F_i$ by $D$ gives an \emph{exact catalytic conversion}. The same nonzero $K$ is returned entry by entry, and $D$ need only be a common denominator.
+Write $\allD(X,Y)$ for the set of feasible denominators $D$. The \emph{ambient auxiliary dimension} at site $i$ is $n_i$. The width of a witness is $\max_i n_i$. At fixed $D$ the \emph{integer catalyst width} $\mu(D)$ is the minimum over witnesses, with value $\infty$ if none exist.
+Thus $\mu(D)=1$ exactly when no catalyst is needed, since in dimension one we may cancel the nonzero integer $K$. Let $s_i(K)$ be the rational rank of the flattening at site $i$, called the \emph{effective dimension}. We have $s_i(K)\le n_i$ and shall give lower bounds separately at each site.
+For \emph{shared exact catalysis}, one chooses a single nonzero integer $K$ for all tasks. For each task there must exist a triple of matrices satisfying \eqref{eq:exact} with its own data.
+
+Let $E$ be a number field of degree $d\ge2$ and let $R\subset E$ be an order, that is, a subring containing $1$ whose additive group is a full lattice in $E$ (a free $\Z$-module of rank $d$ spanning $E$ over $\Q$). It need not be the ring of integers of $E$. Choose a basis of $R$ over $\Z$ of the form $b_1=1,b_2,\ldots,b_d$. This is possible since $R\cap\Q=\Z$.
+For $a\in R$ let $C_a$ denote the coefficient tensor of $R\times R\to R,\ (x,y)\mapsto axy$ and put $A=C_1$. Our general problem concerns two direct sums with equally many summands,
+\begin{equation}\label{eq:general}
+ T(x)=\bigoplus_{j\in B} C_{x_j},\qquad T(y)=\bigoplus_{k\in B} C_{y_k},
+ \qquad x_j,y_k\in R\setminus\{0\},
+\end{equation}
+where $B$ is a nonempty finite set. We study in detail the pair
+\begin{equation}\label{eq:family}
+ X=A^{\oplus(d-1)}\oplus mA,\qquad
+ Y=C_\alpha^{\oplus d},\qquad 0\ne\alpha\in R,\quad m=\absnorm(\alpha)>0 .
+\end{equation}
+Here we require the ordinary field norm to be positive. Call the designated $mA$ summand the \emph{heavy block} and the others \emph{ordinary blocks}. The order of the summands is immaterial. We distinguish the cyclic group $\mathrm{C}_r$ of order $r$ from the weighted tensor $C_a$.
+
+\subsection{A denominator for splitting}
+
+Fix the normal closure $M$ and put $G=\Gal(M/\Q)$ and $\om=\Hom_\Q(E,M)$. The action of $G$ on the embedding set $\om$ by left composition is transitive and faithful, since the images of the embeddings generate $M$. We write $\OO_M$ for the ring of integers of $M$ and $G_z$ for the stabilizer of a point $z$ in any $G$-set. Set $P=(\tau(b_a))_{\tau,a}$ and choose a positive integer $H$ with
+\begin{equation}\label{eq:H}
+                       HP^{-1}\in\operatorname{Mat}_d(\OO_M).
+\end{equation}
+We call $H$ a \emph{splitting denominator}. For the trace-dual basis $b^a$ we have $(P^{-1})_{a\tau}=\tau(b^a)$. The adjugate of the trace matrix shows that \eqref{eq:H} holds with $H=|\disc R|$.
+Conversely, $(\det P)^2=\disc R$ shows that every prime dividing the discriminant divides $H$. For background on valuations and trace duality see \cite{milne2020}. For our chosen splitting denominator a prime is \emph{good} if $p\nmid H$. Such a prime is unramified in $M$ by the inertia argument in \sect{s:cost}. Complete splitting is unnecessary.
+
+In $M$, for a rational prime $p$ and a prime ideal $\PP$ above it, normalize $v=v_\PP$ by $v(p)=1$. For \eqref{eq:family} we have
+\begin{equation}\label{eq:numbered-display-intro-02}
+ \sum_{\tau\in\om}v(\tau\alpha)=v_p(m)=e_p,\qquad
+ \delta_p=e_p-3v_p(D).
+\end{equation}
+If $e_p>0$ and just one summand is nonzero, we say that the valuations are \emph{concentrated} at $p$. Changing $\PP$ merely permutes these values. We call $\delta_p$ the \emph{deficit}. When it is positive, the direct correction that multiplies the heavy output by $D^3\alpha/m$ may fail to be integral. Put
+\begin{equation}\label{eq:UV}
+ U=\prod_{p\mid m}p^{\lceil(d-1)e_p/(3d)\rceil},\qquad
+ V=\prod_{p\mid m}p^{\lceil e_p/3\rceil},\qquad W=\frac{m}{\gcd(m,D^3)} .
+\end{equation}
+The prime factorization of $W$ records precisely the positive deficits. If $V\mid D$, the direct correction always works.
+
+\begin{thm}[Denominators, normal closure and minimum width]\label{t:main}
+For \eqref{eq:family} assume $(m,H)=1$. Every feasible denominator is divisible by $U$, and
+\begin{equation}\label{eq:slice}
+      \allD(X,Y)\cap H\N=HU\N .
+\end{equation}
+Now suppose $HU\mid D$. Then $\mu(D)\le d|G|$. Suppose further that the valuations are concentrated at some $p\mid W$. Write $n=|G|=[M:\Q]$. Every witness satisfies $s_i(K)\ge n$ at each site. The minimum width is governed by the following alternatives.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item If $G$ acts on $\om$ with a $d$-cycle, then $\mu(D)=n$.
+\item Suppose $d$ is even and $G$ has no $d$-cycle. If its action on $\om$ admits a regular subgroup isomorphic to $\mathrm{C}_2\times \mathrm{C}_{d/2}$, then $\mu(D)=3n/2$. In this case $4\mid d$.
+\item In all remaining cases $\mu(D)\ge 2n$. If some element acts on $\om$ as two cycles of equal length, then $\mu(D)=2n$.
+\end{enumerate}
+An action is free if every point stabilizer is trivial. It is regular if it is free and transitive. In particular, $\mu(D)=d$ if and only if $E/\Q$ is cyclic. The minimum for a cubic field is $3$ or $6$ according as the field is normal or nonnormal.
+\end{thm}
+
+For the natural action of $\mathfrak S_d$ the minimum is $d!$. In its natural action $\mathfrak A_4$ contains a regular Klein four group, giving width $18$.
+In $\mathfrak A_6$ a six-cycle would be odd, and a regular subgroup of type $\mathrm{C}_2\times \mathrm{C}_3$ would contain a six-cycle. Since $(123)(456)$ is even, case (iii) gives width $720$. All three examples assume the denominator and concentration hypotheses of the theorem. \corref{c:small} covers every prime degree and twice every prime degree.
+
+\subsection{The mechanism and further results}
+
+Over $M$ the primitive idempotents of the common center of $K$ index its primitive summands $K_z$. Write $S$ for this index set. The Galois group acts both on the embeddings $\om$ and on the summands $S$. The latter can have several orbits. For a set $Z$ of orbit representatives, $gG_z\mapsto gz$ gives $S\simeq\coprod_{z\in Z}G/G_z$, so $|S|=\sum_{z\in Z}[G:G_z]$. Each conversion gives labeled directed edges between these summands. Every edge satisfies a difference inequality in every valuation row above a good prime.
+Fix a prime ideal above a good prime with concentration and a positive deficit. Along each heavy edge whose target embedding differs from the unique embedding of positive valuation, the corresponding potential strictly increases. An ordinary edge may be a loop.
+At a summand maximizing the potential, the outgoing heavy edges must therefore choose the same target embedding for every source embedding. Equivariance and a drift estimate along closed walks then force the stabilizer of this summand to fix every embedding. Its stabilizer is therefore trivial. This single Galois orbit contributes $|G|$ summands to $S$, and hence at least $|G|$ dimensions at each site.
+
+\sect{s:matching} proves an equivariant matching criterion for direct sums of equal length. For sufficiency, the absence of positive closed walks gives integer potentials. Clearing denominators in the inverse evaluation matrix then lets us restrict rational maps to lattices.
+In \sect{s:rigidity} we show under these local hypotheses that if one free orbit exhausts $S$, the action on $\om$ contains a $d$-cycle. In the absence of such a cycle, a cycle in the graph of Galois orbits forces $|S|\ge3|G|/2$. \sect{s:den} completes the proof of \thref{t:main} and uses descent of idempotents in integral centers over local rings to determine all denominators under additional hypotheses.
+\sect{s:cost} treats case (i) with concentration at every positive deficit, deriving divisibility bounds in all orders and the order of growth of the height.
+\sect{s:common} shows that for tasks from one $\beta$ the minimum common width is $[M:\Q]d^{s-1}$ under the hypotheses there, including strict separation of the weights. For instance, two nonnormal cubic tasks requiring width six separately require width eighteen together. \sect{s:examples} gives explicit witnesses in cubic and quartic fields.
+
+\subsection{Related work}
+
+Strassen's asymptotic spectrum treats tensor restriction together with direct sum and tensor product \cite{strassen}.
+The preprint on arithmetic tensor geometry (ATG) studies asymptotic conversion costs with two kinds of error \cite{openaiATG2026}. The simultaneous adelic comparison theorem gives a uniform comparison at the finite places \cite{adelic}. Here the three maps are integral after scaling, the source and target each occur once, and the error is zero. We track the common denominator and the size of the auxiliary tensor returned entry by entry.
+
+Catalytic conversion has been studied in entanglement theory and in ordered commutative monoids \cite{jp,chen,fritz2017}. In the majorization model for bipartite pure states, Daftuar and Klimesh showed that there is in general no uniform bound on catalyst dimension \cite{daftuar}.
+Fritz compared powers and catalysts for stochastic orders \cite{fritz2024}. For pure stabilizer states in the given group bases, Diao gives a fixed three-register circuit of party-local Clifford operations that returns a copy of the state as catalyst \cite[Thm.~3.1]{diao}. Our width problem fixes the denominator and requires an integer catalyst. We ask which constraints hold for every witness of minimum format.
+In a different direction, Bhargava related orbits of nondegenerate integer cubes to oriented quadratic rings and balanced triples of ideals \cite[Thm.~11]{bhargava}. Here the site maps need not be unimodular, and the auxiliary format is unknown.
+
+For integral restrictions of diagonal tensors of order three, Alasmari proves a local--global criterion with $r\ge2$ target terms and at least $2r-1$ nonzero source terms \cite[Thm.~1.1]{alasmari}. An integral restriction exists if and only if at every prime there is an injection from target terms to source terms with source valuation at most the corresponding target valuation. The injection may vary with the prime. Equal lengths fall outside this sufficiency range since $r<2r-1$.
+For \eqref{eq:general} the effective dimensions after splitting agree, forcing a bijection on primitive summands. For a fixed task the same $G$-equivariant bijection must pass the test at every relevant prime ideal not dividing $H$. Under the stated denominator hypotheses, \thref{t:matching} reconstructs an integral catalyst from these simultaneous tests.

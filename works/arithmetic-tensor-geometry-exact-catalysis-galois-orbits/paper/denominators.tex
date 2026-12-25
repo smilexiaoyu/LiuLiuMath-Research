@@ -1,0 +1,224 @@
+\section{Feasible denominators}\label{s:den}
+
+\subsection{Traversing the embeddings}
+
+\begin{prop}[A traversal construction]\label{p:upper}
+Assume $(m,H)=1$ and $HU\mid D$. Then \eqref{eq:family} has a witness of dimension $d|G|$ at every site. If $G$ acts on $\om$ with a $d$-cycle, the dimension can be reduced to $|G|$ at every site.
+\end{prop}
+\begin{proof}
+First take $S=G\times\Z/d\Z$ with $G$ acting on the first coordinate by left multiplication. Enumerate $\om=\{\tau_0,\ldots,\tau_{d-1}\}$. Use the equivariant permutation $T(g,i)=(g,i+1)$ and the equivariant label $\lambda(g,i)=g\tau_i$. Each $T$-cycle visits every label in $\om$ once.
+If $h\in G$ acts on $\om$ as a $d$-cycle, take instead $S=G$, $T(g)=gh$ and $\lambda(g)=g\tau_0$. Since $G$ acts faithfully on $\om$, the order of $h$ is exactly $d$, giving the same property.
+
+We complete the successor rule to \eqref{eq:match}. For $z\in S$ write $g$ for its group coordinate. Number the target blocks by $r=0,\ldots,d-1$. Send the heavy term with embedding $g\tau_r$ and state $z$ to block $r$, embedding $\lambda(z)$ and state $Tz$.
+At each target state $z$, the unused embeddings in each target block are $\om\setminus\{\lambda(T^{-1}z)\}$. Delete the one used embedding from the ordered list $g\tau_0,\ldots,g\tau_{d-1}$ and assign those remaining in order to the $d-1$ ordinary blocks. Send the ordinary term with embedding $g\tau_r$ and state $z$ to target block $r$ with its assigned embedding and unchanged state $z$.
+Fix a target state $z$ and block $r$. For target embedding $\lambda(T^{-1}z)$ the unique preimage is in the heavy block at $T^{-1}z$, with embedding of index $r$ in that state's enumeration. Otherwise the position in the shortened list determines the ordinary block uniquely, with source state $z$ and source embedding $g\tau_r$. This is a bijection. Left multiplication by $G$ transports the list and the deleted entry together, preserving all indices. Hence the bijection is equivariant.
+
+At $\PP\mid p$ ordinary edges are loops of nonpositive weight. All heavy edges leaving $z$ have the same weight. Normalizing by $v(p)=1$, the total weight around each heavy cycle is
+\begin{equation}\label{eq:numbered-display-denominators-01}
+       d(e_p-3v_p(D))-\sum_{\tau\in\om}v(\tau\alpha)=(d-1)e_p-3d v_p(D)\le0 .
+\end{equation}
+After removing the ordinary loops, a closed walk consists of repetitions of such a cycle, possibly none. Apply \thref{t:matching}.
+\end{proof}
+
+\begin{prop}[A construction with two Galois orbits]\label{p:pairUpper}
+Suppose $(m,H)=1$, $HU\mid D$ and $d=2r$. If $G$ has a regular subgroup on $\om$ of the form $\langle a\rangle\times\langle b\rangle$, where $a$ has order $2$ and $b$ has order $r$, then \eqref{eq:family} admits a witness of dimension $3|G|/2$ at each site. No concentration hypothesis is needed.
+\end{prop}
+\begin{proof}
+Fix $\tau_0\in\om$ and set $J=\langle a\rangle$. Every embedding has a unique expression $a^\varepsilon b^j\tau_0$, where $\varepsilon\in\{0,1\}$ and $j\in\Z/r\Z$. Take the disjoint union of two orbits
+\begin{equation}\label{eq:numbered-display-denominators-02}
+ S=\{X_g:g\in G\}\ \sqcup\ \{Y_{gJ}:gJ\in G/J\},
+\end{equation}
+with the left multiplication action. The stabilizers at $X_1$ and $Y_J$ are $1$ and $J$. The two orbits have sizes $|G|$ and $|G|/2$, as in the equality case of \thref{t:orbitGap}. Index the outer blocks by $B=\{0,1\}\times\Z/r\Z$ and designate $j_*=(0,-1)$ as heavy. The map $\varphi(\varepsilon,k)=a^\varepsilon b^{k+1}\tau_0$ is a bijection from $B$ to $\om$ with $\varphi(j_*)=\tau_0$.
+
+At $X_g$, for $s,t\in B$, set
+\begin{equation}\label{eq:numbered-display-denominators-03}
+ (s,g\varphi(t),X_g)\longmapsto
+ \begin{cases}
+  (t,ga\tau_0,Y_{gbJ}),&s=j_*,\\
+  (t,g\varphi(s),X_g),&s\ne j_*.
+ \end{cases}
+\end{equation}
+At $Y_{gJ}$ each source embedding is uniquely $u b^j\tau_0$ with $u\in gJ$ and $j\in\Z/r\Z$. Set
+\begin{equation}\label{eq:numbered-display-denominators-04}
+ ((\varepsilon,k),u b^j\tau_0,Y_{gJ})\longmapsto
+ \begin{cases}
+  ((\varepsilon,j),u\tau_0,X_u),&k=-1,\\
+  ((\varepsilon,j),u b^k\tau_0,Y_{gJ}),&k\ne-1.
+ \end{cases}
+\end{equation}
+The rules are independent of the coset representative and equivariant because left multiplication preserves the indices.
+Fix a target block. At $X_g$ the ordinary loops fill each embedding except $g\tau_0$ exactly once. The embedding $g\tau_0$ comes from the first case at $Y_{gJ}$, with $\varepsilon,j$ determined by the target block.
+At $Y_{gJ}$ the loops leave precisely $g b^{-1}\tau_0$ and $ga b^{-1}\tau_0$ unfilled. The heavy edges from $X_{ga b^{-1}}$ and $X_{g b^{-1}}$ fill these once each, respectively, since $ab=ba$. Thus we have a permutation.
+
+We now give integer vectors valid at all places. Write $\mathbf e_\lambda$ for the coordinate vector of embedding $\lambda$ and $\mathbf 1$ for the all-ones vector. Use the action $(gR)(\tau)=R(g^{-1}\tau)$. Put
+\begin{equation}\label{eq:numbered-display-denominators-05}
+ R_{Y_J}(a^\varepsilon b^j\tau_0)=d-1-2j\quad(0\le j<r),\qquad
+ R_{X_1}=R_{Y_J}+\mathbf 1-d\mathbf e_{\tau_0},\qquad R_{gz}=gR_z.
+\end{equation}
+Since $R_{Y_J}$ is fixed by $J$, the extension is well defined. All entries are nonnegative, with $R_{X_1}(\tau_0)=0$. The cyclic shift by $b$ in the two columns gives
+\begin{equation}\label{eq:numbered-display-denominators-06}
+ R_{Y_{bJ}}-R_{Y_J}
+   =2\mathbf 1-d(\mathbf e_{\tau_0}+\mathbf e_{a\tau_0}),
+ \qquad R_{Y_{bJ}}-R_{X_1}=\mathbf 1-d\mathbf e_{a\tau_0}.
+\end{equation}
+Thus for every heavy edge $z\to z'$ with target embedding $\lambda$ we have $R_{z'}-R_z=\mathbf 1-d\mathbf e_\lambda$. The ordinary block leaving the $Y$-orbit with index $(1,-1)$ satisfies the same vector identity. All remaining ordinary edges are loops.
+
+For each finite place $\PP$ write $E_\PP=\ord_\PP(m)$ and $\rho_\PP=\ord_\PP(D)$, and put
+\begin{equation}\label{eq:numbered-display-denominators-07}
+ q_\PP(z)=\frac1d\sum_{\tau\in\om}R_z(\tau)\ord_\PP(\tau\alpha).
+\end{equation}
+Since $U\mid D$, we have $3d\rho_\PP\ge(d-1)E_\PP$. Each heavy edge therefore satisfies
+\begin{equation}\label{eq:numbered-display-denominators-08}
+ q_\PP(z')-q_\PP(z)
+ =E_\PP/d-\ord_\PP(\lambda\alpha)
+ \ge E_\PP-3\rho_\PP-\ord_\PP(\lambda\alpha).
+\end{equation}
+For the ordinary block $(1,-1)$ leaving the $Y$-orbit the weight is smaller by $E_\PP\ge0$. Ordinary loops have nonpositive weight. Thus all edges satisfy the potential inequality.
+Since the weights are integers, taking $c_\PP(z)=\lfloor q_\PP(z)\rfloor$ preserves the inequality. By $\ord_{g\PP}(g u)=\ord_\PP(u)$ these potentials are equivariant, and they vanish outside $\Sigma$. Now $|S|=|G|+|G|/2$, so \thref{t:matching} gives the result.
+\end{proof}
+
+\begin{cor}[Two cycles of equal length]\label{c:twoCycles}
+Suppose $(m,H)=1$, $HU\mid D$ and $d=2r$. If some $h\in G$ acts on $\om$ as exactly two cycles of length $r$, there is a witness of dimension $2|G|$ at each site.
+\end{cor}
+\begin{proof}
+Choose representatives $\nu_0,\nu_1$ of the two cycles. Take $S=G\times\{0,1\}$ with $T(g,0)=(g,1)$, $T(g,1)=(gh,0)$ and $\lambda(g,i)=g\nu_i$.
+The permutation $T$ and the labeling $\lambda$ are equivariant. Since $G$ acts faithfully on $\om$, the order of $h$ is $r$. Each $T$-cycle has length $2r=d$ and visits each embedding in $\om$ once. Complete the permutation using the group coordinate as in \propref{p:upper}. Ordinary loops have nonpositive weight and every heavy cycle has nonpositive total weight.
+\end{proof}
+
+\begin{proof}[\normalfont\bfseries Proof of \thref{t:main}]
+By \propref{p:budget} and $(m,H)=1$ we have $U\mid D$. Combining this with \propref{p:upper} gives \eqref{eq:slice}.
+Take $p\mid W$ with concentration. Since $(m,H)=1$, the prime $p$ is good, and its deficit is positive. Thus \thref{t:rigid} gives the lower bound $|G|$ and a necessary condition for equality. Conversely, \propref{p:upper} constructs a witness attaining the bound when a full cycle exists.
+In the absence of a $d$-cycle, \thref{t:orbitGap} and \propref{p:pairUpper} settle case (ii), and \corref{c:twoCycles} gives the stated upper bound in case (iii). Finally \propref{p:s3} gives the assertions on cyclic and cubic fields.
+\end{proof}
+
+\begin{cor}[Prime degree and twice prime degree]\label{c:small}
+In \thref{t:main} assume $(m,H)=1$, $HU\mid D$ and concentration at some $p\mid W$. Put $n=|G|$. If $d$ is prime or $d$ is twice a prime, Table~\ref{tab:small} exhausts the possibilities. Together with \thref{t:main} this covers degrees two through seven.
+\begin{table}[H]
+\centering
+\small
+\caption{Minimum width in small degrees, with $n=[M:\Q]$}\label{tab:small}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Degree & Action on embeddings & $\mu(D)$\\
+\midrule
+Prime & Arbitrary & $n$\\
+$2\ell$, $\ell$ prime & Has a $d$-cycle & $n$\\
+$4$ & No four-cycle & $3n/2$\\
+$2\ell$, $\ell$ an odd prime & No $d$-cycle & $2n$\\
+\bottomrule
+\end{tabular}
+\end{table}
+\end{cor}
+\begin{proof}
+If $d$ is prime, then $d\mid n$, so by Cauchy's theorem $G$ contains an element of order $d$. It acts on $\om$ as a $d$-cycle. Now assume $d=2\ell$ with no $d$-cycle. Take a Sylow $\ell$-subgroup $P_0$. For any $\tau\in\om$ we have
+\begin{equation}\label{eq:numbered-display-denominators-09}
+ |P_0\tau|=[P_0:P_0\cap G_\tau]\ \ge\ \ell^{v_\ell(d)},
+\end{equation}
+since $|G_\tau|=n/d$.
+If $\ell=2$, then $P_0$ is transitive. It is a $2$-group on four letters without a four-cycle, so every nonidentity element is an involution. It is thus abelian. A faithful transitive abelian action is regular, so $P_0\simeq \mathrm{C}_2^2$.
+For $\ell$ an odd prime we have $\ell^2>2\ell$, so $P_0$ has two orbits of size $\ell$. The kernels of the two actions are proper subgroups and cannot cover the group. One element outside both kernels acts on each orbit as a nontrivial permutation of $\ell$-power order, hence an $\ell$-cycle. Now $4\nmid d$, and \thref{t:main} applies.
+\end{proof}
+
+For example, the quartic groups $\mathrm{C}_4,\mathrm{C}_2^2,D_8,\mathfrak A_4,\mathfrak S_4$ give widths $4,6,8,18,24$ respectively. Here $D_8$ is the symmetry group of the square, of order eight.
+
+
+\begin{cor}[The gcd of denominators and computation of the width]\label{c:effective}
+If $(m,H)=1$, then $\gcd\allD(X,Y)=U$. Under this hypothesis, when $H\mid D$ a finite test determines $\mu(D)$ exactly.
+\end{cor}
+\begin{proof}
+Both $V$ and $HU$ are feasible and $\gcd(V,HU)=U$. When $H\mid D$, test $U\mid D$ first. If it holds, run through $1\le L\le d|G|$ using \thref{t:matching}.
+\end{proof}
+
+\subsection{The scalar case}
+
+A separate divisibility condition allows arbitrary mixing of outer blocks by the site maps. For $a\in R\setminus\{0\}$ put $h_p(a)=\max\{j\ge0:a\in p^j R\}$. The first assertion below allows any nonzero rational integers as source weights.
+
+\begin{lem}[Scalar witnesses]\label{l:scalar}
+Suppose the source weights are nonzero rational integers and all target weights equal $\alpha$. If \eqref{eq:general} admits conversion at denominator $D$ without a catalyst, then for each source weight $w$ we have $D^3\alpha/w\in\OO_E$.
+For \eqref{eq:family}, if $(m,H)=1$, then
+\begin{equation}\label{eq:scalar}
+ \mu(D)=1\quad\Longleftrightarrow\quad V_0\mid D,\qquad
+ V_0=\prod_{p\mid m}p^{\lceil(e_p-h_p(\alpha))/3\rceil}.
+\end{equation}
+\end{lem}
+\begin{proof}
+In the algebra $A_0=E^B$ denote the weight vectors by $x,y$. By full support the input maps $P_1,P_2$ and the output map $Q$ are invertible over the rationals and satisfy
+\begin{equation}\label{eq:numbered-display-denominators-10}
+             Q(xP_1(u)P_2(v))=D^3yuv .
+\end{equation}
+Put $a=P_1(1)$ and $b=P_2(1)$. Setting either argument equal to the identity shows that $a,b$ are units in $A_0$ and that $\varphi=a^{-1}P_1=b^{-1}P_2$. Comparing outputs for $(u,v)$ and $(uv,1)$ gives $\varphi(u)\varphi(v)=\varphi(uv)$. Thus $\varphi$ is a unital algebra automorphism.
+In $Q(xab\,\varphi(t))=D^3yt$ take $t=\varphi^{-1}((xab)^{-1})$ to obtain
+\begin{equation}\label{eq:numbered-display-denominators-11}
+                 D^3y=Q(1)\,\varphi^{-1}(xab).
+\end{equation}
+The elements $a,b,Q(1)$ lie in $R^B$. An automorphism permutes the components and acts within them by field automorphisms, so every coordinate of $\varphi^{-1}(ab)$ is an algebraic integer. For each source weight $w\in\Z\setminus\{0\}$ take the corresponding coordinate in $\varphi^{-1}(x)$ to get $D^3\alpha/w\in\OO_E$. We do not need $\varphi$ to preserve $R^B$.
+
+In \eqref{eq:family} take $w=m$. By $(m,H)=1$, the integer $m$ is coprime to $[\OO_E:R]$ since the square of this index divides $|\disc R|$. Thus $D^3\alpha/m\in R[1/m]\cap\OO_E=R$.
+Testing coordinates in the fixed integral basis gives precisely $V_0\mid D$. Conversely multiply the heavy output by $D^3\alpha/m$ and the ordinary outputs by $D^3\alpha$.
+\end{proof}
+
+\subsection{When a prime is missing from the denominator}
+
+At certain primes dividing the discriminant, the reduction of the order is local with residue field $\F_\ell$. If $\ell\nmid mD$, the integer maps cannot split a multiplication block arbitrarily. We transfer this restriction to other primes.
+A related standard fact is that quotienting by a locally nilpotent ideal preserves idempotents \cite{idempotents}. We also need to identify the integral center and prove descent by comparing the images in two tensor factors. Write $\Z_{(\ell)}$ for localization at $\ell$ and $R_{(\ell)}=R\otimes\Z_{(\ell)}$.
+
+\begin{lem}[Descent of idempotents in the integral center]\label{l:localcenter}
+Let $L=\Z_{(\ell)}$, $R'=R_{(\ell)}$ and suppose $R/\ell R$ is local with residue field $\F_\ell$. Suppose $K$ has full rational support on three finite free $L$-modules. Let $B$ be the integral center (integral centroid), the ring of elements of its rational common center preserving the three lattices.
+Then the corresponding integral center of $A\tens K$ is $R'\otimes_L B$, and every idempotent in it belongs to $1\otimes B$.
+\end{lem}
+\begin{proof}
+Write $U_i$ for the support lattices. The ring $B$ is a submodule of $\prod_i\operatorname{End}_L(U_i)$, hence finite free over the principal ideal domain $L$. Clearing a common denominator of the three matrices gives $B\otimes_L\Q=\CC_\Q(K)$.
+Denote by $M_a$ the matrix of multiplication by $a$. An element $a\in R'$ acts at the three sites by $M_a^{\mathrm T},M_a^{\mathrm T},M_a$. Tensoring sitewise with $B$ gives central elements. Rationalize and extend scalars to $M$.
+Under $E\otimes_\Q M\simeq M^\om$ the resulting map is $M^\om\otimes_M\CC_M(K)\simeq\prod_{\tau\in\om}\CC_M(K)$, whose right side is the entire center by \lemref{l:primitive}. This proves existence and uniqueness of the rational representation.
+If $\sum_i b_i\otimes u_i$ preserves the three lattices, read the block column corresponding to $1$ at the output and the block row corresponding to $1$ at both inputs. Since $M_{b_i}(1)=b_i$, these give the three integral matrices of each $u_i$. Thus $u_i\in B$.
+
+Set $C=R'\otimes_L R'\otimes_L B$. Write $j_1,j_2$ for the two inclusions of $R'$ into $C$.
+Each maximal ideal $\mathfrak n$ contracts in $L$ to $\ell L$ since $C$ is finite over $L$, hence integral, and $L$ is local.
+Thus the composites of $j_1,j_2$ with the projection to the field $C/\mathfrak n$ factor through $R'/\ell R'$. The maximal ideal of this finite-dimensional local algebra is nilpotent, so both maps factor through its residue field $\F_\ell$. There they are determined by the structure map from $L$ and hence agree.
+
+For an idempotent in $R'\otimes_L B$, say $f$, form its two images in $C$ by placing $R'$ in the first and second factors, respectively. Call these images $f_1,f_2$.
+By the preceding paragraph $f_1-f_2$ lies in every maximal ideal of $C$, as does $z=f_1(1-f_2)=f_1(f_1-f_2)$. Thus $1-z$ is a unit. Since $z(1-z)=0$, we obtain $z=0$. Interchanging the indices gives $f_1=f_2$. This is also the injectivity of idempotents under quotient by an ideal contained in the Jacobson radical; see \cite{zariskiidempotents}.
+On the first $R'$ factor extract the coefficient of the basis element $1$ by the $L$-linear functional $\lambda$. This gives $f=1\otimes(\lambda\otimes\mathrm{id}_B)(f)$. The same functional gives a left inverse to $b\mapsto1\otimes b$, so the idempotent in $B$ is unique.
+\end{proof}
+
+\begin{prop}[Divisibility from a missing local factor]\label{p:missing}
+Suppose $\ell\nmid mD$ and $R/\ell R$ is local with residue field $\F_\ell$. If \eqref{eq:family} has a witness, then for every $p\mid m$,
+\begin{equation}\label{eq:miss}
+                     e_p\le 3v_p(D)+h_p(\alpha).
+\end{equation}
+This holds for any number of ordinary blocks.
+\end{prop}
+\begin{proof}
+At each site intersect the rational support with the original integer lattice. The quotient is torsion-free and finitely generated over $\Z$. The intersection is therefore a saturated direct summand. A unimodular change of basis puts it in the first coordinates. On either side the support is the tensor product of the base space with the auxiliary support. The site maps carry the rational supports isomorphically to one another, so the restrictions are still integer matrices. Work on these support lattices.
+
+Over $L=\Z_{(\ell)}$ the elements $m,D$ and the matrix $M_\alpha$ are invertible, the last because $\det M_\alpha=m$. Thus over $L$ an invertible change of output alone identifies the tensors $X\tens K$ and $D^3(Y\tens K)$. In each flattening, invertibility in both directions preserves the ideal of minors of full row size. This ideal is nonzero by full rational support.
+The witness multiplies this flattening on the left by $F_i$ and on the right by the transpose of the tensor product of the other two matrices. By Cauchy--Binet the resulting ideal of full-row minors lies in $\det(F_i)$ times the original ideal. Denote this nonzero original ideal by $\mathfrak a$. Thus
+$\mathfrak a\subseteq\det(F_i)\mathfrak a\subseteq\mathfrak a$. In the discrete valuation ring $L$, the nonzero ideal $\mathfrak a$ is principal. Writing $\mathfrak a=uL$ and cancelling $u\ne0$ gives $L=\det(F_i)L$, which shows that each $\det(F_i)$ is a unit.
+
+The restricted site matrices and their inverses therefore preserve the corresponding local lattices. Conjugation carries each integral central triple to a lattice-preserving central triple on the target. The inverse conjugation does the same in reverse, identifying the integral centers. Nonzero scalar multiplication preserves the rational center, and the output twist commutes with every $M_a$. Thus each block has integral center as in \lemref{l:localcenter}. The block projections are integral, so direct sums again give products of centers.
+Split the identity of $B$ into orthogonal primitive idempotents. The rational ranks at the sites bound the process. By descent, $b\mapsto1\otimes b$ bijects the idempotents, preserving and reflecting orthogonality. Thus a primitive summand for the integral center is specified by an outer block and a primitive projection of $B$.
+
+Let $J$ denote the summand of $K$ cut out by such a projection, recording rational coordinates in the original support lattices. For fixed $p\mid m$ maximize the minimum coordinate valuation $c_p(J)$ over $J$.
+The witness matches $mA\tens J$ in the heavy block to some $D^3C_\alpha\tens J'$. Let $L_i$ be the block of the integer matrix at site $i$ from the heavy block to this outer target block on the support lattices. Intertwining of central projections with the site isomorphisms gives
+\begin{equation}\label{eq:numbered-display-denominators-12}
+ (L_1\otimes L_2\otimes L_3)(mA\tens J)
+              =D^3 C_\alpha\tens J'.
+\end{equation}
+First cut out $J$ over the rationals, then read off the relevant outer block coordinates. The $L_i$ contain no projections cutting out $J,J'$ and are therefore integral at $p$. Minimum coordinate valuations add under tensor products and cannot decrease under integer matrices. Hence
+\begin{equation}\label{eq:numbered-display-denominators-13}
+ e_p+c_p(J)\le 3v_p(D)+h_p(\alpha)+c_p(J').
+\end{equation}
+Here $A$ has content one, and the minimum coordinate valuation of $C_\alpha$ is exactly $h_p(\alpha)$ since evaluation at $(1,1)$ gives $\alpha$. Maximality yields \eqref{eq:miss}. The projections need only be integral at $\ell$. Any denominators at $p$ are already included in $c_p$.
+\end{proof}
+
+\begin{thm}[All feasible denominators]\label{t:full}
+Suppose $(m,H)=1$, $H$ is squarefree and for each $\ell\mid H$ the ring $R/\ell R$ is local with residue field $\F_\ell$. Using \eqref{eq:scalar} to define $V_0$, the feasible denominators are precisely
+\begin{equation}\label{eq:full}
+                    \allD(X,Y)=V_0\N\ \cup\ HU\N .
+\end{equation}
+\end{thm}
+\begin{proof}
+If $H\nmid D$, since $H$ is squarefree some $\ell\mid H$ satisfies $\ell\nmid D$. By \propref{p:missing} we get $V_0\mid D$. Conversely \lemref{l:scalar} gives feasibility of every multiple of $V_0$. The remaining case follows from \eqref{eq:slice}.
+\end{proof}
+
+If for every $p\mid m$ we have $\alpha\notin pR$, then $V_0=V$. The examples in \sect{s:examples} show that the gcd of the feasible denominators need not itself be feasible. Squarefreeness was used only to find a prime missing altogether. For $H$ divisible by a higher prime power, \propref{p:missing} still applies but may miss intermediate exponents.

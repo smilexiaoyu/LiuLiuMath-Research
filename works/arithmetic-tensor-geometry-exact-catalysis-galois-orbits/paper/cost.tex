@@ -1,0 +1,151 @@
+\section{Determinantal divisors and height in minimum format}\label{s:cost}
+
+For an integer tensor $K$ let $\Delta_{i,r}(K)$ be the nonnegative gcd of the minors of the flattening at site $i$ of order $r$, and set $\Delta_{i,0}=1$. Up to the rank of the flattening, successive ratios are the nonzero Smith invariant factors \cite[Thm.~2.4]{stanley2016}.
+Unimodular changes of basis at the three sites preserve these numbers. Let $\|K\|_\infty$ be the largest absolute coefficient. In this section write $n=|G|$ and $f=n/d=[M:E]$. For $n\times n\times n$ witnesses, when they exist, let $C(D)$ denote the minimum of $\|K\|_\infty$. For $0\le r\le n$ write
+\begin{equation}\label{eq:repeated-profile}
+        r=qf+t,\qquad 0\le t<f,\qquad
+        L_f(r)=f\binom q2+qt=\sum_{u=0}^{r-1}\left\lfloor\frac{u}{f}\right\rfloor .
+\end{equation}
+
+\begin{thm}[Determinantal divisibility and height]\label{t:cost}
+In \eqref{eq:family} suppose $G$ acts on $\om$ with a $d$-cycle. Assume $(m,H)=1$, $HU\mid D$, $W>1$ and concentration at every $p\mid W$. Then $\mu(D)=n$, and every $n\times n\times n$ witness satisfies
+\begin{equation}\label{eq:divisors}
+        W^{L_f(r)}\mid\Delta_{i,r}(K),\qquad
+        \Delta_{i,r}(K)>0\qquad(1\le i\le3,\ 1\le r\le n).
+\end{equation}
+There exists one $K$ for which every determinantal divisor equals the corresponding power of $W$. For such a witness the Smith invariant factors at each site are $1,W,\ldots,W^{d-1}$, each repeated $f$ times.
+Moreover, for the field $M$ there is a constant $B_M$ depending only on it such that
+\begin{equation}\label{eq:height}
+       n^{-1/2}W^{(d-1)/2}\le C(D)\le B_M W^{(d-1)/2}.
+\end{equation}
+The upper bound can be realized by a witness attaining all the determinantal bounds simultaneously.
+\end{thm}
+
+Height counts only the coefficients of the catalyst. It excludes the site matrices. When $E/\Q$ is cyclic we have $n=d$, $f=1$ and $L_1(r)=\binom r2$. For a nonnormal cubic field $n=6$, and the simultaneously attainable Smith sequence is $1,1,W,W,W^2,W^2$. The theorem does not assert that all witnesses of minimum format have the same Smith sequence.
+
+\subsection{Summing over right cosets before taking valuations}
+
+By \thref{t:rigid} and \propref{p:upper}, $\mu(D)=n$. Take any $n\times n\times n$ witness. Each effective dimension is $n$ and $|S|=n$, so each $K_z$ is a pure tensor. Fix $p\mid W$ and $\PP\mid p$. Put $v=v_\PP$, $e=e_p$ and $b=\delta_p=v_p(W)>0$.
+Since $p\nmid H$, the matrix $P$ is invertible modulo $\PP$. Inertia acts trivially modulo $\PP$ on the entries of $P$ and permutes its rows. The rows are distinct, so inertia fixes $\om$ pointwise and is trivial by faithfulness. In particular $p$ is unramified in $M$ and $v=\ord_\PP$.
+
+Use \eqref{eq:common-successor} to choose $z,\tau_*,a$, and put $J=G_{\tau_*}$, so $|J|=f$. In the free orbit $g\mapsto gz$, the $J$-orbits correspond to right cosets $Jg$. Order the $d$ right cosets and the corresponding sums as follows.
+\begin{equation}\label{eq:numbered-display-cost-01}
+       A_j=Ja^{j+1},\qquad Z_j=\sum_{g\in A_j}K_{gz},\qquad
+       0\le j<d .
+\end{equation}
+Then $A_{d-1}=J$. Each $Z_j$ is nonzero and has flattening rank at most $f$ at each site. Let $b_j$ be the minimum valuation of $Z_j$ in the original auxiliary coordinates. We prove directly that
+\begin{equation}\label{eq:group-rise}
+             b_0\ge0,\qquad b_{j+1}\ge b_j+b\quad(0\le j<d-1).
+\end{equation}
+We require no distinctness of the minimum valuations of the individual $K_{gz}$ in a group.
+
+Fix a heavy source embedding $\eta$. For $g\in A_j$ write $k(g)$ for the target block. The target embedding is $g\tau_*$ and the target state is $ga z$.
+In each split ambient site matrix take the block from the heavy block with embedding $\eta$ to target block $k$ with embedding $\nu$, denoting it by $L_{i,k,\nu}$. These blocks are integral at $\PP$. Apply the witness to the entire group $mZ_j$ at the chosen source embedding and read the target coordinates $(k,\nu)$. The primitive matching gives
+\begin{equation}\label{eq:group-block}
+  (\otimes_i L_{i,k,\nu})(mZ_j)=D^3\nu(\alpha)
+       \sum_{\substack{g\in A_j\\ k(g)=k,\ g\tau_*=\nu}} K_{ga z}.
+\end{equation}
+Indeed, each primitive source summand maps entirely into its matched target summand. Reading the outer block and embedding coordinates removes the other terms. Both sides retain the original auxiliary coordinates. The site matrices contain no inserted primitive projections.
+
+For $j<d-1$ we have $g\notin J$ and hence $g\tau_*\ne\tau_*$. In \eqref{eq:group-block}, for all $k$ and $\nu\ne\tau_*$, multiply each output by the local unit $\nu(\alpha)^{-1}$ and sum the blocks in the same auxiliary coordinates. Since $g\mapsto ga$ bijects $A_j$ with $A_{j+1}$, the right side becomes exactly $D^3 Z_{j+1}$.
+Each coordinate on the left has valuation at least $e+b_j$, so $3v_p(D)+b_{j+1}\ge e+b_j$. This gives the successive inequalities.
+Now $Z_0$ is the unique group of lowest valuation. Where it attains $b_0$ all other groups have strictly higher valuation, so $K=\sum_j Z_j$ has valuation exactly $b_0$ there. Integrality of $K$ gives $b_0\ge0$.
+
+\subsection{Divisibility for arbitrary witnesses of minimum format}
+
+Take any minor of order $r$ in any flattening. Expand by multilinearity in the columns using $K=\sum_j Z_j$. A term taking more columns from one $Z_j$ than its rank bound $f$ vanishes. In any remaining term each column from $Z_j$ contributes valuation at least $jb$.
+By \eqref{eq:group-rise} the total valuation is at least the smallest sum from $0,b,\ldots,(d-1)b$ using each value at most $f$ times and taking $r$ terms, namely $bL_f(r)$. The original minor is an integer, so applying this at every $p\mid W$ gives the divisibility in \eqref{eq:divisors}. Full row rank gives positivity.
+For a nonzero minor of order $n$, Hadamard's inequality gives
+\begin{equation}\label{eq:numbered-display-cost-02}
+               W^{f\binom d2}\le n^{n/2}\|K\|_\infty^n .
+\end{equation}
+Since $f\binom d2=n(d-1)/2$, this proves the lower bound in \eqref{eq:height}.
+
+\subsection{Two lattices in the normal closure}
+
+In \propref{p:upper} choose a $d$-cycle $a$ and set $S=G$, $Tg=ga$ and $\lambda(g)=g\tau_0$. Then $A_S=M$ and $O_S=\OO_M$ with coordinates $u_g=g(u)$.
+Fix $p\mid W$. For each $\PP\mid p$ let $\tau_{*,\PP}$ be the unique embedding of positive valuation and put
+\begin{equation}\label{eq:numbered-display-cost-03}
+             X_\PP=\{g\in G:g\tau_0=\tau_{*,\PP}\}.
+\end{equation}
+Each $T$-cycle meets $X_\PP$ once, so the translates $X_\PP a^{j+1}$ for $0\le j<d$ partition $G$ into $d$ sets of size $f$. In \eqref{eq:lattice} take the potentials
+\begin{equation}\label{eq:steps}
+       c_\PP(g)=jb\quad(g\in X_\PP a^{j+1},\ 0\le j<d),\qquad b=\delta_p .
+\end{equation}
+A heavy edge leaving $X_\PP$ returns from $(d-1)b$ to zero. The required inequality $-(d-1)b\ge b-e_p$ is precisely \eqref{eq:budget}. Each other heavy step increases the potential by $b$. Ordinary edges are loops of nonpositive weight.
+For $p\nmid W$ take zero potentials. For any $h\in G$ we have $X_{h\PP}=hX_\PP$, so the choices are equivariant. By the integral realization in \thref{t:matching}, multiplication $\OO_M\times\OO_M\to\Lambda$ gives a witness of width $n$.
+
+We determine the local lattices and their Smith invariants. For $u\in M$ all potential conditions follow from those at $g=1$, since
+\begin{equation}\label{eq:numbered-display-cost-04}
+ \ord_\PP(g(u))=\ord_{g^{-1}\PP}(u),\qquad
+ c_{g^{-1}\PP}(1)=c_\PP(g).
+\end{equation}
+Thus $\Lambda$ is the corresponding fractional ideal. Fix $p\mid W$ and $\PP\mid p$ and let $D_\PP$ be the decomposition group. It fixes $\tau_{*,\PP}$, so each $X_\PP a^{j+1}$ is a union of right cosets $D_\PP g$.
+The map $g\mapsto g^{-1}\PP$ bijects these cosets with the primes over $p$. For each $\mathfrak q\mid p$ the local degree is $[M_{\mathfrak q}:\Q_p]=|D_\PP|$, so for every $j$,
+\begin{equation}\label{eq:numbered-display-cost-05}
+   \sum_{\substack{\mathfrak q\mid p\\ c_{\mathfrak q}(1)=jb}}
+                [M_{\mathfrak q}:\Q_p]=f.
+\end{equation}
+For a local degree $s$ at such a prime $\mathfrak q$, both input lattices are $\OO_{M_{\mathfrak q}}$ and the output lattice is $p^{-jb}\OO_{M_{\mathfrak q}}$, since $p$ is unramified. Use on both inputs the same basis containing $1$ over $\Z_p$, and scale it by $p^{-jb}$ on the output. The resulting tensor is the integral multiplication tensor times $p^{jb}$.
+Each flattening of the original multiplication tensor contains a unit minor of order $s$. For an input flattening fix the other input at $1$. For the output flattening fix either input at $1$. Thus each site receives $s$ Smith factors equal to $p^{jb}$ up to units.
+Products between distinct local factors vanish. After row and column permutations each flattening is a direct sum of these blocks with some zero columns, so each $p^{jb}$ occurs exactly $f$ times at every site.
+
+At the other primes the lattices coincide. A common local basis containing $1$ gives a unit minor of full row size. This proves simultaneous equality for all determinantal divisors and yields
+\begin{equation}\label{eq:index}
+                   [\Lambda:\OO_M]=W^{f\binom d2}.
+\end{equation}
+
+\subsection{Lattice bases controlling the coefficients}
+
+\begin{lem}[A short basis of the dual lattice]\label{l:short}
+Fix for $\OO_M$ an integral basis $b=(\omega_j)_{j=1}^n$ to use at both inputs. Let $\Lambda\supseteq\OO_M$ be a full lattice stable under $\OO_M$ and put $N=[\Lambda:\OO_M]$. One can choose an integral basis of $\Lambda$ so that all coefficients of multiplication $\OO_M\times\OO_M\to\Lambda$ have absolute value at most $B_{M,b}N^{1/n}$, with $B_{M,b}$ independent of $\Lambda$.
+\end{lem}
+\begin{proof}
+Write $J^\vee=\{x\in M:\Tr_{M/\Q}(xJ)\subseteq\Z\}$. Trace duality reverses inclusions and gives $[\OO_M^\vee:\Lambda^\vee]=N$, as is seen by taking determinants in dual bases.
+In a fixed basis of $\OO_M^\vee$ the box of points with coordinates in $\{0,\ldots,\lfloor N^{1/n}\rfloor\}$ contains more than $N$ points. Two lie in the same coset. Their difference gives a nonzero $u\in\Lambda^\vee$ with coordinates of absolute value at most $N^{1/n}$.
+For each $\omega_j$ in the fixed input basis we have $u\omega_j\in\Lambda^\vee$ because $\OO_M\Lambda\subseteq\Lambda$. These elements are rationally independent, with coordinates $O_{M,b}(N^{1/n})$.
+
+They may generate only a sublattice. In these coordinates $\Lambda^\vee$ corresponds to a rational lattice containing $\Z^n$, say $\Gamma$. Such a lattice has a basis with all coordinates of absolute value at most one. Projection to the last coordinate gives a discrete subgroup containing $\Z$.
+Lift its least positive generator and subtract integer vectors in the first $n-1$ directions to put the other coordinates in $[0,1)$. Apply induction to the kernel and adjoin this lift.
+
+Returning to the fixed coordinates gives a basis of $\Lambda^\vee$, say $v_j$, still with coordinates $O_{M,b}(N^{1/n})$. Use its trace-dual basis for the output lattice $\Lambda$. The multiplication coefficients $\Tr_{M/\Q}(v_j\omega_a\omega_c)$ are fixed linear combinations of those coordinates, as required.
+\end{proof}
+
+By \eqref{eq:index} we have $[\Lambda:\OO_M]^{1/n}=W^{(d-1)/2}$. Choosing the input basis once for each $M$ and applying \lemref{l:short} proves the upper bound in \eqref{eq:height}. The output basis change preserves every determinantal divisor, completing the proof of \thref{t:cost}. The argument applies equally to nonprincipal fractional ideals.
+
+\subsection{Infinite families of explicit parameters}
+
+\begin{cor}[An infinite family in a cyclic field]\label{c:infinite}
+Suppose $E/\Q$ is cyclic with Galois group generated by $\sigma$. Assume $R$ is stable under $\sigma$ and the entries of $HP^{-1}$ lie in $R$.
+Take $\beta\in R$ with $t=N_{E/\Q}\beta>1$ and $(t,H)=1$. Suppose the conjugates $\beta_j=\sigma^j\beta$ generate $d$ pairwise comaximal principal ideals in $R$. For each $k\ge1$ put
+\begin{equation}\label{eq:familyk}
+ \alpha=\beta^{3dk},\qquad D=Ht^{(d-1)k},\qquad
+ \gamma=\beta_0^{3k(d-1)}\prod_{j=2}^{d-1}\beta_j^{3k(j-1)} .
+\end{equation}
+Then $W=t^{3k}$, $\mu(D)=d$, and $C_\gamma$ attains every bound in \eqref{eq:divisors} simultaneously. Moreover $C(D)\asymp_E t^{3k(d-1)/2}$. Every such pair $E,R$ admits elements $\beta$ of unbounded norm satisfying the hypotheses.
+\end{cor}
+\begin{proof}
+Each prime ideal above any $p\mid t$ contains exactly one $\beta_j$, since $\prod_j\beta_j=t$ and any two $\beta_j$ generate the unit ideal in $R$. This gives concentration. Also $m=t^{3dk}$, $U=t^{(d-1)k}$ and $W=t^{3k}$, so \thref{t:cost} applies.
+
+We verify the explicit witness directly. In \propref{p:upper} take $S=G$ with $Tz=z\sigma^{-1}$ and $\lambda(z)=z$. For $0\le j<d$ let $c_j$ be the least nonnegative residue of $j-1$ modulo $d$. Then $\gamma=\prod_j\beta_j^{3kc_j}$. Read indices modulo $d$. The difference $c_{j+1}-c_j$ for $j=0$ equals $1-d$ and otherwise equals $1$. Hence
+\begin{equation}\label{eq:numbered-display-cost-06}
+                 \beta^{3dk}\sigma^{-1}(\gamma)=t^{3k}\gamma .
+\end{equation}
+Use $R$ at both catalyst inputs and $\gamma^{-1}R$ at the output. Replacing the output coordinate $u_z$ by $z(\gamma)u_z$ makes the integrality condition at all three sites membership in $R$.
+For these equivariant arrays \eqref{eq:sandwich} still holds, since $R$ is stable under $G$, the entries of $HP^{-1}$ lie in $R$ and equivariant coefficients are determined at $z=1$.
+
+Write $q=D/H$. In the new coordinates, remove the common factor $H$ from \eqref{eq:ratio}. The heavy multiplier becomes
+\begin{equation}\label{eq:numbered-display-cost-07}
+        \frac{q^3 z(\alpha)(Tz)(\gamma)}{m\,z(\gamma)}
+        =z\!\left(\frac{\beta^{3dk}\sigma^{-1}(\gamma)}{t^{3k}\gamma}\right)=1 .
+\end{equation}
+Ordinary edges preserve the state and have multiplier $q^3\nu(\alpha)\in R$. Thus all three maps are integral. With output basis $\gamma^{-1}b_i$ the catalyst is exactly $C_\gamma$.
+At $p\mid t$ the orders $R$ and $\OO_E$ coincide locally. The decomposition group fixes the unique embedding of positive valuation. Since $G$ acts regularly on $\om$, the decomposition group is trivial and $p$ splits completely.
+The valuations of $\gamma$ in split coordinates are precisely $0,a,\ldots,(d-1)a$ with $a=3kv_p(t)$. Elsewhere $\gamma$ is a local unit since its norm is a power of $t$. The local computation following \eqref{eq:steps} gives equality for all determinantal divisors.
+
+Finally take a generator of $E$, say $\theta\in R$. Let $l$ range over positive common multiples of $H$ and all nonzero integers $|N_{E/\Q}(\sigma^i\theta-\sigma^j\theta)|$ for $0\le i<j<d$, and set $\beta=(1+l\theta)^2$.
+If a maximal ideal contains two conjugate squares it contains their respective square roots, hence the difference $l(\sigma^i\theta-\sigma^j\theta)$, but does not contain $l$. Its residue characteristic divides the norm of $\sigma^i\theta-\sigma^j\theta$, hence divides $l$, a contradiction. The norm $N_{E/\Q}(1+l\theta)$ is one modulo $l$ and is a polynomial of degree $d$, so its square is coprime to $H$ and unbounded.
+\end{proof}
+
+For every $d\ge2$ there is a cyclic field of degree $d$. Factor $d$ into pairwise coprime prime powers. For each odd prime power $\ell^a$ take the subfield of $\Q(\zeta_{\ell^{a+1}})$ of degree $\ell^a$. For the factor $2^a$ with $a>0$ take the maximal real subfield of $\Q(\zeta_{2^{a+2}})$. These cyclic fields have pairwise coprime degrees, so their compositum is cyclic \cite[Ch.~6]{milne2020}.
+Varying $k$ changes the twist. Each conversion still uses a single copy.

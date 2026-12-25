@@ -1,0 +1,167 @@
+\section{Galois-orbit rigidity and cyclic obstructions}\label{s:rigidity}
+
+Return to \eqref{eq:family}. We work at a good prime $p$, specifying concentration and the sign of the deficit where needed. We need neither $H\mid D$ nor complete splitting of $p$ in $E$. In fact any positive number of ordinary blocks is allowed, provided the target has as many blocks as the source.
+
+\subsection{Finite drift}
+
+\begin{lem}[Finite drift]\label{l:drift}
+Let $T:S\to S$ be a self-map of a nonempty finite set and $\ell:S\to I$ a labeling by a finite set. Suppose real vectors satisfy the coordinatewise inequalities
+\begin{equation}\label{eq:numbered-display-rigidity-01}
+ \mathbf c(Tz)-\mathbf c(z)\ge \mathbf u-\mathbf v_{\ell(z)}.
+\end{equation}
+Then some simple cycle of $T$ has label counts $a_\tau\in\Z_{\ge0}$ satisfying
+\begin{equation}\label{eq:kappa}
+      1\le n=\sum_{\tau\in I}a_\tau\le |S|,\qquad
+      \sum_{\tau\in I}a_\tau\mathbf v_\tau\ge n\mathbf u .
+\end{equation}
+In any coordinate attaining equality in the second inequality, equality holds at each step of the selected cycle.
+\end{lem}
+\begin{proof}
+Iterate $T$ until the first repetition and take the simple cycle between the repeated visits. Count labels and sum along this cycle. Each slack is nonnegative, so zero total slack forces zero slack at each step.
+\end{proof}
+
+Fix $\PP\mid p$ and write $v=v_\PP$, $e=e_p$, $\rho=v_p(D)$ and $\delta=e-3\rho$.
+From \lemref{l:block} take $S$ and fix one source embedding in the heavy block. For each $z$ write $Tz$ for its matched target state and $\ell(z)$ for the target embedding. We do not assume $T$ equivariant or injective.
+For $g\in G$ set $c_g(z)=\min v(g(K_z)_{uvw})$. Since $gK_z=K_{gz}$, we have $c_g(z)=c_1(gz)$. The same edges satisfy all valuation rows
+\begin{equation}\label{eq:rows}
+ c_g(Tz)-c_g(z)\ge\delta-v(g\ell(z)(\alpha)),\qquad g\in G.
+\end{equation}
+Indeed, at $g^{-1}\PP$ apply \eqref{eq:potential} and divide by the ramification index.
+
+Substitute $\mathbf u(g)=\delta$ and $\mathbf v_\tau(g)=v(g\tau(\alpha))$ in \eqref{eq:kappa}. Dropping the restriction $n\le|S|$, denote the least positive $n$ by $\kappa_p$, with value $\infty$ if there is no solution. This lower bound uses only $d$ nonnegative integer variables. We may concatenate the rows for several good primes because the successors and labels are unchanged.
+
+\begin{prop}[A local necessary condition]\label{p:budget}
+For every witness and good prime $p$,
+\begin{equation}\label{eq:budget}
+           s_i(K)\ge |S|\ge \kappa_p,\qquad 3d\rho\ge(d-1)e.
+\end{equation}
+Under concentration,
+\begin{equation}\label{eq:numbered-display-rigidity-02}
+ \kappa_p=
+ \begin{cases}
+ \infty & \delta> e/d,\\
+ d & 0<\delta\le e/d,\\
+ 1 & \delta\le0.
+ \end{cases}
+\end{equation}
+\end{prop}
+\begin{proof}
+The first bound follows from \lemref{l:primitive} and \lemref{l:drift}. For every $\tau$, transitivity gives $\sum_g v(g\tau(\alpha))=|G|e/d$. Summing \eqref{eq:kappa} over $g$ yields $e/d\ge\delta$.
+Under concentration take the unique $\tau_*$ with $v(\tau_*\alpha)=e$. Each $\tau$ can be sent by some $g$ to $\tau_*$, so the conditions reduce to $e a_\tau\ge n\delta$. A positive deficit requires each label at least once, and if $\delta\le e/d$ one occurrence of each suffices. For $\delta\le0$ a single occurrence of any label suffices.
+\end{proof}
+
+\subsection{The stabilizer of a maximizer}
+
+We continue to assume only that $p$ is good, without imposing $H\mid D$. Now vary the heavy source embedding, retaining for each $\eta\in\om$ its successor $T_\eta$ and target embedding $\ell_\eta$. Equivariance gives, for $g\in G$,
+\begin{equation}\label{eq:family-equivariance}
+       T_{g\eta}(gz)=gT_\eta(z),\qquad
+       \ell_{g\eta}(gz)=g\ell_\eta(z).
+\end{equation}
+For each fixed source embedding \eqref{eq:rows} holds with the same potentials.
+
+\begin{thm}[A free Galois orbit and recovery of the center]\label{t:rigid}
+Suppose the valuations are concentrated at a good prime $p$ with $\delta_p>0$. Put $n=|G|$. For every witness the set $S$ of primitive summands contains a free $G$-orbit. Thus
+\begin{equation}\label{eq:numbered-display-rigidity-03}
+                        s_i(K)\ge |S|\ge n\qquad(1\le i\le3).
+\end{equation}
+If $|S|=n$, then $G$ acts on $\om$ with a $d$-cycle, and all heavy edges have the common successor rule \eqref{eq:common-successor} below.
+If one effective dimension equals $n$, then $\CC_\Q(K)\simeq M$ and each effective dimension is a multiple of $n$.
+If all three equal $n$, then $K$ on its supports is rationally equivalent to the multiplication tensor of $M$.
+\end{thm}
+\begin{proof}
+Fix $\PP\mid p$. Let $\tau_*$ be the unique embedding of positive valuation. Maximize $c_1(z)$ over states $z$.
+For every source embedding $\eta$, the inequality $\ell_\eta(z)\ne\tau_*$ would force $c_1(T_\eta(z))>c_1(z)$. Thus $\ell_\eta(z)=\tau_*$. If $h\in G_z$, then by \eqref{eq:family-equivariance} we have $h\tau_*=\ell_{h\eta}(z)=\tau_*$.
+Now fix the source embedding $\tau_*$. Start at $z$ and iterate $T_{\tau_*}$. By the same equivariance, every state and every target label along this sequence is fixed by $h$.
+This sequence eventually enters a cycle. If some $\tau$ were missing from the cycle, choose $g$ with $g\tau=\tau_*$. Then in \eqref{eq:rows} row $g$ would increase by at least $\delta_p$ at each step around the cycle. Hence $h$ fixes all embeddings. Their images generate $M$, so $h=1$. The orbit--stabilizer formula now gives $|Gz|=[G:G_z]=n$, and \lemref{l:primitive} proves the lower bound.
+
+Suppose $|S|=n$. Then this one free orbit exhausts $S$. Index all states by $g\mapsto gz$ and write $T_\eta(z)=a_\eta z$.
+By \eqref{eq:family-equivariance} the heavy source with embedding $g\eta$ and state $gz$ is matched to target embedding $g\tau_*$ and state $g a_\eta z$. Put $J=G_{\tau_*}$ and $F(g)=c_1(gz)$. For every $\eta$ we have
+\begin{equation}\label{eq:numbered-display-rigidity-04}
+         F(g a_\eta)\ge F(g)+\delta_p \qquad(g\notin J).
+\end{equation}
+Here the heavy source embedding may vary with $g$. On right cosets $Jg\in J\backslash G$ put $\overline F(Jg)=|J|^{-1}\sum_{u\in J}F(ug)$.
+Right multiplication by $a_\eta$ induces a permutation of these cosets. Except when leaving $J$, the value of $\overline F$ strictly increases. Every cycle must therefore pass through $J$, so there is only one cycle.
+Under $Jg\mapsto g^{-1}\tau_*$ this permutation is the action of $a_\eta^{-1}$ on the embeddings. Hence $a_\eta$ is a $d$-cycle.
+Starting at the successor of $J$ and following the cycle back to $J$, the values of $\overline F$ strictly increase. This strict ordering determines the cyclic permutation uniquely. Thus all $a_\eta$ act identically on $\om$. Faithfulness makes all $a_\eta$ equal to one element $a$, and $a$ has order $d$.
+Replacing $g\eta$ by an arbitrary source embedding $\nu$, we get
+\begin{equation}\label{eq:common-successor}
+          T_\nu(gz)=ga z,\qquad \ell_\nu(gz)=g\tau_*
+                 \qquad(g\in G,\ \nu\in\om).
+\end{equation}
+The outer target block may still depend on $g,\nu$.
+
+If one effective dimension is $n$ then $|S|=n$. That site is a sum of $n$ primitive lines. The center acts faithfully there, preserves each line and contains all coordinate projections. Thus $\CC_M(K)\simeq M^S$.
+The Galois group permutes the projections and acts on coefficients. Since $S$ is a single free Galois orbit, an invariant is determined by its value at $z$. An invariant is obtained by assigning to $z$ an arbitrary $u\in M$ and to $gz$ the value $g(u)$. This gives $\CC_\Q(K)\simeq M$.
+Each support is an $M$-vector space. If all have dimension one over this field, choose an $M$-basis on each dual support. Balancing over the center puts the trilinear form in the shape $\lambda(xyz)$. By nondegeneracy of the trace pairing, write $\lambda(t)=\Tr_{M/\Q}(\xi t)$ with $\xi\ne0$. Absorb $\xi$ at one site and identify $M$ with its rational dual by the trace pairing. This gives the multiplication tensor.
+\end{proof}
+
+\begin{prop}[Cyclic and cubic fields]\label{p:s3}
+Under the local hypotheses of \thref{t:rigid}, if some effective dimension is $d$, then $M=E$ and $G$ is cyclic.
+If $d=3$ and $E/\Q$ is nonnormal, every effective dimension is at least six.
+\end{prop}
+\begin{proof}
+Transitivity gives $n\ge d$. If some effective dimension is $d$ then $n=d$, so $M=E$. Now $G$ contains an element of order $d$ and is cyclic. The normal closure of a nonnormal cubic field has group $\mathfrak S_3$, so $n=6$.
+\end{proof}
+
+In the equality case $|S|=n$, when $n=d$, we have $J=1$ and the ordering function $\overline F$ is just $F$. If $d\delta_p=e_p$, summing around the cycle makes each increasing step exactly $\delta_p$. When $d\delta_p<e_p$ the steps may differ.
+When $n>d$ the averages order only the cosets. Primitive summands within one coset may cancel on addition, so we shall need a bound for whole groups of coordinates.
+
+\subsection{The gap in the absence of a full cycle}
+
+Continue with a good prime at which the valuations are concentrated and assume $\delta>0$. Call the edges from the heavy block, over all source embeddings, \emph{heavy edges}. Their labels are the target embeddings. The \emph{orbit graph} has one vertex for each Galois orbit in $S$ and retains the heavy edges between the corresponding vertices. Write $b(g)$ for the number of cycles of $g$ on $\om$, counting fixed points.
+
+\begin{lem}[Orbit cycles and a harmonic lower bound]\label{l:orbitcycle}
+Each $G_z$ acts freely on $\om$. If the orbit graph contains a simple directed cycle of length $r$, possibly a loop, then
+\begin{equation}\label{eq:numbered-display-rigidity-05}
+ r\ge \min_{g\in G}b(g),\qquad
+ |S|\ge |G|\sum_{j=1}^{r}\frac1j.
+\end{equation}
+\end{lem}
+\begin{proof}
+Every closed walk of heavy edges uses all embedding labels. Otherwise choose $g$ taking a missing label to $\tau_*$. In \eqref{eq:rows} row $g$ increases strictly along the walk. The heavy source embedding may change at every step.
+If $u\in G_z$ fixes a source embedding, iterate the heavy edges for this embedding. By \eqref{eq:family-equivariance}, the element $u$ fixes all states and labels visited. The sequence enters a closed walk, so $u$ fixes every embedding and $u=1$.
+
+Lift the orbit cycle from any representative $z$, translating each next edge to start at the current state. If the lift ends at $gz$, translate the whole segment by $1,g,\ldots,g^{\operatorname{ord}(g)-1}$ and concatenate the translates to close the walk. The $r$ labels in the first segment have $\langle g\rangle$-orbits covering $\om$. Thus $b(g)\le r$.
+Define a vector and its order statistics by
+\begin{equation}\label{eq:numbered-display-rigidity-06}
+ R_z(\tau)=\frac{1}{|\{g:g\tau=\tau_*\}|}
+               \sum_{g:\,g\tau=\tau_*} c_1(gz),
+ \qquad r_1(z)\le\cdots\le r_d(z).
+\end{equation}
+Here $r_j$ is the entry of $R_z$ of rank $j$ in increasing order, with multiplicity. A change of variable gives $R_{hz}(\tau)=R_z(h^{-1}\tau)$, so the $r_j$ are constant on each orbit. For a heavy edge with label $\lambda$, say $z\to z'$, we have
+\begin{equation}\label{eq:orbit-rise}
+ R_{z'}(\tau)-R_z(\tau)\ge\delta-e\mathbf 1_{\tau=\lambda}.
+\end{equation}
+
+Let $m'$ be the multiplicity of the largest coordinate of $R_z$ on an orbit of the cycle. After any $1\le j<m'$ steps forward, some originally maximal coordinate has not served as a label and has therefore increased strictly.
+A complete turn returns us to the same orbit. Hence $m'\le r$, and the next $m'-1$ orbits have strictly larger maxima. In decreasing order of maxima, the orbit in position $j$ thus has multiplicity at most $j$.
+Its stabilizer preserves the maximizing positions and acts freely on them. Its order therefore divides their number. The orbit in position $j$ has size at least $|G|/j$. Summing proves the claim.
+\end{proof}
+
+\begin{thm}[The width gap without a full cycle]\label{t:orbitGap}
+Under the good-prime, concentration and positive-deficit hypotheses of this subsection, if $G$ acts on $\om$ without a $d$-cycle, then every witness satisfies $|S|\ge3|G|/2$.
+If moreover $|S|<2|G|$, then $4\mid d$ and $G$ has a regular subgroup on $\om$ of type $\mathrm{C}_2\times \mathrm{C}_{d/2}$. If one effective dimension equals $3|G|/2$, then for the involution $a$ generating the order-two stabilizer in the proof we have $\CC_\Q(K)\simeq M\times M^{\langle a\rangle}$.
+\end{thm}
+\begin{proof}
+By \lemref{l:orbitcycle} the orbit graph has no loops. Each vertex has an outgoing edge, so there is a simple directed cycle. On any edge of this cycle, if $r_j(z')\le r_j(z)$ then
+\begin{equation}\label{eq:orbit-cut}
+ |G_z|\mid(j-1),\qquad |G_{z'}|\mid j.
+\end{equation}
+Indeed, by \eqref{eq:orbit-rise} at most one coordinate fails to increase along a heavy edge. If $j>1$ and $r_{j-1}(z)=r_j(z)$, at least $d-j+2$ source coordinates are at least $r_j(z)$, so at least $d-j+1$ target coordinates strictly exceed $r_j(z)$, a contradiction.
+Similarly, if $j<d$ and $r_j(z')=r_{j+1}(z')$, at least $j$ source coordinates are strictly below $r_j(z')$, again impossible. Thus the smallest $j-1$ source positions and the smallest $j$ target positions form stabilizer-invariant sets. Freeness gives \eqref{eq:orbit-cut}, allowing the empty and full sets.
+
+On this simple cycle the order statistics return to their starting values. Take a nonincreasing step for $j=2$ and one for $j=d-1$. For the first step the source stabilizer is trivial and the target stabilizer has order dividing $\gcd(2,d)$. For the second the source stabilizer has order dividing $\gcd(d-2,d)$ and the target stabilizer is trivial.
+If $|S|<2|G|$ there is at most one free orbit. The other endpoint of each step must therefore have stabilizer of order $2$. There is at most one such orbit, since otherwise the combined size would reach $2|G|$. Thus the unique free orbit on this simple cycle has the same predecessor and successor. The cycle has length two and $|S|\ge3|G|/2$.
+
+By equivariance take consecutive heavy edges $y\to x\to by$ with $G_y=\langle a\rangle$ of order $2$ and $G_x=1$. Denote their labels by $\lambda,\nu$. Then
+\begin{equation}\label{eq:numbered-display-rigidity-07}
+ R_y(b^{-1}\tau)-R_y(\tau)
+ \ge 2\delta-e(\mathbf 1_{\tau=\lambda}+\mathbf 1_{\tau=\nu}).
+\end{equation}
+Every cycle of $b$ on $\om$ contains at least one exceptional label. Since there is no $d$-cycle, there are exactly two cycles with one exception each. On each cycle the values of $R_y$ are distinct.
+Following $b^{-1}$ visits them in increasing order and then returns to the first. On the other hand $R_y(a\tau)=R_y(\tau)$. Since $a$ has no fixed points, $a$ pairs equal values across the two cycles. Thus both cycles have length $d/2$ and $a$ preserves the successor determined by the ordering.
+Faithfulness gives $ab=ba$ and shows that $b$ has order $d/2$. Since $a$ interchanges the cycles, $a\notin\langle b\rangle$. The group generated by the two elements has order $d$ and acts transitively, hence regularly.
+If $d/2$ were odd, $ab$ would have order $d$ in this regular group, contrary to the absence of a $d$-cycle.
+
+If one effective dimension equals $3|G|/2$, the two Galois orbits exhaust $S$. Each primitive summand occupies one dimension there. As in \thref{t:rigid} the rational center is $(M^S)^G$. Evaluation at $x,y$ gives $M^{G_x}\times M^{G_y}=M\times M^{\langle a\rangle}$.
+\end{proof}

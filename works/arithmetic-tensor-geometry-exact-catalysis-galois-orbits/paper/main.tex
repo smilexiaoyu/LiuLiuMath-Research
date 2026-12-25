@@ -1,0 +1,102 @@
+% SPDX-License-Identifier: CC-BY-4.0
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\renewcommand{\rmdefault}{ppl}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs}
+\usepackage[a4paper,left=26mm,right=26mm,top=25mm,bottom=26mm,headheight=15pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage{array,booktabs,enumitem,fancyhdr}
+\DeclareFontFamily{OT1}{atgbold}{}
+\DeclareFontShape{OT1}{atgbold}{bx}{n}{<-> cmbx12}{}
+\SetMathAlphabet{\mathbf}{normal}{OT1}{atgbold}{bx}{n}
+\DeclareFontFamily{U}{euf}{}
+\DeclareFontShape{U}{euf}{m}{n}{<-> eufm10}{}
+\DeclareFontFamily{U}{msa}{}
+\DeclareFontShape{U}{msa}{m}{n}{<-> msam10}{}
+\DeclareFontFamily{U}{msb}{}
+\DeclareFontShape{U}{msb}{m}{n}{<-> msbm10}{}
+\DeclareFontFamily{U}{rsfs}{}
+\DeclareFontShape{U}{rsfs}{m}{n}{<-> rsfs10}{}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<-> cmsy10}{}
+\usepackage[unicode,hidelinks,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={Exact Catalysis and Galois Orbits in Arithmetic Tensor Geometry},pdfauthor={Chunqing Liu, Chuyu Liu},
+ pdfkeywords={arithmetic tensor geometry (ATG), exact catalysis, tensor restriction, normal closure, Galois orbits, equivariant matching, Smith normal form}}
+\urlstyle{same}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{#1}}}
+\setlength{\parindent}{1.4em}
+\setlength{\parskip}{0.13em plus 0.04em minus 0.03em}
+\setlength{\emergencystretch}{2.5em}
+\linespread{1.045}
+\raggedbottom
+\clubpenalty=8000
+\widowpenalty=8000
+\displaywidowpenalty=8000
+\allowdisplaybreaks[2]
+\numberwithin{table}{section}
+\numberwithin{equation}{section}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{-1.4em plus -.2em minus -.2em}{.62em}{\large\bfseries}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}{-1.05em plus -.2em minus -.1em}{.40em}{\normalsize\bfseries}}
+\renewenvironment{table}[1][]{\par\addvspace{.65em}\noindent\begin{minipage}{\linewidth}\def\@captype{table}}{\end{minipage}\par\addvspace{.65em}}
+\long\def\@makecaption#1#2{\centering\small\textbf{#1}\quad #2\par\vspace{6pt}}
+\makeatother
+\newtheoremstyle{paper}{0.65em}{0.55em}{\normalfont}{}{\bfseries}{.}{0.5em}{}
+\theoremstyle{paper}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{defn}[thm]{Definition}
+\newtheorem{rem}[thm]{Remark}
+\renewcommand{\proofname}{\normalfont\bfseries Proof}
+\setlist{leftmargin=2.0em,itemsep=0.25em,topsep=0.4em,parsep=0pt}
+\setlength{\intextsep}{9pt plus 2pt minus 2pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Exact Catalysis and Galois Orbits}
+\fancyhead[R]{\small Chunqing Liu\quad Chuyu Liu}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\newcommand{\N}{\mathbb Z_{>0}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\PP}{\mathfrak P}
+\newcommand{\CC}{\mathcal C}
+\newcommand{\om}{\Omega}
+\newcommand{\onet}{\mathbf 1}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\disc}{\operatorname{disc}}
+\newcommand{\Hom}{\operatorname{Hom}}
+
+\newcommand{\tens}{\boxtimes}
+\newcommand{\allD}{\mathcal D}
+
+\newcommand{\sect}[1]{Section~\ref{#1}}
+\newcommand{\thref}[1]{Theorem~\ref{#1}}
+\newcommand{\lemref}[1]{Lemma~\ref{#1}}
+\newcommand{\propref}[1]{Proposition~\ref{#1}}
+\newcommand{\corref}[1]{Corollary~\ref{#1}}
+\newcommand{\absnorm}{N_{E/\Q}}
+
+\begin{document}
+\input{frontmatter}
+\input{intro}
+\input{matching}
+\input{rigidity}
+\input{denominators}
+\input{cost}
+\input{common}
+\input{examples}
+\input{end}
+\pdfbookmark[1]{References}{bibliography}
+\begingroup
+\small\linespread{1.04}\selectfont\raggedright
+\input{main.bbl}
+\endgroup
+\end{document}

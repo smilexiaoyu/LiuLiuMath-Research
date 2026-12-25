@@ -1,0 +1,165 @@
+\section{Equivariant matchings and integral realization}\label{s:matching}
+
+Allow finitely many tasks to share $K$. Each task $a$ has data as in \eqref{eq:general}, with weights $x^a,y^a$, index set $B_a$ and denominator $D_a$. The field and order are fixed.
+Let $\Sigma$ consist of the prime ideals of $M$ above the prime divisors of any $|N_{E/\Q}(x^a_j)|$. In this section we use the integer-valued valuation $\ord_\PP$, so $\ord_\PP(\PP)=1$. Write $e(\PP/p)=\ord_\PP(p)$ for the ramification index. The normalization in \sect{s:intro} is $v_\PP=\ord_\PP/e(\PP/p)$.
+
+Start with an abstract nonempty finite $G$-set $S$ of states. In the necessity argument a state will index a primitive summand of $K$ over $M$. For each task choose a single $G$-equivariant permutation
+\begin{equation}\label{eq:match}
+ \pi_a:B_a\times\om\times S\longrightarrow B_a\times\om\times S,\qquad
+       (j,\tau,z)\longmapsto(k,\nu,z').
+\end{equation}
+The action of $G$ on $B_a$ is trivial. Each source triple defines an edge $z\to z'$. Retain loops and parallel edges, and combine all tasks in one graph. At each finite place $\PP$ give the edge weight
+\begin{equation}\label{eq:weight}
+ w_\PP(z\to z')=\ord_\PP(\tau x^a_j)-\ord_\PP(\nu y^a_k)-3\ord_\PP(D_a).
+\end{equation}
+The edge label includes $a,j,\tau,k,\nu$. A closed walk is a directed walk of positive length with the same initial and final vertex. It may repeat vertices and edges and mix tasks.
+If $\PP\notin\Sigma$, then $\prod_{\tau\in\om}\tau(x^a_j)=N_{E/\Q}(x^a_j)$ is a unit at $\PP$. Its factors are integral, hence units. Since $y^a_k,D_a$ are integral, all edge weights there are nonpositive. It suffices to test $\Sigma$.
+
+\begin{thm}[Equivariant matching criterion]\label{t:matching}
+Suppose that for every $a,j$ we have
+\begin{equation}\label{eq:splitcond}
+          H\mid D_a,\qquad \gcd(H,|N_{E/\Q}(x^a_j)|)=1 .
+\end{equation}
+For an integer $L\ge1$ the following are equivalent.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item There is a shared integer catalyst of effective dimension at most $L$ at some site.
+\item There is a set $S$ with $1\le |S|\le L$, an action of $G$ and a family of equivariant permutations \eqref{eq:match} such that at every $\PP\in\Sigma$ each closed walk has nonpositive total weight.
+\item There is a shared $n\times n\times n$ integer catalyst of effective dimension $n\le L$ at all three sites.
+\end{enumerate}
+Without \eqref{eq:splitcond}, \textup{(i)} still implies the variant of \textup{(ii)} testing only $\PP\in\Sigma$ with $\PP\nmid H$.
+\end{thm}
+
+The set $S$ and the permutations are chosen before testing the prime ideals. Only the weights depend on the place. Enlarging the other two sites arbitrarily cannot lower the threshold at one site. Given $G$, its action on the embeddings and the valuation tables, \textup{(ii)} is a finite test. For each cardinality enumerate homomorphisms $G\to\mathfrak S_n$ and equivariant permutations. For \eqref{eq:weight} it suffices to test simple directed cycles, including loops. No prior bound on the coefficients of the catalyst is needed.
+
+\subsection{Extracting one matching from the tensor}
+
+Over a field $F$ define the support of $K$ at site $i$ to be the column space $U_i$ of the flattening at site $i$. Then $K$ belongs to $U_1\otimes U_2\otimes U_3$ and has \emph{full support} on these spaces.
+If an endomorphism of $U_i$, say $a_i$, acts at site $i$ and sends $K$ to zero, then $a_i=0$. Denote the action at that site alone by $a_i^{[i]}$. Define the \emph{common center} by
+\begin{equation}\label{eq:numbered-display-matching-01}
+ \CC_F(K)=\{(a_1,a_2,a_3): a_i\in\operatorname{End}_F(U_i),\
+       a_1^{[1]}K=a_2^{[2]}K=a_3^{[3]}K\}.
+\end{equation}
+We use \emph{center} for this common action on the supports. In the bilinear convention it is the centroid, with the input actions transposed in coefficient coordinates. For the connection with direct sums see \cite{centers2023}. We give the argument since we shall also need it on lattices.
+
+\begin{lem}[Primitive decomposition]\label{l:primitive}
+The common center is a finite-dimensional commutative algebra. Its formation commutes with extension of the ground field. Its primitive idempotents form a complete orthogonal system $S$. An idempotent is primitive if it is nonzero and cannot be expressed as a sum of two orthogonal nonzero idempotents.
+They split the three sites simultaneously into a direct sum $K=\bigoplus_{z\in S}K_z$, each summand having nonzero support at every site. Thus $|S|\le\min_i\dim U_i$. The center of a direct sum of full-support tensors is the product of their centers.
+\end{lem}
+\begin{proof}
+Take $a,b$ in the center and distinct $i,j,k$. Move $b$ to site $j$ and then $a$ to site $k$ to obtain
+\begin{equation}\label{eq:numbered-display-matching-02}
+ (a_i b_i)^{[i]}K=a_i^{[i]}b_j^{[j]}K=b_j^{[j]}a_k^{[k]}K .
+\end{equation}
+Since $b_j^{[j]}a_k^{[k]}K=a_k^{[k]}b_i^{[i]}K=b_i^{[i]}a_i^{[i]}K$, full support gives $a_ib_i=b_ia_i$. Moreover,
+\begin{equation}\label{eq:numbered-display-matching-03}
+ a_i^{[i]}b_j^{[j]}K=b_j^{[j]}a_i^{[i]}K=b_j^{[j]}a_j^{[j]}K
+  =(a_jb_j)^{[j]}K,
+\end{equation}
+so the sitewise product lies in the center.
+The assertion on field extension follows from the defining linear equations. In a finite-dimensional commutative algebra, successive orthogonal splittings of $1$ terminate by dimension.
+Multiplying two primitive decompositions together proves uniqueness. Moving the idempotents between sites kills the mixed terms. Each primitive idempotent projects nontrivially at every site, since otherwise full support would make the idempotent zero.
+For a primitive projection $e_z$ the support of $K_z=e_{z,i}^{[i]}K$ at site $i$ is precisely $e_{z,i}U_i$, since left multiplication takes the column space of the flattening at $i$ to its image.
+For a direct sum the block projections are central, so every element of the center acts blockwise. Conversely, elements of the individual centers act independently.
+\end{proof}
+
+\begin{lem}[Matching primitive summands]\label{l:block}
+For any shared witness let $S$ be the set of primitive idempotents of $\CC_M(K)$, identifying $z$ with the summand $K_z$. For $g\in G$ the action on coefficients sends $K_z$ to $K_{gz}$. The witness induces permutations \eqref{eq:match}.
+In the original ambient coordinates of $K_z$ put $c_\PP(z)=\min\ord_\PP((K_z)_{uvw})$, assigning valuation $+\infty$ to zero. At every $\PP\nmid H$ each edge satisfies
+\begin{equation}\label{eq:potential}
+             c_\PP(z')-c_\PP(z)\ \ge\ w_\PP(z\to z').
+\end{equation}
+\end{lem}
+\begin{proof}
+Suppress the task index. Use $P$ to identify $E\otimes_\Q M$ with $M^\om$. On the three tensor sites the changes of coordinates are $P^{-\mathrm T},P^{-\mathrm T},P$, because the first two record input coefficients. The source becomes the direct sum over $(j,\tau)$ of $\tau(x_j)K$, and similarly for the target.
+These changes and their inverses are integral at $\PP\nmid H$. At each site the source and target supports have the same dimension $|B|d\,s_i(K)$. By \eqref{eq:exact} the image of the source support contains the target support, so restriction gives an isomorphism.
+
+These isomorphisms conjugate the common centers. By \lemref{l:primitive} the primitive idempotents on both sides are indexed by $B\times\om\times S$, since nonzero scalar multiplication preserves the center.
+Thus one permutation works at all three sites. Put $U_g e_\tau=e_{g\tau}$. Since $g(P)=U_g^{-1}P$ and $U_g$ is a permutation matrix, $g(P^{-\mathrm T})=U_g^{-1}P^{-\mathrm T}$. In split coordinates the original Galois action at every site is therefore coefficientwise action followed by $U_g$. The original site matrices are rational, so their transforms commute with this semilinear action.
+The labels of the primitive projections change from $(j,\tau,z)$ to $(j,g\tau,gz)$. The permutation is thus equivariant and independent of the prime ideal.
+Explicitly, suppose $u$ corresponds to $u'=\pi_a u$. Write $e_u,e'_{u'}$ for the two primitive projections and $\widetilde F_i$ for the transformed site maps. On the source support we have $\widetilde F_i e_{u,i}=e'_{u',i}\widetilde F_i$.
+Apply $e_{u,i}$ at one source site and then the three maps. The result is the target tensor scaled by $D^3$ and projected by $e'_{u',i}$ at the same site.
+
+Conjugacy sends the three supports of each primitive source summand to the corresponding target supports. In each transformed site matrix take the ambient block from $(j,\tau)$ to $(k,\nu)$ and call it $L_i$. The intertwining of the projections gives
+\begin{equation}\label{eq:numbered-display-matching-04}
+  (\otimes_i L_i)\bigl(\tau(x_j)K_z\bigr)=D^3\nu(y_k)K_{z'} .
+\end{equation}
+We have merely taken target coordinates of a tensor already projected. Neither the primitive projections nor the inverses on the supports need be integral. Since the $L_i$ are integral here, the minimum coefficient valuation cannot decrease. Rearrangement gives \eqref{eq:potential}.
+\end{proof}
+
+Summing \eqref{eq:potential} along a closed walk cancels the potentials and proves necessity in \thref{t:matching}. The same $K$ gives the same potentials for all tasks, which explains the need to test mixed walks.
+
+\subsection{From closed walks to lattices}
+
+\begin{lem}[Integer potentials]\label{l:path}
+Under \textup{(ii)} of \thref{t:matching} there are nonnegative integers $c_\PP(z)$ satisfying \eqref{eq:potential} and $c_{g\PP}(gz)=c_\PP(z)$.
+\end{lem}
+\begin{proof}
+Let $n=|S|$. For fixed $\PP$ set $f_0(z)=0$ and define
+\begin{equation}\label{eq:numbered-display-matching-05}
+ f_{k+1}(z)=\max\bigl(\{f_k(z)\}\cup
+       \{f_k(u)+w_\PP(e): e:u\to z\}\bigr).
+\end{equation}
+By induction $f_k(z)$ is the greatest weight of a walk ending at $z$ of length at most $k$, with arbitrary starting vertex.
+Deleting the part between two visits to a vertex cannot decrease the weight. Hence $f_{n-1}$ gives the maximum over all lengths. In particular $f_n=f_{n-1}$. With $c_\PP=f_{n-1}$ the recursion gives nonnegativity and \eqref{eq:potential}.
+For $g\in G$, applying $g$ edge by edge is a bijection of walks, and $w_{g\PP}(ge)=w_\PP(e)$. Thus $c_{g\PP}(gz)=c_\PP(z)$.
+Conversely, $f_n=f_{n-1}$ gives the potential inequalities, whose sum around each closed walk forces nonpositive weight. This gives a finite test at each place. See also the path criterion for difference constraints in \cite[\S24.4]{clrs}.
+\end{proof}
+
+\begin{proof}[\normalfont\bfseries Sufficiency in \thref{t:matching}]
+Use the potentials of \lemref{l:path} and extend them by zero outside $\Sigma$. Consider the algebra with pointwise multiplication and its order
+\begin{equation}\label{eq:numbered-display-matching-06}
+ A_S=(M^S)^G,\qquad O_S=(\OO_M^S)^G .
+\end{equation}
+Invariance means $u_{gz}=g(u_z)$. Choose a representative $z$ in each Galois orbit. Its coordinate is arbitrary in $M^{G_z}$, and equivariance determines the rest. Thus $A_S$ is a product of number fields of total degree $|S|$, and $O_S$ is the product of their rings of integers. This is the algebra form of the finite étale correspondence, restricted to algebras split by $M$ \cite[Lem.~58.2.2]{stacks}.
+Define
+\begin{equation}\label{eq:lattice}
+ \Lambda=\{u\in A_S:\ord_\PP(u_z)\ge-c_\PP(z)\ \text{for every finite }\PP\text{ and every }z\}.
+\end{equation}
+For a rational prime $p$ set $m_p=\max_{\PP\mid p,\ z\in S}c_\PP(z)$ and put $b=\prod_p p^{m_p}$, with only finitely many nontrivial factors. Since $\ord_\PP(p)\ge1$, we have $O_S\subseteq\Lambda\subseteq b^{-1}O_S$.
+The ultrametric inequality makes $\Lambda$ an additive subgroup, and $O_S\Lambda\subseteq\Lambda$. Thus $\Lambda$ is a free abelian group of rank $|S|$.
+Choose integral bases of $O_S$ and $\Lambda$, and take $K$ to be the coefficient tensor of multiplication $O_S\times O_S\to\Lambda$. Both lattices span $A_S$ over the rationals. Fixing either input at the identity makes the map from the other input to the output the identity. All three flattenings therefore have full rank.
+
+We need to clear the splitting denominator of $R$ just once per map. For $J=O_S$ or $\Lambda$, let $L_J$ be the lattice of equivariant arrays satisfying
+\begin{equation}\label{eq:numbered-display-matching-07}
+ t_{g\tau,gz}=g(t_{\tau,z}),\qquad
+ \ord_\PP(t_{\tau,z})\ge -c^J_\PP(z),\qquad
+ c^{O_S}=0,\quad c^\Lambda=c .
+\end{equation}
+The coordinates lie in $M$, and the inequalities hold at every finite place. Define $\Phi_J:R\otimes_\Z J\to L_J$ by $t_{\tau,z}=\tau(r)u_z$ on pure tensors. This map is injective and satisfies
+\begin{equation}\label{eq:sandwich}
+ H L_J\ \subseteq\ \Phi_J(R\otimes J)\ \subseteq\ L_J .
+\end{equation}
+Write an element of $R\otimes J$ uniquely as $\sum_a b_a\otimes u_a$. Its image has coordinates $t_{\tau,z}=\sum_a\tau(b_a)u_{a,z}$, which satisfy the equivariance and valuation conditions. For each $z$, invertibility of $P$ gives injectivity.
+Conversely, given $t\in L_J$, set
+\begin{equation}\label{eq:numbered-display-matching-08}
+ u_{a,z}=\sum_{\tau\in\om}H\tau(b^a)t_{\tau,z}.
+\end{equation}
+By \eqref{eq:H} each term has valuation at least $-c^J_\PP(z)$. In $u_{a,gz}$ reindex the sum by $g\tau$ to get $u_{a,gz}=g(u_{a,z})$, so $u_a\in J$. Since $P(HP^{-1})=HI$, we have $\Phi_J(\sum_a b_a\otimes u_a)=Ht$. This requires no division by stabilizer orders or orbit sizes.
+
+For one task write $D=Hq$. With $i=(j,\tau,z)$ and $\pi i=(k,\nu,z')$ put $X_i=\tau(x_j)$ and $Y_{\pi i}=\nu(y_k)$, and define
+\begin{equation}\label{eq:ratio}
+ r_i=q^3Y_{\pi i}/X_i,\qquad
+ (P_{\rm in}u)_i=H u_{\pi i},\qquad (Qv)_{\pi i}=H r_i v_i .
+\end{equation}
+Here $P_{\rm in}$ acts backwards on both inputs and $Q$ forwards on the output. Equivariance of $\pi$ and the identity $r_{gi}=g(r_i)$ ensure that both maps preserve equivariance.
+On $\Sigma$, the integer $H$ is a unit, so \eqref{eq:potential} yields $\ord_\PP r_i\ge c_\PP(z)-c_\PP(z')$. Elsewhere $X_i$ is a unit, $q,Y_{\pi i}$ are integral and both potentials vanish, giving the same inequality.
+Thus for output arrays $\ord_\PP(r_i v_i)\ge c_\PP(z)-c_\PP(z')-c_\PP(z)=-c_\PP(z')$. This proves that $Q$ maps $L_\Lambda^B$ into $H L_\Lambda^B$.
+Likewise $P_{\rm in}$ maps $L_{O_S}^B$ into $H L_{O_S}^B$. By \eqref{eq:sandwich} both maps restrict to integral endomorphisms of the corresponding original lattices.
+
+In $\Phi$ coordinates the source bilinear map is $f_X(u,v)_i=X_i u_i v_i$, as one sees by expanding pure tensors. The same holds for the target $f_Y$. Now
+\begin{equation}\label{eq:numbered-display-matching-09}
+ [Q f_X(P_{\rm in}u,P_{\rm in}v)]_{\pi i}
+ =H r_i X_i(Hu_{\pi i})(Hv_{\pi i})
+ = D^3Y_{\pi i}u_{\pi i}v_{\pi i}.
+\end{equation}
+By injectivity of $\Phi_\Lambda$ this identity holds in the original output lattice. Transposing the two input matrices gives \eqref{eq:exact}. All tasks use the same two lattices and bases, proving \textup{(ii)} implies \textup{(iii)}. Finally \textup{(iii)} implies \textup{(i)} directly.
+\end{proof}
+
+\begin{rem}[A closed walk missed by separate tests]
+Take $E=\Q(\mathrm i)$, $R=\Z[\mathrm i]$, $H=2$ and $\beta=2+\mathrm i$. Consider the two tasks in \eqref{eq:family} with $k=1,2$, $\alpha_k=\beta^{6k}$, $m_k=5^{6k}$ and $D_k=2\cdot5^k$.
+Put $S=G=\{1,\sigma\}$ with $\sigma$ complex conjugation. In the construction of \propref{p:upper} below, take $Tz=z\sigma$ and $\lambda(z)=z$.
+At $\PP=(2+\mathrm i)$ the heavy edges leaving $1$ and $\sigma$ have weights $-3k$ and $3k$ respectively. The weights interchange at the other place. Ordinary edges are loops of nonpositive weight.
+The tasks pass separately. Yet the heavy edge from $1$ for the first task and the return edge for the second give a mixed walk of weight $3$.
+In fact no matchings work simultaneously on two points. Fix a heavy source embedding for each task. A heavy loop would be positive somewhere, so the successor map must interchange the points. Each target embedding must occur once, since otherwise the two-cycle would be positive somewhere.
+At $\PP$ the absolute difference of the two potentials would have to equal both $3$ and $6$. This is impossible. The minimum common width is four by \thref{t:joint}.
+\end{rem}

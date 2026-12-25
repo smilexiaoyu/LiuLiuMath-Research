@@ -1,0 +1,139 @@
+\section{Exact values in cubic and quartic fields}\label{s:examples}
+
+For $R=\Z[\theta]$, with $\theta$ of monic minimal polynomial $f$, use the power basis. The columns of the inverse evaluation matrix are the coefficient vectors of the Lagrange polynomials $f(x)/((x-\tau\theta)f'(\tau\theta))$. Thus integrality of $H/f'(\theta)$ suffices for the choice of $H$.
+
+\subsection{Equal norm and denominator, a factor of two in width}\label{ss:cubic}
+
+Take $E=\Q(\theta)$ from the two polynomials in \sect{s:intro}, namely $f_+$ and $f_-$. The first has no rational root. The second is Eisenstein at $2$. Their discriminants are $49$ and $-108$, so the Galois groups are $\mathrm{C}_3$ and $\mathfrak S_3$ respectively. Reduction modulo $f_\pm$ gives
+\begin{equation}\label{eq:numbered-display-examples-01}
+       \frac{7}{f_+'(\theta)}=2\theta^2+\theta-3,\qquad
+       \frac{6}{f_-'(\theta)}=-\theta ,
+\end{equation}
+where $\theta$ is the respective root. We may take $H_+=7$ and $H_-=6$. Modulo $7$ we have $f_+=(x-2)^3$, whereas $f_-$ reduces modulo $2$ to $x^3$ and modulo $3$ to $(x-1)^3$. Thus both orders meet the hypotheses of \thref{t:full} on $H$ and the local fibers at its prime factors.
+
+Set $\beta=3-\theta$ and $\alpha=\beta^e$ with $e=7$ or $9$. The norm of $\beta$ is the prime $29$. At $29$ the normal closure is unramified, so the three nonnegative integer valuations sum to one and just one is positive. This also shows $\alpha\notin29R$. By \eqref{eq:UV} and \eqref{eq:scalar}, both choices of $e$ give $U=29^2$ and $V_0=V=29^3$. Consequently
+\begin{equation}\label{eq:cubicall}
+              \allD_\pm=29^3\N\ \cup\ H_\pm29^2\N .
+\end{equation}
+On the first set in \eqref{eq:cubicall} we have $\mu=1$. On the second set minus the first, $\mu_+=3$ and $\mu_-=6$. Table~\ref{tab:cubic} uses the same $D=42\cdot29^2=35322$ for both fields. The choice $e=7$ gives strict inequality $3\delta_{29}<e$, whereas $e=9$ gives equality.
+
+\begin{table}[H]
+\centering
+\caption{Cubic fields at the common denominator $35322$}\label{tab:cubic}
+\small
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+$e$ & $\delta_{29}$ & $\kappa_{29}$ & Cyclic $\mu$ & Nonnormal $\mu$\\
+\midrule
+$7$ & $1$ & $3$ & $3$ & $6$\\
+$9$ & $3$ & $3$ & $3$ & $6$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We give a construction that translates directly into matrices. In the cyclic case take $T=R$ with $\sigma\theta=\theta^2-2$. In the nonnormal case take $T=\Z[\theta,\zeta_3]$ in the normal closure, with $\zeta_3$ a primitive cube root of unity, $\sigma\theta=\zeta_3\theta$ and $\sigma\zeta_3=\zeta_3$. A basis of $T$ is $\theta^a\zeta_3^b$ for $0\le a<3,\ 0\le b<2$, since $[M:E]=2$. In both cases put
+\begin{equation}\label{eq:numbered-display-examples-02}
+ \beta_j=\sigma^j\beta,\qquad \delta=e-6,\qquad
+ \gamma=\beta_0^{2\delta}\beta_2^\delta,\qquad (w_0,w_1,w_2)=(1,29^e,1).
+\end{equation}
+Over $T$ take $K=C_\gamma$. After splitting the $R$ factor write $x_{r,j}$ for the coordinate in outer block $r$ at embedding $\sigma^j|_E$. Use the same map $L$ on the two target inputs and $Q$ on the source output,
+\begin{equation}\label{eq:cubemaps}
+ (Lx)_{j,r}=H_\pm\sigma^{-j}(x_{r,j}),\qquad
+ (Qz)_{r,j}=H_\pm\,q_j\sigma^j(z_{j,r}),\qquad
+ q_j=29^6\frac{\sigma^j(\alpha)\gamma}{w_j\sigma^j(\gamma)} .
+\end{equation}
+From $\beta_0\beta_1\beta_2=29$ we get
+\begin{equation}\label{eq:numbered-display-examples-03}
+       (q_0,q_1,q_2)=(29^6\alpha,\ \beta_1^{e-3\delta},\
+                      29^{6-\delta}\beta_2^e\beta_0^{3\delta}).
+\end{equation}
+These three numbers belong to $T$. Since the entries of $H_\pm P^{-1}$ are in $T$, the maps in \eqref{eq:cubemaps} are integral in the original bases. Perform weighted multiplication at the source coordinate $(j,r)$ and then apply $Q$. The coefficient is $H_\pm^3q_j w_j\sigma^j(\gamma)=(H_\pm29^2)^3\sigma^j(\alpha)\gamma$. This verifies the identity at the least feasible denominator $H_\pm29^2$. Scaling each site matrix by $42/H_\pm$ gives the common denominator in the table.
+
+In the nonnormal case $[M:E]=2$. By \thref{t:cost} the simultaneous minima of the determinantal divisors come from the sequence $1,1,29^\delta,29^\delta,29^{2\delta},29^{2\delta}$. The duplicate exponents reflect the two primitive summands in each group.
+
+\subsection{A cyclic quartic field}
+
+Take a primitive fifth root $\theta=\zeta_5$, $f=x^4+x^3+x^2+x+1$ and $\sigma\theta=\theta^2$. With $H=5$ we have $5/f'(\theta)=\theta^2-\theta$ and $f\bmod5=(x-1)^4$. Set $\beta=2-\theta$, so $N_{E/\Q}\beta=31$, and take $\alpha=\beta^{12}$.
+Since $31$ is unramified and $\beta$ has prime norm, the valuations are concentrated, the conjugate principal ideals are pairwise comaximal and $V_0=V$. By \thref{t:full} and \eqref{eq:familyk},
+\begin{equation}\label{eq:numbered-display-examples-04}
+      \allD=31^4\N\cup 5\cdot31^3\N,\qquad
+      \mu(148955)=4 .
+\end{equation}
+At $D=5\cdot31^3=148955$ take $\gamma=\beta^9(\sigma^2\beta)^3(\sigma^3\beta)^6$. All three flattenings of $C_\gamma$ have Smith invariant factors $(1,31^3,31^6,31^9)$.
+
+\subsection{A quartic generator requiring only two dimensions}\label{ss:bq}
+
+\begin{prop}[A two-dimensional witness in a biquadratic field]\label{p:bq}
+Take $E=\Q(i,\sqrt2)$, $R=\Z[i,\sqrt2]$, $u=1+\sqrt2$ and $\alpha=u(2+i)^6$. Then $\Q(\alpha)=E$ and $m=5^{12}$. For both \eqref{eq:family} and the two-block problem with only one ordinary block, we have
+\begin{equation}\label{eq:numbered-display-examples-05}
+        \allD=250\N\cup625\N,\qquad
+        \mu(D)=
+        \begin{cases}
+          1&625\mid D,\\
+          2&250\mid D,\quad625\nmid D,\\ \infty&250\nmid D,\quad625\nmid D .
+        \end{cases}
+\end{equation}
+\end{prop}
+\begin{proof}
+Write $\alpha_0=(2+i)^6=-117+44i$. Since $u^{-1}=\sqrt2-1$, the quartic norm is $m=5^{12}$. Changing the sign of either $i$ or $\sqrt2$ alone does not fix $\alpha$. If changing both fixed $\alpha$, then $\overline{\alpha_0}/\alpha_0=(1+\sqrt2)/(1-\sqrt2)=-3-2\sqrt2$ would belong to $\Q(i)\cap\Q(\sqrt2)=\Q$, a contradiction.
+
+For the basis $1,\sqrt2,i,i\sqrt2$ the diagonal trace matrix has entries $4,8,-4,-8$, so we can take $H=8$. At $5$ the four valuations are $6,6,0,0$ in some order.
+\propref{p:budget} forces $125\mid D$. If $D$ is odd, use $R/2R\simeq\F_2[s,t]/(s^2,t^2)$ with $s=i+1,t=\sqrt2$. Since $\alpha\notin5R$, it follows from \propref{p:missing} that $625\mid D$.
+If $D$ is even, then $250\mid D$. For a scalar witness, even when $D$ is even, the first part of \lemref{l:scalar} applied to the weight $5^{12}$ at a place where $\alpha$ has valuation zero gives $12\le3v_5(D)$. This applies to both two and four blocks. Conversely, at $625$ correct the outputs directly block by block.
+
+It remains to construct a two-dimensional witness at $250$. Start with the Gaussian integers and take $\beta=2+i$ and $H=2$. The sum of the ideals generated by $\beta,\bar\beta$ contains both $4$ and $5$, so they are comaximal.
+Applying \corref{c:infinite} with $d=2,k=1$ gives at denominator $10$ the conversion $A_{\Z[i]}\oplus n A_{\Z[i]}\to C_{\alpha_0}^{\oplus2}$ with $n=5^6$ and catalyst $C_{(2+i)^3}$ over the Gaussian order. Tensor the site maps with the identity maps on the multiplication tensor of $\Z[\sqrt2]$. This gives a conversion over $R$ with the same two-dimensional catalyst.
+First multiply the first ordinary output by $n$, taking $A\oplus n^2 A$ to $n(A\oplus nA)$. Then apply the conversion just constructed and multiply both outputs by $u$. The factor is precisely $n\cdot10^3=250^3$.
+For the two additional blocks in the four-block problem take identity maps on the inputs and multiply the outputs by $250^3\alpha$, keeping the same catalyst. Sitewise scaling gives every multiple of the denominator.
+\end{proof}
+
+This example retains both a field generator and four summands. The distribution of valuations among embeddings matters. Here two positions share the valuation at one prime, so the group-order bound under concentration no longer applies.
+
+The example also tests squarefreeness in \thref{t:full}. Here $H=8$, $U=125$ and $V_0=625$, yet $250$ is divisible by neither $625$ nor $8\cdot125$. Simply dropping squarefreeness would omit feasible denominators.
+
+\subsection{One source and denominator, widths two and six}\label{ss:same}
+
+Retain $E=\Q(i,\sqrt2)$, $R=\Z[i,\sqrt2]$ and $H=8$. For four blocks fix
+\begin{equation}\label{eq:numbered-display-examples-06}
+ D=8\cdot17=136,\qquad
+ \alpha_1=\bigl(1+(1+i)\sqrt2\bigr)^4,\qquad
+ \alpha_2=(1+\sqrt2)(4+i)^2 .
+\end{equation}
+Both elements generate $E$ and have norm $m=17^4$, yet $\mu_1(D)=6$ and $\mu_2(D)=2$.
+
+Indeed, the relative norm of $1+(1+i)\sqrt2$ over $\Q(i)$ is $1-4i$, giving absolute norm $17$. Since $17$ is unramified, the valuations of $\alpha_1$ are $4,0,0,0$. Concentration and regularity exclude any nonidentity automorphism fixing $\alpha_1$.
+Here $U=17$ and $\delta_{17}=1$. The group $G=\mathrm{C}_2\times \mathrm{C}_2$ acts regularly and has no four-cycle. Case (ii) of \thref{t:main} gives $\mu_1(D)=6$.
+
+On the other hand $(4+i)^2=15+8i$, so $\alpha_2$ is fixed by no nontrivial sign change of $i,\sqrt2$. Its norm is $17^4$.
+Identify $G=\om$ with $\F_2^2$, where $(u,v)$ multiplies $\sqrt2$ and $i$ by the respective signs $(-1)^u,(-1)^v$. For each $\PP\mid17$ there is a unique $w_\PP\in\F_2$ with $4+(-1)^{w_\PP}i\in\PP$, since the two candidates have product $17$ and sum $8$. Thus $\ord_\PP((u,v)\alpha_2)=2\mathbf 1_{v=w_\PP}$.
+For a scalar witness \lemref{l:scalar} at a place of target valuation zero would give $4\le3v_{17}(D)=3$, a contradiction.
+
+Take $S=\F_2$ with $(u,v)$ acting by $z\mapsto z+v$. Index the outer blocks on both sides by $(a,b)\in\F_2^2$, with heavy block $(0,1)$, and set
+\begin{equation}\label{eq:numbered-display-examples-07}
+ z'=\begin{cases}z+1,&(a,b)=(0,1),\\ z,&\text{otherwise}.\end{cases}
+ \qquad
+ ((a,b),(u,v),z)\longmapsto
+       ((a,v-z),(u,z'+b),z').
+\end{equation}
+The action translates $v,z,z'$ simultaneously, and also translates the first source and target embedding coordinates together. This gives equivariance. From the target read $a,u,z'$, subtract $z'$ from the second embedding coordinate to recover $b$, then recover $z$ and $v$ successively. Thus the map is bijective.
+Since $w_{(u,v)\PP}=w_\PP+v$, at $\PP\mid17$ take $c_\PP(z)=\mathbf 1_{z=w_\PP}$ and take zero elsewhere. These potentials are equivariant. On a heavy edge the second target embedding coordinate is $z$ and the potential increment $1-2\mathbf 1_{z=w_\PP}$ equals the edge weight. Ordinary edges are loops of nonpositive weight. By \thref{t:matching} we obtain $\mu_2(D)=2$.
+
+\subsection{A six-dimensional witness under concentration without a four-cycle}\label{ss:six}
+
+Now take $E=\Q(\sqrt2,\sqrt3)$ and $R=\Z[\sqrt2,\sqrt3]$. For the basis $1,\sqrt2,\sqrt3,\sqrt6$ the diagonal trace matrix has entries $4,8,12,24$, so take $H=24$. Put
+\begin{equation}\label{eq:numbered-display-examples-08}
+    \beta=4+\sqrt2+\sqrt3,\qquad \alpha=\beta^4,\qquad D=24\cdot97=2328.
+\end{equation}
+Eliminating $\sqrt3$ and then $\sqrt2$ gives $N\beta=15^2-2\cdot 8^2=97$. Thus $m=97^4$, $U=97$, and concentration holds at $97$ with deficit one. The group $G=\mathrm{C}_2\times \mathrm{C}_2$ acts regularly and has no four-cycle. By \thref{t:main} we have $\mu(2328)=6$. If one effective dimension is six, \thref{t:orbitGap} identifies the rational center with the product of $E$ and a quadratic subfield.
+
+We give explicit bases for the calculation. Let $a,b$ change the respective signs of $\sqrt2,\sqrt3$ and order the group as $1,a,b,ab$. Take $\tau_0=1$ and $J=\langle a\rangle$. In \propref{p:pairUpper} the exponent vectors corresponding to $X_1,Y_J$ are respectively
+\begin{equation}\label{eq:numbered-display-examples-09}
+        \mathbf u=(0,4,2,2),\qquad \mathbf v=(3,3,1,1).
+\end{equation}
+Write $\gamma(\mathbf w)=\prod_{g\in G}g(\beta)^{w_g}$ and take $\gamma_X=\gamma(\mathbf u)$ and $\gamma_Y=\gamma(\mathbf v)\in\Z[\sqrt3]$. On $R$ and $\Z[\sqrt3]$ use the direct sum of $C_{\gamma_X}$ and $C_{\gamma_Y}$ respectively as the catalyst. At the states $z=X_g,Y_{gJ}$ write the corresponding multipliers as $\gamma_z=g(\gamma_X),g(\gamma_Y)$.
+Let $i=(j,\tau,z)$ and $\pi i=(k,\nu,z')$. In the original multiplication bases the output ratio is
+\begin{equation}\label{eq:numbered-display-examples-10}
+           97^3\,\nu(\alpha)\,\gamma_{z'}/(x_j\gamma_z).
+\end{equation}
+The four conjugate factors all have nonnegative exponents. For heavy edges the vector increment formula makes every exponent zero. Ordinary edges following the same route add four to each exponent. Ordinary loops give the assertion directly.
+All coordinates lie in $R$ and $HP^{-1}$ has entries in $R$. The recovered coordinate at $Y_J$ is fixed by $a$, hence belongs to $R^{J}=\Z[\sqrt3]$. Taking the two directions in \eqref{eq:ratio} gives an integer witness. The six states form two Galois orbits of sizes four and two. For this witness the two center factors are $E$ and $E^J=\Q(\sqrt3)$.
