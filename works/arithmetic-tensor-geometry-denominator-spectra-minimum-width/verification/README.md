@@ -1,0 +1,13 @@
+# Formal verification
+
+Chunqing Liu and Chuyu Liu, *Denominator Spectra and Minimum Catalyst Width in Arithmetic Tensor Geometry*.
+
+The [frozen Lean source archive](lean-source.zip) contains all 132 active Lean 4.37.0 source modules (88 mathematical and 44 audit modules), the dependency pins, a topological build order, exact source and historical object hashes, 379 root names and standard-axiom audit, and an independent false-equality control. Archive SHA-256: `865df27edbacb3aa0cdf9a663a2d69011a304130b2bb6e8f5c47781e8695414b`. [The import entry](P1Final.lean) is an exact source excerpt; use the full archive to build. [Paper-to-Lean correspondence](PAPER-LEAN-MAP.csv) maps 56 manuscript labels to audited declarations.
+
+All 132 active modules passed ordinary checking with zero warnings; all 379 selected roots (268 theorems, 110 definitions/abbreviations, one structure) were checked, depending only on propext, Classical.choice and Quot.sound or subsets. Six independent checking routes returned exit 0 on the identical 270,980,611-byte export SHA-256 `16c4239d8d7408ed33227b68f9f48a34261c97c6417cff9a7edbf03bc0de2406`. The stream contains 38,723 top-level declaration records, 40,341 named declarations including generated constructors and recursors, and 4,786,851 expressions. The full stream is retained separately and is not duplicated here. Detailed compact status and actual checker binary/input hashes are in [verification-status.json](verification-status.json). This is machine validation rather than human peer review.
+
+## Reproduce
+
+Extract `lean-source.zip` in an isolated directory and verify `SHA256SUMS`. Use Lean 4.37.0 at the recorded commit; match compatible prebuilt dependency objects to `dependencies.json`. Put the newly created private object directory, source directory, and corresponding compatible dependency library directories on `LEAN_PATH`. In `src/`, compile `BUILD_ORDER.txt` topologically, using `lean -j1 -o /your/isolated/obj/<module-path>.olean <module-path>.lean` and creating the parent directories in the private object tree. Ordinary audit modules contain the exact `#check` and `#print axioms` commands. The standalone `REJECT-FALSE.lean` must be rejected. Use the exact 379 names in `ROOTS.txt` with entry `P1Final` and the corresponding Lean4Export 3.1.0-compatible exporter; measure the newly generated export instead of presuming byte identity. The verified original export was then accepted by the six checker configurations in `verification-status.json`. Respect resource and dependency constraints on your own machine. No compiled objects, raw export stream, credentials, or shared dependency caches are included here.
+
+Code: Apache-2.0. Mathematical text: CC BY 4.0.

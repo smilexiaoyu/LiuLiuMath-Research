@@ -1,0 +1,479 @@
+% SPDX-License-Identifier: CC-BY-4.0
+\documentclass[11pt,a4paper]{article}
+% Build with pdfLaTeX twice. The bibliography is included in this file.
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\renewcommand{\rmdefault}{ppl}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs}
+\usepackage[a4paper,left=26mm,right=26mm,top=25mm,bottom=26mm,headheight=15pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage{array,booktabs,enumitem,fancyhdr}
+\DeclareFontFamily{OT1}{atgbold}{}
+\DeclareFontShape{OT1}{atgbold}{bx}{n}{<-> cmbx12}{}
+\SetMathAlphabet{\mathbf}{normal}{OT1}{atgbold}{bx}{n}
+\DeclareFontFamily{U}{euf}{}
+\DeclareFontShape{U}{euf}{m}{n}{<-> eufm10}{}
+\DeclareFontFamily{U}{msa}{}
+\DeclareFontShape{U}{msa}{m}{n}{<-> msam10}{}
+\DeclareFontFamily{U}{msb}{}
+\DeclareFontShape{U}{msb}{m}{n}{<-> msbm10}{}
+\DeclareFontFamily{U}{rsfs}{}
+\DeclareFontShape{U}{rsfs}{m}{n}{<-> rsfs10}{}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<-> cmsy10}{}
+\usepackage[unicode,hidelinks,bookmarksnumbered]{hyperref}
+\newcommand{\ptitle}{Denominator Spectra and Minimum Catalyst Width in Arithmetic Tensor Geometry}
+\hypersetup{pdftitle={\ptitle},pdfauthor={Chunqing Liu, Chuyu Liu},pdfkeywords={Arithmetic Tensor Geometry, exact catalysis, monomial ideals, Newton polyhedra, integral dependence}}
+\urlstyle{same}
+\setlength{\parindent}{1.4em}
+\setlength{\parskip}{0.13em plus 0.04em minus 0.03em}
+\setlength{\emergencystretch}{2.5em}
+\linespread{1.045}
+\raggedbottom
+\clubpenalty=8000
+\widowpenalty=8000
+\displaywidowpenalty=8000
+\allowdisplaybreaks[2]
+\numberwithin{table}{section}
+\numberwithin{equation}{section}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{-1.4em plus -.2em minus -.2em}{.62em}{\large\bfseries}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}{-1.05em plus -.2em minus -.1em}{.40em}{\normalsize\bfseries}}
+\renewenvironment{table}[1][]{\par\addvspace{.65em}\noindent\begin{minipage}{\linewidth}\def\@captype{table}}{\end{minipage}\par\addvspace{.65em}}
+\long\def\@makecaption#1#2{\centering\small\textbf{#1}\quad #2\par\vspace{6pt}}
+\makeatother
+\newtheoremstyle{paper}{0.65em}{0.55em}{\normalfont}{}{\bfseries}{.}{0.5em}{}
+\theoremstyle{paper}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{exm}[thm]{Example}
+\renewcommand{\proofname}{\normalfont\bfseries Proof}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Denominator spectra and minimum catalyst width}
+\fancyhead[R]{\small Chunqing Liu\quad Chuyu Liu}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+\newcommand{\N}{{\mathbb N_0}}
+\newcommand{\allD}{\mathcal D}
+\newcommand{\primes}{\mathcal P}
+\newcommand{\hstar}{{h_\ast}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Pos}{\Z_{>0}}
+\newcommand{\bt}{\boxtimes}
+\newcommand{\NP}{\operatorname{Newt}}
+\newcommand{\conv}{\operatorname{conv}}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\diaght}{C_{\mathrm{diag}}}
+\newcommand{\allht}{C_{\mathrm{all}}}
+\newcommand{\den}{\operatorname{den}}
+\newcommand{\cp}{\mathcal C}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\hexag}[1]{\href{https://hexagonmath.org/#1}{Hexagon #1}}
+\newcommand{\DOI}[1]{\href{https://doi.org/#1}{doi:#1}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\fontsize{18}{22}\selectfont\bfseries Denominator Spectra and Minimum Catalyst Width\\[1.5pt]in Arithmetic Tensor Geometry\par}
+\vspace{.6em}
+{\large Chunqing Liu\qquad Chuyu Liu\par}
+\end{center}
+\begingroup\small
+\noindent\textbf{Abstract.} A finite integer tensor is lent to three sites and must be returned entry by entry. We ask which common denominators permit a prescribed conversion, and how large the auxiliary spaces must be. For denominators supported on a fixed finite set of primes, at every positive copy number each nonempty exponent spectrum consists of the lattice points of a monomial Newton polyhedron. Conversely, every such set occurs as a one-copy spectrum of positive diagonal tensors with a single distinguished source entry. For the pair attached to an ideal $I$, at denominator $D$ with valuation vector $a$, the minimum width on $n$ copies equals the least $k\ge1$ for which $x^{ka}\in I^{nk}$. Each auxiliary flattening rank is at least this large, even for a nondiagonal catalyst. A positive diagonal catalyst attains all three bounds. Two ideals with the same Newton polyhedron give widths two and one at the same point. We also compute the minimum positive diagonal height under a width constraint and exhibit an unbounded ratio between diagonal and unrestricted minimum coefficient heights in fixed coordinates at width two.
+\par\medskip
+\noindent\textbf{Keywords}\quad Arithmetic Tensor Geometry, exact catalysis, integral tensor restriction, monomial ideals, Newton polyhedra, integral dependence.
+\par\smallskip
+\noindent\textbf{MSC 2020}\quad Primary 15A69. Secondary 13A18, 13B22, 52B20.
+\par\endgroup
+
+\section{The spectrum and the cost of a point}
+Consider the two ideals $(x^2,y^2)$ and $(x^2,xy,y^2)$. Their Newton polyhedra coincide. The monomial $xy$ belongs to the second ideal and lies outside the first, although $(xy)^2\in(x^2,y^2)^2$. We turn this small distinction into a cost of exact tensor conversion. The two conversions can even have the same source, the same format and the same feasible denominators at every power. For one copy at denominator $6$, the first requires width two and the second only one.
+
+\subsection{Exact return}
+We use $\mathbb N=\Pos$ and $\N=\Z_{\ge0}$. An integer tensor has three sites, each a finite free $\Z$-module with a fixed basis. The product $\bt$ groups corresponding sites. A direct sum $\oplus$ splits all three sites at once. If $f(e_a,e_b)=\sum_c T_{abc}e_c$, the action of $F_1\otimes F_2\otimes F_3$ on $T$ represents the bilinear map
+\begin{equation}\label{eq:transpose}
+ (x,y)\longmapsto F_3 f(F_1^{\mathrm T}x,F_2^{\mathrm T}y).
+\end{equation}
+We extend the one-copy, equal-format model of \cite[\S1.1, (1.2)]{orbits} to grouped powers and rectangular maps. Let $X,Y$ have site modules $A_i,B_i$, respectively. For $n,D\in\Pos$, write $D\in\allD_n(X,Y)$ if a nonzero integer tensor $K$ on $C_i=\Z^{n_i}$ and three integer maps $F_i:A_i^{\otimes n}\otimes C_i\to B_i^{\otimes n}\otimes C_i$ satisfy
+\begin{equation}\label{eq:return}
+ (F_1\otimes F_2\otimes F_3)(X^{\bt n}\bt K)
+     = D^3 (Y^{\bt n}\bt K).
+\end{equation}
+We call $K$ the catalyst and $(K,F_1,F_2,F_3)$ a witness. For equal formats the three matrices are square. Invertibility is never required. The rational maps $F_i/D$ may mix the original and auxiliary indices. Their entries have denominators dividing $D$. There are still three maps after grouping, which accounts for the exponent $3$ for every $n$. The tensor on the right is the very same $K$ in the given bases.
+
+Write $\allD=\allD_1$. The width of $K$ is $\max_i n_i$ and its effective dimensions $s_i(K)$ are its three flattening ranks over $\Q$, so $s_i(K)\le n_i$. Write $\mu_n(D)$ for the least width in \eqref{eq:return}, with the pair understood, and put $\mu=\mu_1$. Every minimum over the empty set is $+\infty$. Width one means that $K$ can be cancelled as a nonzero integer.
+
+Fix an ordered list $\primes=(p_1,\ldots,p_r)$ of distinct primes, possibly empty. Write $p^a=\prod_i p_i^{a_i}$ and $\nu_{\primes}(D)=(v_{p_i}(D))_i$. We also index coordinates by the primes themselves, writing $a_{p_i}=a_i$. The exponent spectrum at level $n$ is
+\begin{equation}\label{eq:slice}
+ E_n(X,Y;\primes)=\{a\in\N^r:p^a\in \allD_n(X,Y)\}.
+\end{equation}
+In this definition every prime divisor of the denominator belongs to $\primes$. Projecting the valuations of unrestricted denominators can give a larger set.
+
+\subsection{Two results}
+All vector inequalities are coordinatewise. In a rational convex hull the coefficients are nonnegative rational numbers with sum one.
+\begin{thm}[Denominator spectra]\label{thm:spectra}
+For arbitrary $X,Y$ and $n\ge1$, any nonempty list, with repetitions allowed, satisfies
+\begin{equation}\label{eq:mean}
+ D_1,\ldots,D_k\in \allD_n,\quad D\in\Pos,\quad \prod_{t=1}^k D_t\mid D^k
+ \quad\Longrightarrow\quad D\in \allD_n.
+\end{equation}
+As $X,Y$ vary, the nonempty sets $E_1(X,Y;\primes)$ are precisely
+\begin{equation}\label{eq:geometry}
+ \bigl(\conv_{\Q}\{a_1,\ldots,a_s\}+\Q_{\ge0}^r\bigr)\cap\N^r,
+ \qquad s\ge1,\quad a_j\in\N^r.
+\end{equation}
+Equivalently, these are exactly the nonempty sets closed under $\sum_{t=1}^k b_t\le ka\Rightarrow a\in E$ for $b_t\in E$, $a\in\N^r$, $k\ge1$. The empty spectrum also occurs. Positive diagonal pairs suffice in all cases.
+\end{thm}
+
+To state the quantitative converse, use $\Delta(u_1,\ldots,u_s)=\sum_j u_j e_j^{\otimes3}$. For the given list in \eqref{eq:geometry}, set
+\begin{equation}\label{eq:data}
+ g_j=p^{a_j},\qquad L=\lcm_j g_j,\qquad
+ I=(x^{a_1},\ldots,x^{a_s})\subseteq\Q[x_1,\ldots,x_r].
+\end{equation}
+\begin{equation}\label{eq:pair}
+ X=\Delta(\underbrace{1,\ldots,1}_{s-1},L^3),\qquad
+ Y=\Delta\bigl((L/g_1)^3,\ldots,(L/g_s)^3\bigr).
+\end{equation}
+Here $x^a=\prod_i x_i^{a_i}$. Put $\NP(I)=\conv_{\R}\{a_j\}+\R_{\ge0}^r$. For an ideal $J$, denote by $\delta_J(u)$ the least $d\ge1$ for which
+\begin{equation}\label{eq:integral}
+ u^d+b_1u^{d-1}+\cdots+b_d=0,\qquad b_i\in J^i.
+\end{equation}
+The elements with finite $\delta_J$ form the integral closure $\overline J$ of $J$.
+\begin{thm}[Realization and minimum width]\label{thm:width}
+For \eqref{eq:pair}, every $n,D\in\Pos$ and $a=\nu_{\primes}(D)$, one has
+\begin{equation}\label{eq:width}
+ \mu_n(D)=\min\{k\in\Pos:x^{ka}\in I^{nk}\}
+                 =\delta_{I^n}(x^a).
+\end{equation}
+For every witness, $s_i(K)\ge\mu_n(D)$ at each site. When finite, the minimum is attained simultaneously at all three sites by a positive diagonal catalyst. Moreover,
+\begin{equation}\label{eq:finite}
+ D\in \allD_n\quad\Longleftrightarrow\quad a\in n\NP(I)
+ \quad\Longleftrightarrow\quad x^a\in\overline{I^n}.
+\end{equation}
+These statements allow arbitrary prime factors of $D$ outside $\primes$.
+\end{thm}
+
+The distinction in \eqref{eq:width}--\eqref{eq:finite} is reversible. For this family the set of points feasible at width one recovers the exponent set of $I^n$. Allowing all widths recovers the exponent set of its integral closure. A point in the difference measures exactly how much auxiliary space is necessary.
+
+\subsection{Relation to earlier work}
+The arithmetic setting of \cite{atg,adelic} includes comparisons with asymptotic and approximation parameters. We use the exact common-denominator convention of Liu and Liu \cite[(1.2)]{orbits}. Their Theorem 2.1 supplies a simultaneous matching mechanism for weighted sums of multiplication tensors. We give its rational diagonal argument in full in Section~\ref{sec:matching}. Their Theorems 4.9 and 5.1 concern, respectively, a spectrum under local hypotheses on an order and height in minimum format under Galois and concentration hypotheses. Our input here is an arbitrary finite list of nonnegative exponent vectors.
+
+The passage from several copies to a catalyst goes back in this context to Duan, Feng, Li and Ying \cite[Thms.~1--2, (7)]{duan}, Chen et al.\ \cite[Lem.~9, Thm.~10]{chen} and the abstract formulation of Fritz \cite[Lem.~5.4, (5.2)]{fritz}. Stochastic comparison after convolution with an auxiliary law is studied in \cite[Thm.~5.6]{stoch}. The monomial power test is already in the proof of Vitulli \cite[Cor.~3.2]{vitulli}. The Newton criterion is classical \cite[Thm.~3.10]{vitulli}, \cite[Prop.~1.4.6]{hs}. Our task is to realize this arithmetic by integer tensors and prove that the least exponent in the test is forced by \emph{every} catalyst.
+
+Alasmari \cite[Thms.~1.1, 1.11]{alas} treats integral restrictions and direct-sum copy costs. Ganz \cite[Thms.~1.2--1.3, \S15]{ganz} studies rank and subrank tests over subrings of $\Q$, including products with auxiliary tensors. Tomov \cite[Thm.~7.4]{tomov} determines joint valuations of scalar multipliers in all powers of a weighted flag tensor. The preprint of Barez \cite[(15), Thm.~C]{barez} states a threshold for catalysts $J_d$ in a particular encoding and an undecidability result over nonzero commutative rings with identity. The classification below does not require an algorithm for finding the minimal exponents of an arbitrary tensor pair.
+
+\section{Averaging exact integer witnesses}\label{sec:averaging}
+\subsection{A common catalyst and a cyclic shift}
+We first prove the necessity in Theorem~\ref{thm:spectra}. Write $A=X^{\bt n}$ and $B=Y^{\bt n}$. Index the denominators in \eqref{eq:mean} by $0\le t<k$ and choose witnesses with catalysts $K_t$. Form $J=\bt_t K_t$. A product of nonzero coordinates shows that $J\ne0$. At step $t$, act on $A$ and $K_t$ by the given three maps, using the identity on every other auxiliary factor. Reordering factors at each site uses integer permutation matrices. We obtain maps $G_{i,t}$ with
+\begin{equation}\label{eq:shared}
+ (\otimes_iG_{i,t})(A\bt J)=D_t^3(B\bt J).
+\end{equation}
+Give a new auxiliary label $t$ the positive integer weight
+\begin{equation}\label{eq:cycle}
+ c_t=D^{3(k-1-t)}\prod_{u<t}D_u^3,\qquad
+ q_t=\frac{D^3c_{t+1}}{D_t^3c_t},\qquad c_k=c_0.
+\end{equation}
+Only the last quotient can differ from one, and it is $(D^k/\prod_t D_t)^3\in\Pos$. Take the catalyst $J\bt\Delta(c_0,\ldots,c_{k-1})$. At the three sites send block $t$ to block $t+1\bmod k$ by $q_tG_{1,t},G_{2,t},G_{3,t}$, respectively. Its image is precisely $D^3c_{t+1}(B\bt J)$ in the required block. Summing over the blocks proves \eqref{eq:mean}. This also works for $k=1$ and for rectangular maps.
+
+\subsection{The lattice points}
+Let $E=E_n$ be nonempty. The case $k=1$ gives upward closure. Its minimal elements form a finite set $G$ by Dickson's lemma \cite{dickson}. Indeed, any infinite sequence of nonnegative integers has an infinite nondecreasing subsequence. Either a value recurs infinitely often, or the tails are unbounded. Extract successively in each coordinate to rule out an infinite antichain. The box below any $a\in E$ is finite, so $E=G+\N^r$.
+
+If $\sum_{g\in G}\lambda_g g\le a$ with $\lambda_g\in\Q_{\ge0}$ and $\sum_g\lambda_g=1$, take a common denominator $k$. Repeat $p^g$ exactly $k\lambda_g$ times in \eqref{eq:mean}. This puts $a$ in $E$. The opposite inclusion follows from $E=G+\N^r$. Conversely, the set in \eqref{eq:geometry} is closed under the indicated averages by convexity and upward closure. We will realize it for one copy in Section~\ref{sec:ideal}.
+
+We record a useful rationality fact. If a rational matrix $M$ and a rational column $b$ admit $My=b$, $y\ge0$ over $\R$, choose a solution with fewest positive entries. A linear dependence on its support, with sign chosen to have a positive coefficient, could be subtracted up to the first vanishing coordinate. Thus the support columns are independent, and solving on them gives a rational solution. This applies after adding slack variables. In particular rational and real hulls in \eqref{eq:geometry} have the same lattice points.
+
+For the empty slice take a prime $\ell\notin\primes$ and the scalar pair $(\ell,1)$. If the gcd of the coordinates of $K$ is $c>0$, the left side of \eqref{eq:return} has all entries divisible by $\ell^n c$, while the right side has gcd $D^3c$. Thus $\ell^n\mid D^3$, which is also sufficient by scaling the first site. The restricted spectrum is empty although unrestricted denominators exist. If $\primes$ is empty the only allowed denominator is $1$. The pair $(1,1)$ realizes the singleton in $\N^0$. Without a support restriction, $X=0$, $Y\ne0$ gives an empty spectrum, and $Y=0$ gives every denominator by a zero map.
+
+\subsection{What survives across powers}
+\begin{prop}[Saturation]\label{prop:cone}
+Set $E_0=\N^r$ and $\mathcal M=\{(n,a):n\in\N,\ a\in E_n\}$. Then $\mathcal M$ is an additive monoid and
+\begin{equation}\label{eq:cone}
+ \mathcal M=\operatorname{cone}(\mathcal M)\cap\Z^{r+1},
+\end{equation}
+where the cone consists of finite nonnegative real combinations.
+\end{prop}
+\begin{proof}
+Tensoring witnesses gives addition, with the zero layer handled by upward closure. Suppose $q(n,a)\in\mathcal M$, $q\ge1$. The cases $n=0$ or $Y=0$ are immediate. Otherwise $X\ne0$. With $A=X^{\bt n}$ and $B=(p^a)^3Y^{\bt n}$ there is an integer restriction $A^{\bt q}\bt K\to B^{\bt q}\bt K$. Use the mixed powers of \cite[(7)]{duan}, \cite[(5.2)]{fritz} and put
+\begin{equation}\label{eq:mixed}
+ C=\bigoplus_{t=0}^{q-1} A^{\bt(q-1-t)}\bt B^{\bt t}\bt K ,
+\end{equation}
+where the zeroth power is the scalar unit. This tensor is nonzero. In $A\bt C$, block zero goes to the last block of $B\bt C$ by the given maps. Each block $t>0$ goes to block $t-1$ by permuting factors. The three integral block maps give $(n,a)\in\mathcal M$. For a lattice point of the cone, apply the rationality argument to its finitely many columns and clear denominators. Some positive multiple belongs to $\mathcal M$, proving \eqref{eq:cone}.
+\end{proof}
+No topological closure is taken in \eqref{eq:cone}. We infer neither closedness nor finite generation for general pairs. Even the first slice need not determine the others. For $\primes=(p)$ the scalar pairs $(p,1)$ and $(p^3,1)$ have the same first slice, but at level $n$ their thresholds are $\lceil n/3\rceil$ and $n$, respectively, by the gcd argument above.
+
+\section{One matching for every prime}\label{sec:matching}
+The key to the lower bound is to count summands before taking valuations. We give the argument of \cite[Lems.~2.2--2.3]{orbits} over $\Q$ in a form that keeps the original auxiliary coordinates. For background on centers and direct sums see \cite[Thm.~1.2]{center}.
+
+\begin{lem}[Simultaneous divisibility]\label{lem:matching}
+Let $u,v$ be positive integer lists of the same length $m\ge1$. Suppose $K$ occurs in \eqref{eq:return} with $n=1$, $X=\Delta(u)$ and $Y=\Delta(v)$. There exist a finite set $Z$, positive integers $c_z$ and a permutation $\sigma$ of $[m]\times Z$, where $[m]=\{1,\ldots,m\}$, such that
+\begin{equation}\label{eq:matching}
+ 1\le |Z|\le\min_i s_i(K),\qquad
+ u_jc_z\mid D^3 v_lc_{z'}\quad\bigl(\sigma(j,z)=(l,z')\bigr).
+\end{equation}
+If $K$ is already positive diagonal, we may use its actual labels and weights. Conversely, the divisibilities for any nonempty finite $Z$ give a witness with catalyst $\Delta((c_z)_{z\in Z})$.
+\end{lem}
+\begin{proof}
+Let $U_i$ be the column space of the $i$th flattening of $K$ over $\Q$. The tensor belongs to $\bigotimes_i U_i$, as one sees by extending bases in each factor. On these spaces it has full support. In particular, an endomorphism of one $U_i$ killing $K$ at that site is zero, since it kills all flattening columns. At site $i$ both sides have support $\Q^m\otimes U_i$ before and after the conversion. The target support is contained in the image of the source support under $F_i$, by contracting at the two other sites. Equality of dimensions makes the restriction of each $F_i$ an isomorphism onto the target support.
+
+For a full-support tensor $T$ write $A_i^{[i]}$ for action at site $i$ alone. The common center $\cp_{\Q}(T)$ consists of triples $A$ of support endomorphisms with
+\begin{equation}\label{eq:center}
+ A_1^{[1]}T=A_2^{[2]}T=A_3^{[3]}T.
+\end{equation}
+It is a finite-dimensional commutative algebra under sitewise composition. Indeed, for central $A,B$ and distinct $i,j,h$,
+\begin{equation}\label{eq:commute}
+ (A_iB_i)^{[i]}T=A_i^{[i]}B_j^{[j]}T
+ =B_j^{[j]}A_h^{[h]}T=A_h^{[h]}B_i^{[i]}T
+ =(B_iA_i)^{[i]}T .
+\end{equation}
+Here we commute actions at different sites and move a central action when it acts directly on $T$. Full support gives $A_iB_i=B_iA_i$. Also $A_i^{[i]}B_j^{[j]}T=(B_jA_j)^{[j]}T$, proving closure under products.
+
+Split the identity into nonzero orthogonal idempotents until none splits further. These idempotents are linearly independent, so the process terminates. The primitive system is unique up to order. Indeed, multiplying two systems together gives an orthogonal refinement of both, and primitivity leaves just one nonzero piece in each row and column. Write $Z$ for this system for $K$. Moving an idempotent between sites annihilates all mixed components. Hence $K=\bigoplus_{z\in Z}K_z$, with $K_z=z_i^{[i]}K$. At each site its support is $z_iU_i$, the image of the corresponding flattening. It is nonzero, since otherwise all three actions would vanish. This proves the cardinality bound without assuming semisimplicity.
+
+The center of a direct sum on disjoint site spaces is the product of the centers. The block projections are central, so every central triple preserves their images. Conversely, blockwise central triples act centrally. Nonzero scalar factors do not change a center. Thus the primitive projections of both outer sums are labelled by $[m]\times Z$. Conjugation by the three support isomorphisms gives one algebra isomorphism and hence a single permutation $\sigma$ of these labels.
+
+Suppose $\sigma(j,z)=(l,z')$. Project the source at one site onto $(j,z)$ and intertwine this projection through the maps. It cuts out exactly the target summand $(l,z')$. Read the $l$th outer coordinates at all three sites and let $T_i$ be the $(l,j)$ block of the original $F_i$. This gives
+\begin{equation}\label{eq:ambient}
+ (T_1\otimes T_2\otimes T_3)(u_jK_z)=D^3 v_lK_{z'}.
+\end{equation}
+The $T_i$ have integer entries. The projections and inverse support maps may have denominators. Choose a single $M\in\Pos$ clearing the coordinates of all $K_z$ in the original ambient bases. Set $c_z$ equal to the positive gcd of the entries of $MK_z$. Multiplying \eqref{eq:ambient} by $M$, each output entry is divisible by $u_jc_z$. The output gcd is $D^3v_lc_{z'}$. This proves \eqref{eq:matching} simultaneously at all primes.
+
+For a positive diagonal $K$, its coordinate lines already give the primitive decomposition, so $M=1$ works with the given weights. For the converse, send each basis vector $e_{j,z}$ to $e_{l,z'}$ at all three sites, multiplying the first image by $D^3v_lc_{z'}/(u_jc_z)$. The permutation visits every target once.
+\end{proof}
+
+\subsection{Checking the number-field reduction}
+Theorem 2.1 of \cite{orbits} is stated for degree at least two. Its necessity direction gives a second route to the cycle inequalities. Put $N=\prod_j u_j$, take $\theta^2-\theta-N^2=0$, and use the order $\Z[\theta]$. The discriminant $H_0=4N^2+1$ lies strictly between $(2N)^2$ and $(2N+1)^2$. The field is quadratic and $H_0$ is coprime to $N$. In the basis $1,\theta$ the determinant of the embedding matrix is $\pm\sqrt{H_0}$, so $H_0$ clears the inverse by the adjugate formula.
+
+Tensor both sides with the multiplication tensor of this order and use identity maps on its factors. The catalyst and its effective dimensions are unchanged. Source norms are $u_j^2$. All places above primes dividing $N$ are therefore good. The full equivalence in \cite[Thm.~2.1]{orbits} requires $H_0\mid D$ and $\gcd(H_0,u_j^2)=1$ for every $j$. Its last sentence gives necessity at good places even when $H_0\nmid D$. Use $\min_i s_i(K)$ as the bound in that theorem. It supplies a state set $Z$ of at most this size and the same permutation at all these places.
+
+Forget the embedding labels but retain each edge with multiplicity. Between the two copies of $[m]\times Z$ this gives a bipartite multigraph of degree two on both sides. Alternating on each even cycle selects a perfect matching, including for a double edge. Each selected edge still represents an original edge on the state set $Z$. Thus any closed walk in the selected graph is an allowed closed walk there. The matching uses the integer order $\ord_{\mathfrak P}$ at $\mathfrak P\mid p$. In the normalized notation of \cite[\S\S1.2, 2]{orbits}, for $x\in\Q^\times$ we have
+\begin{equation}\label{eq:order}
+ \ord_{\mathfrak P}(p)=e(\mathfrak P/p),\qquad
+ v_{\mathfrak P}(x)=\frac{\ord_{\mathfrak P}(x)}{e(\mathfrak P/p)}=v_p(x).
+\end{equation}
+Dividing the integer orders by $e(\mathfrak P/p)$ once gives the cycle inequalities simultaneously for all $p\mid N$. At other primes each edge weight $v_p(u_j)-v_p(v_l)-3v_p(D)$ is already nonpositive. For $p\mid N$ take the maximum weight of a path ending at $z$, including the empty path. Removing a closed subwalk cannot reduce the weight, so lengths below $|Z|$ suffice. These integer maxima are potentials whose increments dominate the edge weights. Taking them as the prime exponents of $c_z$ recovers \eqref{eq:matching}. The direct argument above additionally identifies the original weights when $K$ is diagonal.
+
+\section{From a cycle to all source words}\label{sec:word}
+In this section $U_i,V_j$ denote scalar weights. We first allow general weights. Let $\hstar\in\Pos$, let $h_1,\ldots,h_s$ be positive divisors of $\hstar$, and write
+\begin{equation}\label{eq:general}
+ U_i=1\ (i<s),\quad U_s=\hstar,\quad V_j=\hstar/h_j,\qquad
+ X=\Delta(U),\quad Y=\Delta(V).
+\end{equation}
+We call $s$ the distinguished letter, even if $\hstar=1$. For a word $I'=(i_1,\ldots,i_n)\in[s]^n$ put $U_{I'}=\prod_\ell U_{i_\ell}$, and define $V_J$ in the same way. For $J=(j_1,\ldots,j_n)$ let $\eta(J)=\prod_\ell h_{j_\ell}$, so $V_J=\hstar^n/\eta(J)$.
+
+\begin{prop}[Cycle criterion with a width bound]\label{prop:word}
+For \eqref{eq:general} and $n,D\ge1$, every witness yields a list $J_0,\ldots,J_{k-1}$ of length-$n$ words with
+\begin{equation}\label{eq:product}
+ 1\le k\le\min_i s_i(K),\qquad
+ \prod_{t=0}^{k-1} \eta(J_t)\ \bigm|\ D^{3k}.
+\end{equation}
+Conversely, any $k\ge1$ and words satisfying the divisibility give a positive diagonal witness of width $k$. One may use any positive weights $c_t$ satisfying
+\begin{equation}\label{eq:edges}
+ \eta(J_t)c_t\mid D^3 c_{t+1}\qquad(t\in\Z/k\Z).
+\end{equation}
+\end{prop}
+\begin{proof}
+In the word bases the two powers are diagonal, of the same length $s^n$. Apply Lemma~\ref{lem:matching}. For each $z\in Z$ follow the source word $(s,\ldots,s)$, of weight $\hstar^n$. Write its image as $(J(z),f(z))$. The edge divisibility in \eqref{eq:matching} reduces to
+\begin{equation}\label{eq:successor}
+ \eta(J(z))c_z\mid D^3 c_{f(z)}.
+\end{equation}
+The map $f:Z\to Z$ need not be injective. Iterate it until the first repeated state. The part between the two visits is a simple directed cycle $z_0,\ldots,z_{k-1}$, possibly a loop. Take $J_t=J(z_t)$. Multiplication around the cycle cancels the positive contents and gives \eqref{eq:product}. Importantly, the word list is independent of the prime.
+
+Conversely, abbreviate $\eta_t=\eta(J_t)$. The divisibility in \eqref{eq:product} gives one solution to \eqref{eq:edges}, namely
+\begin{equation}\label{eq:weights}
+ c_t=D^{3(k-1-t)}\prod_{u<t}\eta_u,\qquad 0\le t<k.
+\end{equation}
+The first $k-1$ edges are equalities and the last quotient is $D^{3k}/\prod_t \eta_t$. Now take any solution of \eqref{eq:edges}. For each position $\ell$ choose a permutation $\pi_{t\ell}$ of $[s]$ sending $s$ to $j_{t\ell}$, the corresponding letter of $J_t$. For instance, transpose the two labels if they differ. Their product over positions is a permutation $\pi_t$ of all words. At a single position the factor
+\begin{equation}\label{eq:ordinary}
+ m_{t\ell}(i)=\frac{h_{j_{t\ell}}V_{\pi_{t\ell}(i)}}{U_i}
+  =\begin{cases}
+    1 & i=s,\\
+    h_{j_{t\ell}}V_{\pi_{t\ell}(i)} & i<s .
+   \end{cases}
+\end{equation}
+It is a positive integer for every ordinary letter as well. Put $M_t(I')=\prod_\ell m_{t\ell}(i_\ell)=\eta_t V_{\pi_t(I')}/U_{I'}$ and $q_t=D^3c_{t+1}/(\eta_t c_t)$. With $K=\Delta(c_0,\ldots,c_{k-1})$, define the maps on the word and state basis by
+\begin{equation}\label{eq:maps}
+ \begin{aligned}
+ F_1 e_{I',t}&=q_t M_t(I')\,e_{\pi_t(I'),t+1},\\
+ F_2 e_{I',t}&=e_{\pi_t(I'),t+1},\\
+ F_3 e_{I',t}&=e_{\pi_t(I'),t+1}.
+ \end{aligned}
+\end{equation}
+The coefficient delivered to the common output label is
+\begin{equation}\label{eq:delivered}
+ U_{I'}c_t\,q_tM_t(I')=D^3V_{\pi_t(I')}c_{t+1}.
+\end{equation}
+Each of the $ks^n$ target labels occurs once because $(I',t)\mapsto(\pi_t(I'),t+1)$ is bijective. No off-diagonal entry is created. This proves the integer identity \eqref{eq:return} for the entire tensor.
+\end{proof}
+
+\subsection{The factor of three}
+Suppose $\primes$ contains the prime factors of every $h_j$. With $\beta_j=\nu_{\primes}(h_j)$, $I_\beta=(x^{\beta_j}:1\le j\le s)$ and $a=\nu_{\primes}(D)$, Proposition~\ref{prop:word} gives
+\begin{equation}\label{eq:uncubed}
+ \mu_n(D)=\min\{k\in\Pos:x^{3ka}\in I_\beta^{nk}\}.
+\end{equation}
+Indeed a monomial is in that ideal power precisely when divisible by a product of $nk$ generators. The factors may be grouped into $k$ words in any order. No requirement on primes outside $\primes$ survives. For $\hstar=L$, $h_j=g_j$, the exponent on the left of the membership test is $3ka$. For $\hstar=L^3$, $h_j=g_j^3$, every $\beta_j=3a_j$, so the common factor $3$ cancels from both sides of the vector inequality. It is this cancellation that gives $ka$ in \eqref{eq:width}.
+
+\begin{cor}[A two-prime application]\label{cor:pq}
+Let $p<q$ be primes, $X=\Delta(1,pq)$ and $Y=\Delta(p,q)$. For every $n\ge1$,
+\begin{equation}\label{eq:pq}
+ D\in \allD_n\quad\Longleftrightarrow\quad 3(v_p(D)+v_q(D))\ge n,
+ \qquad \min \allD_n=p^{\lceil n/3\rceil}.
+\end{equation}
+Every feasible point has width one.
+\end{cor}
+\begin{proof}
+Here $(h_1,h_2)=(q,p)$. A word with $b$ occurrences of the target weight $q$ has cost $p^bq^{n-b}$. Summing the two valuation inequalities from \eqref{eq:product} gives $nk\le3k(v_p(D)+v_q(D))$. Conversely choose an integer
+\begin{equation}\label{eq:interval}
+ \max(0,n-3v_q(D))\le b\le\min(n,3v_p(D)).
+\end{equation}
+The interval is nonempty under the stated condition. This word works with $k=1$ in \eqref{eq:maps}. Finally $D\ge p^{v_p(D)+v_q(D)}$, and using only $p$ attains the bound.
+\end{proof}
+This application uses only the matching argument and a one-word construction. The two separate minimum valuations are zero. Alasmari \cite[Thm.~1.11]{alas} considers the opposite arrow and counts direct-sum copies.
+
+\section{The ideal and its integral closure}\label{sec:ideal}
+\subsection{Proof of the main theorems}
+Return to \eqref{eq:data}--\eqref{eq:pair}. After the cancellation in Section~\ref{sec:word}, a list of $k$ words exists exactly when there are multiplicities
+\begin{equation}\label{eq:counts}
+ t_j\in\N,\qquad \sum_{j=1}^s t_j=nk,\qquad
+ \sum_{j=1}^s t_ja_j\le ka .
+\end{equation}
+These conditions say precisely that $x^{ka}$ is divisible by the monomial $\prod_j (x^{a_j})^{t_j}$ of $I^{nk}$ for some such multiplicities. By Proposition~\ref{prop:word}, each witness gives such a $k$ bounded above by every $s_i(K)$, and every such $k$ gives an actual witness with $s_i(K)=n_i=k$ for all $i$. This proves the first equality of \eqref{eq:width}, including the infeasible case.
+
+For clarity we recall the algebraic step from \cite[proof of Cor.~3.2]{vitulli}. For a monomial ideal $J$, put $u=x^a$ in \eqref{eq:integral} and compare coefficients of $x^{da}$. The leading term contributes one, so some $b_i$ contains $x^{ia}$ with nonzero coefficient. A polynomial in a monomial ideal has all its monomials in that ideal, as follows by expanding products with the monomial generators. Hence $x^{ia}\in J^i$ for some $1\le i\le d$. Conversely $u^i\in J^i$ supplies the equation $T^i-u^i=0$ at $T=u$. Taking $J=I^n$ proves the second equality of \eqref{eq:width}.
+
+Divide \eqref{eq:counts} by $k$. We obtain nonnegative coefficients $\lambda_j=t_j/k$ with sum $n$ and $\sum_j\lambda_j a_j\le a$. This is membership in $n\NP(I)$. Conversely, the rationality argument of Section~\ref{sec:averaging} gives rational $\lambda_j$ for any such real solution. Clearing their denominators recovers \eqref{eq:counts}. This proves \eqref{eq:finite} and Theorem~\ref{thm:width}. Taking $n=1$ and $D=p^a$ proves the realization in Theorem~\ref{thm:spectra}. By the monomial integral closure theorem \cite{vitulli,hs}, the spectra, including the empty set, are thus the exponent sets of integrally closed monomial ideals, including $(0)$.
+
+\subsection{A finite search bound and a face formula}
+The membership minimum can be evaluated by a bounded search for any fixed list, even as $D$ and $n$ vary.
+\begin{cor}\label{cor:bound}
+Let $M$ have the $s+r$ columns $(a_j,1)$ and $(e_i,0)$, where the $e_i$ are the standard basis of $\Z^r$. If $\mu_n(D)$ is finite, it is at most the largest absolute value of an $(r+1)$-rowed square minor of $M$.
+\end{cor}
+\begin{proof}
+Choose a nonnegative solution of $My=(a,n)$ with independent support columns as above. Extend them to a column basis $B$ of $M$, which has full row rank. The added variables are zero. Cramer's rule clears all denominators with $k=|\det B|$, giving \eqref{eq:counts}.
+\end{proof}
+
+\begin{cor}\label{cor:face}
+Suppose $a/n$ lies on the face minimizing a strictly positive linear functional on $\NP(I)$. Suppose the distinct listed points there are affinely independent, say $b_0,\ldots,b_e$. Write $a/n=\sum_j\lambda_j b_j$ in barycentric coordinates. Then
+\begin{equation}\label{eq:face}
+ \mu_n(D)=\lcm_{0\le j\le e}\den(n\lambda_j),
+\end{equation}
+where denominators are taken in lowest terms, with $\den(0)=1$.
+\end{cor}
+\begin{proof}
+Apply the functional to \eqref{eq:counts}. Its strict positivity forces the slack to vanish, and minimality excludes all off-face generators. After collecting repeats, uniqueness of the barycentric coordinates forces the multiplicities to be $nk\lambda_j$. Their integrality is also sufficient. The same argument with real coefficients gives the asserted barycentric representation, which is rational by independence.
+\end{proof}
+For instance, for $N\ge1$ with generators $(N,0),(0,N)$ and $a=(j,N-j)$ at $n=1$, this gives $N/\gcd(N,j)$ for $0\le j\le N$. Thus varying the weights in format $2\times2\times2$ gives unbounded widths. The restriction on the listed points on the face is essential.
+
+\subsection{Two tasks with the same source and the same spectra}
+\begin{exm}\label{ex:two}
+Take $\primes=(2,3)$, $I=(x^2,y^2)$ and $J=(x^2,xy,y^2)$. Both Newton polyhedra are $\{(u,v)\in\R_{\ge0}^2:u+v\ge2\}$. Use the redundant generator $x^2y^2$ for $I$ and order the lists as $(4,9,36)$ and $(4,9,6)$ in the notation of \eqref{eq:data}. In both cases $L=36$. The common source and the two targets are
+\begin{equation}\label{eq:example}
+ X=\Delta(1,1,46656),\quad Y_I=\Delta(729,64,1),\quad
+ Y_J=\Delta(729,64,216).
+\end{equation}
+For every $n$ both spectra are given by $v_2(D)+v_3(D)\ge2n$. At $n=1$, $D=6$, the monomial $xy$ lies in $J$ and outside $I$, while $x^2y^2\in I^2$. Theorem~\ref{thm:width} gives widths two and one, respectively.
+
+Here are the maps explicitly. For $Y_J$ use $K=1$, the identity at sites two and three, and the first-site diagonal matrix with entries $(216\cdot729,216\cdot64,1)$. For $Y_I$ use $K=\Delta(27,8)$, with states $0,1$. Table~\ref{tab:example} gives the common label map $e_{i,t}\mapsto e_{\pi_t(i),1-t}$ and the extra multipliers at site one, in input order $i=1,2,3$.
+\begin{table}
+\caption{The width-two witness for $Y_I$, computed from \eqref{eq:maps}.}
+\label{tab:example}
+\centering
+\begin{tabular}{@{}cccc@{}}
+\toprule
+ $t$ & $c_t$ & $(\pi_t(1),\pi_t(2),\pi_t(3))$ & $(q_t m_{t1}(i))_{i=1}^3$\\
+\midrule
+ $0$ & $27$ & $(3,2,1)$ & $(64,\ 4096,\ 1)$\\
+ $1$ & $8$ & $(1,3,2)$ & $(531441,\ 729,\ 1)$\\
+\bottomrule
+\end{tabular}
+\end{table}
+The two distinguished entries use $27\cdot4^3=6^3\cdot8$ and $8\cdot9^3=6^3\cdot27$. For the other four entries, the multipliers are the target weights times $64$ or $729$. This also shows exactly where the extra generator on the segment changes the width.
+\end{exm}
+
+\section{Height at a prescribed width}\label{sec:height}
+For a tensor in the given integer bases write $\|K\|_\infty=\max_{i,j,l}|K_{ijl}|$. Only the coefficients of the catalyst are charged. For \eqref{eq:general} and a budget $b\in\Pos$ let $\diaght(b;n,D)$ be the least height among witnesses with $K=\Delta(c_0,\ldots,c_{d-1})$, $1\le d\le b$, all $c_t\in\Pos$. Write $\allht(b;n,D)$ for the corresponding minimum over all nonzero integer catalysts with $\max_i n_i\le b$. In both problems the bases are fixed, the three integer maps have no height bound, and an empty feasible set has value $+\infty$. A primitive integer tensor here has coefficient gcd one.
+
+For a cyclic list $\mathcal J=(J_0,\ldots,J_{k-1})$ of length-$n$ words satisfying the divisibility in \eqref{eq:product}, and for each prime $p\mid \hstar$, define
+\begin{equation}\label{eq:potential}
+ \begin{aligned}
+ w_{t,p}&=v_p(\eta(J_t))-3v_p(D),\\
+ B_{t,p}&=\max_{0\le l<k}\ \sum_{h=1}^{l} w_{t-h,p},
+ & C_t(\mathcal J)&=\prod_{p\mid \hstar}p^{B_{t,p}} .
+ \end{aligned}
+\end{equation}
+Indices are cyclic. The empty sum is zero and the empty product is one.
+\begin{thm}[Positive diagonal height]\label{thm:height}
+For every $b,n,D\in\Pos$,
+\begin{equation}\label{eq:height}
+ \diaght(b;n,D)=
+ \min_{\substack{1\le k\le b,\ \mathcal J\in([s]^n)^k\\
+                   \prod_t \eta(J_t)\mid D^{3k}}}
+       \ \max_{0\le t<k} C_t(\mathcal J).
+\end{equation}
+For the cubed family \eqref{eq:pair}, a finite minimum is attained by a primitive positive diagonal tensor whose entries are perfect cubes supported on $\primes$.
+\end{thm}
+\begin{proof}
+Fix a list and a prime. With $u_t=v_p(c_t)$ the conditions on the weights are $u_t\ge0$ and $u_{t+1}\ge u_t+w_{t,p}$. Along each path entering $t$, these inequalities give a lower bound by the sum of the edge weights. Hence $u_t\ge B_{t,p}$. Conversely each candidate for $B_{t,p}+w_{t,p}$ is a path sum of length between $1$ and $k$ ending at $t+1$. The length-$k$ sum is nonpositive, and all shorter sums occur in $B_{t+1,p}$. Thus the $B_{t,p}$ themselves solve the inequalities. Primes outside $\hstar$ need zero potential since every $\eta(J_t)$ divides $\hstar^n$.
+
+We have proved that $C_t$ solves \eqref{eq:edges} and that $C_t\mid c_t$ at every vertex of every positive solution for this list. At each prime the least potential vanishes somewhere, since otherwise subtracting one everywhere would contradict minimality. Thus $\gcd_t C_t=1$. In \eqref{eq:pair} the increments are $3(\sum_\ell a_{j_{t\ell},p}-a_p)$, so all the least potentials $B_{t,p}$ are multiples of three. Using \eqref{eq:maps} with $c_t=C_t$ proves attainability for each list.
+
+For the reverse inequality, start with any positive diagonal witness of width $d\le b$, with entries $c_z$. Lemma~\ref{lem:matching} uses those very entries. The simple cycle selected in Proposition~\ref{prop:word} has $k\le d$ and the selected entries solve \eqref{eq:edges}. Thus
+\begin{equation}\label{eq:noincrease}
+ C_t(\mathcal J)\mid c_{z_t},\qquad
+ \max_t C_t(\mathcal J)\le\max_t c_{z_t}\le\max_z c_z .
+\end{equation}
+The original maps need not restrict to the selected labels. We rebuild them on the cycle using \eqref{eq:maps}. This is why discarding other states does not increase height. The minimum ranges over a finite set of lists, giving \eqref{eq:height} also when none is feasible.
+\end{proof}
+
+\subsection{How far the diagonal restriction matters}
+For general $K$ the contents of the rational summands in \eqref{eq:ambient} need not be bounded by $\|K\|_\infty$. The resulting distinction can already be seen at minimum width.
+
+\begin{prop}[Separation at width two]\label{prop:shear}
+In \eqref{eq:pair} take $g_1=4^m$, $g_2=9^m$, $D=6^m$, $n=1$ and $m\ge1$. The minimum width is two. For every $b\ge2$ the positive diagonal minimum is $27^m$. There is a width-two integer witness of height strictly less than both $27^m$ and $3\cdot18^m$.
+\end{prop}
+\begin{proof}
+Set $A=8^m$, $B=27^m$. The two letters have increments $(3m,-3m)$ and $(-3m,3m)$ at $2,3$. Any feasible cycle uses equal positive counts of the two letters, and an edge of the second type forces its successor weight to be divisible by $B$. The two-step cycle with entries $(B,A)$ works by \eqref{eq:edges}. This proves both minimum assertions.
+
+Let $t=(3/2)^m$ and $h=\lfloor t\rfloor$. At each auxiliary site apply the unimodular matrix with columns $e_0$ and $\epsilon_i(he_0+e_1)$, where $(\epsilon_1,\epsilon_2,\epsilon_3)=(-1,1,1)$. Calling these matrices $U_i'$, replace the maps in \eqref{eq:maps} by
+\begin{equation}\label{eq:conjugate}
+ (1\otimes U_i')F_i(1\otimes U_i')^{-1}.
+\end{equation}
+These are integral, and \eqref{eq:return} holds with the newly chosen catalyst
+\begin{equation}\label{eq:shear}
+ K=B e_0^{\otimes3}-A(he_0+e_1)^{\otimes3}.
+\end{equation}
+In particular the same new tensor is returned in the fixed coordinates. Since $B=At^3$, its height is $\max(B-Ah^3,Ah^2)$. Both terms are below $B$, and $t^3-h^3=(t-h)(t^2+th+h^2)<3t^2$. As $At^2=18^m$, the result follows.
+\end{proof}
+At the minimum width the two costs therefore satisfy
+\begin{equation}\label{eq:ratio}
+ \frac{\diaght(2;1,6^m)}{\allht(2;1,6^m)}
+   > \frac{1}{3}\left(\frac32\right)^m .
+\end{equation}
+For $m=1$ one can use $h=2,1,1$ at the three sites, respectively. The coefficient at $000$ becomes $27-16=11$ and the largest remaining absolute coefficient is $16$. This gives the upper bound $\allht(2;1,6)\le16$, with no assertion of optimality. The improvement suffices to rule out extending \eqref{eq:height} unchanged to arbitrary integer catalysts.
+
+\section*{Review, AI assistance and license}
+This manuscript was prepared with OpenAI's ChatGPT and Codex for mathematical development, counterexample searches, literature checks, bilingual drafting and separate proof reviews. These reviews were AI-assisted. Full verification by the authors and independent human peer review remain pending. No endorsement by OpenAI is implied. The text is licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+
+\begingroup\linespread{.97}\small\raggedright
+\begin{thebibliography}{99}
+\setlength{\itemsep}{.16em}\setlength{\parsep}{0pt}
+\bibitem{alas} F. Alasmari, Arithmetic tensor geometry: A sharp local--global principle for integral restrictions of diagonal tensors. \hexag{2612.04054v1} (2026), manuscript version 2. \DOI{10.5281/zenodo.25393045}.
+\bibitem{barez} S. Barez (research coordination), Universality of exact tensor catalysis: One entry and the halting problem. \hexag{2612.06915v1} (2026).
+\bibitem{chen} L. Chen, E. Chitambar, R. Duan, Z. Ji and A. Winter, Tensor rank and stochastic entanglement catalysis for multipartite pure states. \textit{Phys. Rev. Lett.} \textbf{105} (2010), 200501. \arxiv{1003.3059}. \DOI{10.1103/PhysRevLett.105.200501}.
+\bibitem{dickson} L. E. Dickson, Finiteness of the odd perfect and primitive abundant numbers with $n$ distinct prime factors. \textit{Amer. J. Math.} \textbf{35} (1913), 413--422. \DOI{10.2307/2370405}.
+\bibitem{duan} R. Duan, Y. Feng, X. Li and M. Ying, Multiple-copy entanglement transformation and entanglement catalysis. \textit{Phys. Rev. A} \textbf{71} (2005), 042319. \arxiv{quant-ph/0404148}. \DOI{10.1103/PhysRevA.71.042319}.
+\bibitem{fritz} T. Fritz, Resource convertibility and ordered commutative monoids. \textit{Math. Structures Comput. Sci.} \textbf{27} (2017), 850--938. \arxiv{1504.03661}. \DOI{10.1017/S0960129515000444}.
+\bibitem{stoch} T. Fritz, Characterizing the asymptotic and catalytic stochastic orders on topological abelian groups. \textit{Bernoulli} \textbf{30} (2024), 2932--2954. \arxiv{2004.13655}. \DOI{10.3150/23-BEJ1700}.
+\bibitem{ganz} D. Ganz, Universal computation in tensor rank and subrank over subrings of the rationals. \hexag{2612.03148v1} (2026).
+\bibitem{center} H.-L. Huang, H. Lu, Y. Ye and C. Zhang, Centers of multilinear forms and applications. \textit{Linear Algebra Appl.} \textbf{673} (2023), 160--176. \arxiv{2110.07915}. \DOI{10.1016/j.laa.2023.05.012}.
+\bibitem{hs} C. Huneke and I. Swanson, \textit{Integral Closure of Ideals, Rings, and Modules}. London Mathematical Society Lecture Note Series 336, Cambridge University Press, 2006. \href{https://www.math.purdue.edu/~iswanso/book/SwansonHuneke.pdf}{Author-hosted text}.
+\bibitem{orbits} Chunqing Liu and Chuyu Liu, Exact catalysis and Galois orbits in arithmetic tensor geometry. \hexag{2612.07845v1} (2026).
+\bibitem{atg} OpenAI, \href{https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026}{Arithmetic tensor geometry}. OpenAI Math Release, December 11 edition, 2026.
+\bibitem{adelic} OpenAI, \href{https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026}{Simultaneous adelic comparison and arithmetic tensor geometry}. OpenAI Math Release, December 14 edition, 2026.
+\bibitem{tomov} L. Tomov, Arithmetic tensor geometry and algebraic topology: How divisibility counts encode a triangulated surface. \hexag{2612.06018v1} (2026).
+\bibitem{vitulli} M. A. Vitulli, On normal monomial ideals. \textit{Contemp. Math.} \textbf{324} (2003), 205--218. Preprint entitled \textit{Some normal monomial ideals}, \arxiv{math/0209284}. \DOI{10.1090/conm/324/05742}.
+\end{thebibliography}
+\endgroup
+\end{document}

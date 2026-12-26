@@ -1,0 +1,123 @@
+{
+  "authors": [
+    "Chunqing Liu",
+    "Chuyu Liu"
+  ],
+  "title": "Denominator Spectra and Minimum Catalyst Width in Arithmetic Tensor Geometry",
+  "source_edition": "R55",
+  "lean_version": "4.37.0",
+  "active_modules": 132,
+  "ordinary_pass": 132,
+  "warning_count": 0,
+  "root_count": 379,
+  "root_kinds": {
+    "theorem": 268,
+    "definition_or_abbreviation": 110,
+    "structure": 1
+  },
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "additional_axioms": 0,
+  "negative_control": "Independent ordinary Lean process rejected false natural number equality; False diagnostic also confirmed in guarded audit.",
+  "single_export": {
+    "sha256": "16c4239d8d7408ed33227b68f9f48a34261c97c6417cff9a7edbf03bc0de2406",
+    "bytes": 270980611,
+    "expression_records": 4786851,
+    "named_declarations": 40341,
+    "top_level_records": 38723,
+    "unresolved_references": 0
+  },
+  "six_routes": {
+    "leanchecker-paranoid": {
+      "exit": 0,
+      "wall_seconds": 22.1501,
+      "peak_bytes": 527433728,
+      "input_sha256": "16c4239d8d7408ed33227b68f9f48a34261c97c6417cff9a7edbf03bc0de2406",
+      "binary_sha256": "8a2ea217a0cbc1dd1050802a458766dcc1eddf8db9706f39bb89b285a7f71396",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command_parameters": [
+        "--silent",
+        "--from-export",
+        "proof.ndjson"
+      ]
+    },
+    "leanchecker": {
+      "exit": 0,
+      "wall_seconds": 19.4227,
+      "peak_bytes": 496566272,
+      "input_sha256": "16c4239d8d7408ed33227b68f9f48a34261c97c6417cff9a7edbf03bc0de2406",
+      "binary_sha256": "126e8d474af2ce45618018dbdac36cfe1bbd6cb40727a816c48650ad547ccd00",
+      "stdout_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command_parameters": [
+        "--from-export",
+        "proof.ndjson"
+      ]
+    },
+    "nanoda_bin": {
+      "exit": 0,
+      "wall_seconds": 10.015,
+      "peak_bytes": 438943744,
+      "input_sha256": "16c4239d8d7408ed33227b68f9f48a34261c97c6417cff9a7edbf03bc0de2406",
+      "binary_sha256": "cd46b91a3273d56e0c65e447e672a97f3fd9568c117ff6606d5602f1f14eaf91",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command_parameters": [
+        "proof.json"
+      ]
+    },
+    "lean4lean": {
+      "exit": 0,
+      "wall_seconds": 28.2419,
+      "peak_bytes": 452116480,
+      "input_sha256": "16c4239d8d7408ed33227b68f9f48a34261c97c6417cff9a7edbf03bc0de2406",
+      "binary_sha256": "5d9522abac7f701e7b5324c96b0be5b0091d5d557b558d2a023d950688eccdea",
+      "stdout_sha256": "463644416658d00d6ab14ae3334b574e6f4bf36bddd76dfaf831b76662c90da6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command_parameters": [
+        "--import",
+        "proof.ndjson"
+      ]
+    },
+    "con-leche": {
+      "exit": 0,
+      "wall_seconds": 11.9858,
+      "peak_bytes": 277708800,
+      "input_sha256": "16c4239d8d7408ed33227b68f9f48a34261c97c6417cff9a7edbf03bc0de2406",
+      "binary_sha256": "dc922ec3445aa87a3938adff9c4fa5c0c5bca06bc8efa3f18946a36d295f9545",
+      "stdout_sha256": "2707f215b8178ab1394017ec665a60465d3fa87c0ec11e2fd1799366a9ba7e2e",
+      "stderr_sha256": "acae2baaea7ad9532d83fd4b03c46ff01c8b61938ce27679e3a5f8a05dde3ad7",
+      "command_parameters": [
+        "--verified",
+        "--jobs=1",
+        "proof.ndjson"
+      ]
+    },
+    "con-ron": {
+      "exit": 0,
+      "wall_seconds": 6.8626,
+      "peak_bytes": 300220416,
+      "input_sha256": "16c4239d8d7408ed33227b68f9f48a34261c97c6417cff9a7edbf03bc0de2406",
+      "binary_sha256": "210e17bd801f65067f237599b01b3bdd2b90db89fd0bc8f2ba3b811d623f539f",
+      "stdout_sha256": "025275a461c09751ea0707832b3cfd17ac87cb89f4462431e71c2e6747fa2ee8",
+      "stderr_sha256": "7d5914578867f7566e2fb88af36272824c6aa40b8e4828cfcea23485a4fa693c",
+      "command_parameters": [
+        "--verified",
+        "--jobs=1",
+        "proof.ndjson"
+      ]
+    }
+  },
+  "source_archive_sha256": "865df27edbacb3aa0cdf9a663a2d69011a304130b2bb6e8f5c47781e8695414b",
+  "paper_sha256": "9ea420ca59e3cd656cd5f84c4707b5cab1e12c6f667dee579ea0843ae1ac9c93",
+  "source_zip_sha256": "b46de19dee4122faaa0c2b2296785ad9ee6faad54b6eb0c77fb63ddbbe024ae8",
+  "licenses": {
+    "mathematical_text": "CC BY 4.0",
+    "lean_code": "Apache-2.0"
+  },
+  "scope": "Machine verification of registered statements, not human peer review. Full exported stream retained separately; this public bundle contains exact active sources and summarized native receipts, not the 270 MB export or toolchain caches."
+}
