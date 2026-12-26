@@ -658,5 +658,35 @@
     "version": "1",
     "URL": "https://hexagonmath.org/2612.07845v1",
     "language": "en"
+  },
+  {
+    "id": "LiuLiu261208714",
+    "type": "article",
+    "title": "Denominator Spectra and Minimum Catalyst Width in Arithmetic Tensor Geometry",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.08714v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.08714v1",
+    "language": "en"
   }
 ]

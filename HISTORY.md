@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.12 (2026-12-26 published preprint)
+
+- Linked the officially published [ATG preprint 2612.08714v1](https://hexagonmath.org/2612.08714v1), verified the exact source file and all twelve PDF pages (the only normalized-text change is the inserted Hexagon identifier), and added the canonical paper page, publisher PDF mirror and citation records. The fixed author manuscript and Lean verification sources are unchanged. There are now 23 Hexagon preprint records; 132 modules, 379 audited roots and six independent same-export checking routes passed.
+
 ## Catalog v0.5.11 (2026-12-26 repository manuscript)
 
 - Added [Denominator Spectra and Minimum Catalyst Width in Arithmetic Tensor Geometry](works/arithmetic-tensor-geometry-denominator-spectra-minimum-width/README.md), the fixed English mathematical manuscript and complete 132-module Lean 4.37.0 verification source; six independent checking routes accepted the identical export and 379 roots. The official Hexagon submission is processing; no public preprint record has been issued. The existing 22 publicly indexed Hexagon records and earlier papers are unchanged.

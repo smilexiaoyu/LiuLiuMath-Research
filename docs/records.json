@@ -938,6 +938,45 @@
       },
       "companion_links": [],
       "scope_note": "Ordinary Lean 4.36.0 verification passed; two of six independent same-export proof-closure replays accepted and four remain outstanding. Hexagon dissemination is not peer review."
+    },
+    {
+      "id": "hexagon:2612.08714v1",
+      "hexagon_id": "2612.08714",
+      "version": 1,
+      "slug": "arithmetic-tensor-geometry-denominator-spectra-minimum-width",
+      "citekey": "LiuLiu261208714",
+      "title": "Denominator Spectra and Minimum Catalyst Width in Arithmetic Tensor Geometry",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-26",
+      "published_at": "2026-12-26T22:38:19.314Z",
+      "abstract": "A finite integer tensor is lent to three sites and must be returned entry by entry. We ask which common denominators permit a prescribed conversion, and how large the auxiliary spaces must be. For denominators supported on a fixed finite set of primes, at every positive copy number each nonempty exponent spectrum consists of the lattice points of a monomial Newton polyhedron. Conversely, every such set occurs as a one-copy spectrum of positive diagonal tensors with a single distinguished source entry. For the pair attached to an ideal $I$, at denominator $D$ with valuation vector $a$, the minimum width on $n$ copies equals the least $k\\ge1$ for which $x^{ka}\\in I^{nk}$. Each auxiliary flattening rank is at least this large, even for a nondiagonal catalyst. A positive diagonal catalyst attains all three bounds. Two ideals with the same Newton polyhedron give widths two and one at the same point. We also compute the minimum positive diagonal height under a width constraint and exhibit an unbounded ratio between diagonal and unrestricted minimum coefficient heights in fixed coordinates at width two.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.08714v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.08714v1",
+      "pdf_sha256": "fb3baf22dde3732e4be161a433511d2f3ee6b58c1d7a9fdf9346dd917383f9bb",
+      "pdf_bytes": 258310,
+      "pdf_pages": 12,
+      "doi": null,
+      "catalog_claim": "Realizes every finitely generated rational upper exponent spectrum in the stated model. For the prescribed positive-diagonal family, minimum catalyst width on n copies is the least positive k with x^(ka) in I^(nk), even among all nonzero finite integer catalysts. Identical Newton polyhedra can have different minimum widths.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/950c345cb3844515777b18e55a4d78a37c3cefd5/works/arithmetic-tensor-geometry-denominator-spectra-minimum-width/paper/main.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/950c345cb3844515777b18e55a4d78a37c3cefd5/works/arithmetic-tensor-geometry-denominator-spectra-minimum-width/verification/P1Final.lean",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/950c345cb3844515777b18e55a4d78a37c3cefd5/works/arithmetic-tensor-geometry-denominator-spectra-minimum-width/verification/README.md"
+      },
+      "companion_links": [],
+      "scope_note": "132 active Lean 4.37.0 modules, 379 audited roots and all six independent same-export checking routes passed with only the standard three axioms. The width theorem is for the stated realization family. Hexagon dissemination is not peer review."
     }
   ]
 }

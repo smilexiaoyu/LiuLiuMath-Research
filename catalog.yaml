@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.11",
+  "catalog_version": "0.5.12",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-denominator-spectra-minimum-width",
@@ -27,7 +27,8 @@
       "evidence_label": {
         "en": "Lean 4.37.0; 132 modules and six same-export kernel checks passed",
         "zh": "Lean 4.37.0；132 个模块及六路同源核验通过"
-      }
+      },
+      "hexagon_preprint": "2612.08714v1"
     },
     {
       "id": "arithmetic-tensor-geometry-exact-catalysis-galois-orbits",

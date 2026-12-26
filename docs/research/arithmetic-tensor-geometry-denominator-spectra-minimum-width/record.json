@@ -34,9 +34,9 @@
     "Newton polyhedra",
     "integral dependence"
   ],
-  "hexagon_id": null,
+  "hexagon_id": "2612.08714",
   "doi": null,
-  "hexagon_status": "submitted-processing",
+  "hexagon_status": "published",
   "proof_state": "lean-formalized",
   "ordinary_modules_passed": 132,
   "audit_roots": 379,
@@ -47,6 +47,17 @@
     "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/950c345cb3844515777b18e55a4d78a37c3cefd5/works/arithmetic-tensor-geometry-denominator-spectra-minimum-width/verification/P1Final.lean",
     "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/950c345cb3844515777b18e55a4d78a37c3cefd5/works/arithmetic-tensor-geometry-denominator-spectra-minimum-width/verification/README.md"
   },
-  "citekey": "LiuLiuATGDenominatorSpectra2026",
-  "canonical_article_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-denominator-spectra-minimum-width/"
+  "citekey": "LiuLiu261208714",
+  "canonical_article_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.08714/",
+  "hexagon_version": "2612.08714v1",
+  "publication_date": "2026-12-26",
+  "published_at": "2026-12-26T22:38:19.314Z",
+  "hexagon_record_url": "https://hexagonmath.org/2612.08714v1",
+  "hexagon_pdf_url": "https://hexagonmath.org/pdf/2612.08714v1",
+  "hexagon_pdf_sha256": "fb3baf22dde3732e4be161a433511d2f3ee6b58c1d7a9fdf9346dd917383f9bb",
+  "hexagon_pdf_bytes": 258310,
+  "hexagon_source_url": "https://hexagonmath.org/src/2612.08714v1",
+  "hexagon_source_sha256": "aacb55e2e89f68298125584d23a12f166a508da2a549e758ba528d4e234b37c2",
+  "hexagon_main_tex_sha256": "3da2f46330bc0be3256b6fd350eb40320c1a70a31aec1b8a26d4c05b00680b40",
+  "hexagon_pdf_text_check": "All twelve pages match the fixed author manuscript after removal of the publisher identifier on page one."
 }
