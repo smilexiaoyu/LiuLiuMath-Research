@@ -1,0 +1,28 @@
+{
+  "id": "LiuLiuATGDenominatorSpectra2026",
+  "type": "manuscript",
+  "title": "Denominator Spectra and Minimum Catalyst Width in Arithmetic Tensor Geometry",
+  "author": [
+    {
+      "given": "Chunqing",
+      "family": "Liu"
+    },
+    {
+      "given": "Chuyu",
+      "family": "Liu"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        26
+      ]
+    ]
+  },
+  "genre": "Repository manuscript",
+  "version": "R55",
+  "URL": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-denominator-spectra-minimum-width/",
+  "language": "en"
+}

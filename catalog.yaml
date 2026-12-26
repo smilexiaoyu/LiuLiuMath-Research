@@ -1,7 +1,34 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.10",
+  "catalog_version": "0.5.11",
   "works": [
+    {
+      "id": "arithmetic-tensor-geometry-denominator-spectra-minimum-width",
+      "title": "Denominator Spectra and Minimum Catalyst Width in Arithmetic Tensor Geometry",
+      "title_zh": "算术张量几何中的催化分母谱与最小催化宽度",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Realizes every finitely generated rational upper exponent spectrum in the stated model. For the prescribed positive-diagonal family, minimum catalyst width on n copies is the least positive k with x^(ka) in I^(nk), even among all nonzero finite integer catalysts. Identical Newton polyhedra can have different minimum widths.",
+      "claim_zh": "在指定模型中普适实现有限素数支撑的分母指数谱；对给定正对角构造族，任意非零有限整催化剂的最小宽度精确对应单项式整依赖次数。相同 Newton 多面体可以具有不同最小宽度。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/950c345cb3844515777b18e55a4d78a37c3cefd5/works/arithmetic-tensor-geometry-denominator-spectra-minimum-width/paper/main.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/950c345cb3844515777b18e55a4d78a37c3cefd5/works/arithmetic-tensor-geometry-denominator-spectra-minimum-width/verification/P1Final.lean",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/950c345cb3844515777b18e55a4d78a37c3cefd5/works/arithmetic-tensor-geometry-denominator-spectra-minimum-width/verification/README.md"
+      },
+      "release_materials": {
+        "lean": "4.37.0",
+        "english_pdf": true,
+        "frozen": true
+      },
+      "evidence_label": {
+        "en": "Lean 4.37.0; 132 modules and six same-export kernel checks passed",
+        "zh": "Lean 4.37.0；132 个模块及六路同源核验通过"
+      }
+    },
     {
       "id": "arithmetic-tensor-geometry-exact-catalysis-galois-orbits",
       "title": "Exact Catalysis and Galois Orbits in Arithmetic Tensor Geometry",

@@ -1,0 +1,52 @@
+{
+  "id": "repository:arithmetic-tensor-geometry-denominator-spectra-minimum-width",
+  "title": "Denominator Spectra and Minimum Catalyst Width in Arithmetic Tensor Geometry",
+  "authors": [
+    {
+      "given": "Chunqing",
+      "family": "Liu"
+    },
+    {
+      "given": "Chuyu",
+      "family": "Liu"
+    }
+  ],
+  "repository_posted_date": "2026-12-26",
+  "abstract": "A finite integer tensor is lent to three sites and must be returned entry by entry. We ask which common denominators permit a prescribed conversion, and how large the auxiliary spaces must be. For denominators supported on a fixed finite set of primes, at every positive copy number each nonempty exponent spectrum consists of the lattice points of a monomial Newton polyhedron. Conversely, every such set occurs as a one-copy spectrum of positive diagonal tensors with a single distinguished source entry. For the pair attached to an ideal I, at denominator D with valuation vector a, the minimum width on n copies equals the least k ≥ 1 for which x^(ka) ∈ I^(nk). Each auxiliary flattening rank is at least this large, even for a nondiagonal catalyst. A positive diagonal catalyst attains all three bounds. Two ideals with the same Newton polyhedron give widths two and one at the same point. We also compute the minimum positive diagonal height under a width constraint and exhibit an unbounded ratio between diagonal and unrestricted minimum coefficient heights in fixed coordinates at width two.",
+  "language": "en",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "record_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-denominator-spectra-minimum-width/",
+  "pdf_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-denominator-spectra-minimum-width/manuscript.pdf",
+  "pdf_sha256": "9ea420ca59e3cd656cd5f84c4707b5cab1e12c6f667dee579ea0843ae1ac9c93",
+  "pdf_bytes": 262367,
+  "pdf_pages": 12,
+  "msc": [
+    "15A69",
+    "13A18",
+    "13B22",
+    "52B20"
+  ],
+  "keywords": [
+    "Arithmetic tensor geometry (ATG)",
+    "exact catalysis",
+    "integral tensor restriction",
+    "monomial ideals",
+    "Newton polyhedra",
+    "integral dependence"
+  ],
+  "hexagon_id": null,
+  "doi": null,
+  "hexagon_status": "submitted-processing",
+  "proof_state": "lean-formalized",
+  "ordinary_modules_passed": 132,
+  "audit_roots": 379,
+  "independent_replay_passed": 6,
+  "independent_replay_total": 6,
+  "evidence_links": {
+    "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/950c345cb3844515777b18e55a4d78a37c3cefd5/works/arithmetic-tensor-geometry-denominator-spectra-minimum-width/paper/main.pdf",
+    "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/950c345cb3844515777b18e55a4d78a37c3cefd5/works/arithmetic-tensor-geometry-denominator-spectra-minimum-width/verification/P1Final.lean",
+    "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/950c345cb3844515777b18e55a4d78a37c3cefd5/works/arithmetic-tensor-geometry-denominator-spectra-minimum-width/verification/README.md"
+  },
+  "citekey": "LiuLiuATGDenominatorSpectra2026",
+  "canonical_article_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-denominator-spectra-minimum-width/"
+}
