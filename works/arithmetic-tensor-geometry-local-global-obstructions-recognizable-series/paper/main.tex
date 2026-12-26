@@ -1,0 +1,436 @@
+% Mathematical text license proposed for author approval: CC BY 4.0.
+% P2 | Private author review | 2026-12-27 | r3 | ATG manuscript standard 1.0
+% Standalone file. The two editions share every numbered display.
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,left=26mm,right=26mm,top=25mm,bottom=26mm,headheight=15pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\IfFileExists{mathtools.sty}{\usepackage{mathtools}}{}
+\usepackage{array,booktabs,enumitem,fancyhdr}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\renewcommand{\rmdefault}{ppl}
+\linespread{1.045}
+\renewcommand{\proofname}{\normalfont\bfseries Proof}
+\newcommand{\latinface}{\rmfamily}
+\usepackage[unicode,hidelinks,bookmarksnumbered]{hyperref}
+\urlstyle{same}
+\hypersetup{pdfkeywords={arithmetic tensor geometry (ATG), exact catalysis, integral realization, recognizable series, local-global principle}}
+\hypersetup{pdftitle={Two Local-Global Obstructions and Descent by Recognizable Series for Exact Tensor Catalysis},pdfauthor={Chunqing Liu, Chuyu Liu}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Descent for Exact Tensor Catalysis}
+\fancyhead[R]{\small\latinface Chunqing Liu\qquad Chuyu Liu}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+\numberwithin{equation}{section}
+\numberwithin{table}{section}
+\numberwithin{figure}{section}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{-1.4em plus -.2em minus -.2em}{.62em}{\large\bfseries}}
+\makeatother
+\newtheoremstyle{paper}{0.65em}{0.55em}{\normalfont}{}{\bfseries}{.}{0.5em}{}
+\theoremstyle{paper}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Pos}{\Z_{>0}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Feas}{\mathcal F}
+\newcommand{\B}{B_{\mathrm{loc}}}
+\newcommand{\G}{G_{\mathrm{gcd}}}
+\newcommand{\M}{M_{\min}}
+\newcommand{\tens}{\boxtimes}
+\newcommand{\allD}{\mathcal D}
+\newcommand{\CC}{\mathcal C}
+\newcommand{\I}{\mathcal I}
+\newcommand{\J}{\mathcal J}
+\newcommand{\Lset}{\mathcal L}
+\newcommand{\A}{\mathcal A}
+\newcommand{\W}{\mathcal W}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Mat}{\operatorname{Mat}}
+\newcommand{\bad}{\operatorname{Bad}}
+\setlist[enumerate]{leftmargin=2em,label=\textup{(\roman*)},topsep=4pt,itemsep=2pt,parsep=0pt}
+\setlength{\emergencystretch}{2.5em}
+\setlength{\parskip}{0.13em plus 0.04em minus 0.03em}
+\allowdisplaybreaks[2]
+\setlength{\parindent}{1.4em}
+\clubpenalty=9000 \widowpenalty=9000 \displaywidowpenalty=5000
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\fontsize{18}{23}\selectfont\bfseries Two Local--Global Obstructions and Descent\\[4pt] by Recognizable Series for Exact Tensor Catalysis\par}
+\vspace{0.85em}
+{\large\latinface Chunqing Liu\qquad\qquad Chuyu Liu\par}
+\end{center}
+\begin{abstract}
+\noindent
+In arithmetic tensor geometry, a conversion possible over every $\Z_p$ may fail over $\Z$ even with an arbitrary nonzero finite tensor borrowed and returned exactly. We separate the loss from completion to localization from the loss in combining different primes. At a prescribed denominator we prove a positive result. Mark one coordinate of the catalyst and read a scalar series on three independent words from the blocks of the site maps. A global witness exists precisely when local witnesses can be chosen to read the same $\Q$-valued series with nonzero constant term. We construct an integral witness reading that very series. The construction uses three lattices of residuals and turns the prefix identities into the full tensor equation. For a given rational reference it suffices to compare finite boxes of words at the primes in its denominators.
+\end{abstract}
+\noindent\footnotesize
+\textbf{Keywords}\quad Arithmetic tensor geometry (ATG), exact catalysis, integral realization, recognizable series, local--global principle.\par
+\noindent{\latinface\textbf{MSC 2020}\quad Primary 15A69. Secondary 68Q45.}\par\normalsize
+\section{What information should be shared?}
+\label{sec:model}
+A change of auxiliary basis carries a solution over $\Z_p$ to another solution of the same problem. Even the size of the auxiliary space may vary with $p$. What information can be compared across all primes without first identifying these spaces?
+
+We use the one-copy model of \cite[\S1.1]{LL}. In fixed integer bases let $X,Y$ be integer tensors of the same format, with three finite index sets $\I,\J,\Lset$. These sets may have different sizes. Direct sums use simultaneous blocks at all three sites. The product $\tens$ pairs the indices at each site, so that
+\begin{equation}\label{eq:pair}
+ (X\tens K)_{(a,\alpha),(b,\beta),(c,\gamma)}
+     = X_{abc}K_{\alpha\beta\gamma}.
+\end{equation}
+For $D\in\Pos$ and a domain $R$ containing $\Z$, write $\Feas_R(D)$ if there exist a finite tensor $0\ne K\in R^{n_1\times n_2\times n_3}$ and three square matrices $A,B,C$ over $R$, of sizes $|\I|n_1, |\J|n_2, |\Lset|n_3$, such that
+\begin{equation}\label{eq:task}
+       (A\otimes B\otimes C)(X\tens K)=D^3(Y\tens K).
+\end{equation}
+We call $(K,A,B,C)$ a witness. Here and below the existential quantifier includes all three positive finite dimensions. Each site map can mix both indices freely and may be singular. Exactly the same $K$ occurs on both sides, entry by entry. For the denominator spectrum $S(X,Y)$ we use the notation $\allD$ of \cite{LL},
+\begin{equation}\label{eq:spectrum}
+              \allD=\allD(X,Y)=\{D\in\Pos:\Feas_{\Z}(D)\}.
+\end{equation}
+Dividing each matrix by $D$ removes the factor $D^3$. Thus $D$ is a common denominator for the maps. It need not be the least one. A rational catalyst can be multiplied by any common denominator of its entries at no cost. No rank or support hypothesis is imposed on $X$ or $Y$.
+
+Theorem~\ref{th:obs} separates two ways in which the tests over the $\Z_p$ can lose information. Section~\ref{sec:sep} exhibits each loss in isolation. Our main result, Theorem~\ref{th:common}, replaces the local yes-or-no answers by a scalar function of three words. A word records successive choices of input and output indices at one site. The function need only agree across places after a suitable choice of local witnesses and marks. All the matrix entries of a new integer conversion can then be recovered from integral relations among these values. Theorem~\ref{th:finite} gives a finite comparison for supplied representations.
+\paragraph{Setting and precedents.}
+OpenAI's arithmetic tensor geometry \cite{ATG} compares tensor powers with a subexponential number of summands and two controlled errors, one small in norm and the other highly divisible. Its simultaneous adelic comparison \cite{Adelic} couples a geometric functional with distributions of local functionals and bounds the total expected loss in terms of height. Equation \eqref{eq:task} uses one copy of each tensor, a prescribed scale and zero error.
+
+Earlier work on multipartite catalysis includes \cite{Chen}. In the integral model, Alasmari \cite[Theorems 1.1 and 1.11]{Alasmari} treats diagonal restrictions without a catalyst. Ganz \cite[Lemma 12.1 and \S15.5]{Ganz} studies patching with losses and tests over subrings of $\Q$. Tomov \cite[Theorem 7.4]{Tomov} gives coupled valuation inequalities for full diagonal restrictions of powers of a weighted tensor. These results already show why independent local costs must be treated with care.
+
+Fliess \cite[\S\S2, 5 and Proposition 4.1]{Fliess} treats recognizable series with partial commutations and the passage to integral coefficients. We use these ideas separately at the three sites. The point specific to catalysis is to recover a single nonzero array which is both the trilinear readout and the tensor returned by the reconstructed maps.
+
+\section{Two local tests and the global minimum}
+\label{sec:obstructions}
+Write $\Z_{(p)}=\{a/b\in\Q:p\nmid b\}$ and let $\Z_p$ be its completion. For a prime $p$ put
+\begin{equation}\label{eq:local}
+ P_p(D)=\Feas_{\Z_p}(D),\qquad L_p(D)=\Feas_{\Z_{(p)}}(D),\qquad
+ \mathcal E=\{D\in\Pos:\forall p,\ P_p(D)\}.
+\end{equation}
+We always have $\Feas_{\Z}(D)\Rightarrow L_p(D)\Rightarrow P_p(D)$. We call $\allD=\mathcal E$ the full local--global principle. The two intermediate assertions are
+\begin{align}
+ &\forall p,\ \forall D\in\Pos,\quad P_p(D)\ \Longrightarrow\ L_p(D) &&\text{(descent)}, \label{eq:desc}\\
+ &\forall D\in\Pos,\quad (\forall p,\ L_p(D))\ \Longrightarrow\ D\in \allD &&\text{(patching)}. \label{eq:patch}
+\end{align}
+The implications concern existence. The witness on the right may be chosen afresh.
+\begin{theorem}[Two obstructions]\label{th:obs}
+Suppose $\allD\ne\varnothing$. Define
+\begin{equation}\label{eq:bgm}
+ b_p=\min\{e\ge0:P_p(p^e)\},\qquad
+ \B=\prod_p p^{b_p},\quad \G=\gcd \allD,\quad \M=\min \allD .
+\end{equation}
+The product has finite support. For every positive $D$ one has
+\begin{equation}\label{eq:thresholds}
+ \begin{aligned}
+ P_p(D)&\ \Longleftrightarrow\ b_p\le v_p(D),\\
+ L_p(D)&\ \Longleftrightarrow\ v_p(\G)\le v_p(D),
+ \end{aligned}
+ \qquad \B\mid\G\mid\M .
+\end{equation}
+Descent holds exactly when $\B=\G$. Patching holds exactly when $\G=\M$, equivalently when $\allD$ is closed under binary gcd. Thus $\allD=\mathcal E$ if and only if both assertions hold, or equivalently $\B=\M$.
+\end{theorem}
+\begin{proof}
+Scaling all three matrices by $t\in\Pos$ replaces $D$ by $Dt$. Over either local ring a unit factor can also be removed from $D$ by scaling the three matrices by its inverse. In particular any $W\in \allD$ gives $P_p(p^{v_p(W)})$. This proves existence, finite support and the first threshold.
+
+At a localization we have the more precise equivalence
+\begin{equation}\label{eq:clear}
+       L_p(D)\ \Longleftrightarrow\
+       \exists t\in\Pos,\quad p\nmid t,\quad Dt\in \allD .
+\end{equation}
+Indeed, take a common denominator $t$ prime to $p$ for the three matrices, and clear the entries of $K$ independently by a scalar. Conversely, divide the three integer matrices at $Dt$ by $t$. Write $g_p=\min_{E\in \allD}v_p(E)$. The right side implies $g_p\le v_p(D)$. If this inequality holds, choose $E=p^{g_p}t\in \allD$ with $p\nmid t$. Then $E\mid Dt$, as required. The product $\prod_p p^{g_p}$ divides every element of $\allD$ and is divisible by every common divisor, so it is $\G$. Since $P_p$ follows from $L_p$, we have $b_p\le g_p$. Also $\M\in \allD$.
+
+Testing \eqref{eq:desc} at $p^{b_p}$ proves the assertion on descent. The two sets of simultaneous local solutions are $\B\Pos$ and $\G\Pos$. Hence patching amounts to $\G\in \allD$, or $\G=\M$. This implies gcd closure. Conversely, if $\allD$ is gcd closed, then $\gcd(\M,E)\in \allD$ for each $E\in \allD$. By minimality this gcd is $\M$, so $\M$ divides every $E$. Finally $\allD=\mathcal E$ is equivalent to $\B\in \allD$, hence to $\B=\M$.
+\end{proof}
+\paragraph{Empty spectra.}
+The three numbers in \eqref{eq:bgm} are defined here only for nonempty spectra. If $\allD=\varnothing$, \eqref{eq:clear} makes every $L_p(D)$ false. Patching then holds vacuously. In this case descent holds precisely when every individual $P_p(D)$ is false. The full principle fails if $\mathcal E$ is nonempty and holds vacuously otherwise. In particular, with no assumption on $\allD$ the precise criterion is
+\begin{equation}\label{eq:empty}
+ \allD=\mathcal E\ \Longleftrightarrow\
+ (\mathcal E=\varnothing)\ \lor\
+ \bigl(\eqref{eq:desc}\ \land\ \eqref{eq:patch}\bigr).
+\end{equation}
+For example $X=0$, $Y\ne0$ gives the vacuous case, whereas $Y=0$ gives $\allD=\Pos$ by taking a zero site map.
+
+\section{Separating the two obstructions}
+\label{sec:sep}
+For a list of nonzero scalars $w=(w_s)$ put $\Delta(w)=\sum_s w_s e_s\otimes e_s\otimes e_s$. The following consequence of primitive matching is useful because the same target label must work at several valuations. We give the argument of \cite[Lemmas 2.2--2.3]{LL} in the form needed here.
+\begin{lemma}[A simultaneous inequality]\label{lem:joint}
+Let $w,b$ be lists of the same positive length over a field $F$, with no zero entries. Suppose three matrices send $\Delta(w)\tens K$ to $\Delta(b)\tens K$ for some nonzero finite tensor over $F$. Let $\mathcal V$ be a finite family of integer-valued discrete valuations of $F$ at which all three matrices are integral. For every $s$ there exists $t$ such that
+\begin{equation}\label{eq:joint}
+           \sum_{v\in\mathcal V}v(w_s)\le\sum_{v\in\mathcal V}v(b_t).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Let $U_r$ be the column space of the mode-$r$ flattening of $K$. Then $K\in U_1\otimes U_2\otimes U_3$, and the action of $\End_F(U_r)$ at site $r$ on $K$ is faithful, since the columns span $U_r$. Consider the common center
+\begin{equation}\label{eq:center}
+ \CC_F(K)=\{(a_r)\in\textstyle\prod_r\End_F(U_r):
+             a_1^{[1]}K=a_2^{[2]}K=a_3^{[3]}K\},
+\end{equation}
+where brackets specify the site of action. For $a,b\in \CC_F(K)$ and distinct $i,j,k$, move $b$ to site $j$ and $a$ to site $k$. Since different sites commute,
+\begin{equation}\label{eq:commute}
+ (a_ib_i)^{[i]}K=b_j^{[j]}a_k^{[k]}K
+                =a_k^{[k]}b_j^{[j]}K=(b_ia_i)^{[i]}K .
+\end{equation}
+Faithfulness gives commutativity. Also $(a_i b_i)^{[i]}K=(b_j a_j)^{[j]}K$, proving closure under multiplication. Split the identity of this finite-dimensional commutative algebra into orthogonal primitive idempotents. Splitting terminates by dimension, and multiplying two such systems gives a common refinement, proving uniqueness. The idempotents give $K=\bigoplus_{z\in J}K_z$, with $J$ finite and nonempty. Indeed each idempotent cuts out the same nonzero tensor at all three sites, and mixed terms vanish by orthogonality.
+
+The outer block projections belong to the center of $\Delta(w)\tens K$, so every central element acts blockwise. Conversely the centers of the blocks act independently. Thus the primitive summands are precisely $w_sK_z$ in their respective blocks. The same description applies to the target.
+
+Flattening at site $r$ shows that the image of the source support contains the target support. Each support is a direct sum of one copy of $U_r$ per label, so the restrictions of the three maps are isomorphisms. Conjugation identifies the centers and gives a single permutation $(s,z)\mapsto(t,z')$ of the primitive summands. Apply the maps to the source summand and take coordinates in outer block $t$. For the original matrix blocks $T_{r,ts}$ we obtain
+\begin{equation}\label{eq:block}
+         (T_{1,ts}\otimes T_{2,ts}\otimes T_{3,ts})(w_sK_z)=b_tK_{z'} .
+\end{equation}
+The blocks here are integral at every chosen valuation. The projections need not be. In the original coordinates put $c_v(z)=\min_{\alpha,\beta,\gamma}v((K_z)_{\alpha\beta\gamma})$, where $v(0)=+\infty$. These minima are finite and may be negative. By \eqref{eq:block},
+\begin{equation}\label{eq:edge}
+                v(w_s)+c_v(z)\le v(b_t)+c_v(z').
+\end{equation}
+Choose $z$ maximizing $\sum_v c_v(z)$ and add these inequalities for its one image $(t,z')$. This gives \eqref{eq:joint}.
+\end{proof}
+
+\begin{proposition}[Patching can fail]\label{prop:diag}
+For $X=\Delta(1,6)$ and $Y=\Delta(2,3)$,
+\begin{equation}\label{eq:diag}
+       \allD=2\Pos\cup3\Pos,\qquad (\B,\G,\M)=(1,1,2).
+\end{equation}
+\end{proposition}
+\begin{proof}
+Keeping both labels gives first-site multipliers $2D^3,D^3/2$. Swapping the labels at all three sites gives multipliers $3D^3,D^3/3$ on the two source labels. These work integrally when $2\mid D$ and $3\mid D$, respectively. At $D=1$ use the swap at $2$ and the first choice elsewhere. This gives every $L_p(1)$.
+
+If $\gcd(D,6)=1$, apply Lemma~\ref{lem:joint} over $\Q$ with $v_2,v_3$ and include $D^3$ in the target weights. The sum for $6$ is $2$, while for each target it is $1$. This rules out every finite nonzero catalyst.
+\end{proof}
+Alasmari's example \cite[Theorem 1.11]{Alasmari} uses the reverse direction, without a catalyst, for all positive tensor powers. The lower bound above uses the simultaneous matching argument already present in \cite{LL}.
+
+\begin{proposition}[Descent can fail]\label{prop:gauss}
+In this example only we use $A$ for a multiplication tensor. A bilinear map $g(e_a,e_b)=\sum_c T_{abc}e_c$ has coefficient tensor $T$. The action of $(F_1,F_2,F_3)$ represents $F_3g(F_1^{\mathrm T}x,F_2^{\mathrm T}y)$. Let $C_\alpha$ be the coefficient tensor of $(x,y)\mapsto\alpha xy$ on $\Z[\mathrm i]$ in the basis $(1,\mathrm i)$, and put $A=C_1$, $\theta=2+\mathrm i$. For
+\begin{equation}\label{eq:gausspair}
+                  X=A\oplus5A,\qquad Y=C_\theta\oplus C_\theta,
+\end{equation}
+one has
+\begin{equation}\label{eq:gauss}
+           \allD=5\Pos,\qquad (\B,\G,\M)=(1,5,5).
+\end{equation}
+\end{proposition}
+\begin{proof}
+Keep the two input maps fixed as identities. At $D=5$ multiply the two outputs by $125\theta,25\theta$ respectively. At $D=1$ the multipliers $\theta,\theta/5$ work in $\Z_{(p)}$ for $p\ne5$.
+
+At $5$, lift the simple root $2$ of $x^2+1$ modulo $5$ to $r\in\Z_5$ by Hensel's lemma. Evaluation at $r,-r$ splits the algebra, with matrix
+\begin{equation}\label{eq:split}
+ P_r=\begin{pmatrix}1&r\\1&-r\end{pmatrix},\qquad
+ a=2+r,\quad b=2-r,\qquad ab=5.
+\end{equation}
+Both $\det P_r=-2r$ and $a$ are units. For coefficient tensors the three changes on each block are $P_r^{-\top},P_r^{-\top},P_r$, since the first two factors record coefficients of the inputs. The lists of diagonal weights become
+\begin{equation}\label{eq:weights}
+                   (1,1,5,5)\quad\longrightarrow\quad(a,b,a,b).
+\end{equation}
+Use the transposition of positions two and three at all sites, then multiply the output coordinates by $(a,a^{-1},a,a^{-1})$. Undo the changes of basis. This proves $P_5(1)$.
+
+For a global witness split instead over $\Q(\mathrm i)$ by $P_{\mathrm i}$. The changes and their inverses are integral at the two primes $(\theta),(\bar\theta)$, as their only possible denominators are powers of $2$. Conjugate the site maps by these changes, extended by identities on the auxiliary factors. In the split lists $a,b$ are now $\theta,\bar\theta$. With valuations normalized to give $5$ value one at each prime, \eqref{eq:joint} for a source weight $5$ gives
+\begin{equation}\label{eq:five}
+                        2\le 1+6v_5(D).
+\end{equation}
+Indeed either target label contributes one in total before scaling. Hence $5\mid D$, even with an arbitrary catalyst. In particular $L_5(1)$ fails by \eqref{eq:clear}.
+\end{proof}
+The global spectrum in \eqref{eq:gauss} already follows from \cite[Theorem 4.9]{LL}. In that notation $H=2$, $m=5$, $U=V_0=5$, and $\Z[\mathrm i]/2\simeq\mathbb F_2[t]/(t+1)^2$ is local with residue field $\mathbb F_2$. What distinguishes the two examples is where a single choice is lost. In \eqref{eq:diag} the choice varies between rational primes. In \eqref{eq:gauss} the two valuations lie over the same rational prime. Splitting over $\Z_5$ allows a choice which cannot come from $\Z_{(5)}$.
+
+\section{Descent by a common series}
+\label{sec:series}
+We return to arbitrary $X,Y$ and fix $D\in\Pos$. A \emph{mark} on a witness $N$ is a triple $(\alpha_0,\beta_0,\gamma_0)$ with $K_{\alpha_0\beta_0\gamma_0}\ne0$. Over a local ring the marked value need not be a unit. We use three alphabets and their free monoids
+\begin{equation}\label{eq:alphabets}
+ \A_1=\I\times\I,\qquad \A_2=\J\times\J,\qquad
+ \A_3=\Lset\times\Lset,\qquad \W_r=\A_r^* .
+\end{equation}
+A letter specifies an output and an input, in that order. Write $A_{ia}=(A_{(i,\alpha),(a,\alpha')})_{\alpha,\alpha'}$ and similarly for $B_{jb},C_{kc}$. Starting at the marked coordinate, form rows by the rule
+\begin{equation}\label{eq:word}
+ \begin{aligned}
+ \lambda(\eps)&=e_{\alpha_0}^{\top},&
+ \lambda((i,a)u)&=\lambda(u)A_{ia},\\
+ \mu(\eps)&=e_{\beta_0}^{\top},&
+ \mu((j,b)v)&=\mu(v)B_{jb},\\
+ \nu(\eps)&=e_{\gamma_0}^{\top},&
+ \nu((k,c)w)&=\nu(w)C_{kc}.
+ \end{aligned}
+\end{equation}
+Here $\eps$ is the empty word. Thus the leftmost letter acts last. Let the \emph{series} of $N$ be the function on $\W_1\times\W_2\times\W_3$ given by
+\begin{equation}\label{eq:read}
+ f_N(u,v,w)=
+ \sum_{\alpha,\beta,\gamma}
+   \lambda(u)_\alpha\mu(v)_\beta\nu(w)_\gamma K_{\alpha\beta\gamma}.
+\end{equation}
+In particular $f_N(\eps,\eps,\eps)=K_{\alpha_0\beta_0\gamma_0}$. These are recognizable series in the usual matrix sense. On the tensor product of the row spaces let each letter act on its own factor. Different sites commute, and reversing each word accounts for the convention in \eqref{eq:word}. Equivalently, transpose the combined product and interchange the initial and final vectors.
+\begin{theorem}[Common-series descent]\label{th:common}
+The following assertions are equivalent.
+\begin{enumerate}
+\item $D\in \allD(X,Y)$.
+\item There exists a function $f:\W_1\times\W_2\times\W_3\to\Q$ with $f(\eps,\eps,\eps)\ne0$ such that for every prime $p$ there exists a marked witness $N_p$ over $\Z_p$ for \eqref{eq:task} satisfying
+\begin{equation}\label{eq:equal}
+       \iota_p(f(u,v,w))=f_{N_p}(u,v,w)\in\Q_p
+           \qquad ((u,v,w)\in\W_1\times\W_2\times\W_3),
+\end{equation}
+where $\iota_p:\Q\hookrightarrow\Q_p$ is the natural embedding.
+\end{enumerate}
+In fact, for every $f$ as in \textup{(ii)} there is a marked integer witness $N$ with $f_N=f$. No dimensions, bases or marked positions have to be identified between primes.
+\end{theorem}
+The key identity is obtained by fixing the three original output indices in \eqref{eq:task}. In the auxiliary coordinates this gives
+\begin{equation}\label{eq:aux}
+ \sum_{a,b,c}X_{abc}(A_{ia}\otimes B_{jb}\otimes C_{kc})K
+                =D^3Y_{ijk}K .
+\end{equation}
+Contract with $\lambda(u),\mu(v),\nu(w)$ and use \eqref{eq:word}. For $f=f_N$ one obtains the \emph{prefix identities}
+\begin{equation}\label{eq:law}
+ \sum_{a,b,c}X_{abc}
+ f\bigl((i,a)u,(j,b)v,(k,c)w\bigr)=D^3Y_{ijk}f(u,v,w)
+\end{equation}
+for every $i,j,k$ and every $u,v,w$. In particular the three lengths need not agree. Our aim is to reverse the contraction. We first record the elementary integral step.
+
+\begin{lemma}[Integral samples]\label{lem:samples}
+Let $H:U\times V\to\Z$, with arbitrary index sets. Suppose its rows span a space of dimension at most $m$ over some field of characteristic zero. Their $\Z$-span is finite free of rank at most $m$ and is generated by finitely many of the original rows.
+\end{lemma}
+\begin{proof}
+On the row space the coordinate evaluations have zero common kernel. They therefore span the dual. Choose a basis of $r\le m$ such evaluations. Restriction to these coordinates embeds the integral row module in $\Z^r$. Every subgroup of $\Z^r$ is free of finite rank at most $r$. Express its basis elements as integral combinations of the restricted rows. The finitely many rows used generate, since restriction is injective. They need not be a basis.
+\end{proof}
+
+\begin{lemma}[Realizing the prescribed series]\label{lem:realize}
+Let $f$ be the series of a marked witness over a field of characteristic zero. If every value of $f$ lies in the image of $\Z$, then a marked integer witness for the same $X,Y,D$ reads $f$.
+\end{lemma}
+\begin{proof}
+Identify integers with their images. Equation \eqref{eq:law} holds in $\Z$ by injectivity. The rows $f(u,\cdot,\cdot)$ factor through the $n_1$ entries of $\lambda(u)$ by \eqref{eq:read}. The other two flattenings have ranks at most $n_2,n_3$ in the same way. To iterate the shifts we shall retain more columns. Define the residuals
+\begin{equation}\label{eq:residuals}
+ \begin{aligned}
+ H^1_u(s,v,w)&=f(su,v,w),\\
+ H^2_v(u,s,w)&=f(u,sv,w),\\
+ H^3_w(u,v,s)&=f(u,v,sw).
+ \end{aligned}
+\end{equation}
+For each site $s$ ranges over all words at that site. For example if $s=\ell_1\cdots\ell_h$ then $\lambda(su)=\lambda(u)A_{\ell_h}\cdots A_{\ell_1}$. Thus even the enlarged row $H^1_u$ factors linearly through $\lambda(u)$. Its rank bound is unchanged. The same holds at the other sites. If the entries are rational, these bounds also hold over $\Q$, since every finite minor which vanishes in the extension field already vanishes over $\Q$.
+
+Let $L_r$ be the integral span of the residuals at site $r$. Lemma~\ref{lem:samples} makes these finite free modules. On $L_1$ a letter $\ell$ acts by $H^1_u\mapsto H^1_{\ell u}$. Indeed
+\begin{equation}\label{eq:context}
+           H^1_{\ell u}(s,v,w)=H^1_u(s\ell,v,w).
+\end{equation}
+If $\sum_u a_u H^1_u=0$, evaluating at $(s\ell,v,w)$ gives $\sum_u a_u H^1_{\ell u}(s,v,w)=0$ for all $s,v,w$. The other two sites work in the same way. This explains why one keeps $s$ in \eqref{eq:residuals}. A relation tested only at $s=\eps$ need not survive the next letter.
+
+The rule $(H^1_u,H^2_v,H^3_w)\mapsto f(u,v,w)$ defines an integer trilinear form $\Phi$ on $L_1\times L_2\times L_3$. To check this, first extend on the free abelian groups on words. A relation in the first variable evaluates to zero for every $v,w$ by setting $s=\eps$, and likewise in the other variables. Thus the form factors through all three quotients. Both sides of \eqref{eq:law}, written using $\Phi$ and the three shifts, are trilinear. Equality on generating triples gives equality throughout.
+
+We give the matrices explicitly. Choose finite generating lists of actual residuals indexed by words $u_d,v_e,w_h$, adjoining the empty word to each list with index $0$. This makes the mark a distinguished coordinate without requiring a basis of sampled rows. Set
+\begin{equation}\label{eq:newK}
+             K'_{deh}=f(u_d,v_e,w_h),\qquad K'_{000}=f(\eps,\eps,\eps)\ne0 .
+\end{equation}
+For each $i,a,d$ choose integers giving the row expansion
+\begin{equation}\label{eq:newA}
+        H^1_{(i,a)u_d}
+          =\sum_{d'} A'_{(i,d),(a,d')} H^1_{u_{d'}} .
+\end{equation}
+Construct $B',C'$ by the same rule. These are square matrices on the paired indices. For $\lambda'$ defined by \eqref{eq:word} from $A'$ and seed $0$ we have $H^1_u=\sum_d\lambda'(u)_d H^1_{u_d}$. This holds at $\eps$, and one step follows by applying \eqref{eq:context} and then \eqref{eq:newA}. Applying $\Phi$ to the three resulting expansions proves $f_{N'}=f$ for $N'=(K',A',B',C')$ marked at $(0,0,0)$.
+
+Finally substitute $u_d,v_e,w_h$ in \eqref{eq:law} and expand the three shifted residuals. With $A'_{ia}[d,d']=A'_{(i,d),(a,d')}$ and the analogous notation, the result is
+\begin{equation}\label{eq:recover}
+ \sum_{a,b,c}\sum_{d',e',h'} X_{abc}
+    A'_{ia}[d,d']B'_{jb}[e,e']C'_{kc}[h,h']K'_{d'e'h'}
+       =D^3Y_{ijk}K'_{deh}.
+\end{equation}
+This is every coordinate of \eqref{eq:task}. In particular the array used to read the series is returned exactly, including on redundant generators.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:common}]
+From an integer witness choose any nonzero coordinate of $K$. Base change to each $\Z_p$ preserves the equation, the mark and every readout. Conversely, suppose \textup{(ii)} holds. For fixed $u,v,w$ write $f(u,v,w)$ in lowest terms. A prime dividing its denominator would give it negative valuation, contrary to \eqref{eq:equal}. Thus the entire series is integer-valued. Choose just one place, say $2$, and extend the chosen witness to $\Q_2$. Its series is the image of $f$. The prefix identities hold over $\Q_2$ and hence over $\Z$. Lemma~\ref{lem:realize} now gives the required witness. Injectivity of $\iota_2$ gives equality with the prescribed $f$ over $\Q$.
+\end{proof}
+
+\begin{example}[The order of the quantifiers]\label{ex:wrong}
+Take $X=Y=K=D=1$ in dimension one. The three identity maps work integrally. Prescribe $(3,1/3,1)$ at $2$ and the identity maps elsewhere. All are local solutions. For word lengths $m,n,h$ the first local series is $3^{m-n}$, the others are $1$. They agree on the empty triple and even whenever all three lengths agree. The triple of lengths $(1,0,0)$ separates them. There is no common $\Q$-valued series for this family. Theorem~\ref{th:common} permits the identity choice at every place.
+\end{example}
+
+\section{Finitely many primes and short words}
+\label{sec:finite}
+A \emph{rational reference} is a marked solution $R$ of the scaled equation \eqref{eq:task} over $\Q$. Its matrices need not be integral. Define
+\begin{equation}\label{eq:bad}
+ \bad(R)=\bigcup_{q\in\operatorname{entries}(K_R,A_R,B_R,C_R)}
+       \{p:p\mid\operatorname{den}(q)\},
+\end{equation}
+where denominators are reduced and $\operatorname{den}(0)=1$. This set depends on the representation, including the unmarked entries of the catalyst. It need not be the set of primes dividing $D$.
+\begin{theorem}[Finite comparison]\label{th:finite}
+Let $n_1,n_2,n_3$ be the auxiliary dimensions of a rational reference $R$. A marked integer witness reading $f_R$ exists if and only if for each $p\in\bad(R)$ there is a marked witness $N_p$ over $\Z_p$, of some auxiliary dimensions $m_{1,p},m_{2,p},m_{3,p}$, such that
+\begin{equation}\label{eq:short}
+ \begin{gathered}
+ \iota_p(f_R(u,v,w))=f_{N_p}(u,v,w)\in\Q_p,\\
+ |u|\le n_1+m_{1,p},\qquad |v|\le n_2+m_{2,p},\qquad
+ |w|\le n_3+m_{3,p}
+ \end{gathered}
+\end{equation}
+for every triple in the indicated box. In particular $D\in \allD$ if and only if \emph{some} rational reference passes these tests.
+\end{theorem}
+The word bound is the usual reachable-space argument for weighted automata \cite[Proposition 3.1]{Kiefer}, applied once at each site. We include it to make the shape of the test set explicit.
+\begin{lemma}[Three independent word bounds]\label{lem:short}
+For two readouts of the form \eqref{eq:word}--\eqref{eq:read} over a common field, agreement in the box \eqref{eq:short} implies agreement on all triples. The tensor equation is unnecessary for this step.
+\end{lemma}
+\begin{proof}
+Hold $v,w$ fixed. The difference of the two readouts is a linear functional on the paired row $(\lambda_1(u),\lambda_2(u))$ in the direct sum of the two first-site spaces. Its dimension is $s=n_1+m_{1,p}$. Let $V_t$ be the span of these pairs for $|u|\le t$. If $V_t=V_{t+1}$, right multiplication by each pair of letter blocks, acting block diagonally, preserves $V_t$. It then contains every reachable pair. Since $\dim V_0\ge1$, stabilization occurs by $t=s-1$, so the stated bound suffices.
+
+First fix short $v,w$ and extend equality to arbitrary $u$. Then fix such an arbitrary $u$ and short $w$ and extend to arbitrary $v$. Finally fix arbitrary $u,v$ and extend to arbitrary $w$.
+\end{proof}
+\begin{proof}[Proof of Theorem~\ref{th:finite}]
+A marked integer realization of $f_R$ gives the required local witnesses by base change. Conversely, at each listed prime use Lemma~\ref{lem:short} over $\Q_p$. At every other prime all reference entries belong to $\Z_p$. The reference equation holds there by injectivity of $\Z_p\hookrightarrow\Q_p$, and the mark remains nonzero. Thus $f_R$ satisfies Theorem~\ref{th:common}\textup{(ii)}, which returns an integer realization of this series. For the last assertion, an integer witness itself gives a rational reference with empty bad set after a mark is chosen.
+\end{proof}
+
+\paragraph{The role of the reference.}
+In Example~\ref{ex:wrong} the identity reference has no bad primes. The proof uses this reference at $2$, where the prescribed witness would give a different series. Now take $(3,1/3,1)$ as the reference. Its bad set is $\{3\}$. At lengths $(0,1,0)$ its value is $1/3$, which no integral $3$-adic readout can take. Thus the failure of one reference does not rule out a different one.
+
+A reference with denominators can also pass. For $X=Y=D=1$ take auxiliary dimensions $(2,1,1)$, put $K_R=(1,1/2)^{\top}$, mark the first coordinate and set
+\begin{equation}\label{eq:passing}
+        A_R=\begin{pmatrix}0&2\\1/2&0\end{pmatrix},
+          \qquad B_R=C_R=(1).
+\end{equation}
+Since $A_RK_R=K_R$, the readout is identically one. At $2$ the one-dimensional identity witness suffices. Agreement of series can discard auxiliary coordinates without identifying the local matrices.
+
+\paragraph{Verification and search.}
+For supplied witnesses \eqref{eq:short} consists of finitely many \emph{exact} equalities. A fixed $p$-adic precision does not suffice in general. For a fixed rational reference there is also a purely rational test. By Lemma~\ref{lem:realize} its series admits an integral witness precisely when all coefficients are integers. Encode the three alphabets by disjoint tags, acting on their respective tensor factors as after \eqref{eq:read}. Projecting a tagged word onto the three alphabets and reversing the projections ranges over all triples. Hence integrality is the ordinary integer-valuedness problem for one supplied rational weighted automaton, treated in \cite[Theorem 4.2]{Buna}. The step from an integral scalar series back to a catalyst uses \eqref{eq:law} and \eqref{eq:recover}.
+
+Neither test supplies a bound for finding the reference or its dimensions from $X,Y,D$. This distinction matters even at $D=1$. Barez \cite[Theorem C]{Barez} reports an undecidable family for exact catalysis over nonzero commutative rings with identity, with binary tensors of growing formats. Different source and target sizes can always be made equal by padding with zeros at each site. Inclusion and projection before and after the maps preserve the catalyst in both directions. Our criterion gives a finite verification of compatibility once the representations have been specified.
+
+\medskip
+\small
+\noindent\textbf{Disclosure.} AI tools assisted with derivations, proof review and bilingual drafting. The proposed license for the mathematical text is \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+\normalsize
+\begingroup
+\latinface\small
+\pdfbookmark[1]{References}{bibliography}
+\raggedright
+\begin{thebibliography}{10}
+\setlength{\itemsep}{2pt}
+\bibitem{LL} Chunqing Liu and Chuyu Liu.
+\href{https://hexagonmath.org/2612.07845v1}{Exact catalysis and Galois orbits in arithmetic tensor geometry}.
+Hexagon 2612.07845v1 (2026).
+\bibitem{ATG} OpenAI.
+\href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf}{Arithmetic tensor geometry}.
+OpenAI Math Release, 11 December 2026.
+\bibitem{Adelic} OpenAI.
+\href{https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf}{Simultaneous adelic comparison and arithmetic tensor geometry}.
+OpenAI Math Release, 14 December 2026.
+\bibitem{Chen} L. Chen, E. Chitambar, R. Duan, Z. Ji and A. Winter.
+\href{https://doi.org/10.1103/PhysRevLett.105.200501}{Tensor rank and stochastic entanglement catalysis for multipartite pure states}.
+\emph{Phys. Rev. Lett.} \textbf{105} (2010), 200501.
+\bibitem{Alasmari} F. Alasmari.
+\href{https://hexagonmath.org/2612.04054v1}{Arithmetic tensor geometry: A sharp local--global principle for integral restrictions of diagonal tensors}.
+Hexagon 2612.04054v1 (2026), author's version 2.
+\bibitem{Ganz} D. Ganz.
+\href{https://hexagonmath.org/2612.03148v1}{Universal computation in tensor rank and subrank over subrings of the rationals}.
+Hexagon 2612.03148v1 (2026).
+\bibitem{Tomov} L. P. Tomov.
+\href{https://hexagonmath.org/2612.06018v1}{Arithmetic tensor geometry and algebraic topology: How divisibility counts encode a triangulated surface}.
+Hexagon 2612.06018v1 (2026).
+\bibitem{Fliess} M. Fliess.
+\href{https://www.numdam.org/item/SDPP_1971-1972__13_1_A11_0/}{S\'eries formelles rationnelles et reconnaissables}.
+\emph{S\'eminaire Delange--Pisot--Poitou, Th\'eorie des nombres} \textbf{13} (1971--1972), no.~1, exp.~12, 1--14.
+\bibitem{Kiefer} S. Kiefer, A. S. Murawski, J. Ouaknine, B. Wachter and J. Worrell.
+\href{https://lmcs.episciences.org/908}{On the complexity of equivalence and minimisation for $\Q$-weighted automata}.
+\emph{Log. Methods Comput. Sci.} \textbf{9} (2013), no.~1, art.~8, 1--22.
+\bibitem{Buna} A. Buna-Marginean, V. Cheval, M. Shirmohammadi and J. Worrell.
+\href{https://doi.org/10.1145/3632876}{On learning polynomial recursive programs}.
+\emph{Proc. ACM Program. Lang.} \textbf{8} (2024), POPL, art.~34, 1001--1027.
+\href{https://arxiv.org/abs/2310.14725}{arXiv:2310.14725v1}.
+\bibitem{Barez} S. Barez (research coordinator).
+\href{https://hexagonmath.org/2612.06915v1}{Universality of exact tensor catalysis}.
+Hexagon 2612.06915v1 (2026).
+\end{thebibliography}
+\endgroup
+\end{document}

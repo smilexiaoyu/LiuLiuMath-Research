@@ -1,0 +1,37 @@
+{
+  "actual_api_types": 151,
+  "audited_roots": 106,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "clean_modules": 49,
+  "dependencies": {
+    "Cli": "34f029c3662d55f9d83b8231c636030769aaa555",
+    "LeanSearchClient": "bb1df0f7eae8bd95584b37b5f6bd33c6440d2e3c",
+    "PaperLib": "7f25530861ff70bbdf0eaaf1e2710275dd63c378",
+    "Qq": "18f91fdfbd847b5caa9f53cab0431d61a070bb7e",
+    "TauCeti": "8da081f38942c3b2b4930ac863f772106d6ef9d8",
+    "aesop": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+    "batteries": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+    "importGraph": "f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4",
+    "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+    "plausible": "a8bf4891aaf66ddc65658bd750547a9bf92d24e9",
+    "proofwidgets": "b73b2425e20b658d63cd5ae2ed30be6348834470"
+  },
+  "lean": "4.37.0",
+  "negative_controls_rejected": 2,
+  "routes": {
+    "con-leche": 0,
+    "con-ron": 0,
+    "lean4lean": 0,
+    "leanchecker": 0,
+    "leanchecker-paranoid": 0,
+    "nanoda_bin": 0
+  },
+  "same_export_bytes": 151569198,
+  "same_export_sha256": "d52e9ca5a9f2f4182894d0c62f91c93b5731196bbff5923e8ccf9cacafd7029d",
+  "scope": "All ten numbered mathematical statements; fixed models and boundary cases. Machine verification is not human peer review.",
+  "version": "P2-R3"
+}
