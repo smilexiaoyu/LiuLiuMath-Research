@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.13 (2026-12-26 repository manuscript)
+
+- Added [Two Local-Global Obstructions and Descent by Recognizable Series for Exact Tensor Catalysis](works/arithmetic-tensor-geometry-local-global-obstructions-recognizable-series/README.md), its author-approved English paper and the complete 49-module Lean 4.37.0 source; 106 roots, 151 API types and six independent same-export checks passed. Hexagon publication remains pending; all 23 official preprint records are unchanged.
+
 ## Catalog v0.5.12 (2026-12-26 published preprint)
 
 - Linked the officially published [ATG preprint 2612.08714v1](https://hexagonmath.org/2612.08714v1), verified the exact source file and all twelve PDF pages (the only normalized-text change is the inserted Hexagon identifier), and added the canonical paper page, publisher PDF mirror and citation records. The fixed author manuscript and Lean verification sources are unchanged. There are now 23 Hexagon preprint records; 132 modules, 379 audited roots and six independent same-export checking routes passed.

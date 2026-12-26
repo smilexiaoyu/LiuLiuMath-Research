@@ -1,7 +1,34 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.12",
+  "catalog_version": "0.5.13",
   "works": [
+    {
+      "id": "arithmetic-tensor-geometry-local-global-obstructions-recognizable-series",
+      "title": "Two Local-Global Obstructions and Descent by Recognizable Series for Exact Tensor Catalysis",
+      "title_zh": "精确张量催化的两层局部—整体障碍与可识别级数下降",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Separates completion-to-localization descent from patching, including arbitrary nonzero finite catalysts. An integer witness exists exactly when local witnesses can share a marked rational recognizable series with nonzero constant term; for supplied representations compatibility reduces to finitely many primes and a finite box of words.",
+      "claim_zh": "分离由完备环到局部化环的下降障碍与素数拼接障碍，允许任意非零有限维催化剂；整体整数见证存在当且仅当地方见证可共享非零常数项的有理可识别三词级数；给定表示的相容性可归约为有限素数及有限词长。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/21c268caa2d0e7a1c00f1849347146af707cf970/works/arithmetic-tensor-geometry-local-global-obstructions-recognizable-series/paper/main.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/21c268caa2d0e7a1c00f1849347146af707cf970/works/arithmetic-tensor-geometry-local-global-obstructions-recognizable-series/verification/P2Theorems.lean",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/21c268caa2d0e7a1c00f1849347146af707cf970/works/arithmetic-tensor-geometry-local-global-obstructions-recognizable-series/verification/README.md"
+      },
+      "release_materials": {
+        "lean": "4.37.0",
+        "english_pdf": true,
+        "frozen": true
+      },
+      "evidence_label": {
+        "en": "Lean 4.37.0; 49 modules and six same-export kernel checks passed",
+        "zh": "Lean 4.37.0；49 个模块及六路同源核验通过"
+      }
+    },
     {
       "id": "arithmetic-tensor-geometry-denominator-spectra-minimum-width",
       "title": "Denominator Spectra and Minimum Catalyst Width in Arithmetic Tensor Geometry",
