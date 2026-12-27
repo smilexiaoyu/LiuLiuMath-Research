@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.15",
+  "catalog_version": "0.5.16",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-discriminant-divisibility-finite-metric-realizations",
@@ -55,7 +55,8 @@
       "evidence_label": {
         "en": "Lean 4.37.0; 49 modules and six same-export kernel checks passed",
         "zh": "Lean 4.37.0；49 个模块及六路同源核验通过"
-      }
+      },
+      "hexagon_preprint": "2612.09147v1"
     },
     {
       "id": "arithmetic-tensor-geometry-denominator-spectra-minimum-width",

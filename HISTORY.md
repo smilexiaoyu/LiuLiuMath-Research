@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.16 (2026-12-27 Hexagon publication)
+
+- [Two Local-Global Obstructions and Descent by Recognizable Series for Exact Tensor Catalysis](https://hexagonmath.org/2612.09147v1) is publicly published by Hexagon, version 2612.09147v1, 2026-12-27T08:28:38.999Z (UTC). The publisher source is byte-identical to the approved main.tex; all nine PDF pages have identical content apart from the publisher's version identifier on page one. Added the official PDF, permanent bibliographic links, citation metadata and the new preprint entry. The canceled former submission is not counted. The catalogue now contains 25 published preprints and 26 research works. Hexagon dissemination is not independent human peer review.
+
 ## Catalog v0.5.15 (2026-12-27 Hexagon publication)
 
 - [Discriminant Divisibility in Quadratic Tensor Catalysis and Finite Metric Realizations](https://hexagonmath.org/2612.09130v1) is publicly published by Hexagon, version 2612.09130v1, 2026-12-27T07:53:17.225Z (UTC). Checked all 12 source files against the approved archive and all 17 PDF pages (the only visible difference is the publisher identifier in the first-page left margin). Added the official PDF and standard citation metadata to the existing permanent paper page. The published-preprint catalogue now contains 24 records; all previous records and checked Lean source are unchanged. Hexagon publication is not independent human peer review.
