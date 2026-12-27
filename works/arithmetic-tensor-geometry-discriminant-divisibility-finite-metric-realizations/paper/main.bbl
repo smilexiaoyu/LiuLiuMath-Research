@@ -1,0 +1,72 @@
+\begin{thebibliography}{10}
+
+\bibitem{alasmari2026}
+Fahad Alasmari.
+\newblock Arithmetic tensor geometry: {A} sharp local--global principle for integral restrictions of diagonal tensors.
+\newblock Hexagon preprint \href{https://hexagonmath.org/2612.04054v1}{2612.04054v1}, 2026.
+
+\bibitem{barez2026}
+Sayed Barez.
+\newblock Universality of exact tensor catalysis: {O}ne entry and the halting problem.
+\newblock Hexagon preprint \href{https://hexagonmath.org/2612.06915v1}{2612.06915v1}, 2026.
+\newblock Research coordination by Sayed Barez.
+
+\bibitem{bhargava2004}
+Manjul Bhargava.
+\newblock Higher composition laws {I}: {A} new view on {Gauss} composition, and quadratic generalizations.
+\newblock {\em Annals of Mathematics}, 159(1):217--250, 2004.
+\newblock \doi{10.4007/annals.2004.159.217}.
+
+\bibitem{dezaLaurent1997}
+Michel Deza and Monique Laurent.
+\newblock {\em Geometry of Cuts and Metrics}, volume~15 of {\em Algorithms and Combinatorics}.
+\newblock Springer, Berlin, 1997.
+\newblock \doi{10.1007/978-3-642-04295-9}.
+
+\bibitem{erdos1932}
+Paul Erd{\H o}s.
+\newblock Beweis eines satzes von {Tschebyschef}.
+\newblock {\em Acta Litterarum ac Scientiarum Regiae Universitatis Hungaricae Francisco-Josephinae, Sectio Scientiarum Mathematicarum}, 5:194--198, 1932.
+\newblock \href{https://acta.bibl.u-szeged.hu/13396/}{Original article}.
+
+\bibitem{fritz2017}
+Tobias Fritz.
+\newblock Resource convertibility and ordered commutative monoids.
+\newblock {\em Mathematical Structures in Computer Science}, 27(6):850--938, 2017.
+\newblock \doi{10.1017/S0960129515000444}.
+
+\bibitem{centers2023}
+Hua-Lin Huang, Huajun Lu, Yu~Ye, and Chi Zhang.
+\newblock Centers of multilinear forms and applications.
+\newblock {\em Linear Algebra and its Applications}, 673:160--176, 2023.
+\newblock \doi{10.1016/j.laa.2023.05.012}.
+
+\bibitem{lawvere1973}
+F.~William Lawvere.
+\newblock Metric spaces, generalized logic, and closed categories.
+\newblock {\em Rendiconti del Seminario Matematico e Fisico di Milano}, 43:135--166, 1973.
+\newblock \doi{10.1007/BF02924844}. Reprinted with author commentary in \emph{Reprints in Theory and Applications of Categories}, no.~1 (2002), 1--37.
+
+\bibitem{liuliu2026spectra}
+Chunqing Liu and Chuyu Liu.
+\newblock Denominator spectra and minimum catalyst width in arithmetic tensor geometry.
+\newblock Hexagon preprint \href{https://hexagonmath.org/2612.08714v1}{2612.08714v1}, 2026.
+
+\bibitem{liuliu2026}
+Chunqing Liu and Chuyu Liu.
+\newblock Exact catalysis and {Galois} orbits in arithmetic tensor geometry.
+\newblock Hexagon preprint \href{https://hexagonmath.org/2612.07845v1}{2612.07845v1}, 2026.
+
+\bibitem{openai2026}
+{OpenAI}.
+\newblock Arithmetic tensor geometry.
+\newblock OpenAI Math Release preprint, 2026.
+\newblock \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf}{Fixed December 11 edition}.
+
+\bibitem{strassen1988}
+Volker Strassen.
+\newblock The asymptotic spectrum of tensors.
+\newblock {\em Journal f{\"u}r die reine und angewandte Mathematik}, 384:102--152, 1988.
+\newblock \doi{10.1515/crll.1988.384.102}.
+
+\end{thebibliography}

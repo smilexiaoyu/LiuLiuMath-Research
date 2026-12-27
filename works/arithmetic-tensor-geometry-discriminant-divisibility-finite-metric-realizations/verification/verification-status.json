@@ -1,0 +1,52 @@
+{
+  "title": "Discriminant Divisibility in Quadratic Tensor Catalysis and Finite Metric Realizations",
+  "authors": [
+    "Chunqing Liu",
+    "Chuyu Liu"
+  ],
+  "paper_revision": "P12 R3 author-authorized disclosure edition",
+  "paper_license": "CC BY 4.0",
+  "source_license": "Apache-2.0",
+  "publisher": "Hexagon",
+  "publisher_reserved_identifier": "2612.09130",
+  "publisher_reserved_version_id": "2612.09130v1",
+  "publisher_status": "processing",
+  "publisher_publication_confirmed": false,
+  "submitted_utc": "2026-12-27T07:33:55.610751+00:00",
+  "human_understanding": "some",
+  "authorship_mode": "mixed",
+  "lean_version": "4.37.0",
+  "lean_commit": "8ace68f13a4e75a6379035dc8cb6366221ca8c1d",
+  "mathlib_commit": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+  "verified_modules": 87,
+  "audited_roots": 270,
+  "theorem_roots": 211,
+  "definition_roots": 59,
+  "proof_export_sha256": "6cc4834e4d1a1152b28512bea58b8a3fb4271cfd871574a0da0ddc771fd00ab0",
+  "proof_export_declarations": 42321,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "six_checking_routes": {
+    "leanchecker": 0,
+    "leanchecker-paranoid": 0,
+    "nanoda_bin": 0,
+    "lean4lean": 0,
+    "con-leche": 0,
+    "con-ron": 0
+  },
+  "checker_lineage_note": "leanchecker and leanchecker-paranoid share a code base.",
+  "ordinary_negative_controls_rejected": 2,
+  "mutation_controls": "All six returned nonzero; lean4lean first aborted, then reported the named type mismatch on diagnostic replay.",
+  "scope": "Finite models and all 25 numbered mathematical statements, with direct or combined verified declaration correspondence. General measure-space L1 identification is cited classical background. The old two-minimum-valuation approach is preserved in separate auxiliary results, not claimed as a second complete checked route.",
+  "new_R3_lean_runs": 0,
+  "source_identity": "R3 aligned the prose to the already checked R2 proof; source modules, locks, roots and exported proof are byte-identical. Authorized disclosure-only edit did not change the proof.",
+  "authorized_pdf_sha256": "b93bc114a016597b8a66afc081a619479cc3269d7706db4d85ae1f3cd1ec20ef",
+  "authorized_pdfLaTeX_zip_sha256": "c21a057f7e9ba0e7702999cdd89e3818dc34533f09a55d0fe0daeae14d737119",
+  "official_preview_sha256": "6ca4992c8c5ef50ab94923379af6477d2812c0e9fdaf442498d3bbf96ce56975",
+  "official_preview_comparison": "All 17 raster pages byte-identical at 72 and 144 dpi; differing TeX versions encode some extracted math glyphs differently.",
+  "public_lean_zip_sha256": "df084f87acce87d0c552228b8d46dc439f60b3ddf4903ba008842836667b1a48",
+  "external_peer_review": false
+}

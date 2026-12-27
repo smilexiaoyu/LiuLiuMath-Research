@@ -1,0 +1,337 @@
+\section{Discriminant divisibility for quadratic multiplication}
+\label{sec:quadratic}
+
+For $m\in\Z_{\ge0}$, let $X_m$ be the coefficient tensor of multiplication
+in $A_m=\Z[u]/(u^2-u-m)$, in the ordered basis $(1,u)$. Write $s=4m+1$.
+The algebra $A_m\otimes\Q$ may be split; no nonsquare assumption on $s$
+will be made.
+
+\begin{thm}[Quadratic discriminant divisibility]\label{thm:quadratic}
+Let $m,n\in\Z_{\ge0}$, $s=4m+1$, $t=4n+1$, and $D\in\N$. Then
+\begin{equation}\label{eq:quad-main}
+ X_m\longrightarrow_D^{\mathrm{cat}}X_n
+ \quad\Longleftrightarrow\quad s\mid D^3t\quad\text{and}\quad t\mid D^6s.
+\end{equation}
+The catalyst in the necessity assertion is an arbitrary finite nonzero integer
+tensor, and the three site matrices may be singular on the ambient spaces.
+\end{thm}
+
+\begin{proof}
+We prove the integral-scale statement with $h\in\N$ in place of $D^3$:
+\begin{equation}\label{eq:quad-integral-scale}
+ \begin{gathered}
+ \exists K\ne0,F_1,F_2,F_3\text{ integral}:\quad
+ (F_1\otimes F_2\otimes F_3)(X_m\tens K)=h(X_n\tens K)\\
+ \Longleftrightarrow\quad s\mid ht\quad\text{and}\quad t\mid h^2s.
+ \end{gathered}
+\end{equation}
+Here the matrices have the square sizes prescribed by the tensor equation.
+
+\emph{Splitting matrices.}
+Write $X\xrightarrow{d}Y$ for a catalytic witness at positive
+integer \emph{scale} $d$, so the right side is $d(Y\tens K)$.
+Let $U_I=\sum_{i\in I}e_i^{\otimes 3}$, initially with $I=\{0,1\}$.
+For $X=X_m$ put $\alpha=(1+\sqrt{s})/2$ and
+$\Delta=2\alpha-1$. Thus $\alpha^2-\alpha=m$ and $\Delta^2=s$.
+Consider the four algebraic-integer matrices
+\begin{equation}\label{eq:frame-matrices}
+ \begin{aligned}
+ P&=\begin{pmatrix}1&-1\\\alpha&\alpha-1\end{pmatrix},&
+ Q&=\begin{pmatrix}\alpha-1&\alpha\\1&-1\end{pmatrix},\\
+ A&=\begin{pmatrix}\alpha-1&1\\\alpha&-1\end{pmatrix},&
+ C&=\begin{pmatrix}1&\alpha\\1&1-\alpha\end{pmatrix}.
+ \end{aligned}
+\end{equation}
+Using $\alpha^2=\alpha+m$ in each of the eight entries gives
+\begin{equation}\label{eq:frame-actions}
+ (P\otimes P\otimes Q)U_I=\Delta X,\qquad
+ (A\otimes A\otimes C)X=sU_I.
+\end{equation}
+With $\rho=1$, $\kappa=0$, $\sigma=(1,-1)^{\rm T}$, and the all-ones
+vector $\mathbf1$, their row and column sums satisfy
+\begin{equation}\label{eq:frame-extraction}
+ \begin{aligned}
+ P\mathbf1&=\Delta e_\rho,& Q\mathbf1&=\Delta e_\kappa,\\
+ A^{\rm T}\mathbf1&=\Delta e_\kappa,& C^{\rm T}\sigma&=\Delta e_\rho.
+ \end{aligned}
+\end{equation}
+Fix the index $o=0$, so $\sigma_o=1$. We shall use the same identities
+on taking tensor squares. Replace $I$ by $I\times I$, each matrix
+and $\sigma$ by its Kronecker square, each distinguished index by the
+corresponding pair, and $(X,s,\Delta)$ by
+$(X^{\tens 2},s^2,\Delta^2)$. Both equations persist since
+$U_{I\times I}=U_I\tens U_I$ and the sums factor.
+
+In either format Lemma~\ref{lem:integral-descent} gives
+$X\xrightarrow{s}U_I$. If $s\mid d^2$, then $d/\Delta$ is an
+algebraic integer since its square is integral. Replacing $Q$ by
+$(d/\Delta)Q$ gives $U_I\xrightarrow{d}X$.
+We next prove the two obstructions $s\mid d$ for $X\xrightarrow{d}U_I$
+and $s\mid d^2$ for $U_I\xrightarrow{d}X$. Their different exponents
+come from two choices of contraction values of the same catalyst.
+
+\emph{Pure covectors.}
+For this argument use a real trilinear form $f$ on three finite-dimensional
+spaces of covectors. Call a function $e$ a \emph{part} of $f$ if for each
+$x$ there is $x'$ with $f(x',y,z)=e(x,y,z)=e(x',y,z)$ for every
+$y,z$, and likewise after either cyclic permutation. Selecting in a different
+variable shows that $e$ is linear in each variable and that equal
+$f$-slices give equal $e$-slices. Call $x$ \emph{pure} if for each part
+$e$ its entire slice $e(x,-,-)$ is either zero or $f(x,-,-)$.
+A pure triple consists of three pure covectors with nonzero contraction.
+
+Every $x$ is a finite sum of pure covectors. Indeed, let
+$N_x=\{y:f(x,y,z)=0\text{ for all }z\}$. If $x$ is not pure, take a
+part $e$ for which the slices of $e$ and $f-e$ at $x$ are both nonzero.
+Choose $a=x'$ as above and set $b=x-a$. Selection in the third
+variable gives $N_x\subseteq N_a\cap N_b$. If $y'$ represents the
+selection of $y$ in the second variable, the two defining equalities
+give $y-y'\in N_a$ and $y'\in N_b$. Choosing $y,z$ with
+$(f-e)(x,y,z)\ne0$ gives $y-y'\notin N_x$. Choosing them with
+$e(x,y,z)\ne0$ gives $y'\notin N_x$. Thus both inclusions are strict,
+and induction on the codimension of $N_x$ proves the assertion.
+Starting from a nonzero value and retaining a nonzero term at each of
+the three sites now gives a pure triple whenever $f\ne0$.
+At fixed $x,y,z$ the values $e(x,y,z)$ form a finite set, since each
+pure term of $x$ contributes either zero or its full value.
+
+Suppose linear substitutions satisfy
+$f(Lx,My,Nz)=\gamma f(x,y,z)$ with $\gamma\ne0$.
+For the slice map $H:x\mapsto f(x,-,-)$, one has
+$\ker(HL)\subseteq\ker H$ and $\operatorname{im}(HL)\subseteq
+\operatorname{im} H$. Rank-nullity forces equality in both.
+Thus $L$ is invertible modulo the first annihilator, and likewise at
+the other sites. It follows that $\gamma^{-1}e(L-,M-,N-)$ is a part.
+Indeed, select a representative for $Lx$ and pull its slice back by
+$L$, and do the same at the other sites. Surjectivity on slices then
+shows that substitutions preserve purity. Applying the same reasoning
+to the inverse substitutions on slices gives, for every part $e$,
+a part $E$ with $E(Lx,My,Nz)=\gamma e(x,y,z)$. The values are
+independent of the representatives because parts agree on equal
+$f$-slices. No ambient inverse has been used.
+
+\emph{Diagonal blocks and value groups.}
+For either proposed conversion fix any witness with catalyst $K$.
+Its real trilinear form $g$ is nonzero, as coordinate covectors read
+off its entries. The form for $U_I\tens K$ is
+\begin{equation}\label{eq:block-form}
+ B(x,y,z)=\sum_{i\in I}g(x_i,y_i,z_i).
+\end{equation}
+Write $\iota_i u$ for $u$ placed in block $i$, with zeros elsewhere.
+Every part $E$ of $B$ is a sum of parts $e_i$ of $g$ evaluated in
+their respective blocks. Indeed, when two arguments occupy distinct
+blocks, selection in the remaining variable gives zero. Restriction to
+one block gives a part by taking that component of each representative.
+Conversely, one may select representatives block by block. In particular
+one can place a part or a pure triple in a single block.
+
+For a pure triple $(x,y,z)$ of $B$, choose $i$ with $g(x_i,y_i,z_i)\ne0$.
+The part supported on that block and equal to $g$ there must agree
+with the full slice at each of $x,y,z$. Testing against constant
+arguments at the other two sites shows that $\sum_j x_j$ and $x_i$
+have equal $g$-slices, and similarly at the other sites. It follows that $g(\sum_j x_j,\sum_j y_j,\sum_j z_j)=B(x,y,z)$.
+Testing instead with the same part of $g$ in every block shows that
+each sum is pure for $g$. Consequently if the sums are
+$\Delta u',\Delta v',\Delta w'$, the triple $(u',v',w')$ is pure
+and its value times $\Delta^3$ is $B(x,y,z)$.
+
+Fix one pure triple $(u_0,v_0,w_0)$ of $g$. At the first site allow
+all covectors whose coordinates belong to the $\Z$-span of the
+coordinates of $u_0$, and use $v_0,w_0$ at the other sites.
+Let $\mathcal B$ be the product of the three resulting modules,
+$\mathcal P$ its set of pure triples, and $\mathcal E$ the parts of $g$.
+Define two additive subgroups of $\R$ by
+\begin{equation}\label{eq:value-groups}
+ M_+=\langle g(u,v,w):(u,v,w)\in\mathcal P\rangle_{\Z},\qquad
+ M_-=\langle e(u,v,w):e\in\mathcal E,\ (u,v,w)\in\mathcal B\rangle_{\Z}.
+\end{equation}
+Both contain $g(u_0,v_0,w_0)\ne0$. Each coordinate module has a finite
+generating set obtained by placing the allowed scalar generators on
+individual axes. At the finitely many triples of generators, all parts
+together take only finitely many values. Trilinearity gives finite
+generation of $M_-$, and $M_+\subseteq M_-$ since $g$ is a part.
+A subgroup of a finitely generated abelian group is finitely generated.
+
+If multiplication by a real number $r$ preserves either group, $r$ is
+an algebraic integer. Indeed, the group is free of finite positive
+rank over $\Z$. By Cayley--Hamilton the monic characteristic polynomial of
+multiplication by $r$ annihilates the group. Evaluating on a nonzero
+element shows that the polynomial vanishes at $r$.
+
+\emph{From $X$ to $U_I$.}
+Let $F_i$ be the three witness matrices at scale $d$.
+On covectors, \eqref{eq:frame-actions} and the witness give a substitution
+of $B$ into itself with multiplier $\Delta d$. The three maps are
+$P^{\rm T}F_1^{\rm T}$, $P^{\rm T}F_2^{\rm T}$ and $Q^{\rm T}F_3^{\rm T}$.
+Here and below the splitting matrices act only on the block index.
+The $F_i$ may mix all coordinates. Place $(u,v,w)\in\mathcal P$ in
+block $o$ and apply these substitutions. The triple remains pure.
+By \eqref{eq:frame-extraction} the sums of its blocks are
+$\Delta u',\Delta v',\Delta w'$, where $u',v',w'$ are the blocks
+$\rho,\rho,\kappa$ of $F_1^{\rm T}\iota_o u,F_2^{\rm T}\iota_o v,
+F_3^{\rm T}\iota_o w$, respectively. These blocks are in the
+prescribed modules by integrality. Recovering the pure triple gives
+\begin{equation}\label{eq:forward-stable}
+ \Delta^3g(u',v',w')=\Delta d\,g(u,v,w),\qquad
+ (d/s)M_+\subseteq M_+.
+\end{equation}
+The rational algebraic integer $d/s$ is an integer, so $s\mid d$.
+
+\emph{From $U_I$ to $X$.}
+The substitutions are now $F_1^{\rm T}A^{\rm T}$,
+$F_2^{\rm T}A^{\rm T}$ and $F_3^{\rm T}C^{\rm T}$, with multiplier $ds$.
+For a generator $e(u,v,w)$ of $M_-$, place $e$ in block $o$ and
+transport this part forward to a part $E$ of $B$ as above.
+Test the transport identity on the block vectors
+$(u)_i,(v)_i,(\sigma_i w)_i$. The original part gives $e(u,v,w)$
+since $\sigma_o=1$. By \eqref{eq:frame-extraction} the substituted
+vectors are $\Delta x',\Delta y',\Delta z'$, where
+$x'=F_1^{\rm T}\iota_\kappa u$, $y'=F_2^{\rm T}\iota_\kappa v$ and
+$z'=F_3^{\rm T}\iota_\rho w$.
+Every block belongs to its prescribed module. Expanding $E$ gives
+\begin{equation}\label{eq:reverse-stable}
+ \begin{aligned}
+ \Delta^3 E(x',y',z')&=ds\,e(u,v,w),\\
+ (d/\Delta)e(u,v,w)&=\sum_i e_i(x'_i,y'_i,z'_i)\in M_- .
+ \end{aligned}
+\end{equation}
+Thus $d/\Delta$ preserves $M_-$. Its square $d^2/s$ is a rational
+algebraic integer, proving $s\mid d^2$.
+
+\emph{Between two orders.}
+Scales multiply under products and composition. For composition through
+a nonzero intermediate tensor one may borrow it together with the two
+catalysts, apply the two witnesses in parallel and exchange the two
+output factors, returning the borrowed tensor.
+Composing $X_m\xrightarrow{h}X_n$ with $X_n\xrightarrow{t}U_I$
+gives $s\mid ht$. For the other direction the squared splitting data
+for $X_m$ allow scale $s$ since $s^2\mid s^2$. Composing with the
+tensor square of the given witness and applying the reverse obstruction
+to $X_n^{\tens 2}$ gives
+\begin{equation}\label{eq:frame-chain}
+ U_I^{\tens 2}\xrightarrow{s} X_m^{\tens 2}
+          \xrightarrow{h^2} X_n^{\tens 2},\qquad
+ t^2\mid (sh^2)^2.
+\end{equation}
+Hence $t\mid sh^2$. Using a single copy at scale $s$ in the first
+step would have given only $t\mid s^2h^2$. The square here derives a
+necessary condition on the given one-copy witness.
+
+\emph{Sufficiency.}
+Put $g=\gcd(s,t)$, $S=s/g$, and $T=t/g$. The two divisibilities become
+$S\mid h$ and $T\mid h^2$. Write $h=S q$. Since $(S,T)=1$, we have
+$T\mid q^2$. Choose
+\begin{equation}\label{eq:quad-algebraic-entries}
+ a=\sqrt S,\qquad b=\sqrt T,\qquad u=(a-b)/2,\qquad r=q/b.
+\end{equation}
+The elements $a,b,r$ are algebraic integers, since their squares are
+$S,T,q^2/T\in\Z$. For the half-difference put $c=nS-mT$. The identity
+$sT=tS$ gives
+\begin{equation}\label{eq:quad-half-integral}
+ u^2-au=(T-S)/4=c,\qquad u^4-(S+2c)u^2+c^2=0.
+\end{equation}
+The monic quartic proves that $u$ is integral. In particular this argument
+also covers reduced discriminants $S,T$ both congruent to $3$ modulo $4$.
+
+In coefficient-action convention take
+\begin{equation}\label{eq:quad-matrices}
+ L_1=L_2=\begin{pmatrix}a&0\\u&b\end{pmatrix},\qquad
+ L_3=r\begin{pmatrix}b&-u\\0&a\end{pmatrix}.
+\end{equation}
+A direct bilinear substitution gives
+\begin{equation}\label{eq:quad-matrix-identity}
+ (L_1\otimes L_2\otimes L_3)X_m=a^2br X_n=hX_n.
+\end{equation}
+Indeed the input substitutions are $(a x_0+u x_1,bx_1)$ and
+$(a y_0+u y_1,by_1)$. The output map cancels the cross terms in its first
+coordinate; the remaining identities are $2u+b=a$ and
+$m b^2-u^2-u b=n a^2$, the latter equivalent to $sT=tS$.
+
+For completeness, the integer matrices supplied by
+Lemma~\ref{lem:integral-descent} can be read directly from
+\eqref{eq:quad-matrices}. Choose an integral basis of the order generated
+by their entries, and write $M(z)$ for multiplication by $z$ in that basis.
+The first two integer block matrices replace each entry $z$ by
+$M(z)^{\rm T}$; the third replaces it by $M(z)$. Borrow the multiplication
+tensor of this order. Its associativity and commutativity turn
+\eqref{eq:quad-matrix-identity} into the required integer tensor equation,
+with that same nonzero multiplication tensor returned in its original
+basis. This proves sufficiency in~\eqref{eq:quad-integral-scale}.
+Finally substitute $h=D^3$.
+\end{proof}
+
+For $k\in\N$ and $N\in\N$, define the ceiling root in the divisibility order by
+\begin{equation}\label{eq:quad-ceiling-root}
+ \rho_k(N)=\prod_{p\mid N}p^{\lceil v_p(N)/k\rceil}.
+\end{equation}
+Thus $N\mid D^k$ if and only if $\rho_k(N)\mid D$. This operation is
+different from the ordinary ceiling of the real $k$th root.
+
+\begin{cor}[The entire denominator spectrum]\label{cor:minimum}
+With the notation of Theorem~\ref{thm:quadratic}, put
+$g=\gcd(s,t)$, $S=s/g$, and $T=t/g$. Then
+\begin{equation}\label{eq:quad-minimum}
+ M(m,n)=\operatorname{lcm}\bigl(\rho_3(S),\rho_6(T)\bigr),\qquad
+ \allD(X_m,X_n)=M(m,n)\N.
+\end{equation}
+In particular $M(m,n)$ is the least feasible positive denominator.
+\end{cor}
+\begin{proof}
+Cancel $g$ in~\eqref{eq:quad-main}, use $(S,T)=1$, and apply
+\eqref{eq:quad-ceiling-root}. Both ceiling roots must divide $D$, which is
+equivalent to their least common multiple dividing $D$.
+\end{proof}
+
+\begin{cor}[Primewise minimum and directed cost]\label{cor:valuations}
+For $a_p=v_p(s)$ and $b_p=v_p(t)$, define
+\begin{equation}\label{eq:quad-exponent}
+ e_p(m,n)=
+ \begin{cases}
+  \lceil(a_p-b_p)/3\rceil,&a_p\ge b_p,\\
+  \lceil(b_p-a_p)/6\rceil,&a_p<b_p.
+ \end{cases}
+\end{equation}
+Then
+\begin{equation}\label{eq:quad-cost}
+ M(m,n)=\prod_p p^{e_p(m,n)},\qquad
+ \distc(X_m,X_n)=\sum_p e_p(m,n)\log_2p.
+\end{equation}
+\end{cor}
+\begin{proof}
+The two valuation inequalities in~\eqref{eq:quad-main} are
+$a_p\le3v_p(D)+b_p$ and $b_p\le6v_p(D)+a_p$. Their least simultaneous
+nonnegative integral solution is~\eqref{eq:quad-exponent}. Taking logarithms
+of the finite product proves the cost formula.
+\end{proof}
+
+\begin{rem}\label{rem:quad-boundaries}
+The full multiplicities of shared prime factors are cancelled before
+rounding in~\eqref{eq:quad-exponent}. For instance $s=3^8$, $t=3^4$ leave $S=3^4$, $T=1$,
+with least denominators $9$ and $3$ in the two directions.
+For $s=21$, $t=33$ the reduced pair is $(7,11)$, both $3$ modulo $4$.
+Since $s,t$ are odd, $e_2(m,n)=0$.
+The half-difference argument~\eqref{eq:quad-half-integral} proves that no
+extra denominator at two is needed for sufficiency. When $m=0$, evaluation
+at the roots $0,1$ is unimodular, so $X_0$ is integrally equivalent to the
+two-term diagonal tensor. Perfect-square discriminants are also included:
+the algebra then splits over $\Q$, but its integral order can still have
+nontrivial conversion cost. At $D=1$ the two divisibilities reduce to $s\mid t$ and $t\mid s$,
+so $M(m,n)=1$ holds precisely when $m=n$.
+This separation property is specific to this quadratic family; it is not
+required of the universal pseudometric realizations below.
+\end{rem}
+
+\begin{exam}[Unequal costs in the two directions]\label{exam:quad-asymmetry}
+Take $m=20$ and $n=156$, so $s=81=3^4$ and $t=625=5^4$. Then
+\begin{equation}\label{eq:quad-asymmetry}
+ M(20,156)=3^2\cdot5=45,\qquad
+ M(156,20)=3\cdot5^2=75.
+\end{equation}
+The two costs are $\log_2 45$ and $\log_2 75$. Already the pair with
+discriminants $81$ and $1$ has minimum denominators $9$ and $3$.
+\end{exam}
+
+The proof of Theorem~\ref{thm:quadratic} applies directly to an arbitrary
+catalyst and does not use a mixed-direction product formula. The Boolean
+products considered in the next section will be treated under their own
+squarefreeness and coprimality hypotheses.

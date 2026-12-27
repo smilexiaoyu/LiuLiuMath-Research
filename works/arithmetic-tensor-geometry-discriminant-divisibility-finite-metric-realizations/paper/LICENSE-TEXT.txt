@@ -1,0 +1,31 @@
+Discriminant Divisibility in Quadratic Tensor Catalysis and Finite Metric Realizations
+二次张量催化的判别式整除律与有限度量实现
+
+Copyright © 2026 Chunqing Liu and Chuyu Liu
+Manuscript revision R3, English and Chinese.
+
+The authors' English and Chinese manuscript text, including their LaTeX
+sources and resulting PDF documents, is licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0).
+
+License summary — https://creativecommons.org/licenses/by/4.0/
+Legal code — https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt the licensed material for any purpose, including
+commercial purposes. Give appropriate credit, link to the license, indicate
+changes and retain notices of earlier modifications. Do not imply endorsement
+or apply legal terms or technological measures that restrict the rights
+granted by the license. The linked legal code governs.
+
+R2 revises the R1 manuscript's proofs, boundary examples, attribution and
+presentation in both languages. R3 aligns the proofs in both languages
+with the checked split-frame and finite-projection arguments. For attribution
+use the two names, title, revision and license above. No publisher identifier
+has been assigned to this draft.
+
+The accompanying Lean source is separately licensed under the Apache License,
+Version 2.0 (lean/LICENSE in the research package). Third-party publications,
+software and fonts retain their own terms. Private host logs, scheduling
+records and the accompanying evidence package are not covered by this text
+license. A manuscript license is not an instruction to submit or publish it.
+

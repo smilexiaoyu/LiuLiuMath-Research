@@ -1,0 +1,84 @@
+\section{Exact conversion and selected summands}\label{sec:preliminaries}
+All tensor spaces have finite ordered bases. A bilinear map with coefficients $T_{abc}$ satisfies $f_T(e_a,e_b)=\sum_c T_{abc}e_c$. Its coefficient action is therefore
+\begin{equation}\label{eq:coefficient-convention}
+f_{(F_1\otimes F_2\otimes F_3)T}(x,y)=F_3 f_T(F_1^{\rm T}x,F_2^{\rm T}y).
+\end{equation}
+We also regard $T$ as the trilinear form obtained by contraction on the three dual spaces. The product $\tens$ groups corresponding sites; direct sums use simultaneous blocks at all three sites. A positive diagonal tensor is $\Delta(w)=\sum_i w_i e_i\otimes e_i\otimes e_i$ with every $w_i\in\N$. A zero site matrix sends every tensor to zero. A zero source cannot reach a nonzero target, since $D>0$ and $K\ne0$.
+
+\begin{lem}[Conversion calculus]\label{lem:calculus}
+Identity conversion is feasible at denominator $1$. Feasible denominators are closed under positive multiples. If $X\ar{D}Y$ and $Y\ar{E}Z$, then $X\ar{DE}Z$. Tensoring conversions also multiplies their denominators. Finally, if $U,V$ are nonzero and
+\begin{equation}\label{eq:catalytic-cancellation}
+X\tens U\ar{D}Y\tens V,\qquad V\ar{E}U,
+\end{equation}
+then $X\ar{DE}Y$. Separate integral changes of basis at the three sites preserve the entire denominator spectrum.
+\end{lem}
+\begin{proof}
+For identity conversion use a scalar catalyst and identity matrices. To replace $D$ by $qD$, multiply each of the three matrices by $q$. For composition, borrow the product of the two catalysts, apply the first conversion while leaving the second catalyst fixed, and then apply the second. Integral permutations of the grouped indices return the product in its original order. The scale is $D^3E^3=(DE)^3$. For a product of conversions use the three Kronecker products of their site matrices. For \eqref{eq:catalytic-cancellation}, borrow $U$ together with both catalysts. Apply the first conversion and then convert its $V$ factor back to $U$. The borrowed tensor is nonzero because it is a product of nonzero tensors over $\Z$. Integral changes of basis have integral inverses, so they can be composed on either end at denominator $1$.
+\end{proof}
+
+In particular, whenever the relevant spectra are nonempty,
+\begin{equation}\label{eq:distance-triangle}
+\Dmin(X,Z)\le\Dmin(X,Y)\Dmin(Y,Z),\qquad
+\distc(X,Z)\le\distc(X,Y)+\distc(Y,Z).
+\end{equation}
+The same directed triangle convention applies with $+\infty$ allowed. There is no symmetry or separation axiom.
+
+\begin{exam}[Distinct tensors at zero cost]\label{exam:zero-cost}
+The tensors $\Delta(2,3)$ and $\Delta(3,2)$ differ in the given basis. Simultaneously exchanging the two coordinates at all three sites takes either tensor to the other at denominator $1$. Their two directed costs are zero. Thus a treatment of finite pseudometrics must not infer equality of tensors from zero cost.
+\end{exam}
+
+For the finite constructions in Sections~\ref{sec:geo-directed} and~\ref{sec:geo-spectrum}
+we work over $\Q$. Let $U_i(T)$ be the image of the $i$th flattening,
+spanned by the columns obtained by fixing the other two indices. Write
+$p_i^{[i]}$ for action at site $i$. Call $L$ a \emph{selected summand} of
+$T$, written $L\preceq T$, if there are three rational square matrices
+$p_i$ such that
+\begin{equation}\label{eq:selection}
+ p_i^{[i]}T=L=p_i^{[i]}L\qquad (i=1,2,3).
+\end{equation}
+The matrices need only act as projections on the effective supports.
+Related common actions occur in \cite{centers2023,liuliu2026}.
+
+\begin{lem}[Selected summands and transport]\label{lem:common-projections}
+There are finitely many $L\preceq T$, including $0$ and $T$.
+If $L\preceq T$ and $L\ne T$, then $\dim U_1(L)<\dim U_1(T)$.
+Suppose $F=F_1\otimes F_2\otimes F_3$ satisfies $FT=T'$ with
+$U_i(T')=U_i(T)$ for all three sites. For every nonzero $L\preceq T$,
+the tensor $FL$ is a nonzero selected summand of $T'$ and
+$\dim U_2(FL)=\dim U_2(L)$.
+\end{lem}
+\begin{proof}
+Zero and identity matrices give the two stated summands.
+Using a site other than $i$ in \eqref{eq:selection} gives
+$U_i(L)\subseteq U_i(T)$. Since $p_1$ fixes $U_1(L)$ pointwise,
+equality at the first site would force $p_1^{[1]}T=T$, hence $L=T$.
+
+If there is a summand $L$ other than $0,T$, then $T-L$ is selected by
+$1-p_i$. Let $H\preceq T$ be selected by $q_i$. For $i\ne j$,
+$q_i^{[i]}L=p_j^{[j]}H$ by commutation at different sites.
+Given any two choices of $i$, take $j$ distinct from both. Thus the
+left side has a common value $J$. Each $q_i^{[i]}$ fixes $J$ by the
+right side, so $J\preceq L$ and, by subtraction, $H-J\preceq T-L$.
+Both $L$ and $T-L$ have smaller first rank. Induction gives only
+finitely many possible sums $J+(H-J)$.
+
+For transport, $U_i(T')\subseteq F_i U_i(T)$. The support equalities
+make the restrictions invertible. Extend their inverses to linear maps
+$G_i$ on the ambient spaces. They undo the action also on $L$, by
+$U_i(L)\subseteq U_i(T)$. Hence $FL\ne0$, and $F_i p_iG_i$ select $FL$
+from $T'$. A site action cannot increase the second flattening rank.
+Applying this bound to the action and its inverse on $FL$ gives equality.
+\end{proof}
+
+\begin{lem}[Descent of algebraic-integer matrices]\label{lem:integral-descent}
+Suppose $X,Y$ are integer tensors of the same format and $h\in\N$. If three matrices with algebraic-integer entries satisfy $(L_1\otimes L_2\otimes L_3)X=hY$, then an integral catalytic witness at scale $h$ exists.
+\end{lem}
+\begin{proof}
+The finitely many entries lie in a number field. Let $R$ be the subring they generate over $\Z$. It contains $1$ and is a finite free $\Z$-module: monic equations bound the powers of each generator needed to span it, and a subgroup of a characteristic-zero field is torsion-free. Choose a basis and let $K$ be the multiplication tensor of $R$ in that basis. Then $K\ne0$ since $1\cdot1=1$.
+
+Write $M(a)$ for the integer matrix of multiplication by $a\in R$. In $L_1,L_2$ replace every scalar entry $a$ by the block $M(a)^{\rm T}$; in $L_3$ replace it by $M(a)$. These give three integer square matrices of the required enlarged sizes. For scalars $a,b,c\in R$, the resulting operation on $K$ represents
+\begin{equation}\label{eq:regular-representation}
+(x,y)\longmapsto c\bigl((ax)(by)\bigr)=(abc)(xy).
+\end{equation}
+Expanding the original tensor identity entry by entry now gives $h(Y\tens K)$ exactly. The same basis of the same multiplication tensor occurs on both sides. No division is used in the enlarged integer matrices.
+\end{proof}

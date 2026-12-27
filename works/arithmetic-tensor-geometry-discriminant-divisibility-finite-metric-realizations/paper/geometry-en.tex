@@ -1,0 +1,396 @@
+\section{Every finite directed pseudometric}
+\label{sec:geo-directed}
+
+To prescribe least denominators, we use tensors of format
+$n\times n\times n$.
+Write $\Delta(w)=\sum_iw_ie_i\otimes e_i\otimes e_i$.
+
+\begin{lem}[Marked diagonal minima]\label{lem:marked-minimum}
+Let $V$ be nonempty and finite, and let
+$\delta:V\times V\to\N$ satisfy
+\begin{equation}\label{eq:marked-triangle}
+ \delta(x,x)=1,\qquad
+ \delta(x,z)\mid\delta(x,y)\delta(y,z).
+\end{equation}
+Choose
+distinct primes $P_i>\max_{x,y}\delta(x,y)$ and set
+\begin{equation}\label{geo:eq-marked}
+ Y_x=\Delta\bigl(P_i\delta(x,i)^3\bigr)_{i\in V}.
+\end{equation}
+Then $\min\allD(Y_x,Y_y)=\delta(x,y)$. More precisely, for $D\in\N$,
+\begin{equation}\label{geo:eq-marked-window}
+ P_y\nmid D\quad\Longrightarrow\quad
+ \bigl(D\in\allD(Y_x,Y_y)\ \Longleftrightarrow\ \delta(x,y)\mid D\bigr).
+\end{equation}
+\end{lem}
+\begin{proof}
+If $\delta(x,y)\mid D$, the divisibility triangle shows that the
+diagonal first-site entries
+$(D\delta(y,i)/\delta(x,i))^3$ are integers. They give a direct
+witness, with the other two site matrices equal to the identity.
+
+For necessity in \eqref{geo:eq-marked-window}, fix a witness with catalyst
+$K$ and work over $\Q$. Take as states the nonzero selected summands
+$L_z\preceq K$ of Lemma~\ref{lem:common-projections}.
+This set is finite and contains $K$. Choose a positive integer $C$
+clearing all their coefficient denominators in the original catalyst
+bases, and write $c_z$ for the positive gcd of the coefficients of $CL_z$.
+
+The tensor with sole block $P_i\delta(x,i)^3L_z$ at source label $i$
+is a selected summand of $Y_x\tens K$. Use the three projections
+selecting $L_z$ there and zero on all other labels. The supports of
+$Y_x\tens K$ and $D^3(Y_y\tens K)$ agree at all three sites because all
+diagonal weights are nonzero. The witness therefore takes the selected
+summand to a nonzero selected summand of $D^3(Y_y\tens K)$.
+To see where this image can have nonzero coefficients, write its
+three outer labels in order. Its expression as a first-site action
+forces the second and third labels to agree. Its expression as a
+second-site action forces the first and third labels to agree.
+Choose a nonzero output block at some label $j$. Restricting the three
+projection equations and the three equations fixing the image to this
+block gives the corresponding six equations on $K$, after cancelling
+the nonzero weight $D^3P_j\delta(y,j)^3$. The block is therefore
+$D^3P_j\delta(y,j)^3L_{z'}$ for some state $z'$.
+This block is the image of $P_i\delta(x,i)^3L_z$ under the three
+$(j,i)$ submatrices of the original integer witness. After multiplying
+both blocks by $C$, each output coefficient is an integer linear
+combination of the input coefficients. Thus for every $(i,z)$ the chosen
+$(j,z')$ satisfies
+\begin{equation}\label{geo:eq-marked-content}
+ P_i\delta(x,i)^3c_z
+ \mid D^3P_j\delta(y,j)^3c_{z'}.
+\end{equation}
+Take $i=y$. Choose $z$ maximizing $v_{P_y}(c_z)$, and among those
+maximizers choose one maximizing $v_q(c_z)$, for an arbitrary prime
+$q$. No entry of $\delta$ is divisible by $P_y$ and $P_y\nmid D$.
+If $j\ne y$, the $P_y$-valuation in \eqref{geo:eq-marked-content}
+would force $v_{P_y}(c_{z'})>v_{P_y}(c_z)$, a contradiction.
+Thus $j=y$ and $z'$ is also a first maximizer. The $q$-valuation and
+the tie-breaking choice give
+\begin{equation}\label{geo:eq-marked-bound}
+ v_q\bigl(P_y\delta(x,y)^3\bigr)
+ \le v_q(D^3P_y),
+\end{equation}
+since $\delta(y,y)=1$. Cancelling $P_y$ and comparing every prime
+shows $\delta(x,y)\mid D$.
+In particular no positive $D<\delta(x,y)<P_y$ is feasible. The direct
+witness at $D=\delta(x,y)$ attains this bound. For a related diagonal
+transition argument, see \cite[Lemma~3.1]{liuliu2026spectra}.
+\end{proof}
+
+\begin{thm}[All integer directed pseudometrics]\label{thm:integer-directed}
+Let $V$ be a nonempty finite set of cardinality $n$, and let
+$d_0:V\times V\to\Z_{\ge0}$ have zero diagonal and
+satisfy the directed triangle inequality. There are nonzero positive
+diagonal integer tensors $Y_x$ of format $n\times n\times n$ such
+that
+\begin{equation}\label{geo:eq-integer-realization}
+ \min\allD(Y_x,Y_y)=2^{d_0(x,y)},\qquad \distc(Y_x,Y_y)=d_0(x,y).
+\end{equation}
+Distinct labels may have zero distance in either or both directions.
+\end{thm}
+\begin{proof}
+Apply Lemma~\ref{lem:marked-minimum} to
+$\delta(x,y)=2^{d_0(x,y)}$. Its divisibility triangle is exactly the
+integer triangle inequality. The tensors are explicitly
+\begin{equation}\label{geo:eq-integer-weights}
+ Y_x=\Delta\bigl(P_i8^{d_0(x,i)}\bigr)_{i\in V},
+ \qquad P_i>2^{\max d_0}.
+\end{equation}
+This proves the two equalities and includes zero entries without taking
+a quotient.
+\end{proof}
+
+\begin{rem}\label{geo:rem-zero}
+If $d_0(x,y)=0$ and $d_0(y,x)>0$, the first direction is already
+possible by integer site matrices, while the other requires a
+nontrivial denominator. Mutual zero distance is also allowed. It
+means integral catalytic equivalence, not equality of tensor entries.
+\end{rem}
+
+\begin{thm}[Closure in fixed dimensions]\label{thm:real-directed}
+Fix a finite label set of size $n\ge1$. The closure, in the space
+of real $n\times n$ matrices, of all positive common rescalings
+of finite directed cost matrices of positive diagonal integer
+tensors of format $n\times n\times n$ is the cone of all finite
+real directed pseudometrics. For every such $d_0$ and every
+$\varepsilon>0$, an approximant can be chosen with
+\begin{equation}\label{geo:eq-rounding-error}
+ d_0(x,y)\le\varepsilon \distc(Y_x,Y_y)<d_0(x,y)+\varepsilon
+ \quad(x,y\in V).
+\end{equation}
+All zero entries are preserved exactly.
+\end{thm}
+\begin{proof}
+Set
+\begin{equation}\label{geo:eq-rounding}
+ m(x,y)=\left\lceil d_0(x,y)/\varepsilon\right\rceil.
+\end{equation}
+The ceiling is monotone and subadditive, so $m$ is an integer directed
+pseudometric. It is zero exactly where $d_0$ is zero. Realize $m$
+by Theorem~\ref{thm:integer-directed} and rescale its cost by the single
+factor $\varepsilon$. The defining property of the ceiling gives
+\eqref{geo:eq-rounding-error}.
+
+Conversely, nonnegativity, the zero diagonal and all directed triangle
+inequalities hold for each finite cost matrix by
+Lemma~\ref{lem:calculus}. These finitely many closed linear
+conditions are preserved by a common positive scale and by limits.
+\end{proof}
+
+\begin{rem}\label{geo:rem-symmetric}
+For symmetric target matrices, the rounding in
+\eqref{geo:eq-rounding} is symmetric. Thus taking the maximum or
+the mean of the two directed costs has scaled closure equal to the
+full symmetric pseudometric cone. Taking their sum gives the same
+closure after dividing the common scale by two. For the reverse
+inclusion, both a directed cost and its transpose satisfy the directed
+triangle inequalities. Taking a pointwise maximum or a nonnegative
+linear combination preserves them. The generalized metric framework is classical \cite{lawvere1973}; the assertion here is their realization by arithmetic
+tensor conversion costs.
+\end{rem}
+
+\begin{exam}\label{geo:ex-five}
+For the graph distance of $K_{3,2}$, choose markers $5,7,11,13,17$.
+The five diagonal coefficient rows in \eqref{geo:eq-integer-weights}
+are
+\begin{equation}\label{geo:eq-five-rows}
+ \begin{pmatrix}
+ 5&448&704&104&136\\
+ 320&7&704&104&136\\
+ 320&448&11&104&136\\
+ 40&56&88&13&1088\\
+ 40&56&88&832&17
+ \end{pmatrix}.
+\end{equation}
+Their directed costs are exactly that symmetric graph distance.
+The graph distance does not belong to the $L_1$ cone: the classical
+pentagonal inequality bounds the sum of the four within-part distances
+by the sum of the six cross-part distances, while these sums here are
+$8$ and $6$. Thus the general diagonal realization reaches geometries
+outside the restricted quadratic Hamming closure. Indeed, for a cut selecting $a$ vertices on the three-point side
+and $b$ on the two-point side, the cross-part sum minus the within-part
+sum is $(a-b)(a-b-1)\ge0$. This extends to the cut cone by linearity
+\cite{dezaLaurent1997}.
+\end{exam}
+
+\section{Principal denominator spectra}
+\label{sec:geo-spectrum}
+
+
+A least denominator need not determine all feasible denominators.
+The next result characterizes the positive tables that generate principal
+spectra, with one common tensor format.
+
+\begin{thm}[Classification of principal spectra]\label{thm:principal}
+Let $V$ be a nonempty finite set and let
+$\delta:V\times V\to\N$. There exist nonzero integer
+tensors $X_x$ of one common format with
+\begin{equation}\label{eq:principal-table}
+ \allD(X_x,X_y)=\delta(x,y)\N\qquad(x,y\in V)
+\end{equation}
+if and only if
+\begin{equation}\label{eq:principal-conditions}
+ \delta(x,x)=1,\qquad
+ \delta(x,z)\mid\delta(x,y)\delta(y,z)\qquad(x,y,z\in V).
+\end{equation}
+\end{thm}
+\begin{proof}
+The identity witness gives $\delta(x,x)\mid1$. Composition of witnesses
+at denominators $\delta(x,y)$ and $\delta(y,z)$ gives the divisibility
+triangle. Sufficiency follows from Theorem~\ref{thm:fixed-format} below.
+\end{proof}
+
+For $r>0$, put
+\begin{equation}\label{eq:identity-block}
+ J_r=e\otimes\sum_{a=1}^r f_a\otimes g_a,
+\end{equation}
+a tensor of format $1\times r\times r$.
+
+\begin{lem}[Integral transition inequalities]\label{lem:rank-content-block}
+Let $r_i,w_i,v_i\in\N$ for $1\le i\le n$, where $n\ge1$, and write
+\begin{equation}\label{geo:eq-block-tensor}
+ F_w=\bigoplus_{i=1}^n w_iJ_{r_i},\qquad w_i,v_i>0.
+\end{equation}
+If $F_w$ converts catalytically to $F_v$ at denominator $D>0$, there
+is a finite nonempty state set $Z$, positive integers $u_z,c_z$, such that for every pair $(i,z)$ there is a pair $(j,z')$ satisfying
+\begin{equation}\label{geo:eq-transition}
+ r_i u_z=r_j u_{z'},\qquad
+ w_i c_z\mid D^3v_jc_{z'}.
+\end{equation}
+\end{lem}
+\begin{proof}
+Fix a witness with catalyst $K$ and take rational coefficients. Among
+the nonzero selected summands $L\preceq K$, let $Z$ index all tensors
+$L_z$ of smallest first-site rank, and denote that rank by $h$.
+The family of selected summands is finite by
+Lemma~\ref{lem:common-projections}. It contains $K$ by the identity
+projections, so $Z$ is finite and nonempty. Set $u_z=\dim U_2(L_z)$, which
+is positive since $L_z\ne0$.
+
+For a catalyst-format tensor $L$, let $B_i(L)$ be $J_{r_i}\tens L$
+inserted at label $i$ with zero coefficients elsewhere. The witness
+acts from $\sum_i w_iB_i(K)$ to $\sum_j D^3v_jB_j(K)$. Their three
+supports agree, since changing a nonzero block weight rescales the
+flattening columns of that block. The site maps restrict to
+isomorphisms on these supports. Indeed, the target support at a site
+is contained in the image of the source support there, and the two
+supports have the same dimension.
+
+For $(i,z)$, place the projections selecting $L_z$ on source label $i$,
+using the same projection on each copy at the second and third sites
+and zero on the other labels. They select $w_iB_i(L_z)$ and fix it.
+By Lemma~\ref{lem:common-projections}, the witness sends it to a
+nonzero selected summand $S$ of the target. The first-site rank of
+$B_i(L)$ equals $\dim U_1(L)$ because its nonzero first-site flattening
+columns lie in the copy of $U_1(L)$ at label $i$, and a single diagonal
+copy supplies a spanning set. A nonzero block weight preserves this
+rank. Since site actions cannot increase a flattening rank,
+$\dim U_1(S)\le h$.
+
+At the second and third sites index each copy by its label and its
+copy number. In $S$, terms with unequal second and third copy indices
+vanish by expressing $S$ as a first-site action on the target. When
+the two copy indices agree, the first label must be their label by
+expressing $S$ as a second-site action. At the supported indices,
+the same first-site matrix block acts on $K$ in every copy of a label.
+Consequently $S$ is a sum of terms $D^3v_jB_j(H_j)$. At any copy of
+label $j$, reading the three projection equations and the three
+equations fixing $S$ gives the corresponding six equations on $K$ and
+$H_j$, after cancelling $D^3v_j$. These equations use the diagonal
+matrix block at label $j$ on the first site and those at the chosen copy
+on the other two sites. In particular, $H_j\preceq K$ for every $j$.
+
+Pick $j$ with $H_j\ne0$. The coordinate projections to label $j$ and its
+copies select $D^3v_jB_j(H_j)$ from $S$. If it differed from $S$, its
+first-site rank would be strictly smaller than $\dim U_1(S)$ by
+Lemma~\ref{lem:common-projections}. Its rank is $\dim U_1(H_j)\ge h$,
+which would contradict $\dim U_1(S)\le h$. Hence $S$ equals this block, and $H_j=L_{z'}$
+for some $z'\in Z$. Lemma~\ref{lem:common-projections} also gives
+preservation of the second-site rank under this transport. The second
+support of $B_i(L_z)$ is the direct sum of $r_i$ copies of $U_2(L_z)$, one for
+each fixed diagonal copy in the third index. The same description
+at the target gives the rank equality in \eqref{geo:eq-transition}.
+
+Choose a single positive integer $C$ clearing the coefficients of all
+the $L_z$ in the original ambient coordinates of $K$, and let $c_z$ be
+the positive gcd of the coefficients of $CL_z$. The original integer
+site matrices take $Cw_iB_i(L_z)$ exactly to $CD^3v_jB_j(L_{z'})$.
+Each output coefficient is an integer linear combination of input
+coefficients. The nonempty identity blocks repeat the coefficients
+and add zeros, so the two gcds are $w_ic_z$ and $D^3v_jc_{z'}$.
+This proves the divisibility in \eqref{geo:eq-transition}.
+\end{proof}
+
+\begin{prop}[Squarefree dimension labels]
+\label{prop:squarefree-labels}
+Let $r_1,\ldots,r_n$ be distinct positive squarefree integers.
+For every two positive weight vectors $w,v$ and every $D>0$,
+\begin{equation}\label{geo:eq-block-criterion}
+ D\in\allD(F_w,F_v)
+ \quad\Longleftrightarrow\quad
+ w_i\mid D^3v_i\quad(1\le i\le n).
+\end{equation}
+The forward implication allows every finite nonzero integer catalyst.
+The reverse implication needs only the scalar catalyst.
+\end{prop}
+\begin{proof}
+The reverse direction uses on the first site the diagonal matrix with
+entries $D^3v_i/w_i$ and uses identities on the other sites.
+
+For the forward direction fix $i$ and an arbitrary prime $q$.
+Set $N=\max_j r_j$. For a positive integer $a$, write $f_a(p)$ for
+its prime exponent at $p$ when $p$ is prime, and put $f_a(p)=0$
+at the other nonnegative integers. Define the additive score by
+\begin{equation}\label{geo:eq-score}
+ s_i(a)=\sum_{p=0}^N\epsilon_i(p)f_a(p),\qquad
+ \epsilon_i(p)=\begin{cases}1,&f_{r_i}(p)>0,\\-1,&f_{r_i}(p)=0.\end{cases}
+\end{equation}
+Prime exponents add under multiplication, so the score sends a
+product of positive integers to the sum of their scores.
+For each $p$, the exponent vectors of the labels have entries $0$ or
+$1$. The choice of sign makes the summand for $r_i$ at least that for
+$r_j$, with strict inequality when their exponents differ. Distinct
+labels have different factorizations, and all their prime factors
+are at most $N$. Hence
+\begin{equation}\label{geo:eq-score-gap}
+ s_i(r_j)<s_i(r_i)\qquad(j\ne i).
+\end{equation}
+Choose a state $z$ maximizing $s_i(u_z)$, and among the maximizers
+choose one maximizing $v_q(c_z)$. For the pair $(i,z)$, the rank
+equality in Lemma~\ref{lem:rank-content-block} gives
+\begin{equation}\label{geo:eq-score-transfer}
+ s_i(u_{z'})-s_i(u_z)=s_i(r_i)-s_i(r_j).
+\end{equation}
+Maximality forces $j=i$. It then gives $u_{z'}=u_z$, so the tie-breaking
+choice yields $v_q(c_{z'})\le v_q(c_z)$. The content divisibility gives
+$v_q(w_i)\le3v_q(D)+v_q(v_i)$. This holds at every prime $q$, proving
+$w_i\mid D^3v_i$. The maximizing state may depend on $q$. The forced
+label $i$ does not, even if $q$ divides both $D$ and a dimension label.
+\end{proof}
+
+\begin{lem}[Short squarefree labels]\label{lem:short-squarefree}
+For every integer $n\ge1$ there are $n$ distinct positive squarefree
+integers at most $4n$. Their sum is at most $4n^2$.
+\end{lem}
+\begin{proof}
+Set $N=4n$. The nonsquarefree integers up to $N$ lie in the union of
+the multiples of $m^2$, $m\ge2$. The number of multiples of $4$ is
+$n$. For $m\ge3$,
+\begin{equation}\label{geo:eq-squarefree-count}
+ \left\lfloor\frac{N}{m^2}\right\rfloor
+ \le\left\lfloor\frac{N}{m-1}\right\rfloor
+       -\left\lfloor\frac{N}{m}\right\rfloor,
+\end{equation}
+because $1/m^2+1/m\le1/(m-1)$ and
+$\lfloor a\rfloor+\lfloor b\rfloor\le\lfloor a+b\rfloor$.
+Summing telescopes to at most $2n$ further
+exclusions. At least $n$ numbers remain. Choose any $n$ of them.
+\end{proof}
+
+\begin{thm}[Uniform format and coefficient bounds]
+\label{thm:fixed-format}
+For a fixed label set $V$ of size $n\ge1$, one can choose an integer
+$R\le4n^2$ and a format $n\times R\times R$ before seeing the table,
+such that every positive table $\delta$ satisfying
+\eqref{eq:principal-conditions} has a realization
+\eqref{eq:principal-table} in that format. If every entry of $\delta$
+is at most $H$, every tensor coefficient has absolute value at most
+$H^3$. A scalar catalyst suffices for all feasible conversions in this
+construction, and their lower bounds hold against every catalyst.
+\end{thm}
+\begin{proof}
+Choose distinct squarefree labels $r_i\le4n$ once, using
+Lemma~\ref{lem:short-squarefree}, and let $R=\sum_ir_i$.
+Use the tensor
+\begin{equation}\label{geo:eq-row-tensor}
+ X_x=F_{w(x)},\qquad w_i(x)=\delta(x,i)^3.
+\end{equation}
+Proposition~\ref{prop:squarefree-labels} says that denominator $D$ is
+feasible exactly when $\delta(x,i)^3\mid D^3\delta(y,i)^3$ for
+every $i$, equivalently when $\delta(x,i)\mid D\delta(y,i)$.
+At $i=y$ this implies $\delta(x,y)\mid D$.
+Conversely, that divisibility and \eqref{eq:principal-conditions} give
+the coordinate conditions for every $i$. The two copy sites each have dimension
+$R=\sum_i r_i\le4n^2$. There are $nR^2$ coefficient positions in the
+dense format. Each entry is zero or a cube $\delta(x,i)^3\le H^3$,
+and each tensor has a nonempty block of weight one.
+\end{proof}
+
+\begin{rem}\label{geo:rem-spectrum-strength}
+The conclusion concerns all positive denominators, including those
+divisible by every prime used in the dimension labels. It does not
+assert that arbitrary tensor spectra are principal. The divisibility
+triangle is stronger than the numerical multiplicative triangle:
+the symmetric table with diagonal one and off-diagonal values
+$\delta(1,2)=\delta(2,3)=2$, $\delta(1,3)=3$ satisfies the latter,
+but $3\nmid4$ excludes it from the former.
+
+For a concrete nonprincipal spectrum take the two-label table with
+off-diagonal entries $2$ and markers $3,5$ in Lemma~\ref{lem:marked-minimum}.
+From $\Delta(3,40)$ to $\Delta(24,5)$ the least denominator is $2$.
+Yet $15$ is feasible. Swap the two coordinates at all three sites, then
+apply $\operatorname{diag}(2025,5625)$ at the first site. The new weights
+are $(40\cdot2025,3\cdot5625)=15^3(24,5)$. Here the target marker divides
+the denominator, outside the range of \eqref{geo:eq-marked-window}.
+\end{rem}

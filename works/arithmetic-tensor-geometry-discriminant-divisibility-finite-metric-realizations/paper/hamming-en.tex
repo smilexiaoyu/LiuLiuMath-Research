@@ -1,0 +1,152 @@
+\section{Quadratic Hamming costs and the \texorpdfstring{$L_1$}{L1} closure}\label{sec:hamming}
+
+Let $Q_i$ be the multiplication tensor of
+$\mathbb Z[u]/(u^2-u-m_i)$, where $m_i\in\NN$ and $s_i=4m_i+1$ is the discriminant.
+Let $U$ be the diagonal tensor of length two with both coefficients one.
+The multiplication tensor at $m=0$ is integrally equivalent to $U$:
+the map $(a,b)\mapsto(a,a+b)$ identifies
+$\mathbb Z[u]/(u^2-u)$ with $\mathbb Z\times\mathbb Z$ and has
+determinant one. This equivalence and its inverse have denominator one.
+For $x\in\{0,1\}^r$, define
+\begin{equation}\label{geo:eq-cube}
+ T_x=\mathop{\tens}_{i=1}^r B_i(x_i),\qquad
+ B_i(0)=U,\quad B_i(1)=Q_i.
+\end{equation}
+The empty product is the scalar tensor one.
+
+\begin{thm}[Exact weighted Hamming spectrum]\label{thm:hamming}
+Assume that the $s_i$ are squarefree and pairwise coprime. Then
+\begin{equation}\label{geo:eq-hamming-spectrum}
+ \mathcal D(T_x,T_y)=
+ \left(\prod_{i:x_i\ne y_i}s_i\right)\mathbb Z_{>0},
+ \qquad
+ \distc(T_x,T_y)=\sum_{i=1}^r|x_i-y_i|\log_2s_i.
+\end{equation}
+In particular these costs are symmetric, although the cost for the
+general quadratic family need not be symmetric.
+\end{thm}
+\begin{proof}
+The quadratic divisibility theorem, applied to discriminants $s_i$ and
+$1$, says that a change in either direction in coordinate $i$ has
+precisely the positive multiples of $s_i$ as denominators. Here
+squarefreeness turns both $s_i\mid D^3$ and $s_i\mid D^6$ into
+$s_i\mid D$. The product calculus gives the upper bound in
+\eqref{geo:eq-hamming-spectrum}.
+
+For the lower bound induct on the word length, beginning with the
+empty product. Split off the first coordinate $i$. Put $b_i=s_i$ if
+it changes and $b_i=1$ otherwise. By the upper bound the remaining
+coordinates admit their reverse conversion at denominator
+\begin{equation}\label{geo:eq-complement}
+ E_i=\prod_{j\ne i:x_j\ne y_j}s_j.
+\end{equation}
+If $D$ is feasible, cancellation in Lemma~\ref{lem:calculus} gives
+$b_i\mid DE_i$. Exchanging the two factors and cancelling the first
+coordinate by its reverse conversion leaves a conversion of the
+remaining word at denominator $Db_i$. Induction gives $E_i\mid Db_i$.
+Since $(b_i,E_i)=1$, both divide $D$ and so does their product.
+Taking logarithms proves the distance formula.
+\end{proof}
+
+\begin{rem}\label{geo:rem-mixed}
+The distance vanishes exactly when the words agree at every coordinate
+with $m_i>0$. A coordinate with $s_i=1$ contributes zero and can be
+dropped when forming the family of cost matrices in the next subsection.
+The proof includes both directions of change in different coordinates,
+but uses pairwise coprime squarefree discriminants. It is not an
+extension of a same-direction product formula to arbitrary mixed
+products. In particular, equality of products of discriminants is not
+asserted to imply denominator-one conversion.
+\end{rem}
+
+\subsection{The scaled closure of the quadratic family}
+\label{sec:geo-cut}
+
+For a finite label set $V$ and a cut $b:V\to\{0,1\}$, put
+\begin{equation}\label{geo:eq-cut}
+ c_b(x,y)=|b(x)-b(y)|.
+\end{equation}
+The finite cut cone consists of all nonnegative linear combinations of
+these matrices. We use the finite-coordinate description of a finite
+$L_1$ pseudometric, namely $d(x,y)=\sum_j|f_j(x)-f_j(y)|$ for a finite
+list of real functions. The classical equivalence with distances on
+finite subsets of general $L_1$ spaces is given in
+\cite[Theorem~4.2.6]{dezaLaurent1997}, allowing repeated points.
+To see the cut description directly, sort the distinct values of each
+$f_j$. Every gap between consecutive values contributes its length
+times the cut separating the values below and above the gap.
+Conversely, $x\mapsto(w_j b_j(x))_j$ realizes $\sum_j w_j c_{b_j}$
+in finite-dimensional $\ell_1$ for $w_j\ge0$.
+
+\begin{lem}[Disjoint arithmetic weights]\label{lem:arithmetic-weights}
+For every integer $a\ge0$ there is a squarefree integer $s(a)>1$, congruent
+to one modulo four, such that
+\begin{equation}\label{geo:eq-weight-window}
+ 6a+2\le\log_2s(a)\le6a+8.
+\end{equation}
+The integers can be chosen so that $s(a)$ and $s(a')$ are coprime
+whenever $a\ne a'$.
+\end{lem}
+\begin{proof}
+Put $N_a=2^{3a+1}$. Three applications of Bertrand's postulate \cite{erdos1932} supply
+one prime in each of $(N_a,2N_a]$, $(2N_a,4N_a]$, and
+$(4N_a,8N_a]$. All three are odd. Two have the same residue modulo
+four; take their product for $s(a)$. It is squarefree and congruent
+to one modulo four, and lies between $N_a^2$ and $(8N_a)^2$.
+Every prime divisor lies in $(N_a,N_{a+1}]$, so different values of
+$a$ use disjoint sets of primes.
+\end{proof}
+
+\begin{thm}[Scaled $L_1$ closure]\label{thm:l1}
+On any fixed finite label set take the cost matrices in
+Theorem~\ref{thm:hamming}, omitting zero-weight coordinates and
+allowing the empty product. The closure under one common positive
+rescaling per matrix and passage to limits is exactly the finite
+$L_1$ pseudometric cone.
+\end{thm}
+\begin{proof}
+We give an explicit approximation. If
+\begin{equation}\label{geo:eq-target-cuts}
+ d_0=\sum_{j=0}^{r-1}w_jc_{b_j},\qquad w_j\ge0,
+\end{equation}
+then for every $T>0$ there is such a rescaled cost $a_T$ satisfying
+\begin{equation}\label{geo:eq-cut-error}
+ d_0(x,y)\le a_T(x,y)\le d_0(x,y)+3r/T
+ \quad(x,y\in V).
+\end{equation}
+If zero weights are removed from \eqref{geo:eq-target-cuts}, all zero
+entries of $d_0$ will be preserved exactly by the approximants.
+
+Let $q_j=\lceil Tw_j\rceil$, $a_j=(r+1)q_j+j$, and
+\begin{equation}\label{geo:eq-common-scale}
+ \lambda_T=\frac1{6(r+1)T}.
+\end{equation}
+The integers $a_j$ are distinct: their residues modulo $r+1$ are the
+distinct indices $j$. Choose $s_j=s(a_j)$ from
+Lemma~\ref{lem:arithmetic-weights} and put $m_j=(s_j-1)/4$. These are
+positive integers and the $s_j$ satisfy the hypotheses of
+Theorem~\ref{thm:hamming}. Its cost for the binary word
+$(b_j(x))_j$ at label $x$, multiplied by $\lambda_T$, is
+\begin{equation}\label{geo:eq-approximating-cuts}
+ a_T(x,y)=\sum_j\lambda_T\log_2s_j\,c_{b_j}(x,y).
+\end{equation}
+The inequalities $Tw_j\le q_j<Tw_j+1$ and
+\eqref{geo:eq-weight-window} give
+\begin{equation}\label{geo:eq-one-weight-error}
+ w_j\le\lambda_T\log_2s_j\le w_j+3/T.
+\end{equation}
+Summing proves \eqref{geo:eq-cut-error}. If every retained weight is
+positive and $d_0(x,y)=0$, every retained cut has equal values at $x,y$;
+then \eqref{geo:eq-approximating-cuts} vanishes too. The zero matrix is
+realized by the empty product.
+
+Every approximant lies in the cut cone. To check closedness, write
+$\mu(d)=\sum_{x,y}|d(x,y)|$. Collect repeated cuts into one weight
+per Boolean function and give constant cuts weight zero. Every
+remaining weight is bounded by an entry it contributes to, hence by
+$\mu(d)$. For a point $d$ in the closure take $R=\mu(d)+1$.
+The cone lies in the union of two closed sets, the continuous image
+of the compact weight box $[0,R]^{\{0,1\}^V}$ and the set of matrices
+$e$ with $\mu(e)\ge R$. The second set excludes $d$, so $d$ belongs
+to the first. This proves the reverse inclusion.
+\end{proof}

@@ -1,0 +1,368 @@
+label,number,page,english_pdf_page,chinese_pdf_page,english_source,en_line,en_sha256,chinese_source,zh_line,zh_sha256,paper_type,title_en,title_zh,coverage,hypotheses,unfolded_type,positive_negative_case,declared_anchors,en_statement_tex,zh_statement_tex,ordinary_lean_status,kernel_status,human_status
+lem:calculus,2.1,EN 3 / ZH 3,3,3,paper/en/preliminaries-en.tex,8,9b61dbe0d032b842e3a13fe60adbf6fd7d728caa1e2dc4d4c73617f924fffcdf,paper/zh/preliminaries-zh.tex,8,016a4673531834a50023e85ab9571fc66673e6ba431f8131dc48bebb10334bc3,lem,Conversion calculus,转换运算,COMBINED,"同格式整数张量，D,E 正，取消时 U,V 非零","恒等、倍数、复合、积及借用取消，两个端点分别可作三站整可逆换基。Feas.cancel 量化不同 U,V，比共同因子特例更全。",奇异矩阵允许，非零条件用于借入,ATG.Feas.refl | ATG.Feas.of_dvd | ATG.P12.integer_feas_trans | ATG.Feas.mul | ATG.Feas.cancel | ATG.P12.common_factor_cancellation | ATG.P12.integral_basis_spectrum,"Identity conversion is feasible at denominator $1$. Feasible denominators are closed under positive multiples. If $X\ar{D}Y$ and $Y\ar{E}Z$, then $X\ar{DE}Z$. Tensoring conversions also multiplies their denominators. Finally, if $U,V$ are nonzero and
+\begin{equation}\label{eq:catalytic-cancellation}
+X\tens U\ar{D}Y\tens V,\qquad V\ar{E}U,
+\end{equation}
+then $X\ar{DE}Y$. Separate integral changes of basis at the three sites preserve the entire denominator spectrum.","恒等转换在分母 $1$ 下可行。可行分母集对正整数倍封闭。若 $X\ar{D}Y$ 且 $Y\ar{E}Z$，则 $X\ar{DE}Z$。张量积转换的分母也相乘。最后，若 $U,V$ 非零且
+\begin{equation}\label{eq:catalytic-cancellation}
+X\tens U\ar{D}Y\tens V,\qquad V\ar{E}U,
+\end{equation}
+则 $X\ar{DE}Y$。三个站点各自的整数可逆基变换保持整个分母谱。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+exam:zero-cost,2.2,EN 4 / ZH 3,4,3,paper/en/preliminaries-en.tex,26,9b61dbe0d032b842e3a13fe60adbf6fd7d728caa1e2dc4d4c73617f924fffcdf,paper/zh/preliminaries-zh.tex,26,016a4673531834a50023e85ab9571fc66673e6ba431f8131dc48bebb10334bc3,exam,Distinct tensors at zero cost,不同张量之间的零代价,EXACT,两项正对角张量，固定坐标,两张量不同，两个方向均为零代价，三站同时交换。,"Δ(2,3) 和 Δ(3,2)",ATG.P12.swapped_diagonal_feas | ATG.P12.distinct_zero_cost,"The tensors $\Delta(2,3)$ and $\Delta(3,2)$ differ in the given basis. Simultaneously exchanging the two coordinates at all three sites takes either tensor to the other at denominator $1$. Their two directed costs are zero. Thus a treatment of finite pseudometrics must not infer equality of tensors from zero cost.","张量 $\Delta(2,3)$ 与 $\Delta(3,2)$ 在给定基下并不相等。在三个站点同时交换两个坐标，可在分母 $1$ 下将二者互相转换。因此两个方向的代价都为零。研究有限伪度量时，不能由零代价推断张量相等。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+lem:common-projections,2.3,EN 4 / ZH 3,4,3,paper/en/preliminaries-en.tex,42,9b61dbe0d032b842e3a13fe60adbf6fd7d728caa1e2dc4d4c73617f924fffcdf,paper/zh/preliminaries-zh.tex,38,016a4673531834a50023e85ab9571fc66673e6ba431f8131dc48bebb10334bc3,lem,Selected summands and transport,可选分量及其传递,COMBINED,有理三阶张量，L 为同时被三站各自选出并固定的张量。传递要求源靶三站支撑对应相等,可选分量有限，含零与本身，真分量第一站秩严格下降。保持支撑的作用把非零可选分量送到非零可选分量，第二站秩保持。有限性证明含 P.rank_lt、P.complement、P.split，零分量可由全分量取补得到。,支撑相等只用于传递，不假定环境可逆。实三线性型的可选部分另定义,ATG.Tran.finite_P | ATG.Tran.transfer | ATG.Geo.Fiber.width_transfer,"There are finitely many $L\preceq T$, including $0$ and $T$.
+If $L\preceq T$ and $L\ne T$, then $\dim U_1(L)<\dim U_1(T)$.
+Suppose $F=F_1\otimes F_2\otimes F_3$ satisfies $FT=T'$ with
+$U_i(T')=U_i(T)$ for all three sites. For every nonzero $L\preceq T$,
+the tensor $FL$ is a nonzero selected summand of $T'$ and
+$\dim U_2(FL)=\dim U_2(L)$.","满足 $L\preceq T$ 的 $L$ 只有有限多个，其中包括 $0$ 和 $T$。
+若 $L\preceq T$ 且 $L\ne T$，则 $\dim U_1(L)<\dim U_1(T)$。
+设 $F=F_1\otimes F_2\otimes F_3$ 满足 $FT=T'$，且三站均有 $U_i(T')=U_i(T)$。
+对任意非零 $L\preceq T$，$FL$ 是 $T'$ 的非零可选分量，且
+$\dim U_2(FL)=\dim U_2(L)$。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+lem:integral-descent,2.4,EN 4 / ZH 4,4,4,paper/en/preliminaries-en.tex,73,9b61dbe0d032b842e3a13fe60adbf6fd7d728caa1e2dc4d4c73617f924fffcdf,paper/zh/preliminaries-zh.tex,63,016a4673531834a50023e85ab9571fc66673e6ba431f8131dc48bebb10334bc3,lem,Descent of algebraic-integer matrices,代数整数矩阵的下降,EXACT,任意特征零域中的整元矩阵，正尺度 h,Factor h 直接产生有限非零整数催化剂和方阵，输入乘法块转置，输出不转置。,归还原乘法张量,ATG.Factor.of_integral_entries | ATG.PowDescent.descend,"Suppose $X,Y$ are integer tensors of the same format and $h\in\N$. If three matrices with algebraic-integer entries satisfy $(L_1\otimes L_2\otimes L_3)X=hY$, then an integral catalytic witness at scale $h$ exists.","设 $X,Y$ 为同格式整数张量，$h\in\N$。若三个代数整数矩阵满足 $(L_1\otimes L_2\otimes L_3)X=hY$，则存在比例为 $h$ 的整数催化见证。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+thm:quadratic,3.1,EN 5 / ZH 4,5,4,paper/en/quadratic-en.tex,9,35c7ba1a3334d9607ec3f35ed749ae4f28a82124d09b2be0f9482fa61115e068,paper/zh/quadratic-zh.tex,8,e1bc1f2b34e81932324eac54a4413f57386e22c1dc90472e5c9d5e4696bf602c,thm,Quadratic discriminant divisibility,二次判别式整除律,EXACT,"m,n 非负整数，D>0，Feas 不限制催化剂或站点秩",整数尺度 h 的充要条件为 s 整除 ht 且 t 整除 h²s。必要性对实三线性型用分裂矩阵、两种取值群和张量平方。充分性用整元矩阵下降。取 h=D³。,81→1 为 9，反向为 3。平方、重因子、m=0 与 2 均未排除,ATG.P12.quadratic_feas_iff | ATG.P12.quadratic_exact_at_iff | ATG.factor_quad_quad_iff | ATG.SplitFrame.quadratic | ATG.SplitFrame.forward_necessary | ATG.SplitFrame.reverse_necessary | ATG.SplitFrame.necessary | ATG.PowChange.half_integral | ATG.PowChange.realize | ATG.Factor.of_integral_entries,"Let $m,n\in\Z_{\ge0}$, $s=4m+1$, $t=4n+1$, and $D\in\N$. Then
+\begin{equation}\label{eq:quad-main}
+ X_m\longrightarrow_D^{\mathrm{cat}}X_n
+ \quad\Longleftrightarrow\quad s\mid D^3t\quad\text{and}\quad t\mid D^6s.
+\end{equation}
+The catalyst in the necessity assertion is an arbitrary finite nonzero integer
+tensor, and the three site matrices may be singular on the ambient spaces.","设$m,n\in\Z_{\ge0}$，$s=4m+1$，$t=4n+1$，$D\in\N$。则
+\begin{equation}\label{eq:quad-main}
+ X_m\longrightarrow_D^{\mathrm{cat}}X_n
+ \quad\Longleftrightarrow\quad s\mid D^3t\quad\text{且}\quad t\mid D^6s.
+\end{equation}
+必要性允许任意有限非零整数催化剂，三个站点矩阵在环境空间上可以奇异。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+cor:minimum,3.2,EN 8 / ZH 7,8,7,paper/en/quadratic-en.tex,270,35c7ba1a3334d9607ec3f35ed749ae4f28a82124d09b2be0f9482fa61115e068,paper/zh/quadratic-zh.tex,233,e1bc1f2b34e81932324eac54a4413f57386e22c1dc90472e5c9d5e4696bf602c,cor,The entire denominator spectrum,完整分母谱,COMBINED,"m,n 非负，D 正",约去 gcd 后，整除序上三次与六次向上取整根的 lcm 同时生成谱并给出其最小元。,含一切正倍数,ATG.P12.quadratic_spectrum | ATG.P12.quadratic_least | ATG.quad_quad_all,"With the notation of Theorem~\ref{thm:quadratic}, put
+$g=\gcd(s,t)$, $S=s/g$, and $T=t/g$. Then
+\begin{equation}\label{eq:quad-minimum}
+ M(m,n)=\operatorname{lcm}\bigl(\rho_3(S),\rho_6(T)\bigr),\qquad
+ \allD(X_m,X_n)=M(m,n)\N.
+\end{equation}
+In particular $M(m,n)$ is the least feasible positive denominator.","沿用定理\ref{thm:quadratic}的记号，并令$g=\gcd(s,t)$，$S=s/g$，$T=t/g$。
+则
+\begin{equation}\label{eq:quad-minimum}
+ M(m,n)=\operatorname{lcm}\bigl(\rho_3(S),\rho_6(T)\bigr),\qquad
+ \allD(X_m,X_n)=M(m,n)\N.
+\end{equation}
+特别地，$M(m,n)$就是最小可行正分母。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+cor:valuations,3.3,EN 8 / ZH 7,8,7,paper/en/quadratic-en.tex,285,35c7ba1a3334d9607ec3f35ed749ae4f28a82124d09b2be0f9482fa61115e068,paper/zh/quadratic-zh.tex,248,e1bc1f2b34e81932324eac54a4413f57386e22c1dc90472e5c9d5e4696bf602c,cor,Primewise minimum and directed cost,逐素数最小公式与有向代价,COMBINED,"m,n 非负，取素数 p。自然数分解在非素数上延拓为零",先作两个截断差再分别按 3、6 向上取整，取最大。重构最小分母的有限乘积和代价的有限对数和。,两方向不同，p=2 指数为零,ATG.P12.reduced_disc_factorization | ATG.P12.quadratic_prime_exponent | ATG.P12.quadratic_exponent_two | ATG.P12.quadratic_den_prime_product | ATG.P12.quadratic_cost_prime_sum,"For $a_p=v_p(s)$ and $b_p=v_p(t)$, define
+\begin{equation}\label{eq:quad-exponent}
+ e_p(m,n)=
+ \begin{cases}
+  \lceil(a_p-b_p)/3\rceil,&a_p\ge b_p,\\
+  \lceil(b_p-a_p)/6\rceil,&a_p<b_p.
+ \end{cases}
+\end{equation}
+Then
+\begin{equation}\label{eq:quad-cost}
+ M(m,n)=\prod_p p^{e_p(m,n)},\qquad
+ \distc(X_m,X_n)=\sum_p e_p(m,n)\log_2p.
+\end{equation}","令$a_p=v_p(s)$，$b_p=v_p(t)$，并定义
+\begin{equation}\label{eq:quad-exponent}
+ e_p(m,n)=
+ \begin{cases}
+  \lceil(a_p-b_p)/3\rceil,&a_p\ge b_p,\\
+  \lceil(b_p-a_p)/6\rceil,&a_p<b_p.
+ \end{cases}
+\end{equation}
+则
+\begin{equation}\label{eq:quad-cost}
+ M(m,n)=\prod_p p^{e_p(m,n)},\qquad
+ \distc(X_m,X_n)=\sum_p e_p(m,n)\log_2p.
+\end{equation}",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+rem:quad-boundaries,3.4,EN 9 / ZH 7,9,7,paper/en/quadratic-en.tex,307,35c7ba1a3334d9607ec3f35ed749ae4f28a82124d09b2be0f9482fa61115e068,paper/zh/quadratic-zh.tex,269,e1bc1f2b34e81932324eac54a4413f57386e22c1dc90472e5c9d5e4696bf602c,rem,,,COMBINED,判别式 4m+1，m 非负,半差整性、约分、二处、零参数整可逆对角化和分母一当且仅当相同参数。21 与 33 的约分仅为通式的书面代入。,3⁸ 与 3⁴，21 与 33，平方序,ATG.P12.reduced_disc_factorization | ATG.PowChange.half_integral | ATG.P12.quadratic_exponent_two | ATG.P12.zero_split_basis | ATG.P12.quad_den_one_iff | ATG.P12.quadratic_example_minima,"The full multiplicities of shared prime factors are cancelled before
+rounding in~\eqref{eq:quad-exponent}. For instance $s=3^8$, $t=3^4$ leave $S=3^4$, $T=1$,
+with least denominators $9$ and $3$ in the two directions.
+For $s=21$, $t=33$ the reduced pair is $(7,11)$, both $3$ modulo $4$.
+Since $s,t$ are odd, $e_2(m,n)=0$.
+The half-difference argument~\eqref{eq:quad-half-integral} proves that no
+extra denominator at two is needed for sufficiency. When $m=0$, evaluation
+at the roots $0,1$ is unimodular, so $X_0$ is integrally equivalent to the
+two-term diagonal tensor. Perfect-square discriminants are also included:
+the algebra then splits over $\Q$, but its integral order can still have
+nontrivial conversion cost. At $D=1$ the two divisibilities reduce to $s\mid t$ and $t\mid s$,
+so $M(m,n)=1$ holds precisely when $m=n$.
+This separation property is specific to this quadratic family; it is not
+required of the universal pseudometric realizations below.","式\eqref{eq:quad-exponent}先消去共享素因子的完整重数，再取整。
+例如 $s=3^8$、$t=3^4$ 约分后为 $S=3^4$、$T=1$，双向最小分母分别为 $9$ 和 $3$。又如 $s=21$、$t=33$ 约分后为 $(7,11)$，两者均模 $4$ 余 $3$。
+由于 $s,t$ 都是奇数，$e_2(m,n)=0$；半差的整数性论证
+\eqref{eq:quad-half-integral}说明充分性也不需要额外的二进分母。
+当$m=0$时，在根$0,1$处求值的矩阵是幺模矩阵，故$X_0$与两项对角张量
+整数等价。完全平方判别式也已包含在内：此时代数在$\Q$上分裂，但相应
+整序仍可能具有非平凡的转换代价。当 $D=1$ 时，两项整除化为 $s\mid t$ 和 $t\mid s$，所以 $M(m,n)=1$ 当且仅当 $m=n$。
+这一分离性质是该二次族的特殊性质，后文的普适伪度量实现不要求它成立。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+exam:quad-asymmetry,3.5,EN 9 / ZH 7,9,7,paper/en/quadratic-en.tex,324,35c7ba1a3334d9607ec3f35ed749ae4f28a82124d09b2be0f9482fa61115e068,paper/zh/quadratic-zh.tex,280,e1bc1f2b34e81932324eac54a4413f57386e22c1dc90472e5c9d5e4696bf602c,exam,Unequal costs in the two directions,两个方向的不同代价,EXACT,取给定两组自然数参数,完整最小值等式。单独可行及不可行例不用于替代最小性。,81↔625 得 45、75。81↔1 得 9、3,ATG.P12.quadratic_example_minima | ATG.P12.quadratic_asymmetry | ATG.P12.quadratic_cost,"Take $m=20$ and $n=156$, so $s=81=3^4$ and $t=625=5^4$. Then
+\begin{equation}\label{eq:quad-asymmetry}
+ M(20,156)=3^2\cdot5=45,\qquad
+ M(156,20)=3\cdot5^2=75.
+\end{equation}
+The two costs are $\log_2 45$ and $\log_2 75$. Already the pair with
+discriminants $81$ and $1$ has minimum denominators $9$ and $3$.","取$m=20$、$n=156$，则$s=81=3^4$、$t=625=5^4$。此时
+\begin{equation}\label{eq:quad-asymmetry}
+ M(20,156)=3^2\cdot5=45,\qquad
+ M(156,20)=3\cdot5^2=75.
+\end{equation}
+两个有向代价分别为$\log_2 45$和$\log_2 75$。更简单的判别式$81$与$1$
+这一对，其双向最小分母已分别为$9$和$3$。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+thm:hamming,4.1,EN 9 / ZH 8,9,8,paper/en/hamming-en.tex,17,4f7d45cf396ff8c4bb0eda1d3bef7b02763d233e9a2a50a441eba11a5091db3c,paper/zh/hamming-zh.tex,17,902c8d6bb2949b58f154c427c666938634d0d3e4fbf2d4f8ec38ce3979e9d300,thm,Exact weighted Hamming spectrum,精确加权 Hamming 分母谱,COMBINED,有限个平方自由、两两互素判别式，任意两个布尔字，D>0,各改变坐标判别式之积整除 D 当且仅当可行，距离为对应二进制对数权重和。,空积、混向及 s_i=1,ATG.P12.hamming_spectrum | ATG.P12.hamming_rational_least | ATG.P12.weighted_hamming | ATG.P12.hamming_cost,"Assume that the $s_i$ are squarefree and pairwise coprime. Then
+\begin{equation}\label{geo:eq-hamming-spectrum}
+ \mathcal D(T_x,T_y)=
+ \left(\prod_{i:x_i\ne y_i}s_i\right)\mathbb Z_{>0},
+ \qquad
+ \distc(T_x,T_y)=\sum_{i=1}^r|x_i-y_i|\log_2s_i.
+\end{equation}
+In particular these costs are symmetric, although the cost for the
+general quadratic family need not be symmetric.","假设各 $s_i$ 平方自由且两两互素。则
+\begin{equation}\label{geo:eq-hamming-spectrum}
+ \mathcal D(T_x,T_y)=
+ \left(\prod_{i:x_i\ne y_i}s_i\right)\mathbb Z_{>0},
+ \qquad
+ \distc(T_x,T_y)=\sum_{i=1}^r|x_i-y_i|\log_2s_i.
+\end{equation}
+特别地，这些代价具有对称性，尽管一般二次族的转换代价未必对称。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+geo:rem-mixed,4.2,EN 10 / ZH 8,10,8,paper/en/hamming-en.tex,51,4f7d45cf396ff8c4bb0eda1d3bef7b02763d233e9a2a50a441eba11a5091db3c,paper/zh/hamming-zh.tex,45,902c8d6bb2949b58f154c427c666938634d0d3e4fbf2d4f8ec38ce3979e9d300,rem,,,EXACT,同 4.1，允许零参数,距离零当且仅当每个正参数处相同。没有对一般混向积的推论。,s_i=1 的权重消失,ATG.P12.hamming_zero_iff_positive_coordinates | ATG.P12.weighted_hamming,"The distance vanishes exactly when the words agree at every coordinate
+with $m_i>0$. A coordinate with $s_i=1$ contributes zero and can be
+dropped when forming the family of cost matrices in the next subsection.
+The proof includes both directions of change in different coordinates,
+but uses pairwise coprime squarefree discriminants. It is not an
+extension of a same-direction product formula to arbitrary mixed
+products. In particular, equality of products of discriminants is not
+asserted to imply denominator-one conversion.","代价为零当且仅当两字在所有 $m_i>0$ 的坐标上相同。判别式 $s_i=1$ 的坐标贡献为零，在下一小节构成代价矩阵族时可删去。
+上述证明允许不同坐标朝相反方向改变，但使用了判别式平方自由且两两互素的假设。
+它并未将同向乘积公式推广到任意混向乘积。
+特别地，本文没有断言判别式乘积相等就能推出分母为一的转换。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+lem:arithmetic-weights,4.3,EN 10 / ZH 8,10,8,paper/en/hamming-en.tex,81,4f7d45cf396ff8c4bb0eda1d3bef7b02763d233e9a2a50a441eba11a5091db3c,paper/zh/hamming-zh.tex,68,902c8d6bb2949b58f154c427c666938634d0d3e4fbf2d4f8ec38ce3979e9d300,lem,Disjoint arithmetic weights,素支撑互不相交的算术权重,EXACT,所有非负整数 a，共用一个序列 s,"存在一个序列，逐项大于一、模四余一、平方自由、对数在 [6a+2,6a+8] 且不同项互素。旧 choose_discriminants 只用于有限逼近。",含 a=0，先选序列再量化 a,ATG.P12.arithmetic_weight_windows,"For every integer $a\ge0$ there is a squarefree integer $s(a)>1$, congruent
+to one modulo four, such that
+\begin{equation}\label{geo:eq-weight-window}
+ 6a+2\le\log_2s(a)\le6a+8.
+\end{equation}
+The integers can be chosen so that $s(a)$ and $s(a')$ are coprime
+whenever $a\ne a'$.","对每个整数 $a\ge0$，存在平方自由整数 $s(a)>1$，模四余一，并满足
+\begin{equation}\label{geo:eq-weight-window}
+ 6a+2\le\log_2s(a)\le6a+8.
+\end{equation}
+这些整数可以选成：只要 $a\ne a'$，$s(a)$ 与 $s(a')$ 就互素。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+thm:l1,4.4,EN 10 / ZH 8,10,8,paper/en/hamming-en.tex,100,4f7d45cf396ff8c4bb0eda1d3bef7b02763d233e9a2a50a441eba11a5091db3c,paper/zh/hamming-zh.tex,86,902c8d6bb2949b58f154c427c666938634d0d3e4fbf2d4f8ec38ce3979e9d300,thm,Scaled $L_1$ closure,$L_1$ 缩放闭包,COMBINED,有限标签集，逐矩阵一个公共正因子,实际张量代价的缩放闭包等于割锥，等价于有限维 ℓ₁ 坐标差表示。一般测度空间与有限坐标表示的经典对应仅作背景引用。,删零权后保留零型，误差至多 3r/T，含空积,ATG.P12.QuadraticCosts | ATG.P12.quadratic_costs_eq_arithmetic | ATG.P12.closure_quadratic_costs | ATG.P12.closure_quadratic_l1 | ATG.mem_cutCone_iff_l1 | ATG.P12.drop_zero_cut_weights | ATG.P12.approximate_cuts_preserving_zeros,"On any fixed finite label set take the cost matrices in
+Theorem~\ref{thm:hamming}, omitting zero-weight coordinates and
+allowing the empty product. The closure under one common positive
+rescaling per matrix and passage to limits is exactly the finite
+$L_1$ pseudometric cone.","在任意固定有限标签集上，取定理~\ref{thm:hamming} 中的代价矩阵，
+略去零权坐标并允许空积。对每张矩阵使用一个公共正缩放因子，
+所得矩阵类的闭包恰为有限 $L_1$ 伪度量锥。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+lem:marked-minimum,5.1,EN 11 / ZH 9,11,9,paper/en/geometry-en.tex,8,611f1fceb1952f8610111b600676add0a611f211cfad3e69d023863ef5382e24,paper/zh/geometry-zh.tex,8,825a9a560bc3bd529ad5ba88aade39a986cf9a82364c46287f797e53c16d0e7d,lem,Marked diagonal minima,带标记的对角张量之最小分母,COMBINED,有限非空 V，正表有单位对角和整除三角律，互异素数均大于全表最大元,全体正分母的最小值为 δ。逐 D 判据只在 P_y 不整除 D 时成立。全部非零有理可选分量作状态，原矩阵子块传递内容，再作两层极大选择。,窗口外可有非主谱,ATG.Geo.marked_table_min | ATG.Geo.marked_table_iff | ATG.Geo.marked_lower | ATG.Tran.finite_P | ATG.Tran.transfer,"Let $V$ be nonempty and finite, and let
+$\delta:V\times V\to\N$ satisfy
+\begin{equation}\label{eq:marked-triangle}
+ \delta(x,x)=1,\qquad
+ \delta(x,z)\mid\delta(x,y)\delta(y,z).
+\end{equation}
+Choose
+distinct primes $P_i>\max_{x,y}\delta(x,y)$ and set
+\begin{equation}\label{geo:eq-marked}
+ Y_x=\Delta\bigl(P_i\delta(x,i)^3\bigr)_{i\in V}.
+\end{equation}
+Then $\min\allD(Y_x,Y_y)=\delta(x,y)$. More precisely, for $D\in\N$,
+\begin{equation}\label{geo:eq-marked-window}
+ P_y\nmid D\quad\Longrightarrow\quad
+ \bigl(D\in\allD(Y_x,Y_y)\ \Longleftrightarrow\ \delta(x,y)\mid D\bigr).
+\end{equation}","设 $V$ 为非空有限集，且
+$\delta:V\times V\to\N$ 满足
+\begin{equation}\label{eq:marked-triangle}
+ \delta(x,x)=1,\qquad
+ \delta(x,z)\mid\delta(x,y)\delta(y,z).
+\end{equation}
+选取互不相同的素数
+$P_i>\max_{x,y}\delta(x,y)$，并令
+\begin{equation}\label{geo:eq-marked}
+ Y_x=\Delta\bigl(P_i\delta(x,i)^3\bigr)_{i\in V}.
+\end{equation}
+则 $\min\allD(Y_x,Y_y)=\delta(x,y)$。更精确地，对 $D\in\N$ 有
+\begin{equation}\label{geo:eq-marked-window}
+ P_y\nmid D\quad\Longrightarrow\quad
+ \bigl(D\in\allD(Y_x,Y_y)\ \Longleftrightarrow\ \delta(x,y)\mid D\bigr).
+\end{equation}",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+thm:integer-directed,5.2,EN 12 / ZH 10,12,10,paper/en/geometry-en.tex,81,611f1fceb1952f8610111b600676add0a611f211cfad3e69d023863ef5382e24,paper/zh/geometry-zh.tex,75,825a9a560bc3bd529ad5ba88aade39a986cf9a82364c46287f797e53c16d0e7d,thm,All integer directed pseudometrics,所有整值有向伪度量,EXACT,有限非空标签集，非负整值、零对角和有向三角律,同一族严格正对角权重，非零，格式 V³。逐对最小分母为 2^d，代价为 d。,不要求分离或对称，不声称这些对角张量实现全主谱,ATG.P12.integer_directed_realization | ATG.Geo.marked_dyadic,"Let $V$ be a nonempty finite set of cardinality $n$, and let
+$d_0:V\times V\to\Z_{\ge0}$ have zero diagonal and
+satisfy the directed triangle inequality. There are nonzero positive
+diagonal integer tensors $Y_x$ of format $n\times n\times n$ such
+that
+\begin{equation}\label{geo:eq-integer-realization}
+ \min\allD(Y_x,Y_y)=2^{d_0(x,y)},\qquad \distc(Y_x,Y_y)=d_0(x,y).
+\end{equation}
+Distinct labels may have zero distance in either or both directions.","设 $V$ 为基数为 $n$ 的非空有限集，且
+$d_0:V\times V\to\Z_{\ge0}$ 的对角线为零并满足有向三角不等式。
+则存在格式为 $n\times n\times n$ 的非零正对角整数张量 $Y_x$，使得
+\begin{equation}\label{geo:eq-integer-realization}
+ \min\allD(Y_x,Y_y)=2^{d_0(x,y)},\qquad \distc(Y_x,Y_y)=d_0(x,y).
+\end{equation}
+不同标签间可在一个方向或两个方向上具有零距离。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+geo:rem-zero,5.3,EN 12 / ZH 10,12,10,paper/en/geometry-en.tex,104,611f1fceb1952f8610111b600676add0a611f211cfad3e69d023863ef5382e24,paper/zh/geometry-zh.tex,95,825a9a560bc3bd529ad5ba88aade39a986cf9a82364c46287f797e53c16d0e7d,rem,,,COMBINED,同 5.2,代价零等价于分母一可行。对该具体构造，正向为零时还可用逐坐标对角第一站直接见证。,单向零与双向零均允许,ATG.P12.zero_distance_iff | ATG.P12.integer_directed_realization | ATG.P12.distinct_zero_cost,"If $d_0(x,y)=0$ and $d_0(y,x)>0$, the first direction is already
+possible by integer site matrices, while the other requires a
+nontrivial denominator. Mutual zero distance is also allowed. It
+means integral catalytic equivalence, not equality of tensor entries.","若 $d_0(x,y)=0$ 而 $d_0(y,x)>0$，则第一个方向可由整数站矩阵实现，
+反向则需要非平凡分母。双向零距离同样允许；它表示整数催化等价，
+并不要求张量的各项相等。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+thm:real-directed,5.4,EN 13 / ZH 10,13,10,paper/en/geometry-en.tex,111,611f1fceb1952f8610111b600676add0a611f211cfad3e69d023863ef5382e24,paper/zh/geometry-zh.tex,101,825a9a560bc3bd529ad5ba88aade39a986cf9a82364c46287f797e53c16d0e7d,thm,Closure in fixed dimensions,固定维数下的闭包,COMBINED,非空有限 V，非负实值有向伪度量，ε>0,同一 V³ 格式、同一 ε 使全表 d≤εq<d+ε，零项当且仅当保持。缩放闭包恰为全部有向伪度量。,无实值精确实现断言,ATG.P12.real_directed_approximation | ATG.P12.closure_fixed_directed,"Fix a finite label set of size $n\ge1$. The closure, in the space
+of real $n\times n$ matrices, of all positive common rescalings
+of finite directed cost matrices of positive diagonal integer
+tensors of format $n\times n\times n$ is the cone of all finite
+real directed pseudometrics. For every such $d_0$ and every
+$\varepsilon>0$, an approximant can be chosen with
+\begin{equation}\label{geo:eq-rounding-error}
+ d_0(x,y)\le\varepsilon \distc(Y_x,Y_y)<d_0(x,y)+\varepsilon
+ \quad(x,y\in V).
+\end{equation}
+All zero entries are preserved exactly.","固定一个大小为 $n\ge1$ 的有限标签集。
+考虑格式为 $n\times n\times n$ 的正对角整数张量之有限有向代价矩阵，
+并对每个矩阵施加一个公共正比例因子。
+这些矩阵在实 $n\times n$ 矩阵空间中的闭包，恰为全部有限实值有向伪度量构成的锥。
+对于任意此类 $d_0$ 及任意 $\varepsilon>0$，均可选取逼近使
+\begin{equation}\label{geo:eq-rounding-error}
+ d_0(x,y)\le\varepsilon \distc(Y_x,Y_y)<d_0(x,y)+\varepsilon
+ \quad(x,y\in V).
+\end{equation}
+全部零距离均被精确保留。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+geo:rem-symmetric,5.5,EN 13 / ZH 11,13,11,paper/en/geometry-en.tex,141,611f1fceb1952f8610111b600676add0a611f211cfad3e69d023863ef5382e24,paper/zh/geometry-zh.tex,129,825a9a560bc3bd529ad5ba88aade39a986cf9a82364c46287f797e53c16d0e7d,rem,,,COMBINED,有限 V，实值有限代价，固定正对角格式,最大、平均和求和分别给出对称伪度量锥的缩放闭包。,求和时比例减半,ATG.Geo.closure_fixed_sym | ATG.Geo.max_op | ATG.Geo.mean_op | ATG.Geo.sum_op,"For symmetric target matrices, the rounding in
+\eqref{geo:eq-rounding} is symmetric. Thus taking the maximum or
+the mean of the two directed costs has scaled closure equal to the
+full symmetric pseudometric cone. Taking their sum gives the same
+closure after dividing the common scale by two. For the reverse
+inclusion, both a directed cost and its transpose satisfy the directed
+triangle inequalities. Taking a pointwise maximum or a nonnegative
+linear combination preserves them. The generalized metric framework is classical \cite{lawvere1973}; the assertion here is their realization by arithmetic
+tensor conversion costs.","若目标矩阵对称，则 \eqref{geo:eq-rounding} 的取整也保持对称。
+因此，以两个方向代价的最大值或平均值定义的对称化代价，
+其缩放闭包均为整个对称伪度量锥。
+若取两方向代价之和，则将公共比例因子再除以二即可得到同一闭包。反过来，有向代价及其转置均满足有向三角不等式。逐项取最大值或作非负线性组合均保持这些不等式。
+广义度量框架本身是经典理论 \cite{lawvere1973}；
+此处的结论是将这些度量实现为算术张量转换代价。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+geo:ex-five,5.6,EN 13 / ZH 11,13,11,paper/en/geometry-en.tex,153,611f1fceb1952f8610111b600676add0a611f211cfad3e69d023863ef5382e24,paper/zh/geometry-zh.tex,138,825a9a560bc3bd529ad5ba88aade39a986cf9a82364c46287f797e53c16d0e7d,exam,,,COMBINED,五点图度量，严格正的五行对角权重,逐对精确代价并形式证明不在割锥中。,"K₃,₂ 的五边形不等式两侧为 8 与 6",ATG.P12.k32Weights | ATG.P12.k32_weights_pos | ATG.P12.k32_exact_cost | ATG.P12.k32_not_mem_cut_cone,"For the graph distance of $K_{3,2}$, choose markers $5,7,11,13,17$.
+The five diagonal coefficient rows in \eqref{geo:eq-integer-weights}
+are
+\begin{equation}\label{geo:eq-five-rows}
+ \begin{pmatrix}
+ 5&448&704&104&136\\
+ 320&7&704&104&136\\
+ 320&448&11&104&136\\
+ 40&56&88&13&1088\\
+ 40&56&88&832&17
+ \end{pmatrix}.
+\end{equation}
+Their directed costs are exactly that symmetric graph distance.
+The graph distance does not belong to the $L_1$ cone: the classical
+pentagonal inequality bounds the sum of the four within-part distances
+by the sum of the six cross-part distances, while these sums here are
+$8$ and $6$. Thus the general diagonal realization reaches geometries
+outside the restricted quadratic Hamming closure. Indeed, for a cut selecting $a$ vertices on the three-point side
+and $b$ on the two-point side, the cross-part sum minus the within-part
+sum is $(a-b)(a-b-1)\ge0$. This extends to the cut cone by linearity
+\cite{dezaLaurent1997}.","对 $K_{3,2}$ 的图距离，取标记素数 $5,7,11,13,17$。
+\eqref{geo:eq-integer-weights} 中的五个对角系数行向量为
+\begin{equation}\label{geo:eq-five-rows}
+ \begin{pmatrix}
+ 5&448&704&104&136\\
+ 320&7&704&104&136\\
+ 320&448&11&104&136\\
+ 40&56&88&13&1088\\
+ 40&56&88&832&17
+ \end{pmatrix}.
+\end{equation}
+其有向代价恰为上述对称图距离。
+该图距离不属于 $L_1$ 锥：经典五边形不等式要求同侧四对点的距离和
+不超过异侧六对点的距离和，而此处两者分别为 $8$ 和 $6$。
+因此，一般对角张量的实现所达到的几何类严格超出受限二次族的 Hamming 闭包。
+事实上，若一个割在三个点的一侧选出 $a$ 个点、在两个点的一侧选出 $b$ 个点，则异侧之和减去同侧之和等于 $(a-b)(a-b-1)\ge0$。由线性性，该不等式在整个割锥上成立 \cite{dezaLaurent1997}。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+thm:principal,6.1,EN 13 / ZH 11,13,11,paper/en/geometry-en.tex,185,611f1fceb1952f8610111b600676add0a611f211cfad3e69d023863ef5382e24,paper/zh/geometry-zh.tex,163,825a9a560bc3bd529ad5ba88aade39a986cf9a82364c46287f797e53c16d0e7d,thm,Classification of principal spectra,主分母谱的分类,EXACT,非空有限标签集，δ 取正整数,"先存在同一格式中一族非零整数张量，再量化 x,y,D>0。全谱等于 δ 的正倍数集，当且仅当单位对角和整除三角律。","D 可含任意标签素数。允许 δ(x,y)=1 而 x≠y",ATG.P12.principal_spectra_characterization,"Let $V$ be a nonempty finite set and let
+$\delta:V\times V\to\N$. There exist nonzero integer
+tensors $X_x$ of one common format with
+\begin{equation}\label{eq:principal-table}
+ \allD(X_x,X_y)=\delta(x,y)\N\qquad(x,y\in V)
+\end{equation}
+if and only if
+\begin{equation}\label{eq:principal-conditions}
+ \delta(x,x)=1,\qquad
+ \delta(x,z)\mid\delta(x,y)\delta(y,z)\qquad(x,y,z\in V).
+\end{equation}","设 $V$ 为非空有限集，且
+$\delta:V\times V\to\N$。
+存在具有同一格式的非零整数张量 $X_x$，使
+\begin{equation}\label{eq:principal-table}
+ \allD(X_x,X_y)=\delta(x,y)\N\qquad(x,y\in V)
+\end{equation}
+当且仅当
+\begin{equation}\label{eq:principal-conditions}
+ \delta(x,x)=1,\qquad
+ \delta(x,z)\mid\delta(x,y)\delta(y,z)\qquad(x,y,z\in V).
+\end{equation}",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+lem:rank-content-block,6.2,EN 14 / ZH 11,14,11,paper/en/geometry-en.tex,210,611f1fceb1952f8610111b600676add0a611f211cfad3e69d023863ef5382e24,paper/zh/geometry-zh.tex,188,825a9a560bc3bd529ad5ba88aade39a986cf9a82364c46287f797e53c16d0e7d,lem,Integral transition inequalities,整数转移不等式,EXACT,所有块尺寸与两侧权重均正，D>0。满射 π 编码非空纤维,"Feas 推出非空有限状态及正 u,c，逐 (i,z) 存在 (j,z′) 同时满足秩等式和内容整除。用第一站最小秩非零可选分量，严格秩下降迫使传递像为一个目标块。",无环境可逆性。每个块及目标权重均须非零,ATG.Geo.Fiber.graph | ATG.Geo.Fiber.travel | ATG.Geo.Fiber.least_exists | ATG.Geo.Fiber.width_transfer | ATG.Geo.Fiber.width_part | ATG.Geo.Fiber.decompose | ATG.Tran.transfer | ATG.Tran.finite_P,"Let $r_i,w_i,v_i\in\N$ for $1\le i\le n$, where $n\ge1$, and write
+\begin{equation}\label{geo:eq-block-tensor}
+ F_w=\bigoplus_{i=1}^n w_iJ_{r_i},\qquad w_i,v_i>0.
+\end{equation}
+If $F_w$ converts catalytically to $F_v$ at denominator $D>0$, there
+is a finite nonempty state set $Z$, positive integers $u_z,c_z$, such that for every pair $(i,z)$ there is a pair $(j,z')$ satisfying
+\begin{equation}\label{geo:eq-transition}
+ r_i u_z=r_j u_{z'},\qquad
+ w_i c_z\mid D^3v_jc_{z'}.
+\end{equation}","设 $n\ge1$，对每个 $1\le i\le n$ 取 $r_i,w_i,v_i\in\N$，并记
+\begin{equation}\label{geo:eq-block-tensor}
+ F_w=\bigoplus_{i=1}^n w_iJ_{r_i},\qquad w_i,v_i>0.
+\end{equation}
+若 $F_w$ 能以分母 $D>0$ 催化转换至 $F_v$，
+则存在有限非空状态集 $Z$ 及正整数 $u_z,c_z$，
+使得每个 $(i,z)$ 都有一个 $(j,z')$ 满足
+\begin{equation}\label{geo:eq-transition}
+ r_i u_z=r_j u_{z'},\qquad
+ w_i c_z\mid D^3v_jc_{z'}.
+\end{equation}",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+prop:squarefree-labels,6.3,EN 15 / ZH 12,15,12,paper/en/geometry-en.tex,286,611f1fceb1952f8610111b600676add0a611f211cfad3e69d023863ef5382e24,paper/zh/geometry-zh.tex,258,825a9a560bc3bd529ad5ba88aade39a986cf9a82364c46287f797e53c16d0e7d,prop,Squarefree dimension labels,平方自由的维数标签,COMBINED,"正、平方自由、互异的块尺寸，w,v 正，D>0",逐 D 可行当且仅当各 w_i 整除 D³v_i。对 0 至最大尺寸上的符号评分作严格分离。反向有整数第一站矩阵，另两站为恒等。,尺寸无需两两互素，D 可含任何尺寸素因子,ATG.P12.squarefree_block_spectrum | ATG.P12.block_direct | ATG.Geo.Fiber.square_isolate,"Let $r_1,\ldots,r_n$ be distinct positive squarefree integers.
+For every two positive weight vectors $w,v$ and every $D>0$,
+\begin{equation}\label{geo:eq-block-criterion}
+ D\in\allD(F_w,F_v)
+ \quad\Longleftrightarrow\quad
+ w_i\mid D^3v_i\quad(1\le i\le n).
+\end{equation}
+The forward implication allows every finite nonzero integer catalyst.
+The reverse implication needs only the scalar catalyst.","设 $r_1,\ldots,r_n$ 为互不相同的正平方自由整数。
+对于任意两个正权重向量 $w,v$ 及任意 $D>0$，有
+\begin{equation}\label{geo:eq-block-criterion}
+ D\in\allD(F_w,F_v)
+ \quad\Longleftrightarrow\quad
+ w_i\mid D^3v_i\quad(1\le i\le n).
+\end{equation}
+正向结论适用于任意有限非零整数催化剂，反向结论只需标量催化剂。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+lem:short-squarefree,6.4,EN 15 / ZH 13,15,13,paper/en/geometry-en.tex,332,611f1fceb1952f8610111b600676add0a611f211cfad3e69d023863ef5382e24,paper/zh/geometry-zh.tex,300,825a9a560bc3bd529ad5ba88aade39a986cf9a82364c46287f797e53c16d0e7d,lem,Short squarefree labels,短平方自由标签,COMBINED,标签集大小 n≥1,short_labels 给出正性、逐个 ≤4n、逐素指数 ≤1 以及单射。同一组标签的和界由 quadratic_principal_spectra 证明中的 copies_card 和 sum_le_sum 给出。,含 n=1 和标签 1。无单独合取式公开根,ATG.Geo.short_labels | ATG.quadratic_principal_spectra,"For every integer $n\ge1$ there are $n$ distinct positive squarefree
+integers at most $4n$. Their sum is at most $4n^2$.","对每个整数 $n\ge1$，存在 $n$ 个互不相同、不超过 $4n$ 的正平方自由整数。
+它们的和不超过 $4n^2$。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+thm:fixed-format,6.5,EN 16 / ZH 13,16,13,paper/en/geometry-en.tex,352,611f1fceb1952f8610111b600676add0a611f211cfad3e69d023863ef5382e24,paper/zh/geometry-zh.tex,320,825a9a560bc3bd529ad5ba88aade39a986cf9a82364c46287f797e53c16d0e7d,thm,Uniform format and coefficient bounds,统一格式及系数界,COMBINED,先固定非空有限 V，再量化任意正表和界 H,∃P 在 ∀δ 之前。Copies P 的基数 R≤4n²，第一站 V。各系数绝对值 ≤H³，所有正 D 同时满足充要条件，任意可行 D 有第一站直接见证。,R 是每个复制站的维数，稠密位置 nR²。先取 P，无标记素数限制,ATG.P12.fixed_format_principal_spectra | ATG.P12.principal_direct | ATG.Geo.square_matrixTensor_iff,"For a fixed label set $V$ of size $n\ge1$, one can choose an integer
+$R\le4n^2$ and a format $n\times R\times R$ before seeing the table,
+such that every positive table $\delta$ satisfying
+\eqref{eq:principal-conditions} has a realization
+\eqref{eq:principal-table} in that format. If every entry of $\delta$
+is at most $H$, every tensor coefficient has absolute value at most
+$H^3$. A scalar catalyst suffices for all feasible conversions in this
+construction, and their lower bounds hold against every catalyst.","对于固定的、大小为 $n\ge1$ 的标签集 $V$，
+可以在给定数值表之前选好整数 $R\le4n^2$ 及格式 $n\times R\times R$，
+使每个满足 \eqref{eq:principal-conditions} 的正整数表 $\delta$
+均在此格式中具有 \eqref{eq:principal-table} 的实现。
+若 $\delta$ 的每项至多为 $H$，则每个张量系数的绝对值至多为 $H^3$。
+此构造的全部可行转换均只需标量催化剂，而其下界对任意催化剂成立。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
+geo:rem-spectrum-strength,6.6,EN 16 / ZH 13,16,13,paper/en/geometry-en.tex,380,611f1fceb1952f8610111b600676add0a611f211cfad3e69d023863ef5382e24,paper/zh/geometry-zh.tex,345,825a9a560bc3bd529ad5ba88aade39a986cf9a82364c46287f797e53c16d0e7d,rem,,,COMBINED,三个标签的数值三角反例及两个正对角张量,数值乘法三角律不推出整除三角律。另证具体张量对的谱非主。,"3 不整除 4。Δ(3,40)→Δ(24,5) 的最小值 2 不整除可行的 15",ATG.P12.numerical_triangle_not_divisibility | ATG.P12.numerical_triangle_no_principal_spectra | ATG.P12.marked_window_is_least | ATG.P12.marked_window_feas_fifteen | ATG.P12.marked_window_not_principal,"The conclusion concerns all positive denominators, including those
+divisible by every prime used in the dimension labels. It does not
+assert that arbitrary tensor spectra are principal. The divisibility
+triangle is stronger than the numerical multiplicative triangle:
+the symmetric table with diagonal one and off-diagonal values
+$\delta(1,2)=\delta(2,3)=2$, $\delta(1,3)=3$ satisfies the latter,
+but $3\nmid4$ excludes it from the former.
+
+For a concrete nonprincipal spectrum take the two-label table with
+off-diagonal entries $2$ and markers $3,5$ in Lemma~\ref{lem:marked-minimum}.
+From $\Delta(3,40)$ to $\Delta(24,5)$ the least denominator is $2$.
+Yet $15$ is feasible. Swap the two coordinates at all three sites, then
+apply $\operatorname{diag}(2025,5625)$ at the first site. The new weights
+are $(40\cdot2025,3\cdot5625)=15^3(24,5)$. Here the target marker divides
+the denominator, outside the range of \eqref{geo:eq-marked-window}.","该结论涉及全部正分母，包括被所有维数标签所用素数整除的分母。
+它并未断言任意张量的分母谱都为主谱。
+整除三角律强于数值意义下的乘法三角不等式：
+对角线为一、非对角项为
+$\delta(1,2)=\delta(2,3)=2$、$\delta(1,3)=3$ 的对称表
+满足后者，但由于 $3\nmid4$，它不满足前者。
+
+作为非主谱的具体例子，在引理~\ref{lem:marked-minimum} 中取两个标签、两个非对角项均为 $2$ 的表，标记素数取 $3,5$。从 $\Delta(3,40)$ 到 $\Delta(24,5)$ 的最小分母是 $2$，但 $15$ 也可行。先在三站同时交换两个坐标，再在第一站施加 $\operatorname{diag}(2025,5625)$，新权重为 $(40\cdot2025,3\cdot5625)=15^3(24,5)$。此时目标标记素数整除分母，已超出 \eqref{geo:eq-marked-window} 的适用范围。",PASS_LISTED_ROOTS_ONLY,PASS_LISTED_ROOTS_ONLY,PENDING_AUTHOR_REVIEW
