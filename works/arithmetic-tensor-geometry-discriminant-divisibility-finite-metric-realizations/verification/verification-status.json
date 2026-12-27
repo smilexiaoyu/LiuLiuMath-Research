@@ -10,8 +10,8 @@
   "publisher": "Hexagon",
   "publisher_reserved_identifier": "2612.09130",
   "publisher_reserved_version_id": "2612.09130v1",
-  "publisher_status": "under_review",
-  "publisher_publication_confirmed": false,
+  "publisher_status": "published",
+  "publisher_publication_confirmed": true,
   "submitted_utc": "2026-12-27T07:33:55.610751+00:00",
   "human_understanding": "some",
   "authorship_mode": "mixed",
@@ -49,5 +49,12 @@
   "official_preview_comparison": "All 17 raster pages byte-identical at 72 and 144 dpi; differing TeX versions encode some extracted math glyphs differently.",
   "public_lean_zip_sha256": "df084f87acce87d0c552228b8d46dc439f60b3ddf4903ba008842836667b1a48",
   "external_peer_review": false,
-  "publisher_status_checked_at_utc": "2026-12-27T07:38:40.390821+00:00"
+  "publisher_status_checked_at_utc": "2026-12-27T08:02:57.740258+00:00",
+  "publisher_public_version": "2612.09130v1",
+  "publisher_record_url": "https://hexagonmath.org/2612.09130v1",
+  "publisher_published_at_utc": "2026-12-27T07:53:17.225Z",
+  "publisher_pdf_sha256": "0f77a1ad1fae205d1d30c59f7fc33dfbfc4f2f2be95fc5b76337629b48b1c2f2",
+  "publisher_source_zip_sha256": "2fa3507ebb105037687492a387e070bac488a41c018144cb5b1d560780e4ef4f",
+  "publisher_source_comparison": "12/12 file paths and content SHA-256 match the exact authorized source; publisher archive container differs.",
+  "publisher_pdf_comparison": "17/17 mathematical page contents match. Pages 2–17 raster images are byte-identical at 72 and 144 dpi; page 1 differs only by the added left-margin hexagon identifier. Removing it and whitespace normalization gives identical page-1 extracted text."
 }

@@ -4,7 +4,7 @@
     "Chunqing Liu",
     "Chuyu Liu"
   ],
-  "status": "repository-manuscript",
+  "status": "published",
   "author_manuscript_status": "public",
   "author_revision": "P12 R3 author-authorized disclosure edition",
   "site_canonical_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.09130/",
@@ -17,12 +17,19 @@
   "publisher": "Hexagon",
   "publisher_reserved_identifier": "2612.09130",
   "publisher_reserved_version_id": "2612.09130v1",
-  "publisher_status": "under_review",
-  "publisher_status_checked_at_utc": "2026-12-27T07:38:40.390821+00:00",
-  "publisher_public_version": null,
-  "published_at_utc": null,
+  "publisher_status": "published",
+  "publisher_status_checked_at_utc": "2026-12-27T08:02:57.740258+00:00",
+  "publisher_public_version": "2612.09130v1",
+  "published_at_utc": "2026-12-27T07:53:17.225Z",
   "doi": null,
   "source_sha256": "c21a057f7e9ba0e7702999cdd89e3818dc34533f09a55d0fe0daeae14d737119",
   "author_pdf_sha256": "b93bc114a016597b8a66afc081a619479cc3269d7706db4d85ae1f3cd1ec20ef",
-  "pinned_source_commit": "3a0ddb835a41535bbe31860242bab0e98e2d3a33"
+  "pinned_source_commit": "3a0ddb835a41535bbe31860242bab0e98e2d3a33",
+  "publisher_record_url": "https://hexagonmath.org/2612.09130v1",
+  "publisher_pdf_url": "https://hexagonmath.org/pdf/2612.09130v1",
+  "publisher_pdf_sha256": "0f77a1ad1fae205d1d30c59f7fc33dfbfc4f2f2be95fc5b76337629b48b1c2f2",
+  "publisher_source_url": "https://hexagonmath.org/src/2612.09130v1",
+  "publisher_source_zip_sha256": "2fa3507ebb105037687492a387e070bac488a41c018144cb5b1d560780e4ef4f",
+  "official_pdf_page_contents_match_author_manuscript": true,
+  "official_source_files_identical_count": 12
 }

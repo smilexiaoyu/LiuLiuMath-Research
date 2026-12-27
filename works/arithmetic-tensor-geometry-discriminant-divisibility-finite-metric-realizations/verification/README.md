@@ -8,4 +8,4 @@ The actual original verifier accepted 87/87 modules and audited 270/270 roots (2
 
 [Verification status](verification-status.json) · [Statement map](THEOREM-MAP.csv) · [API registry](API-REGISTRY.csv)
 
-Reserved Hexagon identifier 2612.09130v1; publisher under review, not yet formally published.
+Published Hexagon [2612.09130v1](https://hexagonmath.org/2612.09130v1), 2026-12-27T07:53:17.225Z (UTC). All 12 official source files match the approved archive, and all 17 PDF page contents match apart from the added first-page publisher identifier.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.14",
+  "catalog_version": "0.5.15",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-discriminant-divisibility-finite-metric-realizations",
@@ -25,9 +25,10 @@
         "frozen": true
       },
       "evidence_label": {
-        "en": "Lean 4.37.0; 87 modules, 270 audited roots and six same-export checking routes passed; Hexagon under review",
-        "zh": "Lean 4.37.0；87 个模块、270 个审计根及六路同源核验通过；Hexagon 审核中"
-      }
+        "en": "Lean 4.37.0; 87 modules, 270 audited roots and six same-export checking routes passed",
+        "zh": "Lean 4.37.0；87 个模块、270 个审计根及六路同源核验通过"
+      },
+      "hexagon_preprint": "2612.09130v1"
     },
     {
       "id": "arithmetic-tensor-geometry-local-global-obstructions-recognizable-series",

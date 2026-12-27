@@ -977,6 +977,45 @@
       },
       "companion_links": [],
       "scope_note": "132 active Lean 4.37.0 modules, 379 audited roots and all six independent same-export checking routes passed with only the standard three axioms. The width theorem is for the stated realization family. Hexagon dissemination is not peer review."
+    },
+    {
+      "id": "hexagon:2612.09130v1",
+      "hexagon_id": "2612.09130",
+      "version": 1,
+      "slug": "arithmetic-tensor-geometry-discriminant-divisibility-finite-metric-realizations",
+      "citekey": "LiuLiu261209130",
+      "title": "Discriminant Divisibility in Quadratic Tensor Catalysis and Finite Metric Realizations",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-27",
+      "published_at": "2026-12-27T07:53:17.225Z",
+      "abstract": "For the multiplication tensor \\(X_m\\) of \\(\\mathbb{Z}[u]/(u^2-u-m)\\), \\(m\\ge0\\), we determine every common denominator permitting exact conversion into \\(X_n\\) when one may borrow any finite nonzero integer catalyst and must return it entry by entry. Writing \\(s=4m+1\\) and \\(t=4n+1\\), feasibility at denominator \\(D\\) is equivalent to \\(s\\mid D^3t\\) and \\(t\\mid D^6s\\). The two exponents arise from the action of a witness on two finitely generated groups of contraction values. Algebraic-integer matrices give integral witnesses, including at the prime \\(2\\). Suitable quadratic products give exact weighted Hamming distances, whose common-scale closure is the finite \\(L_1\\) pseudometric cone. Positive diagonal tensors of format \\(n\\times n\\times n\\) realize every integer directed pseudometric on \\(n\\) labels; their scaled closure is the full directed pseudometric cone. We also characterize all positive tables \\(\\delta\\) realizable as complete principal denominator spectra: the conditions are \\(\\delta(x,x)=1\\) and \\(\\delta(x,z)\\mid\\delta(x,y)\\delta(y,z)\\). A single format \\(n\\times R\\times R\\), chosen before the table, suffices with \\(R\\le4n^2\\) and coefficients bounded by \\((\\max\\delta)^3\\).",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.09130v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.09130v1",
+      "pdf_sha256": "0f77a1ad1fae205d1d30c59f7fc33dfbfc4f2f2be95fc5b76337629b48b1c2f2",
+      "pdf_bytes": 310758,
+      "pdf_pages": 17,
+      "doi": null,
+      "catalog_claim": "Gives the exact discriminant divisibility criterion for catalysis of quadratic multiplication tensors; realizes finite directed pseudometrics and all admissible principal denominator-spectrum tables in a fixed finite tensor format.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/3a0ddb835a41535bbe31860242bab0e98e2d3a33/works/arithmetic-tensor-geometry-discriminant-divisibility-finite-metric-realizations/paper/main.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/3a0ddb835a41535bbe31860242bab0e98e2d3a33/works/arithmetic-tensor-geometry-discriminant-divisibility-finite-metric-realizations/verification/ATG/P12/Quadratic.lean",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/3a0ddb835a41535bbe31860242bab0e98e2d3a33/works/arithmetic-tensor-geometry-discriminant-divisibility-finite-metric-realizations/verification/README.md"
+      },
+      "companion_links": [],
+      "scope_note": "87 Lean 4.37.0 modules and 270 audited roots passed, six same-export checking routes accepted, with only standard three axioms. Two leanchecker builds share a code base. Finite models were checked; the general measure-space L1 identification is classical cited background. Hexagon dissemination is not independent human peer review."
     }
   ]
 }

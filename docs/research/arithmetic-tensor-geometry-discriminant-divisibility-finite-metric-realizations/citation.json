@@ -1,5 +1,5 @@
 {
-  "id": "LiuLiuATGDiscriminantMetricR3",
+  "id": "LiuLiu261209130",
   "type": "article",
   "title": "Discriminant Divisibility in Quadratic Tensor Catalysis and Finite Metric Realizations",
   "author": [
@@ -15,11 +15,16 @@
   "issued": {
     "date-parts": [
       [
-        2026
+        2026,
+        12,
+        27
       ]
     ]
   },
-  "genre": "Repository manuscript; external publication pending",
-  "URL": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-discriminant-divisibility-finite-metric-realizations/",
+  "genre": "Preprint",
+  "archive": "Hexagon",
+  "archive_location": "hexagon:2612.09130v1",
+  "version": "1",
+  "URL": "https://hexagonmath.org/2612.09130v1",
   "language": "en"
 }

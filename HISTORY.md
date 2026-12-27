@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.15 (2026-12-27 Hexagon publication)
+
+- [Discriminant Divisibility in Quadratic Tensor Catalysis and Finite Metric Realizations](https://hexagonmath.org/2612.09130v1) is publicly published by Hexagon, version 2612.09130v1, 2026-12-27T07:53:17.225Z (UTC). Checked all 12 source files against the approved archive and all 17 PDF pages (the only visible difference is the publisher identifier in the first-page left margin). Added the official PDF and standard citation metadata to the existing permanent paper page. The published-preprint catalogue now contains 24 records; all previous records and checked Lean source are unchanged. Hexagon publication is not independent human peer review.
+
 ## Catalog v0.5.14 (2026-12-27 repository manuscript)
 
 - Added [Discriminant Divisibility in Quadratic Tensor Catalysis and Finite Metric Realizations](works/arithmetic-tensor-geometry-discriminant-divisibility-finite-metric-realizations/README.md), its author-approved English manuscript and complete 87-module Lean 4.37.0 source. 270 roots and six same-export checking routes passed. Hexagon reserved version 2612.09130v1 is under review, not published; all 23 official preprint records are unchanged.
