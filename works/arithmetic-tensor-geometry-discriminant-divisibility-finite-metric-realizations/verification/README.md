@@ -8,4 +8,4 @@ The actual original verifier accepted 87/87 modules and audited 270/270 roots (2
 
 [Verification status](verification-status.json) · [Statement map](THEOREM-MAP.csv) · [API registry](API-REGISTRY.csv)
 
-Reserved Hexagon identifier 2612.09130v1; publisher processing, not yet formally published.
+Reserved Hexagon identifier 2612.09130v1; publisher under review, not yet formally published.

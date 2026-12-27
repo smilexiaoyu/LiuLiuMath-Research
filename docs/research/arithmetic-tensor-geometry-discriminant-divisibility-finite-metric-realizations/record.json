@@ -1,0 +1,28 @@
+{
+  "title": "Discriminant Divisibility in Quadratic Tensor Catalysis and Finite Metric Realizations",
+  "authors": [
+    "Chunqing Liu",
+    "Chuyu Liu"
+  ],
+  "status": "repository-manuscript",
+  "author_manuscript_status": "public",
+  "author_revision": "P12 R3 author-authorized disclosure edition",
+  "site_canonical_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.09130/",
+  "repository_page": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-discriminant-divisibility-finite-metric-realizations/",
+  "pdf": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-discriminant-divisibility-finite-metric-realizations/manuscript.pdf",
+  "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/3a0ddb835a41535bbe31860242bab0e98e2d3a33/works/arithmetic-tensor-geometry-discriminant-divisibility-finite-metric-realizations/verification/README.md",
+  "pages": 17,
+  "licence": "CC BY 4.0",
+  "language": "en",
+  "publisher": "Hexagon",
+  "publisher_reserved_identifier": "2612.09130",
+  "publisher_reserved_version_id": "2612.09130v1",
+  "publisher_status": "under_review",
+  "publisher_status_checked_at_utc": "2026-12-27T07:38:40.390821+00:00",
+  "publisher_public_version": null,
+  "published_at_utc": null,
+  "doi": null,
+  "source_sha256": "c21a057f7e9ba0e7702999cdd89e3818dc34533f09a55d0fe0daeae14d737119",
+  "author_pdf_sha256": "b93bc114a016597b8a66afc081a619479cc3269d7706db4d85ae1f3cd1ec20ef",
+  "pinned_source_commit": "3a0ddb835a41535bbe31860242bab0e98e2d3a33"
+}

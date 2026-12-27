@@ -10,7 +10,7 @@
   "publisher": "Hexagon",
   "publisher_reserved_identifier": "2612.09130",
   "publisher_reserved_version_id": "2612.09130v1",
-  "publisher_status": "processing",
+  "publisher_status": "under_review",
   "publisher_publication_confirmed": false,
   "submitted_utc": "2026-12-27T07:33:55.610751+00:00",
   "human_understanding": "some",
@@ -48,5 +48,6 @@
   "official_preview_sha256": "6ca4992c8c5ef50ab94923379af6477d2812c0e9fdaf442498d3bbf96ce56975",
   "official_preview_comparison": "All 17 raster pages byte-identical at 72 and 144 dpi; differing TeX versions encode some extracted math glyphs differently.",
   "public_lean_zip_sha256": "df084f87acce87d0c552228b8d46dc439f60b3ddf4903ba008842836667b1a48",
-  "external_peer_review": false
+  "external_peer_review": false,
+  "publisher_status_checked_at_utc": "2026-12-27T07:38:40.390821+00:00"
 }

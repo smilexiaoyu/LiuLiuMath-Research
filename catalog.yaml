@@ -1,7 +1,34 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.13",
+  "catalog_version": "0.5.14",
   "works": [
+    {
+      "id": "arithmetic-tensor-geometry-discriminant-divisibility-finite-metric-realizations",
+      "title": "Discriminant Divisibility in Quadratic Tensor Catalysis and Finite Metric Realizations",
+      "title_zh": "二次张量催化的判别式整除律与有限度量实现",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Gives the exact discriminant divisibility criterion for catalysis of quadratic multiplication tensors; realizes finite directed pseudometrics and all admissible principal denominator-spectrum tables in a fixed finite tensor format.",
+      "claim_zh": "给出二次乘法张量精确催化的判别式整除充要条件，构造有限有向伪度量，并在预设的有限张量格式中同时实现所有满足条件的主分母谱表。",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/3a0ddb835a41535bbe31860242bab0e98e2d3a33/works/arithmetic-tensor-geometry-discriminant-divisibility-finite-metric-realizations/paper/main.pdf",
+        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/3a0ddb835a41535bbe31860242bab0e98e2d3a33/works/arithmetic-tensor-geometry-discriminant-divisibility-finite-metric-realizations/verification/ATG/P12/Quadratic.lean",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/3a0ddb835a41535bbe31860242bab0e98e2d3a33/works/arithmetic-tensor-geometry-discriminant-divisibility-finite-metric-realizations/verification/README.md"
+      },
+      "release_materials": {
+        "lean": "4.37.0",
+        "english_pdf": true,
+        "frozen": true
+      },
+      "evidence_label": {
+        "en": "Lean 4.37.0; 87 modules, 270 audited roots and six same-export checking routes passed; Hexagon under review",
+        "zh": "Lean 4.37.0；87 个模块、270 个审计根及六路同源核验通过；Hexagon 审核中"
+      }
+    },
     {
       "id": "arithmetic-tensor-geometry-local-global-obstructions-recognizable-series",
       "title": "Two Local-Global Obstructions and Descent by Recognizable Series for Exact Tensor Catalysis",

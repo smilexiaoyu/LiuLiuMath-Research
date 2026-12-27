@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.14 (2026-12-27 repository manuscript)
+
+- Added [Discriminant Divisibility in Quadratic Tensor Catalysis and Finite Metric Realizations](works/arithmetic-tensor-geometry-discriminant-divisibility-finite-metric-realizations/README.md), its author-approved English manuscript and complete 87-module Lean 4.37.0 source. 270 roots and six same-export checking routes passed. Hexagon reserved version 2612.09130v1 is under review, not published; all 23 official preprint records are unchanged.
+
 ## Catalog v0.5.13 (2026-12-26 repository manuscript)
 
 - Added [Two Local-Global Obstructions and Descent by Recognizable Series for Exact Tensor Catalysis](works/arithmetic-tensor-geometry-local-global-obstructions-recognizable-series/README.md), its author-approved English paper and the complete 49-module Lean 4.37.0 source; 106 roots, 151 API types and six independent same-export checks passed. Hexagon publication remains pending; all 23 official preprint records are unchanged.

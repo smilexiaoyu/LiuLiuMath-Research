@@ -2,7 +2,7 @@
 
 **Authors:** Chunqing Liu and Chuyu Liu
 
-Author-approved manuscript, submitted to Hexagon; reserved identifier 2612.09130v1. Publisher processing, publication pending. This is not an accepted or peer-reviewed publication.
+Author-approved manuscript, submitted to Hexagon; reserved identifier [2612.09130v1](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.09130/). Publisher under review, publication pending. This is not an accepted or peer-reviewed publication.
 
 [Full manuscript (PDF, 17 pages)](paper/main.pdf) · [pdfLaTeX source (ZIP)](paper/source.zip) · [Lean verification](verification/README.md)
 
