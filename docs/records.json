@@ -1055,6 +1055,43 @@
       },
       "companion_links": [],
       "scope_note": "49 Lean 4.37.0 modules, 151 API types and 106 audited theorem roots passed with only the standard three axioms; six checking routes accepted the same proof export. Hexagon dissemination is not independent human peer review."
+    },
+    {
+      "id": "hexagon:2612.09483v1",
+      "hexagon_id": "2612.09483",
+      "version": 1,
+      "slug": "synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch",
+      "citekey": "LiuLiu261209483",
+      "title": "Riemann–Roch for Finite Seam Graphs in Synthetic Arithmetic Cohomology",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-27",
+      "published_at": "2026-12-27T17:48:23.628Z",
+      "abstract": "The forest formula for synthetic arithmetic cohomology leaves a constant undetermined even on a triangle. We compute the Euler characteristic of the finite Čech complexes for every finite seam graph, under the frame and spectral hypotheses of OpenAI’s construction. A singleton contributes its full adjusted width, a pair contributes minus its spectral energy, and a simple cycle contributes minus the real trace of the ordered Fourier product summed over Artin zeros. Only vertex-disjoint blocks multiply. The proof compares two quotients of actual sections, retains the possible cohomology in degree \\(-1\\) of the closing cut, and uses positive interpolation to turn an upper bound into equality. On three axes we construct compact seams of equal energy at zero widths with opposite nonzero Euler characteristics in the same arithmetic realization.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.09483v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.09483v1",
+      "pdf_sha256": "9c69bb9264cbb8e0be582303e2a5339e83e8b51e033548f4d97591dc4867b0c5",
+      "pdf_bytes": 277938,
+      "pdf_pages": 13,
+      "doi": null,
+      "catalog_claim": "Computes the Euler characteristic of finite seam graphs under the frame and spectral hypotheses of synthetic arithmetic cohomology by a vertex-disjoint cover formula. Equal seam energies with zero adjusted widths can give opposite nonzero Euler characteristics in the same arithmetic realization.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/1199a4ca22dd66171ca509b921ea90b2b8801185/works/synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch/paper/main.pdf"
+      },
+      "companion_links": [],
+      "scope_note": "Published paper only. The Lean 4.37 migration and full independent six-checker verification remain in progress; no public formalization is linked. The formula uses the stated frame and spectral hypotheses. Hexagon dissemination is not independent human peer review."
     }
   ]
 }

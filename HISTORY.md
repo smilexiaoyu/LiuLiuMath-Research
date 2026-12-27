@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.17 (2026-12-27 Hexagon publication)
+
+- [Riemann–Roch for Finite Seam Graphs in Synthetic Arithmetic Cohomology](https://hexagonmath.org/2612.09483v1) is publicly published by Hexagon, version 2612.09483v1, 2026-12-27T17:48:23.628Z (UTC). Archived its official English PDF and source (11 source files), added permanent bibliographic and citation metadata. This is a paper-only public deposit; Lean 4.37 migration and full independent six-checker verification remain in progress. The catalogue now contains 26 published preprints and 27 research works. Hexagon dissemination is not independent human peer review.
+
 ## Catalog v0.5.16 (2026-12-27 Hexagon publication)
 
 - [Two Local-Global Obstructions and Descent by Recognizable Series for Exact Tensor Catalysis](https://hexagonmath.org/2612.09147v1) is publicly published by Hexagon, version 2612.09147v1, 2026-12-27T08:28:38.999Z (UTC). The publisher source is byte-identical to the approved main.tex; all nine PDF pages have identical content apart from the publisher's version identifier on page one. Added the official PDF, permanent bibliographic links, citation metadata and the new preprint entry. The canceled former submission is not counted. The catalogue now contains 25 published preprints and 26 research works. Hexagon dissemination is not independent human peer review.
