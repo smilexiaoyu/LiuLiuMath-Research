@@ -8,6 +8,6 @@ Separates completion-to-localization descent from patching, including arbitrary 
 - [pdfLaTeX source](paper/source.zip), SHA-256 `d719c2eed8a42dcff907825e2f846cfcff5f3f76ab38a652d1723fd1b73552f9`.
 - [Lean verification and exact sources](verification/README.md), [Lean archive](verification/lean-source.zip).
 
-Author-approved repository manuscript; Hexagon publication status pending. No public Hexagon identifier has been assigned to this entry. Machine verification does not imply independent human peer review.
+Author-approved repository manuscript; resubmitted to Hexagon, under review. The previous submission was canceled and will not be published under its reserved identifier. [Current prepared paper page](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.09147/). No public Hexagon identifier or publication date is asserted. Machine verification does not imply independent human peer review.
 
 Mathematical text: CC BY 4.0. Lean code: Apache-2.0.

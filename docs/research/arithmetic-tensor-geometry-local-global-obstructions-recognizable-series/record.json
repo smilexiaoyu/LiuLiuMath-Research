@@ -10,5 +10,9 @@
   "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/21c268caa2d0e7a1c00f1849347146af707cf970/works/arithmetic-tensor-geometry-local-global-obstructions-recognizable-series/verification/README.md",
   "pages": 9,
   "licence": "CC BY 4.0",
-  "language": "en"
+  "language": "en",
+  "submission_status": "under-review",
+  "prepared_paper_page": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.09147/",
+  "previous_submission_status": "canceled",
+  "previous_prepared_paper_page": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.08751/"
 }
