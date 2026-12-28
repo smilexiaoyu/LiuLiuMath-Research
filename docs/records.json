@@ -1128,7 +1128,6 @@
       "upstream_state": "in-catalog",
       "evidence_links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/manuscript.pdf",
-        "chinese_document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/manuscript-zh.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/paper/source.zip",
         "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/"
       },

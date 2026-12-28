@@ -18,8 +18,8 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "language": "en",
   "repository_deposit_date": "2026-12-28",
-  "publisher": null,
-  "publisher_status": "repository preprint",
+  "publisher": "Hexagon",
+  "publisher_status": "under_review",
   "doi": null,
   "formalization_status": "in-progress",
   "proof_state": "paper-only",
@@ -46,5 +46,15 @@
   "author_pdf_sha256": "5d0fcf113a654a67ef1b1d70b7d6964e8bbe77f223d2661df4ca0fb39f5093b3",
   "pdf_bytes": 380119,
   "provenance": "The authors directed the research and used OpenAI ChatGPT Pro to assist with mathematical development, independent AI-assisted proof review, exact finite computations, and bilingual writing. The manuscript combines human contributions and AI-generated text. Some parts, but not all, of the mathematical contribution have been read and understood by a human. Lean 4.37.0 has been used in the initial formalization and compilation attempts; proof refinement and machine verification are in progress.",
-  "public_manuscript_language": "en"
+  "public_manuscript_language": "en",
+  "external_submission": {
+    "venue": "Hexagon",
+    "reserved_identifier": "2612.10575",
+    "reserved_version": "2612.10575v1",
+    "status": "under_review",
+    "publicly_released": false,
+    "submitted_at_utc": "2026-12-28T18:33:25.651949+00:00",
+    "status_observed_at_utc": "2026-12-28T18:34:44.878416+00:00",
+    "english_source_zip_sha256": "c67592e31aa295700bb065489ae4b15b589242ec33fa27ad9fda399d8a0db8cd"
+  }
 }

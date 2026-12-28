@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.24",
+  "catalog_version": "0.5.25",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications",
@@ -32,10 +32,20 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Author repository preprint; formalization in progress",
-        "zh": "作者自有库预印本；形式化进行中"
+        "en": "Author repository preprint; Hexagon 2612.10575v1 under review; formalization in progress",
+        "zh": "作者自有库预印本；Hexagon 2612.10575v1 审核中；形式化进行中"
       },
-      "repository_deposit_date": "2026-12-28"
+      "repository_deposit_date": "2026-12-28",
+      "external_submission": {
+        "venue": "Hexagon",
+        "reserved_identifier": "2612.10575",
+        "reserved_version": "2612.10575v1",
+        "status": "under_review",
+        "publicly_released": false,
+        "submitted_at_utc": "2026-12-28T18:33:25.651949+00:00",
+        "status_observed_at_utc": "2026-12-28T18:34:44.878416+00:00",
+        "english_source_zip_sha256": "c67592e31aa295700bb065489ae4b15b589242ec33fa27ad9fda399d8a0db8cd"
+      }
     },
     {
       "id": "arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups",
@@ -51,7 +61,6 @@
       "upstream_state": "in-catalog",
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/manuscript.pdf",
-        "chinese_document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/manuscript-zh.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/paper/source.zip",
         "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/",
         "hexagon": "https://hexagonmath.org/2612.10521v1",
@@ -59,15 +68,15 @@
       },
       "release_materials": {
         "english_pdf": true,
-        "chinese_pdf": true,
+        "chinese_pdf": false,
         "english_tex_zip": true,
         "formalization_status": "in-progress",
         "frozen": true,
         "sha256": {
           "english_pdf": "0c65c50a81c0077fde76465fbd024bfdf327b370b7918b66a6a2fbbf985680a7",
-          "chinese_pdf": "23f6cc27ada2286ee9a6439d04ca78c73737e318f9baa626ac6638d90481f5fa",
-          "english_source_zip": "787ba075c970059338308c5030eb5a2ca51a9cbf836eedef734fbdc8bd9fcf97"
-        }
+          "english_source_zip": "958574b1660b13bce66214e3ad85934d2cb789ccc7205ea9efd9a940ca142b4d"
+        },
+        "english_only_public_source": true
       },
       "evidence_label": {
         "en": "Hexagon preprint 2612.10521v1; Lean 4.37.0 formalization and independent verification are in progress.",

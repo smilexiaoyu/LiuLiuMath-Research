@@ -14,11 +14,10 @@ The scope is precisely Theorems 1.1, 1.2, 4.1 and Corollary 1.3 in the manuscrip
 ## Author manuscript
 
 - [English full text (PDF, 11 pages)](../../docs/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/manuscript.pdf)
-- [Corresponding Chinese full text (PDF, 10 pages)](../../docs/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/manuscript-zh.pdf)
-- [English TeX source archive (18 files)](paper/source.zip)
+- [English-only author TeX source archive (18 files)](paper/source.zip)
 - [Permanent citation page](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/)
 
-The English source archive compiles with two passes of pdfLaTeX, entry point `P8-EN.tex`. Both manuscripts were built and visually checked. All three artifacts are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The English-only author source archive was recompiled and reproduces the unchanged English manuscript, entry point `P8-EN.tex`. Both public artifacts are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Provenance and verification status
 
@@ -29,7 +28,6 @@ The authors used OpenAI ChatGPT Pro for mathematical development, independent AI
 | Artifact | Digest |
 | --- | --- |
 | English PDF | `0c65c50a81c0077fde76465fbd024bfdf327b370b7918b66a6a2fbbf985680a7` |
-| Chinese PDF | `23f6cc27ada2286ee9a6439d04ca78c73737e318f9baa626ac6638d90481f5fa` |
-| English TeX ZIP | `787ba075c970059338308c5030eb5a2ca51a9cbf836eedef734fbdc8bd9fcf97` |
+| English TeX ZIP | `958574b1660b13bce66214e3ad85934d2cb789ccc7205ea9efd9a940ca142b4d` |
 
 [中文](README.zh-CN.md)

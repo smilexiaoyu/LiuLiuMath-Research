@@ -3,6 +3,11 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.25 (2026-12-28 English-only public release and P9 submission)
+
+- The current [ATG-P8 author manuscript](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/) now provides the unchanged English PDF and verified English-only author TeX source; the current Chinese full text and mixed-language source are no longer distributed by this repository. Historical Git and publisher records are unchanged.
+- [ATG-P9](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/) was submitted to Hexagon using the English-only 10-file source and has reserved version 2612.10575v1 under review. The catalogue remains 29 research works with 27 public Hexagon preprints.
+
 ## Catalog v0.5.24 (2026-12-28 P9 English-only public release)
 
 - Updated the current [ATG-P9 repository preprint](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/) to the English manuscript and English-only TeX archive. The English PDF and all mathematical content remain unchanged; the current public Chinese manuscript file and accessible bilingual source are no longer distributed. The catalogue remains 29 research works including 27 public Hexagon preprints.
