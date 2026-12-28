@@ -4,7 +4,6 @@
 
 - [Research page and citation](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/)
 - [English paper (28 pages)](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/manuscript.pdf)
-- [Chinese paper (23 pages)](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/manuscript-zh.pdf)
 - [English TeX source (10 files)](paper/source.zip)
 
 ## Result
@@ -17,9 +16,8 @@ For compatible full integral lattices over a separable rational algebra, the pap
 
 The authors directed the research and used OpenAI ChatGPT Pro to assist with mathematical development, independent AI-assisted proof review, exact finite computations, and bilingual writing. The manuscript combines human contributions and AI-generated text. Some parts, but not all, of the mathematical contribution have been read and understood by a human. Lean 4.37.0 has been used in the initial formalization and compilation attempts; proof refinement and machine verification are in progress.
 
-The manuscript PDFs and TeX source are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The public English manuscript and English-only TeX source are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 SHA-256:
 - English PDF: `5d0fcf113a654a67ef1b1d70b7d6964e8bbe77f223d2661df4ca0fb39f5093b3`
-- Chinese PDF: `68de7472d634a49466ac315b6db693a08935a315dbc3170ea3b635a13ec11d47`
-- English TeX ZIP: `58b5f6fd5773b01ae862872214f08a67c4020a5f58947d6f15f4ea8a95dee736`
+- English TeX ZIP: `c67592e31aa295700bb065489ae4b15b589242ec33fa27ad9fda399d8a0db8cd`

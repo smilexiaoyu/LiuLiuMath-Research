@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.23",
+  "catalog_version": "0.5.24",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications",
@@ -16,21 +16,20 @@
       "upstream_state": "in-catalog",
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/manuscript.pdf",
-        "chinese_document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/manuscript-zh.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/paper/source.zip",
         "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/"
       },
       "release_materials": {
         "english_pdf": true,
-        "chinese_pdf": true,
+        "chinese_pdf": false,
         "english_tex_zip": true,
         "formalization_status": "in-progress",
         "frozen": true,
         "sha256": {
           "english_pdf": "5d0fcf113a654a67ef1b1d70b7d6964e8bbe77f223d2661df4ca0fb39f5093b3",
-          "chinese_pdf": "68de7472d634a49466ac315b6db693a08935a315dbc3170ea3b635a13ec11d47",
-          "english_source_zip": "58b5f6fd5773b01ae862872214f08a67c4020a5f58947d6f15f4ea8a95dee736"
-        }
+          "english_source_zip": "c67592e31aa295700bb065489ae4b15b589242ec33fa27ad9fda399d8a0db8cd"
+        },
+        "english_only_public_source": true
       },
       "evidence_label": {
         "en": "Author repository preprint; formalization in progress",
