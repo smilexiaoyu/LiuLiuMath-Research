@@ -1,6 +1,6 @@
 # Compatible Lattices and Rectangular Amplifications of Integral Composition Tensors
 
-**Chunqing Liu, Chuyu Liu.** ATG-P9. Author repository preprint (2026-12-28, UTC). Hexagon submission 2612.10575v1 is under review.
+**Chunqing Liu, Chuyu Liu.** ATG-P9. Author repository preprint (2026-12-28, UTC). Published on Hexagon on 2026-12-28 (UTC): [2612.10575v1](https://hexagonmath.org/2612.10575v1). [Permanent published paper page](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10575/).
 
 - [Research page and citation](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/)
 - [English paper (28 pages)](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/manuscript.pdf)

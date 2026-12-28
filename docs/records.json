@@ -1135,6 +1135,47 @@
         "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/"
       ],
       "scope_note": "Lean 4.37.0 formalization and independent verification are in progress."
+    },
+    {
+      "id": "hexagon:2612.10575v1",
+      "hexagon_id": "2612.10575",
+      "version": 1,
+      "slug": "arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications",
+      "citekey": "LiuLiu261210575",
+      "title": "Compatible Lattices and Rectangular Amplifications of Integral Composition Tensors",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-28",
+      "published_at": "2026-12-28T18:43:03.478Z",
+      "abstract": "We study composition on three arbitrary full integral lattices over a separable rational algebra. The algebra may be noncommutative, the edge lattices need not be projective, and integral multiplication need not be surjective. Three intrinsic adjoint orders, their locally free class sets and stable reduced-norm quotients, and one simultaneous stabilizer action determine the complete marked diagram of rectangular amplifications, including all target classes and joint fibres. Three normalized single-vertex amplifications retain exactly the information retained by every nonidentity amplification. A double-orbit formula describes the permanently invisible fibres, and the least number of freely chosen proper observations has exact spectrum \\(0,1,2,3,\\infty\\). All values occur in arithmetic tensors. In particular, a nonmaximal Hurwitz order gives a sixty-class genus with fifty-five singleton fibres and one five-class fibre invisible to every proper amplification. A finite affine atlas handles unmarked classes. Actual coherent descent requires a separate arithmetic automorphism extension, which can be nonsplit even when its finite coarse counterpart splits.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.10575v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.10575v1",
+      "pdf_sha256": "4e74d296319709bbc7eb262651dc3bc91383a5bd78f0d9964aa5b262ea4834ab",
+      "pdf_bytes": 293629,
+      "pdf_pages": 28,
+      "doi": null,
+      "catalog_claim": "For compatible full integral lattices over a separable rational algebra, the paper classifies the marked diagram of rectangular amplifications under the stated hypotheses. Three normalized single-vertex amplifications retain all recoverable information; the exact spectrum of freely chosen proper observations is 0, 1, 2, 3, ∞, with an explicit permanently invisible five-class fibre.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/"
+      ],
+      "scope_note": "Lean 4.37.0 formalization and independent verification are in progress."
     }
   ]
 }

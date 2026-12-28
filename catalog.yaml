@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.25",
+  "catalog_version": "0.5.26",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications",
@@ -17,7 +17,9 @@
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/manuscript.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/paper/source.zip",
-        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/"
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/",
+        "hexagon": "https://hexagonmath.org/2612.10575v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10575/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -32,20 +34,26 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Author repository preprint; Hexagon 2612.10575v1 under review; formalization in progress",
-        "zh": "作者自有库预印本；Hexagon 2612.10575v1 审核中；形式化进行中"
+        "en": "Hexagon preprint 2612.10575v1; Lean 4.37.0 formalization and independent verification are in progress.",
+        "zh": "Hexagon 预印本 2612.10575v1；Lean 4.37.0 形式化及独立验收进行中。"
       },
       "repository_deposit_date": "2026-12-28",
       "external_submission": {
         "venue": "Hexagon",
         "reserved_identifier": "2612.10575",
         "reserved_version": "2612.10575v1",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2026-12-28T18:33:25.651949+00:00",
         "status_observed_at_utc": "2026-12-28T18:34:44.878416+00:00",
-        "english_source_zip_sha256": "c67592e31aa295700bb065489ae4b15b589242ec33fa27ad9fda399d8a0db8cd"
-      }
+        "english_source_zip_sha256": "c67592e31aa295700bb065489ae4b15b589242ec33fa27ad9fda399d8a0db8cd",
+        "published_at_utc": "2026-12-28T18:43:03.478Z",
+        "official_identifier": "2612.10575",
+        "official_version": "2612.10575v1",
+        "reserved_version_url": "https://hexagonmath.org/2612.10575v1",
+        "source_tree_sha256": "90de29fff3268577e2e800b59ea817f57735ee395e28eda41a19d3758b1cd5a5"
+      },
+      "hexagon_preprint": "2612.10575v1"
     },
     {
       "id": "arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups",

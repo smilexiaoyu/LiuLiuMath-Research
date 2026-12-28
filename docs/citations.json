@@ -808,5 +808,35 @@
     "version": "1",
     "URL": "https://hexagonmath.org/2612.10521v1",
     "language": "en"
+  },
+  {
+    "id": "LiuLiu261210575",
+    "type": "article",
+    "title": "Compatible Lattices and Rectangular Amplifications of Integral Composition Tensors",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.10575v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.10575v1",
+    "language": "en"
   }
 ]

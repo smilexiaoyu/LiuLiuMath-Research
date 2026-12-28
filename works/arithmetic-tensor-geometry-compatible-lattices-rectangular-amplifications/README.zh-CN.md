@@ -1,6 +1,6 @@
 # 整复合张量的相容格与矩形放大分类
 
-**Chunqing Liu、Chuyu Liu。** ATG-P9，作者自有研究库预印本（UTC 2026-12-28）。Hexagon 送审编号 2612.10575v1，审核中。
+**Chunqing Liu、Chuyu Liu。** ATG-P9，作者自有研究库预印本（UTC 2026-12-28）。已于 2026-12-28（UTC）在 Hexagon 公开：[2612.10575v1](https://hexagonmath.org/2612.10575v1)。[永久论文页面](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10575/)。
 
 - [研究页面与引用](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/)
 - [英文论文（28页）](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/manuscript.pdf)
