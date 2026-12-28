@@ -1,6 +1,6 @@
 {
-  "id": "LiuLiuATGP8",
-  "type": "manuscript",
+  "id": "LiuLiu261210521",
+  "type": "article",
   "title": "Exact Catalyst Widths for Galois Groups C_p × C_{p^a}",
   "author": [
     {
@@ -21,9 +21,10 @@
       ]
     ]
   },
-  "URL": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/",
-  "genre": "Author repository preprint",
-  "language": "en",
-  "abstract": "We determine the minimum auxiliary dimension for exact integer tensor conversions attached to a Galois extension with group C_p × C_{p^a}, where p is an odd prime and a ≥ 1. The site maps have a prescribed common denominator, and the auxiliary tensor is returned entry by entry. Under splitting-denominator, concentrated-valuation and positive-deficit hypotheses, the minimum width is p^a(p²−p+1). The same lower bound holds separately for each auxiliary flattening rank, for every finite nonzero integer catalyst. A construction using p−1 free orbits and one orbit with stabilizer of order p attains all three bounds. At equality, a p-step heavy circuit forces that stabilizer to have a cyclic complement; the rational common center is E^{×(p−1)} × E^J, with E^J/ℚ cyclic of degree p^a. We also give a general construction from a regular product of two cyclic groups. For the compositum of the cyclic cubic fields defined by x³+x²−2x−1 and x³−3x+1, an explicit task has minimum width μ(63·307^8)=21.",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "genre": "Preprint",
+  "archive": "Hexagon",
+  "archive_location": "hexagon:2612.10521v1",
+  "version": "1",
+  "URL": "https://hexagonmath.org/2612.10521v1",
+  "language": "en"
 }

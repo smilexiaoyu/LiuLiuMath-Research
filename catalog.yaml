@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.21",
+  "catalog_version": "0.5.22",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups",
@@ -18,7 +18,9 @@
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/manuscript.pdf",
         "chinese_document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/manuscript-zh.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/paper/source.zip",
-        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/"
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/",
+        "hexagon": "https://hexagonmath.org/2612.10521v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10521/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -33,8 +35,8 @@
         }
       },
       "evidence_label": {
-        "en": "Author repository preprint; Hexagon 2612.10521v1 reserved and under review; formalization in progress; no independent six-checker acceptance claim",
-        "zh": "作者自有库预印本；Hexagon 2612.10521v1 保留号，审核中；形式化进行中，未声称独立六核验收"
+        "en": "Hexagon preprint 2612.10521v1; Lean 4.37.0 formalization and independent verification are in progress.",
+        "zh": "Hexagon 预印本 2612.10521v1；Lean 4.37.0 形式化及独立验收进行中。"
       },
       "repository_deposit_date": "2026-12-28",
       "external_submission": {
@@ -42,11 +44,15 @@
         "reserved_identifier": "2612.10521",
         "reserved_version": "2612.10521v1",
         "reserved_version_url": "https://hexagonmath.org/2612.10521v1",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2026-12-28T16:53:05Z",
-        "source_tree_sha256": "2d1f17b65347c50bfda4f0428adb3694643aa2b4f768d5739bef7aa75b3958b2"
-      }
+        "source_tree_sha256": "2d1f17b65347c50bfda4f0428adb3694643aa2b4f768d5739bef7aa75b3958b2",
+        "published_at_utc": "2026-12-28T17:08:21.855Z",
+        "official_identifier": "2612.10521",
+        "official_version": "2612.10521v1"
+      },
+      "hexagon_preprint": "2612.10521v1"
     },
     {
       "id": "synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch",

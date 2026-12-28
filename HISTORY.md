@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.22 (2026-12-28 P8 publication)
+
+- [ATG-P8](https://hexagonmath.org/2612.10521v1) is publicly available on Hexagon as 2612.10521v1 at 17:08:21 UTC. Added the canonical paper page, publisher PDF and citation entry; all 18 published source members match the author source archive exactly, and the original author PDFs and source remain unchanged. Lean 4.37.0 formalization and independent verification are in progress. The catalogue remains 28 research works, including 27 published Hexagon preprints.
+
 ## Catalog v0.5.21 (2026-12-28 Hexagon submission status)
 
 - [ATG-P8](works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/README.md) was submitted to Hexagon at 16:53:05 UTC, with reserved version 2612.10521v1 under review. The original repository preprint, author PDFs and 18-file TeX source are unchanged. Formalization is in progress; no independent six-checker acceptance or external publication is claimed. The catalogue remains 28 research works, including 26 publicly released Hexagon preprints.

@@ -1094,6 +1094,48 @@
       },
       "companion_links": [],
       "scope_note": "Native Lean 4.34.1 mathematical formalization is public: 1,509 audited roots, only the standard three axioms, and two complete source-adapter replays (default Lean kernel and Lean4Lean), each accepting the full export and rejecting the strict semantic negative control. Additional standalone six-checker acceptance is not completed; verification is safely paused. The source archive includes 29 object-path-only relocations; the portable distribution has not been freshly recompiled. The Hexagon version 1 remains the original paper-only deposit. The theorem uses the stated finite-seam frame and spectral hypotheses; Hexagon dissemination is not independent human peer review."
+    },
+    {
+      "id": "hexagon:2612.10521v1",
+      "hexagon_id": "2612.10521",
+      "version": 1,
+      "slug": "arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups",
+      "citekey": "LiuLiu261210521",
+      "title": "Exact Catalyst Widths for Galois Groups C_p × C_{p^a}",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-28",
+      "published_at": "2026-12-28T17:08:21.855Z",
+      "abstract": "We determine the minimum auxiliary dimension for exact integer tensor conversions attached to a Galois extension with group \\(C_p\\times C_{p^a}\\), where \\(p\\) is an odd prime and \\(a\\ge1\\). The site maps have a prescribed common denominator, and the auxiliary tensor is returned entry by entry. Under splitting-denominator, concentrated-valuation and positive-deficit hypotheses, the minimum width is \\(p^a(p^2-p+1)\\). The same lower bound holds separately for each auxiliary flattening rank, for every finite nonzero integer catalyst. A construction using \\(p-1\\) free orbits and one orbit with stabilizer of order \\(p\\) attains all three bounds. At equality, a \\(p\\)-step heavy circuit forces that stabilizer to have a cyclic complement; the rational common center is \\(E^{\\times(p-1)}\\times E^J\\), with \\(E^J/\\mathbb Q\\) cyclic of degree \\(p^a\\). We also give a general construction from a regular product of two cyclic groups. For the compositum of the cyclic cubic fields defined by \\(x^3+x^2-2x-1\\) and \\(x^3-3x+1\\), an explicit task has minimum width \\(\\mu(63\\cdot307^8)=21\\).",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.10521v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.10521v1",
+      "pdf_sha256": "9a1c846424bc29cfe1726b2117ceaa9c9652843362c66d6261ac4ce939fb6efa",
+      "pdf_bytes": 365069,
+      "pdf_pages": 11,
+      "doi": null,
+      "catalog_claim": "Under the stated splitting-denominator, concentrated-valuation and positive-deficit hypotheses for odd prime p and a ≥ 1, the exact catalyst width is p^a(p²−p+1). Equality forces a cyclic complement; the explicit degree-nine example has minimum width 21.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/manuscript.pdf",
+        "chinese_document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/manuscript-zh.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/"
+      ],
+      "scope_note": "Lean 4.37.0 formalization and independent verification are in progress."
     }
   ]
 }
