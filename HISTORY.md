@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.23 (2026-12-28 P9 repository preprint)
+
+- Added [ATG-P9](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/), Compatible Lattices and Rectangular Amplifications of Integral Composition Tensors, with the author-approved English and Chinese mathematical manuscripts (28 and 23 pages) and the 10-file English TeX archive. Lean 4.37.0 formalization is in progress. The catalogue now contains 29 research works, including 27 public Hexagon preprints.
+
 ## Catalog v0.5.22 (2026-12-28 P8 publication)
 
 - [ATG-P8](https://hexagonmath.org/2612.10521v1) is publicly available on Hexagon as 2612.10521v1 at 17:08:21 UTC. Added the canonical paper page, publisher PDF and citation entry; all 18 published source members match the author source archive exactly, and the original author PDFs and source remain unchanged. Lean 4.37.0 formalization and independent verification are in progress. The catalogue remains 28 research works, including 27 published Hexagon preprints.

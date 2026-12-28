@@ -1,0 +1,29 @@
+{
+  "id": "LiuLiuATGP9",
+  "type": "manuscript",
+  "title": "Compatible Lattices and Rectangular Amplifications of Integral Composition Tensors",
+  "author": [
+    {
+      "given": "Chunqing",
+      "family": "Liu"
+    },
+    {
+      "given": "Chuyu",
+      "family": "Liu"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        28
+      ]
+    ]
+  },
+  "URL": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/",
+  "genre": "Author repository preprint",
+  "language": "en",
+  "abstract": "We study composition on three arbitrary full integral lattices over a separable rational algebra. The algebra may be noncommutative, the edge lattices need not be projective, and integral multiplication need not be surjective. Three intrinsic adjoint orders, their locally free class sets and stable reduced-norm quotients, and one simultaneous stabilizer action determine the complete marked diagram of rectangular amplifications, including all target classes and joint fibres. Three normalized single-vertex amplifications retain exactly the information retained by every nonidentity amplification. A double-orbit formula describes the permanently invisible fibres, and the least number of freely chosen proper observations has exact spectrum 0, 1, 2, 3, ∞. All values occur in arithmetic tensors. In particular, a nonmaximal Hurwitz order gives a sixty-class genus with fifty-five singleton fibres and one five-class fibre invisible to every proper amplification. A finite affine atlas handles unmarked classes. Actual coherent descent requires a separate arithmetic automorphism extension, which can be nonsplit even when its finite coarse counterpart splits.",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}
