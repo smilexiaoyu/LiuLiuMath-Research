@@ -12,7 +12,7 @@ For integral tensors with the same effective site dimensions, we prove a canonic
 
 ## Scope and provenance
 
-Submitted to Hexagon; under review.
+Published in Hexagon as [2612.10652v1](https://hexagonmath.org/2612.10652v1) at 2026-12-28T23:08:56.127Z (UTC). [Permanent publication and citation page](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10652/). All 12 official source files match the English-only author source byte for byte.
 
 For nonzero tensors of equal effective format, compatible finite image lattices reduce exact conversion to integral isomorphism. Within a fixed rational orbit the source genus fibre captures the local–global obstruction; a classical arithmetic orbit algorithm decides conversion, including prescribed finite nonzero catalysts and denominators. In an explicit strict example, 128 sitewise tuples yield 22 compatible tuples and 9 locally feasible images, with global source fibres of size 9 and 0.
 

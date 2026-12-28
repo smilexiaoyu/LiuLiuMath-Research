@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.33 (2026-12-28 ATG-P3 publication)
+
+- [ATG-P3](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-finite-image-lattices-decidability/) is now publicly published as [Hexagon 2612.10652v1](https://hexagonmath.org/2612.10652v1). Published 2026-12-28T23:08:56.127Z (UTC). The 26-page official PDF matches the accepted preview except for the publisher identifier; all 12 English-only source members match the author deposit byte-for-byte. Added the permanent publication page and citation records. 31 research works, 30 public Hexagon preprints; 8 featured.
+
 ## Catalog v0.5.32 (2026-12-28 ATG-P3 submission)
 
 - [ATG-P3](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-finite-image-lattices-decidability/) was submitted to Hexagon using the independently rebuilt, 12-file English-only source. The official status was under review at readback; the author manuscript is unchanged. 31 research works, 29 public Hexagon preprints; 8 featured.

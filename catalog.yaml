@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.32",
+  "catalog_version": "0.5.33",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-finite-image-lattices-decidability",
@@ -15,7 +15,9 @@
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-finite-image-lattices-decidability/manuscript.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-finite-image-lattices-decidability/paper/source.zip",
-        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-finite-image-lattices-decidability/"
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-finite-image-lattices-decidability/",
+        "hexagon": "https://hexagonmath.org/2612.10652v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10652/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -30,17 +32,22 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Submitted to Hexagon; under review. Written mathematical review complete; candidate formalization source not yet compiled."
+        "en": "Hexagon preprint 2612.10652v1; Written mathematical review complete; candidate formalization source not yet compiled."
       },
       "repository_deposit_date": "2026-12-28",
       "external_submission": {
         "venue": "Hexagon",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2026-12-28T22:50:26.427602+00:00",
-        "status_observed_at_utc": "2026-12-28T22:52:03.440757+00:00",
-        "english_source_zip_sha256": "91fb30e92c42dc860a7a50df86dc6ab18ba585d3e9d29ae7ea6afe2a531fad53"
-      }
+        "status_observed_at_utc": "2026-12-28T23:12:26.038127+00:00",
+        "english_source_zip_sha256": "91fb30e92c42dc860a7a50df86dc6ab18ba585d3e9d29ae7ea6afe2a531fad53",
+        "published_at_utc": "2026-12-28T23:08:56.127Z",
+        "official_identifier": "2612.10652",
+        "official_version": "2612.10652v1",
+        "source_tree_sha256": "ebfbc5c26778eb323f05d1f224783ab0626dcbdcbedd1c5870e7bddaf0ce1aaf"
+      },
+      "hexagon_preprint": "2612.10652v1"
     },
     {
       "id": "arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds",

@@ -5,10 +5,10 @@
     "Chunqing Liu",
     "Chuyu Liu"
   ],
-  "status": "repository-preprint",
+  "status": "published",
   "author_manuscript_status": "public",
   "author_revision": "R2 strict mathematical and editorial review; English-only TeX",
-  "site_canonical_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-finite-image-lattices-decidability/",
+  "site_canonical_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10652/",
   "repository_page": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-finite-image-lattices-decidability/",
   "pdf": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-finite-image-lattices-decidability/manuscript.pdf",
   "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-finite-image-lattices-decidability/paper/source.zip",
@@ -18,7 +18,7 @@
   "language": "en",
   "repository_deposit_date": "2026-12-28",
   "publisher": "Hexagon",
-  "publisher_status": "under_review",
+  "publisher_status": "published",
   "doi": null,
   "formalization_status": "candidate-source-not-compiled",
   "proof_state": "paper-only",
@@ -33,11 +33,15 @@
   "public_manuscript_language": "en",
   "external_submission": {
     "venue": "Hexagon",
-    "status": "under_review",
-    "publicly_released": false,
+    "status": "published",
+    "publicly_released": true,
     "submitted_at_utc": "2026-12-28T22:50:26.427602+00:00",
-    "status_observed_at_utc": "2026-12-28T22:52:03.440757+00:00",
-    "english_source_zip_sha256": "91fb30e92c42dc860a7a50df86dc6ab18ba585d3e9d29ae7ea6afe2a531fad53"
+    "status_observed_at_utc": "2026-12-28T23:12:26.038127+00:00",
+    "english_source_zip_sha256": "91fb30e92c42dc860a7a50df86dc6ab18ba585d3e9d29ae7ea6afe2a531fad53",
+    "published_at_utc": "2026-12-28T23:08:56.127Z",
+    "official_identifier": "2612.10652",
+    "official_version": "2612.10652v1",
+    "source_tree_sha256": "ebfbc5c26778eb323f05d1f224783ab0626dcbdcbedd1c5870e7bddaf0ce1aaf"
   },
   "keywords": [
     "Arithmetic Tensor Geometry (ATG)",
@@ -57,5 +61,16 @@
   ],
   "source_entrypoint": "main.tex",
   "source_zip_sha256": "91fb30e92c42dc860a7a50df86dc6ab18ba585d3e9d29ae7ea6afe2a531fad53",
-  "author_pdf_sha256": "862207514445fb0fa4f3170dead5b85cd61aa7206eb4822270cda42303cea34e"
+  "author_pdf_sha256": "862207514445fb0fa4f3170dead5b85cd61aa7206eb4822270cda42303cea34e",
+  "publisher_identifier": "2612.10652",
+  "publisher_version": "2612.10652v1",
+  "published_at": "2026-12-28T23:08:56.127Z",
+  "publication_date": "2026-12-28",
+  "publisher_url": "https://hexagonmath.org/2612.10652v1",
+  "publisher_pdf_url": "https://hexagonmath.org/pdf/2612.10652v1",
+  "publisher_source_url": "https://hexagonmath.org/src/2612.10652v1",
+  "publisher_pdf_sha256": "fe13238d1787bf7901c1ab81bec10d1759ccb6c4d66f3cae3d8a126ba8cdbd7c",
+  "publisher_source_archive_sha256": "501d8a7eb0c5a534053c2ae82f5c68910c90894a2752a57bc4d37f85b3782f21",
+  "publisher_exact_source_files": 12,
+  "publisher_source_tree_sha256": "ebfbc5c26778eb323f05d1f224783ab0626dcbdcbedd1c5870e7bddaf0ce1aaf"
 }
