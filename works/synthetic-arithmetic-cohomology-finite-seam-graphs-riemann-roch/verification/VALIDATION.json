@@ -1,0 +1,58 @@
+{
+  "additional_verified_upstream_shared_modules": 3,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "audited_modules": 364,
+  "audited_roots": 1509,
+  "current_proof_status": "native mathematical build and root audit passed; complete default-kernel source-adapter replay passed with actual semantic rejection of a deliberately corrupt theorem",
+  "formal_six_checker_acceptance": "NOT COMPLETED; the complete native default-kernel source-adapter replay is not six standalone CLI acceptances",
+  "frozen_proof_manifest_sha256": "2cc1536c199cbffb4fc6187db47ab970735e40d3009ac64940aedcea65118464",
+  "frozen_source_archive_sha256": "123b116df9f25db4cae23ecc1b28469e6de391c182330a154da098a787a56412",
+  "lean": "4.34.1",
+  "lean_commit": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "mathematical_sources": 3200,
+  "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "native_project_accepted_modules": 3197,
+  "negative": {
+    "elapsed_seconds": 889.028,
+    "end_utc": "2026-12-28T09:41:58.324437+00:00",
+    "expected_semantic_rejection": true,
+    "independent_readback_sha256": "9517cf7fb066b3c772df6b849d15b858c625667c55634811bf8258e958214e02",
+    "input_bytes": 3058918044,
+    "input_sha256": "f6e1a7dc2089f5c9249cecaa4797ee798f218c3f08752f51509a6938c95e1742",
+    "kernel_exit": 1,
+    "log_sha256": "aad33380488da0e6f6b9eb5520b371edfa601af56945d2b03e96ec73198c0db1",
+    "modified_field": "SACRR.Final.page111_realization theorem value only",
+    "native_receipt_sha256": "63a4f1abfe75500cf86f8e2406c19f81533a7d89b9266179b9db52954a74691c",
+    "peak_rss_mib": 4027
+  },
+  "observed_compiler_warnings": 27,
+  "openai_math_commit": "5fb5af031f96140e0879663415a68e2969072960",
+  "paper": "2612.09483v1",
+  "positive": {
+    "declarations": 249099,
+    "elapsed_seconds": 902.139,
+    "end_utc": "2026-12-28T09:25:30.510076+00:00",
+    "independent_readback_sha256": "007a8fd6c62b0d73347dbca7470beaaec7ee7f31be87cf2bdfcd41aeb8fab710",
+    "input_bytes": 3058918044,
+    "input_sha256": "3a2cf4306bc8e7b74c3adfd6c9b62bd7c408e10d5d3d1c96f88240bb6199f126",
+    "kernel_exit": 0,
+    "log_sha256": "08c9b6508ba99f0b1a7b99f7c85b88963dd572b2d05f4cae6b67ad79fcbfb897",
+    "native_receipt_sha256": "fd20060d0f27f26b09c8b42b4753da1590a5a3684969bec82b80b300d65f8aa0",
+    "peak_rss_mib": 4026,
+    "roots": 1509
+  },
+  "private_frozen_proof_receipts_sha256": "c5b10e1b2529aab8feede2a4768331ab6b1fab1ac728ffe53f4c8e6904d9649f",
+  "proof_release": "068",
+  "public_package": {
+    "archive_sha256": "104c01ef77937f4abec64d26b62751e8cc97cb6f5cf0451a99376e70449d9a74",
+    "byte_identical_lean_sources": 3171,
+    "object_path_only_relocated_carriers": 29,
+    "private_logs_included": false,
+    "public_portable_layout_recompiled": false,
+    "raw_large_export_included": false
+  }
+}
