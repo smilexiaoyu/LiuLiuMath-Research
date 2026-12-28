@@ -1,0 +1,49 @@
+{
+  "id": "repository:atg-p7",
+  "title": "Integral Classes of Quadratic Catalysts Attaining All Determinantal Bounds",
+  "title_zh": "同时达到行列式因子界的二次催化剂整类",
+  "authors": [
+    "Chunqing Liu",
+    "Chuyu Liu"
+  ],
+  "status": "repository-preprint",
+  "author_manuscript_status": "public",
+  "author_revision": "R3 strict mathematical and editorial review; English-only TeX",
+  "site_canonical_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/",
+  "repository_page": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/",
+  "pdf": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/manuscript.pdf",
+  "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/paper/source.zip",
+  "pages": 19,
+  "licence": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "language": "en",
+  "repository_deposit_date": "2026-12-28",
+  "publisher": null,
+  "publisher_status": "not-submitted",
+  "doi": null,
+  "formalization_status": "in-progress",
+  "proof_state": "paper-only",
+  "independent_six_checker_acceptance": "not completed",
+  "abstract": "For a fixed quadratic conversion at a prescribed denominator, we classify the integral catalysts of minimum format that attain all determinantal lower bounds at the three sites. Under the splitting-denominator, coprimality, concentrated-valuation and positive-deficit hypotheses of the minimum-width theorem, every such tensor has a common quadratic multiplier order and is represented by a pair of invertible ideal classes. Exactness is equivalent to a factorization of an explicit fractional ideal into three integral invertible ideals with prescribed class squares. The proof permits arbitrary rational mixing of the original and auxiliary coordinates and constructs the three integer conversion matrices from every successful factorization. A conductor bound makes the classification finite. We exhibit a family with a unique exact class in genera of unbounded size and a Gaussian genus of 324 genuinely locally feasible classes with exactly four globally feasible classes. A nonnested-order example separates integral norm from integrality of the conversion ideal.",
+  "keywords": [
+    "Arithmetic Tensor Geometry (ATG)",
+    "exact catalysis",
+    "quadratic order",
+    "Picard group",
+    "integral genus",
+    "Smith normal form"
+  ],
+  "msc_2020": [
+    "11R54",
+    "15A69",
+    "11R11",
+    "11Y40"
+  ],
+  "source_file_count": 11,
+  "source_entrypoint": "main-en.tex",
+  "source_zip_sha256": "9bfd8959de7fba9d2843b272d381cf03ae456bfced63d53e7707eaeb141831d3",
+  "author_pdf_sha256": "778cdd2a00de2d76e68f1171720a8d80ae9a60ff9167dc69fb5ba69fd0a00af2",
+  "pdf_bytes": 309852,
+  "provenance": "The authors directed the research and used OpenAI ChatGPT Pro and Codex to assist with mathematical development, proof review, exact finite computations and manuscript preparation. The manuscript combines human contributions and AI-generated text. Some parts of the mathematical contribution have been read and understood by a human. Partial Lean 4.37.0 formalization has been compiled; complete formalization and independent kernel checks remain in progress.",
+  "public_manuscript_language": "en"
+}

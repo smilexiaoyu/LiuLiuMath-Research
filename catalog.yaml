@@ -1,7 +1,42 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.26",
+  "catalog_version": "0.5.27",
   "works": [
+    {
+      "id": "arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds",
+      "title": "Integral Classes of Quadratic Catalysts Attaining All Determinantal Bounds",
+      "title_zh": "同时达到行列式因子界的二次催化剂整类",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Under the stated quadratic conversion, splitting-denominator, coprimality, concentrated-valuation and positive-deficit hypotheses, classifies minimum-format catalysts attaining all three determinantal bounds via a common multiplier order and exact ideal factorization. In one specified Gaussian genus of 324 locally feasible classes, exactly four are globally exact.",
+      "claim_zh": "在论文所列二次转换、分裂分母、互素性、集中赋值和正缺口假设下，以公共乘子整序和精确理想分解分类同时达到三个行列式因子界的最小格式催化剂。在指定的一个高斯整属中，324 个局部可行整类恰有 4 个全局精确可行。",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "in-progress",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "778cdd2a00de2d76e68f1171720a8d80ae9a60ff9167dc69fb5ba69fd0a00af2",
+          "english_source_zip": "9bfd8959de7fba9d2843b272d381cf03ae456bfced63d53e7707eaeb141831d3"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Author repository preprint; Lean 4.37.0 formalization is in progress.",
+        "zh": "作者公开库预印本；Lean 4.37.0 形式化进行中。"
+      },
+      "repository_deposit_date": "2026-12-28"
+    },
     {
       "id": "arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications",
       "title": "Compatible Lattices and Rectangular Amplifications of Integral Composition Tensors",
