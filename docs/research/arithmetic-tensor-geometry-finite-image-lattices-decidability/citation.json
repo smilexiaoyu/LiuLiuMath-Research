@@ -1,0 +1,28 @@
+[
+  {
+    "id": "LiuLiuATGP3",
+    "type": "manuscript",
+    "title": "Finite Image Lattices and Decidability of Integral Tensor Conversion in Equal Effective Formats",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "URL": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-finite-image-lattices-decidability/",
+    "language": "en"
+  }
+]

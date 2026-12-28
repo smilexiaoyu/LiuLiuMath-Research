@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.31 (2026-12-28 ATG-P3 English-only author preprint)
+
+- Added [ATG-P3](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-finite-image-lattices-decidability/), the independently reviewed 26-page mathematical manuscript and 12-file English-only TeX archive. The proof review and exact finite checks are complete; the candidate formalization source has not been compiled. 31 research works, 29 public Hexagon preprints; 8 featured.
+
 ## Catalog v0.5.30 (2026-12-28 ATG-P8 formal verification)
 
 - Published the frozen [ATG-P8 Lean source and verification evidence](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/verification/README.md): 205 modules, 934 actual audited roots; six same-export positive checks, four guarded positive/negative passes and two signed exact-pair semantic rejection supplements. Original outer failures retained. Existing English manuscript and Hexagon v1 unchanged. 30 research works, 29 public Hexagon preprints; 8 featured.

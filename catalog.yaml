@@ -1,7 +1,39 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.30",
+  "catalog_version": "0.5.31",
   "works": [
+    {
+      "id": "arithmetic-tensor-geometry-finite-image-lattices-decidability",
+      "title": "Finite Image Lattices and Decidability of Integral Tensor Conversion in Equal Effective Formats",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "For nonzero tensors of equal effective format, compatible finite image lattices reduce exact conversion to integral isomorphism. Within a fixed rational orbit the source genus fibre captures the local–global obstruction; a classical arithmetic orbit algorithm decides conversion, including prescribed finite nonzero catalysts and denominators. In an explicit strict example, 128 sitewise tuples yield 22 compatible tuples and 9 locally feasible images, with global source fibres of size 9 and 0.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-finite-image-lattices-decidability/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-finite-image-lattices-decidability/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-finite-image-lattices-decidability/"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "candidate-source-not-compiled",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "862207514445fb0fa4f3170dead5b85cd61aa7206eb4822270cda42303cea34e",
+          "english_source_zip": "91fb30e92c42dc860a7a50df86dc6ab18ba585d3e9d29ae7ea6afe2a531fad53"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Written mathematical review complete; formalization candidate source not yet compiled."
+      },
+      "repository_deposit_date": "2026-12-28"
+    },
     {
       "id": "arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds",
       "title": "Integral Classes of Quadratic Catalysts Attaining All Determinantal Bounds",
