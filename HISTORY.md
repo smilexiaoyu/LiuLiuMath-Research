@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.21 (2026-12-28 Hexagon submission status)
+
+- [ATG-P8](works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/README.md) was submitted to Hexagon at 16:53:05 UTC, with reserved version 2612.10521v1 under review. The original repository preprint, author PDFs and 18-file TeX source are unchanged. Formalization is in progress; no independent six-checker acceptance or external publication is claimed. The catalogue remains 28 research works, including 26 publicly released Hexagon preprints.
+
 ## Catalog v0.5.20 (2026-12-28 repository preprint deposit)
 
 - Added [Exact Catalyst Widths for Galois Groups C_p × C_{p^a}](works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/README.md): the author-approved English paper (11 pages), corresponding Chinese paper (10 pages), English TeX source and permanent repository citation page under CC BY 4.0. The mathematical manuscript is a repository preprint; formalization is in progress and independent six-checker acceptance is not claimed. No external preprint identifier is assigned. The catalogue contains 28 research works and the existing 26 Hexagon preprint records are unchanged.

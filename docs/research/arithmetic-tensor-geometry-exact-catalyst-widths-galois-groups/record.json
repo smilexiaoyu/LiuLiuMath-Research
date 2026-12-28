@@ -21,7 +21,7 @@
   "language": "en",
   "repository_deposit_date": "2026-12-28",
   "publisher": null,
-  "publisher_status": "no external preprint identifier assigned",
+  "publisher_status": "Hexagon deposit under review; no public external record yet",
   "doi": null,
   "formalization_status": "in-progress",
   "proof_state": "paper-only",
@@ -47,5 +47,15 @@
   "chinese_pdf_sha256": "23f6cc27ada2286ee9a6439d04ca78c73737e318f9baa626ac6638d90481f5fa",
   "pdf_bytes": 428954,
   "pdf_zh_bytes": 310373,
-  "provenance": "The authors used OpenAI ChatGPT Pro for mathematical development, independent AI-assisted proof review, exact computation and bilingual preparation. Codex/Astra was used separately for source adaptation and verification preparation. No completed Lean formalization or independent six-checker acceptance is claimed for this manuscript."
+  "provenance": "The authors used OpenAI ChatGPT Pro for mathematical development, independent AI-assisted proof review, exact computation and bilingual preparation. Codex/Astra was used separately for source adaptation and verification preparation. No completed Lean formalization or independent six-checker acceptance is claimed for this manuscript.",
+  "external_submission": {
+    "venue": "Hexagon",
+    "reserved_identifier": "2612.10521",
+    "reserved_version": "2612.10521v1",
+    "reserved_version_url": "https://hexagonmath.org/2612.10521v1",
+    "status": "under_review",
+    "publicly_released": false,
+    "submitted_at_utc": "2026-12-28T16:53:05Z",
+    "source_tree_sha256": "2d1f17b65347c50bfda4f0428adb3694643aa2b4f768d5739bef7aa75b3958b2"
+  }
 }

@@ -3,7 +3,7 @@
 **Authors:** Chunqing Liu, Chuyu Liu
 
 **Series:** Arithmetic Tensor Geometry (ATG-P8)  
-**Status:** Repository preprint (paper-only deposit). Formalization is in progress. No Hexagon identifier, peer-review status, or complete machine verification is claimed.
+**Status:** Repository preprint (paper-only deposit). Formalization is in progress. Submitted to Hexagon on 2026-12-28 (UTC); reserved version 2612.10521v1, under review and not yet public. No peer-review status or complete machine verification is claimed.
 
 ## Main result
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.20",
+  "catalog_version": "0.5.21",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups",
@@ -33,10 +33,20 @@
         }
       },
       "evidence_label": {
-        "en": "Author repository preprint; formalization in progress; no independent six-checker acceptance claim",
-        "zh": "作者自有库预印本；形式化进行中，未声称独立六核验收"
+        "en": "Author repository preprint; Hexagon 2612.10521v1 reserved and under review; formalization in progress; no independent six-checker acceptance claim",
+        "zh": "作者自有库预印本；Hexagon 2612.10521v1 保留号，审核中；形式化进行中，未声称独立六核验收"
       },
-      "repository_deposit_date": "2026-12-28"
+      "repository_deposit_date": "2026-12-28",
+      "external_submission": {
+        "venue": "Hexagon",
+        "reserved_identifier": "2612.10521",
+        "reserved_version": "2612.10521v1",
+        "reserved_version_url": "https://hexagonmath.org/2612.10521v1",
+        "status": "under_review",
+        "publicly_released": false,
+        "submitted_at_utc": "2026-12-28T16:53:05Z",
+        "source_tree_sha256": "2d1f17b65347c50bfda4f0428adb3694643aa2b4f768d5739bef7aa75b3958b2"
+      }
     },
     {
       "id": "synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch",
