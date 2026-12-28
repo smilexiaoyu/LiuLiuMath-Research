@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.29",
+  "catalog_version": "0.5.30",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds",
@@ -118,29 +118,34 @@
       ],
       "claim": "Under the stated splitting-denominator, concentrated-valuation and positive-deficit hypotheses for odd prime p and a ≥ 1, the exact catalyst width is p^a(p²−p+1). Equality forces a cyclic complement; the explicit degree-nine example has minimum width 21.",
       "claim_zh": "在论文所列分裂分母、集中赋值及正缺口条件下，对奇素数 p 与 a≥1，群 C_p×C_{p^a} 的精确催化宽度为 p^a(p²−p+1)。取等迫使稳定子具有循环补子群；给定九次域实例的最小宽度为21。",
-      "proof_state": "paper-only",
+      "proof_state": "lean-formalized",
       "upstream_state": "in-catalog",
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/manuscript.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/paper/source.zip",
         "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/",
         "hexagon": "https://hexagonmath.org/2612.10521v1",
-        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10521/"
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10521/",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/verification/README.md",
+        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/verification/lean-source.zip"
       },
       "release_materials": {
         "english_pdf": true,
         "chinese_pdf": false,
         "english_tex_zip": true,
-        "formalization_status": "in-progress",
+        "formalization_status": "accepted-with-two-signed-exact-semantic-supplements",
         "frozen": true,
         "sha256": {
           "english_pdf": "0c65c50a81c0077fde76465fbd024bfdf327b370b7918b66a6a2fbbf985680a7",
-          "english_source_zip": "958574b1660b13bce66214e3ad85934d2cb789ccc7205ea9efd9a940ca142b4d"
+          "english_source_zip": "958574b1660b13bce66214e3ad85934d2cb789ccc7205ea9efd9a940ca142b4d",
+          "lean_source_zip": "324352336b0dd7d0a6691c3343ec52298f13a8bf6250011c267cc7b195a4c4a6"
         },
-        "english_only_public_source": true
+        "english_only_public_source": true,
+        "lean": "4.37.0",
+        "lean_source_zip": true
       },
       "evidence_label": {
-        "en": "Hexagon preprint 2612.10521v1; Lean 4.37.0 formalization and independent verification are in progress.",
+        "en": "Lean 4.37.0: 205 modules, 934 audited roots; six same-export positive checks, four guarded positive/negative passes and two signed exact-pair semantic rejection supplements.",
         "zh": "Hexagon 预印本 2612.10521v1；Lean 4.37.0 形式化及独立验收进行中。"
       },
       "repository_deposit_date": "2026-12-28",
@@ -157,7 +162,16 @@
         "official_identifier": "2612.10521",
         "official_version": "2612.10521v1"
       },
-      "hexagon_preprint": "2612.10521v1"
+      "hexagon_preprint": "2612.10521v1",
+      "verification_summary": {
+        "modules": 205,
+        "audit_roots": 934,
+        "positive_routes": 6,
+        "guarded_pass": 4,
+        "semantic_supplements": 2,
+        "original_fail_preserved": true,
+        "export_sha256": "96692625f96aef48ba4a13d17e89c078ebe624fe875d5f38deb2cb81c4fae775"
+      }
     },
     {
       "id": "synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch",

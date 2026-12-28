@@ -21,9 +21,9 @@
   "publisher": "Hexagon",
   "publisher_status": "published",
   "doi": null,
-  "formalization_status": "in-progress",
-  "proof_state": "paper-only",
-  "independent_six_checker_acceptance": "not completed",
+  "formalization_status": "accepted-with-two-signed-exact-semantic-supplements",
+  "proof_state": "lean-formalized",
+  "independent_six_checker_acceptance": "six routes: four guarded passes plus two signed exact-pair semantic rejection supplements",
   "abstract": "We determine the minimum auxiliary dimension for exact integer tensor conversions attached to a Galois extension with group C_p × C_{p^a}, where p is an odd prime and a ≥ 1. The site maps have a prescribed common denominator, and the auxiliary tensor is returned entry by entry. Under splitting-denominator, concentrated-valuation and positive-deficit hypotheses, the minimum width is p^a(p²−p+1). The same lower bound holds separately for each auxiliary flattening rank, for every finite nonzero integer catalyst. A construction using p−1 free orbits and one orbit with stabilizer of order p attains all three bounds. At equality, a p-step heavy circuit forces that stabilizer to have a cyclic complement; the rational common center is E^{×(p−1)} × E^J, with E^J/ℚ cyclic of degree p^a. We also give a general construction from a regular product of two cyclic groups. For the compositum of the cyclic cubic fields defined by x³+x²−2x−1 and x³−3x+1, an explicit task has minimum width μ(63·307^8)=21.",
   "keywords": [
     "Arithmetic Tensor Geometry",
@@ -43,7 +43,7 @@
   "source_zip_sha256": "958574b1660b13bce66214e3ad85934d2cb789ccc7205ea9efd9a940ca142b4d",
   "author_pdf_sha256": "0c65c50a81c0077fde76465fbd024bfdf327b370b7918b66a6a2fbbf985680a7",
   "pdf_bytes": 428954,
-  "provenance": "The authors used OpenAI ChatGPT Pro for mathematical development, independent AI-assisted proof review, exact computation and bilingual preparation. Codex/Astra was used separately for source adaptation and verification preparation. No completed Lean formalization or independent six-checker acceptance is claimed for this manuscript.",
+  "provenance": "The authors used OpenAI ChatGPT Pro for mathematical development, independent AI-assisted proof review, exact computation and bilingual preparation. Codex/Astra was used separately for source adaptation and verification preparation. The subsequent Lean 4.37.0 formalization release verifies 205 modules and 934 audited roots, with six positive checks on one export, four guarded positive/negative passes and two signed exact-pair semantic rejection supplements.",
   "external_submission": {
     "venue": "Hexagon",
     "reserved_identifier": "2612.10521",
@@ -68,5 +68,17 @@
   "publisher_exact_source_files": 18,
   "public_manuscript_language": "en",
   "english_only_public_source": true,
-  "author_source_note": "The current author TeX archive is English-only and reproduces the unchanged 11-page English manuscript. The independently recorded publisher v1 archive hash identifies the historical publisher source, not the current English-only author archive."
+  "author_source_note": "The current author TeX archive is English-only and reproduces the unchanged 11-page English manuscript. The independently recorded publisher v1 archive hash identifies the historical publisher source, not the current English-only author archive.",
+  "verification_url": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/verification/README.md",
+  "lean_source_url": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/verification/lean-source.zip",
+  "lean_source_sha256": "324352336b0dd7d0a6691c3343ec52298f13a8bf6250011c267cc7b195a4c4a6",
+  "verification_summary": {
+    "modules": 205,
+    "audit_roots": 934,
+    "positive_routes": 6,
+    "guarded_pass": 4,
+    "semantic_supplements": 2,
+    "original_fail_preserved": true,
+    "export_sha256": "96692625f96aef48ba4a13d17e89c078ebe624fe875d5f38deb2cb81c4fae775"
+  }
 }

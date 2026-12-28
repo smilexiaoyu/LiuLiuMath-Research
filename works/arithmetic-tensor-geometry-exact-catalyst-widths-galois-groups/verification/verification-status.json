@@ -1,0 +1,514 @@
+{
+  "schema": "p8-public-verification-v1",
+  "paper": "https://hexagonmath.org/2612.10521v1",
+  "authors": [
+    "Chunqing Liu",
+    "Chuyu Liu"
+  ],
+  "accepted_at_utc": "2026-12-28T21:30:21.012690+00:00",
+  "state": "ACTUAL_SIX_ROUTE_ACCEPTANCE_WITH_TWO_SIGNED_EXACT_PAIR_SUPPLEMENTS",
+  "actual_build": {
+    "modules": 205,
+    "compiled_current": 179,
+    "verified_legacy_reused": 26,
+    "source_archive_sha256": "324352336b0dd7d0a6691c3343ec52298f13a8bf6250011c267cc7b195a4c4a6",
+    "original_build_lock_sha256": "3937821f5a3689728f48e8d70d32a2bc6b77c535a40f2f43407dac0d1b737e4c",
+    "native_audit_source_sha256": "3eca321d26c7cf69979fb71146ca155e0b947603ecd6c0377c728ca7a9858f17"
+  },
+  "native_audit": {
+    "roots": 934,
+    "named": 903,
+    "compiled_anonymous_instances": 31,
+    "root_order_sha256": "84392611089e888a77fe18b44dd2c2cfbf856b147a34a0c597203993ad5c3007",
+    "audit_report_sha256": "67494dac046b9a9b20de1cada6d1d2755b8d4c9d7c86161ca7e29efae72ad3fc",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ordinary_negative_controls": [
+      {
+        "name": "BadWidth",
+        "source_sha256": "d42983728997f9ef64714ddb5888ed5b294a06b835e4e422cef4598c7786e628",
+        "actual_exit": 1,
+        "stdout_sha256": "79e8b2e3441c3068eaa044c57026b8af8d8355ed11fef87600ce995ca3ff2412",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "BadPositive",
+        "source_sha256": "a976b1374ce3c37334e7edb8bab8a28d6662b2f9a0a976f3cff9cda4379b44d0",
+        "actual_exit": 1,
+        "stdout_sha256": "048ac7d26cfbcaac3331ef864512f592a9c1af1b61bbfa1739aee541307c17e8",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "BadRank",
+        "source_sha256": "e05571e552c1b7b9690fdd03dc3d31e61abf3c8884276657a0aaeefda0808463",
+        "actual_exit": 1,
+        "stdout_sha256": "a3cf40511a30a292f9a4af15a1f55e56371f3cc11f2eced8b62216d3bbff6030",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "export": {
+    "positive_sha256": "96692625f96aef48ba4a13d17e89c078ebe624fe875d5f38deb2cb81c4fae775",
+    "negative_sha256": "2cba95ace9004f9507202ec3a07a0a73f540d7942e4b042718b8e759b3ba3888",
+    "bytes": 389117116,
+    "lines": 7326951,
+    "declarations": 45724,
+    "extra_declarations": 0,
+    "format": {
+      "exporter": {
+        "name": "lean4export",
+        "version": "3.1.0"
+      },
+      "format": {
+        "version": "3.1.0"
+      },
+      "lean": {
+        "githash": "8ace68f13a4e75a6379035dc8cb6366221ca8c1d",
+        "version": "4.37.0"
+      }
+    },
+    "root_order_sha256": "84392611089e888a77fe18b44dd2c2cfbf856b147a34a0c597203993ad5c3007",
+    "one_changed_theorem": "ATG.P8.Nine.prime_307",
+    "changed_line": 7000408,
+    "original_proof_index": 6666110,
+    "proposition_type_index": 6666100,
+    "full_export_not_republished": true
+  },
+  "acceptance": {
+    "six_positive_exit_zero": 6,
+    "guarded_pass": 4,
+    "exact_signed_semantic_rejections": 2,
+    "original_outer_FAIL_retained": true,
+    "checker_reruns_for_supplements": 0,
+    "owner_signature_verified": true,
+    "private_raw_supplement_sha256": "7be3950b3e80cce97997e4a904bebdaf340291dad4b5052ca2afe5ff4c516110",
+    "private_signature_sha256": "5a7b1c3ed40950782b67eace1c132ff529226915fec39bdb197cff6e9286dc76",
+    "private_independent_rollup_sha256": "2f1b19c900fe2db6157493155881fdf77359c862766bedde085d69a44e299cf2",
+    "independent_verifier_sha256": "424d7dd90647a5f8fa99a378ed93fc283714cb786ffbb034d3e9dee7e1214987",
+    "independent_verifier_actual_exit": 0,
+    "shared_implementations": [
+      "leanchecker",
+      "leanchecker-paranoid"
+    ],
+    "official_bundle": {
+      "bytes": 690178498,
+      "local_archive_stream_and_binary_independently_verified": true,
+      "sha": "c2873ef9f2c3432ce57ae33a5a177cc5bb3a1e7d566c154ba3af5b85f0c68676",
+      "url": "https://github.com/leanprover/lean4/releases/download/v4.37.0/lean-4.37.0-darwin_aarch64.tar.zst"
+    },
+    "routes": {
+      "con-leche": {
+        "guarded_terminal_state": "PASS",
+        "guarded_outer_child_exit": 0,
+        "guarded_peak_rss_kib": 2489696,
+        "guarded_elapsed_seconds": 736.282665014267,
+        "actual_calls": {
+          "positive": {
+            "actual_exit": 0,
+            "classification": "POSITIVE_EXIT0",
+            "input_sha": "96692625f96aef48ba4a13d17e89c078ebe624fe875d5f38deb2cb81c4fae775",
+            "input_after_sha": "96692625f96aef48ba4a13d17e89c078ebe624fe875d5f38deb2cb81c4fae775",
+            "tool_sha": "dc922ec3445aa87a3938adff9c4fa5c0c5bca06bc8efa3f18946a36d295f9545",
+            "elapsed_seconds": 373.50979629200003,
+            "stdout_sha": "36425c568c06b3e1698a23577b799a690312db1b761f71e7f7856355785217f5",
+            "stderr_sha": "2b5dfb0c00d0b75da0e1a698351f556697466a2fd07420d4545499e4609a3ad9",
+            "raw_exit_sha": "b1cf3257f4fd5a2d03f87670275375a0e3af3931e7d3200aa5a67fe75f27b30f",
+            "config_sha": null,
+            "command_shape": [
+              "con-leche",
+              "--verified",
+              "--jobs=1",
+              "proof.ndjson"
+            ]
+          },
+          "negative": {
+            "actual_exit": 1,
+            "classification": "CONFIRMED_TYPE_REJECTION",
+            "input_sha": "2cba95ace9004f9507202ec3a07a0a73f540d7942e4b042718b8e759b3ba3888",
+            "input_after_sha": "2cba95ace9004f9507202ec3a07a0a73f540d7942e4b042718b8e759b3ba3888",
+            "tool_sha": "dc922ec3445aa87a3938adff9c4fa5c0c5bca06bc8efa3f18946a36d295f9545",
+            "elapsed_seconds": 359.235383084,
+            "stdout_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stderr_sha": "2a5344590cc8a3192997aec1f1e37cf1b8efa664d8582d2d909f95e7dc6d47bc",
+            "raw_exit_sha": "2672b44491b06737eb4fc6aca44e985cc28b8543b3527fa39f0308c7dc2368b1",
+            "config_sha": null,
+            "command_shape": [
+              "con-leche",
+              "--verified",
+              "--jobs=1",
+              "negative.ndjson"
+            ]
+          }
+        },
+        "private_original_receipt_hashes": {
+          "CHILD-EXIT.json": "e5fd18b5fcb58102cc7a1763cbbe4d815392bff93a827cdfe056138acec3df87",
+          "GUARD-EXIT.json": "7f0d762c064f4e08d5323aca79923393fdb644c142288844bf4be816fd6f9792",
+          "SUPERVISOR-START.json": "c6989d96ff5a1409a388152e9c3bfbb0ce4b0b31f398b69240cb36730d77ffa4",
+          "acceptance-stage/negative.checker-call.json": "e3dcbfaf830d88623ff815813a1d0bf003a641776135069ea1cf8ceab9b99135",
+          "acceptance-stage/negative.checker-exit-raw.json": "2672b44491b06737eb4fc6aca44e985cc28b8543b3527fa39f0308c7dc2368b1",
+          "acceptance-stage/negative.checker-launch.json": "582b30d630f9bdb0c4469e27a4fcf8f271eb12f4bd2c75ed13d8db1fcbf554cb",
+          "acceptance-stage/negative.checker-start.json": "678c1f42b9e26a49c1d1da730d515c32fdd8b202a20a258eb5cff81886e16190",
+          "acceptance-stage/negative.stderr": "2a5344590cc8a3192997aec1f1e37cf1b8efa664d8582d2d909f95e7dc6d47bc",
+          "acceptance-stage/negative.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "acceptance-stage/positive.checker-call.json": "20b552f98e699c40228303d6403dee5dc28732213afd0bac3c0294343e2a2b75",
+          "acceptance-stage/positive.checker-exit-raw.json": "b1cf3257f4fd5a2d03f87670275375a0e3af3931e7d3200aa5a67fe75f27b30f",
+          "acceptance-stage/positive.checker-launch.json": "a142b89423bb586b1dad7eb9cbee37cc9685184ec00796c1f442e640f7201ad2",
+          "acceptance-stage/positive.checker-start.json": "0cb59f692fb3036aae9a734e6e097483ba53b38de66b760939117704f1657ac0",
+          "acceptance-stage/positive.stderr": "2b5dfb0c00d0b75da0e1a698351f556697466a2fd07420d4545499e4609a3ad9",
+          "acceptance-stage/positive.stdout": "36425c568c06b3e1698a23577b799a690312db1b761f71e7f7856355785217f5",
+          "actual-guard.log": "9bf1514d8dffa8c7890efc097db3c9c9e81ddf004b2a31eb62b586fd8276c0d5",
+          "child.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "guard.log": "0363ae045bc7a35f0ee2de1e11fcd404e07596c3773d0dcaa41dd55203326943",
+          "payload.json": "ae9575c0d8f272ed34887498f42a4fd8e263ad80f3843961f0469ae0a1f75eb0",
+          "terminal.json": "0cc1c1ecf8eb3cb622c61bb2c302445aece1054238b923e610e4faef2e953d64"
+        },
+        "final_acceptance": "guarded_positive_and_negative_PASS"
+      },
+      "con-ron": {
+        "guarded_terminal_state": "PASS",
+        "guarded_outer_child_exit": 0,
+        "guarded_peak_rss_kib": 1600000,
+        "guarded_elapsed_seconds": 344.27291798591614,
+        "actual_calls": {
+          "positive": {
+            "actual_exit": 0,
+            "classification": "POSITIVE_EXIT0",
+            "input_sha": "96692625f96aef48ba4a13d17e89c078ebe624fe875d5f38deb2cb81c4fae775",
+            "input_after_sha": "96692625f96aef48ba4a13d17e89c078ebe624fe875d5f38deb2cb81c4fae775",
+            "tool_sha": "210e17bd801f65067f237599b01b3bdd2b90db89fd0bc8f2ba3b811d623f539f",
+            "elapsed_seconds": 181.17374979200002,
+            "stdout_sha": "9c78edd51013db19f8bbcd49f9a9930b62637d5e6f79fba74940b5be609012a2",
+            "stderr_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "raw_exit_sha": "06ab5ae82e1e83a0d5130f2fa52d052717c28ca0848401ba8730c63947006557",
+            "config_sha": null,
+            "command_shape": [
+              "con-ron",
+              "--verified",
+              "--jobs=1",
+              "proof.ndjson"
+            ]
+          },
+          "negative": {
+            "actual_exit": 1,
+            "classification": "CONFIRMED_TYPE_REJECTION",
+            "input_sha": "2cba95ace9004f9507202ec3a07a0a73f540d7942e4b042718b8e759b3ba3888",
+            "input_after_sha": "2cba95ace9004f9507202ec3a07a0a73f540d7942e4b042718b8e759b3ba3888",
+            "tool_sha": "210e17bd801f65067f237599b01b3bdd2b90db89fd0bc8f2ba3b811d623f539f",
+            "elapsed_seconds": 159.928870708,
+            "stdout_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stderr_sha": "473c16dfc99718640d71cd52c2bed0e17f41b332ec0abeab1466c463908add8d",
+            "raw_exit_sha": "0dec1a8676738c989d63dedd243824fe62f8fe7a67073f49156f6f345e16adbf",
+            "config_sha": null,
+            "command_shape": [
+              "con-ron",
+              "--verified",
+              "--jobs=1",
+              "negative.ndjson"
+            ]
+          }
+        },
+        "private_original_receipt_hashes": {
+          "CHILD-EXIT.json": "7a74b879bd45732fbe95fb95f972195de8eee41a49551a34efbd7c203d8c9850",
+          "GUARD-EXIT.json": "eae9da1aaf3cdea7d5cc04ceb499f818612c7578d75c99ed45635e5e31e65641",
+          "SUPERVISOR-START.json": "cba04e952c0038c566bf8a4e938d95ca463e986f48b552e28bc8b01517a51806",
+          "acceptance-stage/negative.checker-call.json": "378c457622231ebf9f10122d379b876141a1bb90ad227ea08029ab707f214f48",
+          "acceptance-stage/negative.checker-exit-raw.json": "0dec1a8676738c989d63dedd243824fe62f8fe7a67073f49156f6f345e16adbf",
+          "acceptance-stage/negative.checker-launch.json": "adf8a041ab6153aff34d1e70a046be96ccfb75e724867deb26ca3cd718edc172",
+          "acceptance-stage/negative.checker-start.json": "10cf326cbabcae832c8b69a25a2190fa25e82f3e57022315ac6f2ca2edde0bf7",
+          "acceptance-stage/negative.stderr": "473c16dfc99718640d71cd52c2bed0e17f41b332ec0abeab1466c463908add8d",
+          "acceptance-stage/negative.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "acceptance-stage/positive.checker-call.json": "9021f151f52bb956337883db98f63040ba21c50cf08c15adfedfcc054555adda",
+          "acceptance-stage/positive.checker-exit-raw.json": "06ab5ae82e1e83a0d5130f2fa52d052717c28ca0848401ba8730c63947006557",
+          "acceptance-stage/positive.checker-launch.json": "e763714b432dfc3c8457dbe6e2e5e3b3e1f394f380f9f8cec48d47db4034cc61",
+          "acceptance-stage/positive.checker-start.json": "6c29e589e286617176f2409ec8095357fceef2d2737637c4857e4cef2d7d95dc",
+          "acceptance-stage/positive.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "acceptance-stage/positive.stdout": "9c78edd51013db19f8bbcd49f9a9930b62637d5e6f79fba74940b5be609012a2",
+          "actual-guard.log": "9bf1514d8dffa8c7890efc097db3c9c9e81ddf004b2a31eb62b586fd8276c0d5",
+          "child.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "guard.log": "0363ae045bc7a35f0ee2de1e11fcd404e07596c3773d0dcaa41dd55203326943",
+          "payload.json": "26a418c37dfddd69d1bd61181895fc3eb9640a429f76b22d2bdec171ec813cb1",
+          "terminal.json": "2334baf262e27858030a2299215555946765cd5be46fe7b7ba8037d33310d08f"
+        },
+        "final_acceptance": "guarded_positive_and_negative_PASS"
+      },
+      "lean4lean": {
+        "guarded_terminal_state": "FAIL",
+        "guarded_outer_child_exit": 2,
+        "guarded_peak_rss_kib": 2941632,
+        "guarded_elapsed_seconds": 971.2827258110046,
+        "actual_calls": {
+          "positive": {
+            "actual_exit": 0,
+            "classification": "POSITIVE_EXIT0",
+            "input_sha": "96692625f96aef48ba4a13d17e89c078ebe624fe875d5f38deb2cb81c4fae775",
+            "input_after_sha": "96692625f96aef48ba4a13d17e89c078ebe624fe875d5f38deb2cb81c4fae775",
+            "tool_sha": "5d9522abac7f701e7b5324c96b0be5b0091d5d557b558d2a023d950688eccdea",
+            "elapsed_seconds": 659.33173425,
+            "stdout_sha": "644da6e5de261297924be6e355a8762297f96b74991c95398b66457cb4c24831",
+            "stderr_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "raw_exit_sha": "56e8cbb3bbc42bdc9024e95300eb3609c81e409901e3c63030c578d0a38cee9f",
+            "config_sha": null,
+            "command_shape": [
+              "lean4lean",
+              "--import",
+              "proof.ndjson"
+            ]
+          },
+          "negative": {
+            "actual_exit": -6,
+            "classification": "SIGNAL",
+            "input_sha": "2cba95ace9004f9507202ec3a07a0a73f540d7942e4b042718b8e759b3ba3888",
+            "input_after_sha": "2cba95ace9004f9507202ec3a07a0a73f540d7942e4b042718b8e759b3ba3888",
+            "tool_sha": "5d9522abac7f701e7b5324c96b0be5b0091d5d557b558d2a023d950688eccdea",
+            "elapsed_seconds": 308.74264633300004,
+            "stdout_sha": "d051103c64bac1fe50dc67fb7c6faa04f76a12863833535a1d3ccbe682697b43",
+            "stderr_sha": "45ba2268176734811937a8b84ab4753ee76a5877e38bbe9b7ecbaeb02348245b",
+            "raw_exit_sha": "d35b6708e1db77831fff5aa25e43b798b5cb9111fc24ec1d9bebd2b1c6d0ccd0",
+            "config_sha": null,
+            "command_shape": [
+              "lean4lean",
+              "--import",
+              "negative.ndjson"
+            ]
+          }
+        },
+        "private_original_receipt_hashes": {
+          "CHILD-EXIT.json": "6332019da9a49aba00277b220e70e0e3ac18820c0a70a88661ba9957712b2f17",
+          "GUARD-EXIT.json": "1315545fee02f5a0769cddbf97bd17c1365399520403476449a5875b71449205",
+          "SUPERVISOR-START.json": "aac106991458754679fae01f459b6ddf013e1b6eac3971333dd4cbd9d40f275a",
+          "acceptance-stage/negative.checker-call.json": "8a896b8e8850e15414ae500c5055e469c04dd2f4bbd37d2f57929e9f1328e3d4",
+          "acceptance-stage/negative.checker-exit-raw.json": "d35b6708e1db77831fff5aa25e43b798b5cb9111fc24ec1d9bebd2b1c6d0ccd0",
+          "acceptance-stage/negative.checker-launch.json": "207ac358a647d0e9da81073fb6326833756645cbd15f7175674d879a55b6109c",
+          "acceptance-stage/negative.checker-start.json": "ca08d2f8ae67b69da372e5f057f5a22b9ca5605b51b5d529b31536a9be8d654e",
+          "acceptance-stage/negative.stderr": "45ba2268176734811937a8b84ab4753ee76a5877e38bbe9b7ecbaeb02348245b",
+          "acceptance-stage/negative.stdout": "d051103c64bac1fe50dc67fb7c6faa04f76a12863833535a1d3ccbe682697b43",
+          "acceptance-stage/positive.checker-call.json": "1e16df7b0d0ea268291911fec184a717d7711f20872deb2d74e40962739e634b",
+          "acceptance-stage/positive.checker-exit-raw.json": "56e8cbb3bbc42bdc9024e95300eb3609c81e409901e3c63030c578d0a38cee9f",
+          "acceptance-stage/positive.checker-launch.json": "9eb193491adbd04daacc230605ff296a50aba234011f28663b47bcb3a8cbe2f3",
+          "acceptance-stage/positive.checker-start.json": "d9079e56399e6518b90f9cee74ed771c15bd7e6ca6e8d412e9a2a93f6d6bc307",
+          "acceptance-stage/positive.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "acceptance-stage/positive.stdout": "644da6e5de261297924be6e355a8762297f96b74991c95398b66457cb4c24831",
+          "actual-guard.log": "5d1f5b6cf2a36ba23e9119177952fab8257819d94e98e82fc62ee7c699021f18",
+          "child.log": "12111aaa887c5c4ddc70c60da73e35ed58782c263788395c1ff2921523bd0a75",
+          "guard.log": "0363ae045bc7a35f0ee2de1e11fcd404e07596c3773d0dcaa41dd55203326943",
+          "payload.json": "884111d554ba4b9de31d5f11bdf4fcb9f640d054b3819093d750104ae9d12e83",
+          "terminal.json": "3dec68ed4d323b7451ac69d9a82812aa25479fa5d051498e59e962ac348fba3e"
+        },
+        "final_acceptance": "exact_pair_semantic_supplement_accepted",
+        "source_provenance": {
+          "binary_sha": "5d9522abac7f701e7b5324c96b0be5b0091d5d557b558d2a023d950688eccdea",
+          "commit": "456abe5015fc8f54ea595561fc39523d7733c93f",
+          "environment": "https://github.com/Kha/lean4lean/blob/456abe5015fc8f54ea595561fc39523d7733c93f/Lean4Lean/Environment.lean",
+          "environment_blob": "bd885361a5a451e3ac5513aabe94c9b866f597d5",
+          "replay": "https://github.com/Kha/lean4lean/blob/456abe5015fc8f54ea595561fc39523d7733c93f/Lean4Lean/Replay.lean",
+          "replay_blob": "b54da436f3ca80c719b6b071163c841bcf33a10b",
+          "semantic": "addTheorem lines45–56 checks proof value type and throws declTypeMismatch on non-definitional equality. Replay.addDecl routes an actual kernel .error exception to throwKernelException. Exception.mapEnvM uniquely leaves declTypeMismatch environment unchanged despite mkEmptyEnvironment intended for diagnostic formatting. Exact actual stack enters throwKernelException then pretty printer fails accessing invalid environment extension; negative type rejection occurred before secondary formatting SIGABRT. Do not treat signal or arbitrary panic as mathematical rejection; do not disable LEAN_ABORT_ON_PANIC.",
+          "tag": "lean4-bundle-4.35"
+        },
+        "original_outer_FAIL_retained": true,
+        "independent_pair_specific_semantic_rejection": true
+      },
+      "leanchecker": {
+        "guarded_terminal_state": "PASS",
+        "guarded_outer_child_exit": 0,
+        "guarded_peak_rss_kib": 3031792,
+        "guarded_elapsed_seconds": 614.6986651420593,
+        "actual_calls": {
+          "positive": {
+            "actual_exit": 0,
+            "input_sha": "96692625f96aef48ba4a13d17e89c078ebe624fe875d5f38deb2cb81c4fae775",
+            "input_after_sha": "96692625f96aef48ba4a13d17e89c078ebe624fe875d5f38deb2cb81c4fae775",
+            "tool_sha": "126e8d474af2ce45618018dbdac36cfe1bbd6cb40727a816c48650ad547ccd00",
+            "elapsed_seconds": 417.835857833,
+            "stdout_sha": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead",
+            "stderr_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "config_sha": null,
+            "command_shape": [
+              "leanchecker",
+              "--from-export",
+              "proof.ndjson"
+            ]
+          },
+          "negative": {
+            "actual_exit": 1,
+            "input_sha": "2cba95ace9004f9507202ec3a07a0a73f540d7942e4b042718b8e759b3ba3888",
+            "input_after_sha": "2cba95ace9004f9507202ec3a07a0a73f540d7942e4b042718b8e759b3ba3888",
+            "tool_sha": "126e8d474af2ce45618018dbdac36cfe1bbd6cb40727a816c48650ad547ccd00",
+            "elapsed_seconds": 194.60471862500003,
+            "stdout_sha": "0bd8daa45e1e8b7c676345d2ec11ba008a76052aeaa89d7c5d344a8b351f7ddf",
+            "stderr_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "config_sha": null,
+            "command_shape": [
+              "leanchecker",
+              "--from-export",
+              "negative.ndjson"
+            ]
+          }
+        },
+        "private_original_receipt_hashes": {
+          "CHILD-EXIT.json": "2914e6b0af39d83efcbd044bad5f4324ba4fc8b031c622d484827f232804a48f",
+          "GUARD-EXIT.json": "d9badd9fb762a334990da81a6ed27c39909dc1be5850ce1274f5abf021affc99",
+          "SUPERVISOR-START.json": "e268c92f5e6b3cf8dfec4ff87286d058afe8c94ad3721f70f2f94857ae1da18e",
+          "acceptance-stage/negative.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "acceptance-stage/negative.stdout": "0bd8daa45e1e8b7c676345d2ec11ba008a76052aeaa89d7c5d344a8b351f7ddf",
+          "acceptance-stage/positive.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "acceptance-stage/positive.stdout": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead",
+          "actual-guard.log": "9bf1514d8dffa8c7890efc097db3c9c9e81ddf004b2a31eb62b586fd8276c0d5",
+          "child.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "guard.log": "0363ae045bc7a35f0ee2de1e11fcd404e07596c3773d0dcaa41dd55203326943",
+          "payload.json": "b4f4ea71dcb06ebcecd6fd3391e2f6db65338c76294a7b773710a69045e4ca07",
+          "terminal.json": "9c21cf5edface0d50f9b3856e29699817fe22f0c01e73ef6a53b4ffd63b41f84"
+        },
+        "final_acceptance": "guarded_positive_and_negative_PASS"
+      },
+      "leanchecker-paranoid": {
+        "guarded_terminal_state": "PASS",
+        "guarded_outer_child_exit": 0,
+        "guarded_peak_rss_kib": 3662640,
+        "guarded_elapsed_seconds": 777.3352372646332,
+        "actual_calls": {
+          "positive": {
+            "actual_exit": 0,
+            "classification": "POSITIVE_EXIT0",
+            "input_sha": "96692625f96aef48ba4a13d17e89c078ebe624fe875d5f38deb2cb81c4fae775",
+            "input_after_sha": "96692625f96aef48ba4a13d17e89c078ebe624fe875d5f38deb2cb81c4fae775",
+            "tool_sha": "8a2ea217a0cbc1dd1050802a458766dcc1eddf8db9706f39bb89b285a7f71396",
+            "elapsed_seconds": 528.191885084,
+            "stdout_sha": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead",
+            "stderr_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "raw_exit_sha": "abfc78dec8187da9edb49a939a0980d79dd15d9e29b3e24b4e0408bc2d3d62e0",
+            "config_sha": null,
+            "command_shape": [
+              "leanchecker-paranoid",
+              "--from-export",
+              "proof.ndjson"
+            ]
+          },
+          "negative": {
+            "actual_exit": 1,
+            "classification": "CONFIRMED_TYPE_REJECTION",
+            "input_sha": "2cba95ace9004f9507202ec3a07a0a73f540d7942e4b042718b8e759b3ba3888",
+            "input_after_sha": "2cba95ace9004f9507202ec3a07a0a73f540d7942e4b042718b8e759b3ba3888",
+            "tool_sha": "8a2ea217a0cbc1dd1050802a458766dcc1eddf8db9706f39bb89b285a7f71396",
+            "elapsed_seconds": 245.88403025000002,
+            "stdout_sha": "8fcf0681238e3392e383712cf6d334ef25cc7bb8233f8fbf417033f131986c2c",
+            "stderr_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "raw_exit_sha": "0dd7f224fc5e263274f1f3f33f3559bd16e8128e53725672011ee80a348297bc",
+            "config_sha": null,
+            "command_shape": [
+              "leanchecker-paranoid",
+              "--from-export",
+              "negative.ndjson"
+            ]
+          }
+        },
+        "private_original_receipt_hashes": {
+          "CHILD-EXIT.json": "0c1bae36ef801fd1b037c8009e0041e289920c5fa0db83ccd6c4c1e7074b89aa",
+          "GUARD-EXIT.json": "388acb49be39e314d6f13bb242524fa8e147c7c0cfd7dc1828e2d37d7d17ad72",
+          "SUPERVISOR-START.json": "49d9a84e628e099081db51446ae017b4a407076d0c21b99dbf1611eb9fbbc39e",
+          "acceptance-stage/negative.checker-call.json": "0f6b1f5b87b58ea02f31cec7e695c65c2062df522e09315e6a6ed0d55e427660",
+          "acceptance-stage/negative.checker-exit-raw.json": "0dd7f224fc5e263274f1f3f33f3559bd16e8128e53725672011ee80a348297bc",
+          "acceptance-stage/negative.checker-launch.json": "6e2e96a0c560417b4cdbf998c0ce498f8ed5be59d347cec696fa4e0189780aeb",
+          "acceptance-stage/negative.checker-start.json": "438022810eb56dcbd3403f80d2f0745d01133a96f3b6b09e8523caf92b660c25",
+          "acceptance-stage/negative.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "acceptance-stage/negative.stdout": "8fcf0681238e3392e383712cf6d334ef25cc7bb8233f8fbf417033f131986c2c",
+          "acceptance-stage/positive.checker-call.json": "61e9b7fe7c7eb1955cd7ba77c6dad661a2b8342542a84d42ccc96864d6076470",
+          "acceptance-stage/positive.checker-exit-raw.json": "abfc78dec8187da9edb49a939a0980d79dd15d9e29b3e24b4e0408bc2d3d62e0",
+          "acceptance-stage/positive.checker-launch.json": "10b199c8132891223ed906b1874adcdd58d9686b44abfb4b1727e8807940c4de",
+          "acceptance-stage/positive.checker-start.json": "6dc19ca947f51a3733d1bc1340f2b601ed467480aaacb9136292e8ad5950a871",
+          "acceptance-stage/positive.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "acceptance-stage/positive.stdout": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead",
+          "actual-guard.log": "9bf1514d8dffa8c7890efc097db3c9c9e81ddf004b2a31eb62b586fd8276c0d5",
+          "child.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "guard.log": "0363ae045bc7a35f0ee2de1e11fcd404e07596c3773d0dcaa41dd55203326943",
+          "payload.json": "03932002515c7705170513d702acc0c5cbead5f7e0ea8185cbb3928963318b3d",
+          "terminal.json": "85ef9c4035f67a39d57ffcaf11486026405a89ced8a5ce5a150f78cb42dee1dc"
+        },
+        "final_acceptance": "guarded_positive_and_negative_PASS"
+      },
+      "nanoda_bin": {
+        "guarded_terminal_state": "FAIL",
+        "guarded_outer_child_exit": 2,
+        "guarded_peak_rss_kib": 3653936,
+        "guarded_elapsed_seconds": 661.3996858596802,
+        "actual_calls": {
+          "positive": {
+            "actual_exit": 0,
+            "classification": "POSITIVE_EXIT0",
+            "input_sha": "96692625f96aef48ba4a13d17e89c078ebe624fe875d5f38deb2cb81c4fae775",
+            "input_after_sha": "96692625f96aef48ba4a13d17e89c078ebe624fe875d5f38deb2cb81c4fae775",
+            "tool_sha": "cd46b91a3273d56e0c65e447e672a97f3fd9568c117ff6606d5602f1f14eaf91",
+            "elapsed_seconds": 332.185535375,
+            "stdout_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stderr_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "raw_exit_sha": "fb8eda6b2eec6ee4cbfc18b42b2ac8bc9658d7fb5a99fc2f2910ed5fd0dc11d0",
+            "config_sha": "354e086a60fc0769c687c52fe36b870ad7a804eda62a0bdb6c748348a65d8900",
+            "command_shape": [
+              "nanoda_bin",
+              "positive.json"
+            ]
+          },
+          "negative": {
+            "actual_exit": 101,
+            "classification": "UNCLASSIFIED_NEGATIVE_FAILURE",
+            "input_sha": "2cba95ace9004f9507202ec3a07a0a73f540d7942e4b042718b8e759b3ba3888",
+            "input_after_sha": "2cba95ace9004f9507202ec3a07a0a73f540d7942e4b042718b8e759b3ba3888",
+            "tool_sha": "cd46b91a3273d56e0c65e447e672a97f3fd9568c117ff6606d5602f1f14eaf91",
+            "elapsed_seconds": 326.05703054199995,
+            "stdout_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stderr_sha": "20524b0a082eb9e973e3e33fb5ea554ee0ccd506e4f22414b33987899ae3a355",
+            "raw_exit_sha": "9c888893a3c17fa1d01fbc592360b0cde6484ff686c06ef6d2d49fcef38d1b9b",
+            "config_sha": "17d85d754caeb1b8dc98aa12a471182a919611234fdc39266b7106593df7360b",
+            "command_shape": [
+              "nanoda_bin",
+              "negative.json"
+            ]
+          }
+        },
+        "private_original_receipt_hashes": {
+          "CHILD-EXIT.json": "62eca059455463875ee51b1f6eb00ebfb0795ab091e5ac4b6563ea6ab24abea9",
+          "GUARD-EXIT.json": "33961801e1cd266ef42d038d1e6b2a180236f66b3d6a509275a429bece91578a",
+          "SUPERVISOR-START.json": "599fd3f79da724ed9c319f9c10818aadd56e4a072738cee032d2f435a79d8b54",
+          "acceptance-stage/negative.checker-call.json": "c225671bda720867ad86ea58e95adfd8e658814b0c47187079ea9a6d2f5cf5aa",
+          "acceptance-stage/negative.checker-exit-raw.json": "9c888893a3c17fa1d01fbc592360b0cde6484ff686c06ef6d2d49fcef38d1b9b",
+          "acceptance-stage/negative.checker-launch.json": "d9166a4e995c3b6f995598172c3dc96d118a69426220f0c24138c168cece5f1c",
+          "acceptance-stage/negative.checker-start.json": "a5905a94e2d5add2c093f5693e830aca3fdd15dd3e67258fead2abfbe94665a4",
+          "acceptance-stage/negative.json": "17d85d754caeb1b8dc98aa12a471182a919611234fdc39266b7106593df7360b",
+          "acceptance-stage/negative.stderr": "20524b0a082eb9e973e3e33fb5ea554ee0ccd506e4f22414b33987899ae3a355",
+          "acceptance-stage/negative.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "acceptance-stage/positive.checker-call.json": "9545a0753f01b3061367dccfe2cecc1cad451312a3c646e7f1966acd9b2d7f4c",
+          "acceptance-stage/positive.checker-exit-raw.json": "fb8eda6b2eec6ee4cbfc18b42b2ac8bc9658d7fb5a99fc2f2910ed5fd0dc11d0",
+          "acceptance-stage/positive.checker-launch.json": "05aa561095b9e53abb48daffefa97ff825d30cdaebe132540cda6a264610dd57",
+          "acceptance-stage/positive.checker-start.json": "1486c3988890ef3be0d7cb62779da1df746ce62ad194748a1f4dcb4223662f85",
+          "acceptance-stage/positive.json": "354e086a60fc0769c687c52fe36b870ad7a804eda62a0bdb6c748348a65d8900",
+          "acceptance-stage/positive.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "acceptance-stage/positive.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "actual-guard.log": "5d1f5b6cf2a36ba23e9119177952fab8257819d94e98e82fc62ee7c699021f18",
+          "child.log": "12111aaa887c5c4ddc70c60da73e35ed58782c263788395c1ff2921523bd0a75",
+          "guard.log": "0363ae045bc7a35f0ee2de1e11fcd404e07596c3773d0dcaa41dd55203326943",
+          "payload.json": "c2b14c963e5c5084b2e0a206e96342ca593cf5d86a8c977f2233e09693c565f7",
+          "terminal.json": "2078b585bd9552bbaa864a3d52385c090403f7891020d073c92998518b5f1c23"
+        },
+        "final_acceptance": "exact_pair_semantic_supplement_accepted",
+        "source_provenance": {
+          "binary_sha": "cd46b91a3273d56e0c65e447e672a97f3fd9568c117ff6606d5602f1f14eaf91",
+          "commit": "8de7e0c4ed3052745a7f8725164efd9e76d84c56",
+          "semantic": "Lines91–96 infer theorem proof and compare declared type via assert_def_eq; line985 asserts self.def_eq(u,v); lines144–189 single worker checks declarations and propagates worker panic. Exact actual positive accepted, one theorem proof→its proposition type, same parser/config; proof is ill-typed, precise type-equivalence assertion fails. No generic panic acceptance.",
+          "source": "https://github.com/ammkrn/nanoda_lib/blob/8de7e0c4ed3052745a7f8725164efd9e76d84c56/src/tc.rs",
+          "tc_rs_blob": "cb61bb4bee2a759e0cccf954cbab33f3757d9b0d",
+          "version": "0.4.31"
+        },
+        "original_outer_FAIL_retained": true,
+        "independent_pair_specific_semantic_rejection": true
+      }
+    }
+  },
+  "paper_map": {
+    "rows": 57,
+    "original_snapshot_sha256": "7b4069a12438449621d525057fb994234f9c7b95181723fc237ee750ad1acf80",
+    "note": "English projection of native audited paper mapping; historical kernel_status retained, separate final same-export acceptance added. Candidate literal display links are not promoted to separate theorem claims."
+  }
+}

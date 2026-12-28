@@ -3,7 +3,7 @@
 **Authors:** Chunqing Liu, Chuyu Liu
 
 **Series:** Arithmetic Tensor Geometry (ATG-P8)  
-**Status:** Repository preprint (paper-only deposit). Formalization is in progress. Published on Hexagon on 2026-12-28 (UTC): [2612.10521v1](https://hexagonmath.org/2612.10521v1). [Permanent published paper page](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10521/).
+**Status:** Published preprint; formal verification accepted by four guarded passes plus two signed exact-pair semantic rejection supplements. Published on Hexagon on 2026-12-28 (UTC): [2612.10521v1](https://hexagonmath.org/2612.10521v1). [Permanent published paper page](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10521/).
 
 ## Main result
 
@@ -21,7 +21,7 @@ The English-only author source archive was recompiled and reproduces the unchang
 
 ## Provenance and verification status
 
-The authors used OpenAI ChatGPT Pro for mathematical development, independent AI-assisted proof review, exact computation and bilingual preparation. Codex/Astra was used separately for source adaptation and verification preparation. No completed Lean formalization or independent six-checker acceptance is claimed for this manuscript.
+The authors used OpenAI ChatGPT Pro for mathematical development, independent AI-assisted proof review, exact computation and bilingual preparation. Codex/Astra was used separately for source adaptation and verification preparation. The subsequent Lean 4.37.0 formalization release verifies 205 modules and 934 audited roots, with six positive checks on one export, four guarded positive/negative passes and two signed exact-pair semantic rejection supplements.
 
 ## SHA-256
 
@@ -31,3 +31,10 @@ The authors used OpenAI ChatGPT Pro for mathematical development, independent AI
 | English TeX ZIP | `958574b1660b13bce66214e3ad85934d2cb789ccc7205ea9efd9a940ca142b4d` |
 
 [中文](README.zh-CN.md)
+
+## Formal verification
+
+Lean 4.37.0: 205 modules, 934 audited roots; six same-export positive checks, four guarded positive/negative passes and two signed exact-pair semantic rejection supplements.
+
+- [Verification report and reproducibility](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/verification/README.md)
+- [Frozen Lean source (ZIP)](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/verification/lean-source.zip)
