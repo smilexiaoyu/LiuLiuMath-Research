@@ -1,6 +1,6 @@
 # Integral Classes of Quadratic Catalysts Attaining All Determinantal Bounds
 
-**Chunqing Liu, Chuyu Liu.** ATG-P7. Submitted to Hexagon (under review). Author repository preprint (2026-12-28, UTC).
+**Chunqing Liu, Chuyu Liu.** ATG-P7. Published on Hexagon: [2612.10620v1](https://hexagonmath.org/2612.10620v1) (2026-12-28, UTC). [Permanent published paper page](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10620/). Author repository preprint (2026-12-28, UTC).
 
 - [Research page and citation](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/)
 - [English paper (19 pages)](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/manuscript.pdf)

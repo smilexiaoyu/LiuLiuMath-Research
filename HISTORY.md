@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.29 (2026-12-28 ATG-P7 Hexagon publication)
+
+- [ATG-P7](https://hexagonmath.org/2612.10620v1) was publicly released at 21:08:19.754 UTC; all 11 official TeX files exactly match the independently reviewed English-only author source. Added the permanent published paper page, publisher PDF and official citation. Lean 4.37.0 formalization remains in progress. 30 research works, 29 public Hexagon preprints.
+
 ## Catalog v0.5.28 (2026-12-28 ATG-P7 submission)
 
 - [ATG-P7](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/) was submitted to Hexagon using the independently checked English-only 11-file source, and is under review. The catalogue remains 30 research works, 28 public Hexagon preprints.

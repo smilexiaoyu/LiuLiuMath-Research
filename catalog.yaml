@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.28",
+  "catalog_version": "0.5.29",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds",
@@ -17,7 +17,9 @@
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/manuscript.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/paper/source.zip",
-        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/"
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/",
+        "hexagon": "https://hexagonmath.org/2612.10620v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10620/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -32,18 +34,26 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Author repository preprint; submitted to Hexagon, under review. Lean 4.37.0 formalization is in progress.",
-        "zh": "作者公开库预印本；已送Hexagon审核。Lean 4.37.0 形式化进行中。"
+        "en": "Hexagon preprint 2612.10620v1; Lean 4.37.0 formalization and independent verification are in progress.",
+        "zh": "Hexagon 预印本 2612.10620v1；Lean 4.37.0 形式化及独立验收进行中。"
       },
       "repository_deposit_date": "2026-12-28",
       "external_submission": {
         "venue": "Hexagon",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2026-12-28T20:51:52.898718+00:00",
-        "status_observed_at_utc": "2026-12-28T20:52:23.255534+00:00",
-        "english_source_zip_sha256": "9bfd8959de7fba9d2843b272d381cf03ae456bfced63d53e7707eaeb141831d3"
-      }
+        "status_observed_at_utc": "2026-12-28T21:15:32.944593+00:00",
+        "english_source_zip_sha256": "9bfd8959de7fba9d2843b272d381cf03ae456bfced63d53e7707eaeb141831d3",
+        "published_at_utc": "2026-12-28T21:08:19.754Z",
+        "official_identifier": "2612.10620",
+        "official_version": "2612.10620v1",
+        "reserved_identifier": "2612.10620",
+        "reserved_version": "2612.10620v1",
+        "reserved_version_url": "https://hexagonmath.org/2612.10620v1",
+        "source_tree_sha256": "7e1abba150b395052e0f7e41481b3400d17f642ab05e05b88a9b486dd307a842"
+      },
+      "hexagon_preprint": "2612.10620v1"
     },
     {
       "id": "arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications",

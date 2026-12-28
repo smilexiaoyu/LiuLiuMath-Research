@@ -1176,6 +1176,47 @@
         "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/"
       ],
       "scope_note": "Lean 4.37.0 formalization and independent verification are in progress."
+    },
+    {
+      "id": "hexagon:2612.10620v1",
+      "hexagon_id": "2612.10620",
+      "version": 1,
+      "slug": "arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds",
+      "citekey": "LiuLiu261210620",
+      "title": "Integral Classes of Quadratic Catalysts Attaining All Determinantal Bounds",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-28",
+      "published_at": "2026-12-28T21:08:19.754Z",
+      "abstract": "For a fixed quadratic conversion at a prescribed denominator, we classify the integral catalysts of minimum format that attain all determinantal lower bounds at the three sites. Under the splitting-denominator, coprimality, concentrated-valuation and positive-deficit hypotheses of the minimum-width theorem, every such tensor has a common quadratic multiplier order and is represented by a pair of invertible ideal classes. Exactness is equivalent to a factorization of an explicit fractional ideal into three integral invertible ideals with prescribed class squares. The proof permits arbitrary rational mixing of the original and auxiliary coordinates and constructs the three integer conversion matrices from every successful factorization. A conductor bound makes the classification finite. We exhibit a family with a unique exact class in genera of unbounded size and a Gaussian genus of 324 genuinely locally feasible classes with exactly four globally feasible classes. A nonnested-order example separates integral norm from integrality of the conversion ideal.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.10620v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.10620v1",
+      "pdf_sha256": "30cb9c4be8506e202b7182d0b7e5f1850ff4eb1a4f3a90afd8c7f10df9d49f2a",
+      "pdf_bytes": 325739,
+      "pdf_pages": 19,
+      "doi": null,
+      "catalog_claim": "Under the stated quadratic conversion, splitting-denominator, coprimality, concentrated-valuation and positive-deficit hypotheses, classifies minimum-format catalysts attaining all three determinantal bounds via a common multiplier order and exact ideal factorization. In one specified Gaussian genus of 324 locally feasible classes, exactly four are globally exact.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/"
+      ],
+      "scope_note": "Lean 4.37.0 formalization and independent verification are in progress."
     }
   ]
 }
