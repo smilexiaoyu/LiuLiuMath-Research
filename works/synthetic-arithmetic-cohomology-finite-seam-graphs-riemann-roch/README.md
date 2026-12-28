@@ -16,4 +16,9 @@ The files mirror the published English preprint and its source. The paper is lic
 
 ## Evidence and scope
 
-Published paper only. The Lean 4.37 migration and full independent six-checker verification remain in progress; no public formalization is linked. The formula uses the stated frame and spectral hypotheses. Hexagon dissemination is not independent human peer review.
+**Native Lean 4.34.1 formalization (release 068).** Native Lean 4.34.1 mathematical formalization is public: 1,509 audited roots, only the standard three axioms, and a complete default-kernel source-adapter replay with a successful strict negative control. Full independent six-checker acceptance is pending. The source archive includes 29 object-path-only relocations; the portable distribution has not been freshly recompiled. The Hexagon version 1 remains the original paper-only deposit. The theorem uses the stated finite-seam frame and spectral hypotheses; Hexagon dissemination is not independent human peer review.
+
+- [Pinned Lean source and verification](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/e655af8fe0ccf11937a7ac2d96134787861f5f76/works/synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch/verification/README.md) · [Source archive](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/e655af8fe0ccf11937a7ac2d96134787861f5f76/works/synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch/verification/lean-source-068.zip)
+- [Digest-bound validation](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/e655af8fe0ccf11937a7ac2d96134787861f5f76/works/synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch/verification/VALIDATION.json)
+- Source archive SHA-256: `104c01ef77937f4abec64d26b62751e8cc97cb6f5cf0451a99376e70449d9a74`
+- Lean source license: Apache-2.0.

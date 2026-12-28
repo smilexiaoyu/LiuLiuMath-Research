@@ -10,4 +10,11 @@
 - [公开英文 LaTeX 源包](paper/source.zip)
 - [官方预印本记录](https://hexagonmath.org/2612.09483v1)
 
-许可：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。本文仅发布论文。Lean 4.37 迁移及完整六核验证仍在进行；未发布形式化源码。公开预印本不等于独立人工同行评审。
+论文许可：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。Hexagon v1 仍是原论文发布版本。
+
+## 原生 Lean 4.34.1 形式化（独立公开源码）
+
+1,509 个证明根已通过公理审计，仅依赖三条标准公理。完整证明导出经原生默认内核重验通过，严格负控被正确拒绝；完整六路验收尚未结束。公开源码有 29 个承载器仅作对象路径迁移，公开版目录尚未重新编译。结论限于原论文有限接缝图框架与谱条件，不是任意拓扑的定理。公开预印本不等于独立人工同行评审。
+
+- [固定 Lean 源码及验收说明](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/e655af8fe0ccf11937a7ac2d96134787861f5f76/works/synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch/verification/README.md)
+- [源码包（Apache-2.0）](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/e655af8fe0ccf11937a7ac2d96134787861f5f76/works/synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch/verification/lean-source-068.zip) · [核验摘要](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/e655af8fe0ccf11937a7ac2d96134787861f5f76/works/synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch/verification/VALIDATION.json)
