@@ -6,7 +6,7 @@
     "Chunqing Liu",
     "Chuyu Liu"
   ],
-  "status": "repository-preprint",
+  "status": "under_review",
   "author_manuscript_status": "public",
   "author_revision": "R3 strict mathematical and editorial review; English-only TeX",
   "site_canonical_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/",
@@ -18,8 +18,8 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "language": "en",
   "repository_deposit_date": "2026-12-28",
-  "publisher": null,
-  "publisher_status": "not-submitted",
+  "publisher": "Hexagon",
+  "publisher_status": "under_review",
   "doi": null,
   "formalization_status": "in-progress",
   "proof_state": "paper-only",
@@ -45,5 +45,13 @@
   "author_pdf_sha256": "778cdd2a00de2d76e68f1171720a8d80ae9a60ff9167dc69fb5ba69fd0a00af2",
   "pdf_bytes": 309852,
   "provenance": "The authors directed the research and used OpenAI ChatGPT Pro and Codex to assist with mathematical development, proof review, exact finite computations and manuscript preparation. The manuscript combines human contributions and AI-generated text. Some parts of the mathematical contribution have been read and understood by a human. Partial Lean 4.37.0 formalization has been compiled; complete formalization and independent kernel checks remain in progress.",
-  "public_manuscript_language": "en"
+  "public_manuscript_language": "en",
+  "external_submission": {
+    "venue": "Hexagon",
+    "status": "under_review",
+    "publicly_released": false,
+    "submitted_at_utc": "2026-12-28T20:51:52.898718+00:00",
+    "status_observed_at_utc": "2026-12-28T20:52:23.255534+00:00",
+    "english_source_zip_sha256": "9bfd8959de7fba9d2843b272d381cf03ae456bfced63d53e7707eaeb141831d3"
+  }
 }

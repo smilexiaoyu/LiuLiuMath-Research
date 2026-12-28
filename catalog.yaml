@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.27",
+  "catalog_version": "0.5.28",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds",
@@ -32,10 +32,18 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Author repository preprint; Lean 4.37.0 formalization is in progress.",
-        "zh": "作者公开库预印本；Lean 4.37.0 形式化进行中。"
+        "en": "Author repository preprint; submitted to Hexagon, under review. Lean 4.37.0 formalization is in progress.",
+        "zh": "作者公开库预印本；已送Hexagon审核。Lean 4.37.0 形式化进行中。"
       },
-      "repository_deposit_date": "2026-12-28"
+      "repository_deposit_date": "2026-12-28",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "under_review",
+        "publicly_released": false,
+        "submitted_at_utc": "2026-12-28T20:51:52.898718+00:00",
+        "status_observed_at_utc": "2026-12-28T20:52:23.255534+00:00",
+        "english_source_zip_sha256": "9bfd8959de7fba9d2843b272d381cf03ae456bfced63d53e7707eaeb141831d3"
+      }
     },
     {
       "id": "arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications",

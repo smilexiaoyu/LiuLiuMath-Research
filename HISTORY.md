@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.28 (2026-12-28 ATG-P7 submission)
+
+- [ATG-P7](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/) was submitted to Hexagon using the independently checked English-only 11-file source, and is under review. The catalogue remains 30 research works, 28 public Hexagon preprints.
+
 ## Catalog v0.5.27 (2026-12-28 ATG-P7 English-only author preprint)
 
 - Added [ATG-P7](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/), the 19-page English author manuscript and independently rebuilt English-only TeX. The mathematical and editorial review is complete; Lean formalization remains in progress. 30 research works, 28 public Hexagon preprints.
