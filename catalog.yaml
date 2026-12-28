@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.18",
+  "catalog_version": "0.5.19",
   "works": [
     {
       "id": "synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch",
@@ -17,7 +17,7 @@
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/1199a4ca22dd66171ca509b921ea90b2b8801185/works/synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch/paper/main.pdf",
         "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/e655af8fe0ccf11937a7ac2d96134787861f5f76/works/synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch/verification/lean-source-068.zip",
-        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/e655af8fe0ccf11937a7ac2d96134787861f5f76/works/synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch/verification/README.md"
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch/verification/REPLAY-850.md"
       },
       "hexagon_preprint": "2612.09483v1"
     },

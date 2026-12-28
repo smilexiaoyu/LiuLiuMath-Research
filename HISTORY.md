@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.19 (2026-12-28 replay verification update)
+
+- [Riemann–Roch for Finite Seam Graphs in Synthetic Arithmetic Cohomology](https://hexagonmath.org/2612.09483v1): the default Lean kernel and independent Lean4Lean implementation each accepted the complete export (249,099 declarations, 1,509 roots) and correctly rejected the same strictly corrupted theorem. See the [replay evidence](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch/verification/REPLAY-850.md). Additional standalone executable acceptance remains incomplete and has been safely paused. The mathematical source release 068, pinned paper, citation metadata and public counts are unchanged.
+
 ## Catalog v0.5.18 (2026-12-28 author formalization release)
 
 - Separately publish the [native Lean 4.34.1 source and verification](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/e655af8fe0ccf11937a7ac2d96134787861f5f76/works/synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch/verification/README.md) for [Riemann–Roch for Finite Seam Graphs in Synthetic Arithmetic Cohomology](https://hexagonmath.org/2612.09483v1). The mathematical release 068 has 1,509 audited roots, and the full default-kernel source-adapter replay accepted all 249,099 declarations and correctly rejected the deliberately corrupted theorem. Full six-checker acceptance is pending. The public source layout records 29 path-only carrier relocations, not freshly recompiled. The original published article and citation data are unchanged; catalogue counts remain 26 public Hexagon preprints and 27 research works.

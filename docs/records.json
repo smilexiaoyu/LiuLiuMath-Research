@@ -1090,10 +1090,10 @@
       "evidence_links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/1199a4ca22dd66171ca509b921ea90b2b8801185/works/synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch/paper/main.pdf",
         "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/e655af8fe0ccf11937a7ac2d96134787861f5f76/works/synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch/verification/lean-source-068.zip",
-        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/e655af8fe0ccf11937a7ac2d96134787861f5f76/works/synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch/verification/README.md"
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch/verification/REPLAY-850.md"
       },
       "companion_links": [],
-      "scope_note": "Native Lean 4.34.1 mathematical formalization is public: 1,509 audited roots, only the standard three axioms, and a complete default-kernel source-adapter replay with a successful strict negative control. Full independent six-checker acceptance is pending. The source archive includes 29 object-path-only relocations; the portable distribution has not been freshly recompiled. The Hexagon version 1 remains the original paper-only deposit. The theorem uses the stated finite-seam frame and spectral hypotheses; Hexagon dissemination is not independent human peer review."
+      "scope_note": "Native Lean 4.34.1 mathematical formalization is public: 1,509 audited roots, only the standard three axioms, and two complete source-adapter replays (default Lean kernel and Lean4Lean), each accepting the full export and rejecting the strict semantic negative control. Additional standalone six-checker acceptance is not completed; verification is safely paused. The source archive includes 29 object-path-only relocations; the portable distribution has not been freshly recompiled. The Hexagon version 1 remains the original paper-only deposit. The theorem uses the stated finite-seam frame and spectral hypotheses; Hexagon dissemination is not independent human peer review."
     }
   ]
 }
