@@ -1,7 +1,43 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.19",
+  "catalog_version": "0.5.20",
   "works": [
+    {
+      "id": "arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups",
+      "title": "Exact Catalyst Widths for Galois Groups C_p × C_{p^a}",
+      "title_zh": "伽罗华群 C_p × C_{p^a} 的精确催化宽度",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Under the stated splitting-denominator, concentrated-valuation and positive-deficit hypotheses for odd prime p and a ≥ 1, the exact catalyst width is p^a(p²−p+1). Equality forces a cyclic complement; the explicit degree-nine example has minimum width 21.",
+      "claim_zh": "在论文所列分裂分母、集中赋值及正缺口条件下，对奇素数 p 与 a≥1，群 C_p×C_{p^a} 的精确催化宽度为 p^a(p²−p+1)。取等迫使稳定子具有循环补子群；给定九次域实例的最小宽度为21。",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/manuscript.pdf",
+        "chinese_document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/manuscript-zh.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": true,
+        "english_tex_zip": true,
+        "formalization_status": "in-progress",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "0c65c50a81c0077fde76465fbd024bfdf327b370b7918b66a6a2fbbf985680a7",
+          "chinese_pdf": "23f6cc27ada2286ee9a6439d04ca78c73737e318f9baa626ac6638d90481f5fa",
+          "english_source_zip": "787ba075c970059338308c5030eb5a2ca51a9cbf836eedef734fbdc8bd9fcf97"
+        }
+      },
+      "evidence_label": {
+        "en": "Author repository preprint; formalization in progress; no independent six-checker acceptance claim",
+        "zh": "作者自有库预印本；形式化进行中，未声称独立六核验收"
+      },
+      "repository_deposit_date": "2026-12-28"
+    },
     {
       "id": "synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch",
       "title": "Riemann–Roch for Finite Seam Graphs in Synthetic Arithmetic Cohomology",

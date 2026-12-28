@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.20 (2026-12-28 repository preprint deposit)
+
+- Added [Exact Catalyst Widths for Galois Groups C_p × C_{p^a}](works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/README.md): the author-approved English paper (11 pages), corresponding Chinese paper (10 pages), English TeX source and permanent repository citation page under CC BY 4.0. The mathematical manuscript is a repository preprint; formalization is in progress and independent six-checker acceptance is not claimed. No external preprint identifier is assigned. The catalogue contains 28 research works and the existing 26 Hexagon preprint records are unchanged.
+
 ## Catalog v0.5.19 (2026-12-28 replay verification update)
 
 - [Riemann–Roch for Finite Seam Graphs in Synthetic Arithmetic Cohomology](https://hexagonmath.org/2612.09483v1): the default Lean kernel and independent Lean4Lean implementation each accepted the complete export (249,099 declarations, 1,509 roots) and correctly rejected the same strictly corrupted theorem. See the [replay evidence](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/synthetic-arithmetic-cohomology-finite-seam-graphs-riemann-roch/verification/REPLAY-850.md). Additional standalone executable acceptance remains incomplete and has been safely paused. The mathematical source release 068, pinned paper, citation metadata and public counts are unchanged.
