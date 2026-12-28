@@ -17,8 +17,8 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "language": "en",
   "repository_deposit_date": "2026-12-28",
-  "publisher": null,
-  "publisher_status": "not-submitted",
+  "publisher": "Hexagon",
+  "publisher_status": "under_review",
   "doi": null,
   "formalization_status": "candidate-source-not-compiled",
   "proof_state": "paper-only",
@@ -30,5 +30,32 @@
   "pdf_sha256": "862207514445fb0fa4f3170dead5b85cd61aa7206eb4822270cda42303cea34e",
   "pdf_bytes": 361121,
   "provenance": "The authors directed the research and used OpenAI ChatGPT Pro and Codex to assist with mathematical development, critical proof review, exact finite computations and manuscript preparation. The manuscript combines human contributions and AI-generated text. Some parts of the mathematical contribution have been read and understood by a human. This is a reviewed mathematical manuscript; the candidate formalization source has not been compiled.",
-  "public_manuscript_language": "en"
+  "public_manuscript_language": "en",
+  "external_submission": {
+    "venue": "Hexagon",
+    "status": "under_review",
+    "publicly_released": false,
+    "submitted_at_utc": "2026-12-28T22:50:26.427602+00:00",
+    "status_observed_at_utc": "2026-12-28T22:52:03.440757+00:00",
+    "english_source_zip_sha256": "91fb30e92c42dc860a7a50df86dc6ab18ba585d3e9d29ae7ea6afe2a531fad53"
+  },
+  "keywords": [
+    "Arithmetic Tensor Geometry (ATG)",
+    "integral tensor conversion",
+    "image lattice",
+    "integral genus",
+    "decidability",
+    "exact catalysis",
+    "Smith normal form"
+  ],
+  "msc_2020": [
+    "15A69",
+    "11R54",
+    "11R65",
+    "11Y40",
+    "20G30"
+  ],
+  "source_entrypoint": "main.tex",
+  "source_zip_sha256": "91fb30e92c42dc860a7a50df86dc6ab18ba585d3e9d29ae7ea6afe2a531fad53",
+  "author_pdf_sha256": "862207514445fb0fa4f3170dead5b85cd61aa7206eb4822270cda42303cea34e"
 }

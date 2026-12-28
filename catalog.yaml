@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.31",
+  "catalog_version": "0.5.32",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-finite-image-lattices-decidability",
@@ -30,9 +30,17 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Written mathematical review complete; formalization candidate source not yet compiled."
+        "en": "Submitted to Hexagon; under review. Written mathematical review complete; candidate formalization source not yet compiled."
       },
-      "repository_deposit_date": "2026-12-28"
+      "repository_deposit_date": "2026-12-28",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "under_review",
+        "publicly_released": false,
+        "submitted_at_utc": "2026-12-28T22:50:26.427602+00:00",
+        "status_observed_at_utc": "2026-12-28T22:52:03.440757+00:00",
+        "english_source_zip_sha256": "91fb30e92c42dc860a7a50df86dc6ab18ba585d3e9d29ae7ea6afe2a531fad53"
+      }
     },
     {
       "id": "arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds",

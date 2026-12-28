@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.32 (2026-12-28 ATG-P3 submission)
+
+- [ATG-P3](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-finite-image-lattices-decidability/) was submitted to Hexagon using the independently rebuilt, 12-file English-only source. The official status was under review at readback; the author manuscript is unchanged. 31 research works, 29 public Hexagon preprints; 8 featured.
+
 ## Catalog v0.5.31 (2026-12-28 ATG-P3 English-only author preprint)
 
 - Added [ATG-P3](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-finite-image-lattices-decidability/), the independently reviewed 26-page mathematical manuscript and 12-file English-only TeX archive. The proof review and exact finite checks are complete; the candidate formalization source has not been compiled. 31 research works, 29 public Hexagon preprints; 8 featured.
