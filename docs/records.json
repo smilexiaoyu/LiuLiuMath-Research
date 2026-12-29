@@ -1388,6 +1388,47 @@
         "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/integral-homology-realization-nonorientable-nine-manifolds/"
       ],
       "scope_note": "Both geometric endpoints accepted by native Lean 4.37.0. The exact 1,474-source proof closure is available, including 31 current modules with 222 audited roots. Three of six independent same-export checks accepted; remaining routes paused after resource or execution stops without mathematical verdict."
+    },
+    {
+      "id": "hexagon:2612.11546v1",
+      "hexagon_id": "2612.11546",
+      "version": 1,
+      "slug": "arithmetic-tensor-geometry-primitive-genera-stable-classification",
+      "citekey": "LiuLiu261211546",
+      "title": "Primitive Genera and Stable Classification of Integral Composition Tensor Networks",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-29",
+      "published_at": "2026-12-29T20:38:21.886Z",
+      "abstract": "We study integral forms of composition on ordered three-colour triangle networks. Two forms are stably equivalent if independent coherent matrix repetitions make them integrally isomorphic. The edge lattices may be glued across rational components. Unlike finite-family normalizations, our minimum datum is attached to a single integral form. We construct from one form a unique marked genus of minimum ranks, using its rational adjoints and the multiplicities of the local regular modules. Stable classes over this genus form a torsor under a finite quotient of the adelic characters of the reduced support. Only the transports induced by rational identifications of the local data are used when markings are forgotten. We give a second description by projective categories with a cyclic pairing and positive rational Grothendieck rays. Exact integral division of a given form is measured by the regular classes of its adjoint corners in integral K₀. A largest removable profile always exists. For each N there is a form with at least N pairwise nonisomorphic primitive roots of distinct ranks. We determine all profiles giving primitive roots and describe the fibres of the stable classification.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.11546v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.11546v1",
+      "pdf_sha256": "cc905276438f82962c81fd4de5c41153f3f3561115975aa367c4d66925745a9c",
+      "pdf_bytes": 527759,
+      "pdf_pages": 34,
+      "doi": null,
+      "catalog_claim": "For integral composition tensor networks on reduced ordered three-colour triangle complexes, a single model determines a minimum marked genus and an arithmetic torsor point; legal simultaneous rational transports classify stable equivalence. The paired projective categories with their cyclic contraction and positive block rays give a second complete invariant. Exact integral division is characterized by divisibility of the regular corner classes in integral K₀; a largest removable profile exists, and the primitive-witness profiles form an explicit divisibility interval. These results concern the specified networks and fixed ordered null ranks, not arbitrary tensors.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-primitive-genera-stable-classification/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-primitive-genera-stable-classification/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-primitive-genera-stable-classification/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-primitive-genera-stable-classification/"
+      ],
+      "scope_note": "Written mathematical review complete; formalization planned."
     }
   ]
 }

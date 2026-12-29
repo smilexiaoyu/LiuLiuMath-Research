@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.45",
+  "catalog_version": "0.5.46",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-primitive-genera-stable-classification",
@@ -15,7 +15,9 @@
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-primitive-genera-stable-classification/manuscript.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-primitive-genera-stable-classification/paper/source.zip",
-        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-primitive-genera-stable-classification/"
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-primitive-genera-stable-classification/",
+        "hexagon": "https://hexagonmath.org/2612.11546v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.11546/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -30,17 +32,22 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Submitted to Hexagon; under review. Written mathematical review complete; formalization planned."
+        "en": "Hexagon preprint 2612.11546v1; Written mathematical review complete; formalization planned."
       },
       "repository_deposit_date": "2026-12-29",
       "external_submission": {
         "venue": "Hexagon",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2026-12-29T20:18:30.525244+00:00",
-        "status_observed_at_utc": "2026-12-29T20:21:44.079327+00:00",
-        "english_source_zip_sha256": "24400a7354bb49cf0f0e20dcbc600e9c289a6f4a21a1d129098fb9c203f832ff"
-      }
+        "status_observed_at_utc": "2026-12-29T20:48:41.039161+00:00",
+        "english_source_zip_sha256": "24400a7354bb49cf0f0e20dcbc600e9c289a6f4a21a1d129098fb9c203f832ff",
+        "published_at_utc": "2026-12-29T20:38:21.886Z",
+        "official_identifier": "2612.11546",
+        "official_version": "2612.11546v1",
+        "source_tree_sha256": "4a2ceb55f2934cbf1147f9b0d89e8cd725f4268f794ea3e77d9a9be9c71bce86"
+      },
+      "hexagon_preprint": "2612.11546v1"
     },
     {
       "id": "integral-homology-realization-nonorientable-nine-manifolds",
