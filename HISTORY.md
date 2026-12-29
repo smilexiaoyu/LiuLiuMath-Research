@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.45 (2026-12-29 ATG-P11 official API submission)
+
+- The independently reviewed ATG-P11 English manuscript has been submitted to Hexagon; under review. The verified manuscript and 15-file English TeX archive are unchanged. Formalization planned. 34 research works, 32 publicly released Hexagon preprints, eight featured.
+
 ## Catalog v0.5.44 (2026-12-29 ATG-P11 official API submission)
 
 - The independently reviewed ATG-P11 English manuscript has been submitted to Hexagon; processing. The verified manuscript and 15-file English TeX archive are unchanged. Formalization planned. 34 research works, 32 publicly released Hexagon preprints, eight featured.
