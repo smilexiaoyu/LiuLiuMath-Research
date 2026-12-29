@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.35 (2026-12-29 ATG-P10 submission)
+
+- [ATG-P10](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-intrinsic-supports-persistent-cycle-obstructions/) was submitted to Hexagon using the independently rebuilt, 16-file English-only source. The official status was under review at readback; the author manuscript is unchanged. 32 research works, 30 public Hexagon preprints; 8 featured.
+
 ## Catalog v0.5.34 (2026-12-29 ATG-P10 English-only author preprint)
 
 - Added [ATG-P10](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-intrinsic-supports-persistent-cycle-obstructions/), the independently reviewed 60-page mathematical manuscript and 16-file English-only TeX archive. The proof review and exact finite checks are complete; the formalization has not yet been undertaken. 32 research works, 30 public Hexagon preprints; 8 featured.

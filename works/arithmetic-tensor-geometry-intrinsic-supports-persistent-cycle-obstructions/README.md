@@ -12,6 +12,8 @@ We classify rational composition networks on finite tripartite triangle complexe
 
 ## Scope and provenance
 
+Submitted to Hexagon; under review.
+
 For composition tensor networks on finite tripartite triangle complexes, intrinsic support reduction and actual simultaneous lattice stabilizers determine legal rectangular observations. The quotient of the adelic character group by the common stabilizer character image is preserved under every legal marked amplification and is the universal stable quotient. Every finite abelian group occurs as a permanent arithmetic obstruction, even for actual networks with torsion-free first homology; the result concerns the specified composition networks, not arbitrary tensors.
 
 The authors directed the research and used OpenAI ChatGPT Pro and Codex to assist with mathematical development, proof review, exact finite computations and manuscript preparation. The manuscript combines human contributions and AI-generated text. Some parts of the mathematical contribution have been read and understood by a human. Written mathematical review is complete.

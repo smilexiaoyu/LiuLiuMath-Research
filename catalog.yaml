@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.34",
+  "catalog_version": "0.5.35",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-intrinsic-supports-persistent-cycle-obstructions",
@@ -30,9 +30,17 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Written mathematical review complete; formalization not yet undertaken."
+        "en": "Submitted to Hexagon; under review. Written mathematical review complete; formalization not yet undertaken."
       },
-      "repository_deposit_date": "2026-12-29"
+      "repository_deposit_date": "2026-12-29",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "under_review",
+        "publicly_released": false,
+        "submitted_at_utc": "2026-12-29T00:14:29.942413+00:00",
+        "status_observed_at_utc": "2026-12-29T00:15:26.291668+00:00",
+        "english_source_zip_sha256": "7460dcd69778de160db6b136da9c2a53dea4a4c496f4699ef45af91dc2f00358"
+      }
     },
     {
       "id": "arithmetic-tensor-geometry-finite-image-lattices-decidability",

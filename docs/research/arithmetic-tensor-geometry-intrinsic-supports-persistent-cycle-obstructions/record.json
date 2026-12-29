@@ -17,8 +17,8 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "language": "en",
   "repository_deposit_date": "2026-12-29",
-  "publisher": null,
-  "publisher_status": "not-submitted",
+  "publisher": "Hexagon",
+  "publisher_status": "under_review",
   "doi": null,
   "formalization_status": "not-started",
   "proof_state": "paper-only",
@@ -30,5 +30,32 @@
   "pdf_sha256": "b6477ff40ea2012ebdd4f26bbd55bed2c61a001c73d5c3ed176b085dfceffd35",
   "pdf_bytes": 634584,
   "provenance": "The authors directed the research and used OpenAI ChatGPT Pro and Codex to assist with mathematical development, proof review, exact finite computations and manuscript preparation. The manuscript combines human contributions and AI-generated text. Some parts of the mathematical contribution have been read and understood by a human. Written mathematical review is complete.",
-  "public_manuscript_language": "en"
+  "public_manuscript_language": "en",
+  "external_submission": {
+    "venue": "Hexagon",
+    "status": "under_review",
+    "publicly_released": false,
+    "submitted_at_utc": "2026-12-29T00:14:29.942413+00:00",
+    "status_observed_at_utc": "2026-12-29T00:15:26.291668+00:00",
+    "english_source_zip_sha256": "7460dcd69778de160db6b136da9c2a53dea4a4c496f4699ef45af91dc2f00358"
+  },
+  "keywords": [
+    "Arithmetic Tensor Geometry (ATG)",
+    "composition tensor networks",
+    "intrinsic support",
+    "integral genus",
+    "holonomy",
+    "reduced norm",
+    "matrix amplification"
+  ],
+  "msc_2020": [
+    "15A69",
+    "11R54",
+    "16G30",
+    "55N10",
+    "20G30"
+  ],
+  "source_entrypoint": "main.tex",
+  "source_zip_sha256": "7460dcd69778de160db6b136da9c2a53dea4a4c496f4699ef45af91dc2f00358",
+  "author_pdf_sha256": "b6477ff40ea2012ebdd4f26bbd55bed2c61a001c73d5c3ed176b085dfceffd35"
 }
