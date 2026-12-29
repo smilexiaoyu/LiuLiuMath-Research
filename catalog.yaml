@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.43",
+  "catalog_version": "0.5.44",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-primitive-genera-stable-classification",
@@ -30,9 +30,17 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Written mathematical review complete; formalization planned."
+        "en": "Submitted to Hexagon; processing. Written mathematical review complete; formalization planned."
       },
-      "repository_deposit_date": "2026-12-29"
+      "repository_deposit_date": "2026-12-29",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "processing",
+        "publicly_released": false,
+        "submitted_at_utc": "2026-12-29T20:18:30.525244+00:00",
+        "status_observed_at_utc": "2026-12-29T20:19:16.625534+00:00",
+        "english_source_zip_sha256": "24400a7354bb49cf0f0e20dcbc600e9c289a6f4a21a1d129098fb9c203f832ff"
+      }
     },
     {
       "id": "integral-homology-realization-nonorientable-nine-manifolds",

@@ -17,7 +17,7 @@ For integral composition tensor networks on reduced ordered three-colour triangl
 - [English-only TeX source (15 files)](paper/source.zip)
 - [Research record and citation](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-primitive-genera-stable-classification/)
 
-Written mathematical review complete; formalization planned. The authors directed the research and used OpenAI ChatGPT Pro and Codex to assist with mathematical development, independent mathematical review, exact finite computations, and manuscript preparation. The manuscript combines human contributions and AI-generated text. Some parts of the mathematical contribution have been read and understood by a human. Written mathematical review is complete; formalization is planned.
+Submitted to Hexagon; processing. Written mathematical review complete; formalization planned. The authors directed the research and used OpenAI ChatGPT Pro and Codex to assist with mathematical development, independent mathematical review, exact finite computations, and manuscript preparation. The manuscript combines human contributions and AI-generated text. Some parts of the mathematical contribution have been read and understood by a human. Written mathematical review is complete; formalization is planned.
 
 SHA-256:
 - English PDF: 2a937d40955191890321c9d0d38eb3ab19db1968bf99237c219239e5de36e9ac

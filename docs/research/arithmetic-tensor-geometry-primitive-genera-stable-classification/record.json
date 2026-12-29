@@ -18,7 +18,7 @@
   "language": "en",
   "repository_deposit_date": "2026-12-29",
   "publisher": "Hexagon",
-  "publisher_status": "not-submitted",
+  "publisher_status": "processing",
   "doi": null,
   "formalization_status": "not-started",
   "proof_state": "paper-only",
@@ -45,5 +45,13 @@
   "source_zip_sha256": "24400a7354bb49cf0f0e20dcbc600e9c289a6f4a21a1d129098fb9c203f832ff",
   "author_pdf_sha256": "2a937d40955191890321c9d0d38eb3ab19db1968bf99237c219239e5de36e9ac",
   "pdf_bytes": 530301,
-  "provenance": "The authors directed the research and used OpenAI ChatGPT Pro and Codex to assist with mathematical development, independent mathematical review, exact finite computations, and manuscript preparation. The manuscript combines human contributions and AI-generated text. Some parts of the mathematical contribution have been read and understood by a human. Written mathematical review is complete; formalization is planned."
+  "provenance": "The authors directed the research and used OpenAI ChatGPT Pro and Codex to assist with mathematical development, independent mathematical review, exact finite computations, and manuscript preparation. The manuscript combines human contributions and AI-generated text. Some parts of the mathematical contribution have been read and understood by a human. Written mathematical review is complete; formalization is planned.",
+  "external_submission": {
+    "venue": "Hexagon",
+    "status": "processing",
+    "publicly_released": false,
+    "submitted_at_utc": "2026-12-29T20:18:30.525244+00:00",
+    "status_observed_at_utc": "2026-12-29T20:19:16.625534+00:00",
+    "english_source_zip_sha256": "24400a7354bb49cf0f0e20dcbc600e9c289a6f4a21a1d129098fb9c203f832ff"
+  }
 }
