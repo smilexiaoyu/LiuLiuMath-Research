@@ -1,7 +1,39 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.46",
+  "catalog_version": "0.5.47",
   "works": [
+    {
+      "id": "monotone-quartic-rauzy-ball-classification",
+      "title": "Closed-Ball and Boundary-Sphere Classification of Monotone Quartic Rauzy Tiles",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "For every integer triple a≥b≥c≥1, the entire central tile of the monotone quartic substitution is homeomorphic to a closed three-ball and its ambient boundary is homeomorphic to a two-sphere exactly when max(a−b,b−c)>c−3, 2b−a<2c, and either a=b or b>c. Outside this region the full ambient boundary is not a two-manifold. The proof includes separate finite-certificate arguments for the two small diagonal parameters; the classification is confined to the monotone quartic family.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/monotone-quartic-rauzy-ball-classification/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/monotone-quartic-rauzy-ball-classification/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/monotone-quartic-rauzy-ball-classification/"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "in-progress",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "8c5b82f1d0f4f227f5b37a85f40c625560a9c884c425313c9e1196d7f83429b8",
+          "english_source_zip": "5113ccaa9409c1e69a7570b20ddc7ee3f85542a79252fcf46a725cc4d9b0d533"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Independent written mathematical review complete; formalization in progress."
+      },
+      "repository_deposit_date": "2026-12-29"
+    },
     {
       "id": "arithmetic-tensor-geometry-primitive-genera-stable-classification",
       "title": "Primitive Genera and Stable Classification of Integral Composition Tensor Networks",

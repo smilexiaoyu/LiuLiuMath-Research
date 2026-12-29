@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.47 (2026-12-29 Monotone quartic Rauzy classification English-only author preprint)
+
+- Added [Monotone quartic Rauzy classification](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/monotone-quartic-rauzy-ball-classification/), a 33-page manuscript after independent mathematical review and independent anchor proofs and precision corrections, with the complete 13-file English-only TeX archive. Independent written mathematical review complete; formalization in progress. 35 research works, 33 publicly released Hexagon preprints, eight featured.
+
 ## Catalog v0.5.46 (2026-12-29 ATG-P11 publication)
 
 - [ATG-P11](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-primitive-genera-stable-classification/) is now publicly published as [Hexagon 2612.11546v1](https://hexagonmath.org/2612.11546v1). Published 2026-12-29T20:38:21.886Z (UTC). The 34-page official PDF matches the accepted preview except for the publisher identifier; all 15 English TeX source files match the author archive byte for byte. Added the permanent publication page and citations. 34 research works, 33 public Hexagon preprints; 8 featured. Written mathematical review complete; formalization planned.

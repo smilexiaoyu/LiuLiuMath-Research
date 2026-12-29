@@ -1,0 +1,28 @@
+[
+  {
+    "id": "LiuLiuMonotoneQuarticRauzy",
+    "type": "manuscript",
+    "title": "Closed-Ball and Boundary-Sphere Classification of Monotone Quartic Rauzy Tiles",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "URL": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/monotone-quartic-rauzy-ball-classification/",
+    "language": "en"
+  }
+]
