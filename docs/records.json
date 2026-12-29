@@ -1269,6 +1269,47 @@
         "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-finite-image-lattices-decidability/"
       ],
       "scope_note": "Written mathematical review complete; candidate formalization source not yet compiled."
+    },
+    {
+      "id": "hexagon:2612.10712v1",
+      "hexagon_id": "2612.10712",
+      "version": 1,
+      "slug": "arithmetic-tensor-geometry-intrinsic-supports-persistent-cycle-obstructions",
+      "citekey": "LiuLiu261210712",
+      "title": "Intrinsic Supports and Persistent Arithmetic Cycle Obstructions in Integral Composition Tensor Networks",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-29",
+      "published_at": "2026-12-29T00:23:36.341Z",
+      "abstract": "We classify rational composition networks on finite tripartite triangle complexes and construct their integral descent diagrams with arbitrary cross-edge lattice gluing. The intrinsic support is obtained by splitting disconnected links and merging equal links; the original first homology can change without changing the integer tensor. Integral idempotents give a necessary and sufficient condition for coherent rectangular amplification. After projecting the actual simultaneous stabilizer through the adjoint radicals, one finite configuration of locally free class sets, reduced norms and scalar characters determines every legal intrinsically marked observation and every joint fibre. A finite comparison construction accounts for new rank symmetries and additional noncentral frames. The character quotient is the universal stable quotient of the whole marked amplification system: a single sufficiently divisible uniform repetition has precisely this quotient as its image. For flag networks a common residue congruence gives a closed formula, with vertex coordinates multiplied by the amplification and holonomy unchanged. Every finite abelian group occurs as permanent arithmetic holonomy, with either finite or torsion-free first homology and no vertex symmetries. An annulus exhibits both a non-equivariant splitting and loss of joint recovery upon forgetting labels. Exact certificates accompany the intrinsic, arithmetic and symmetry examples. The classical inputs and the distinct contribution of the network construction are identified explicitly.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.10712v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.10712v1",
+      "pdf_sha256": "d529d84a66fd5aa43d1fae396c4a81363e94c949f47a62d4cb3e794817f9c5c0",
+      "pdf_bytes": 631198,
+      "pdf_pages": 60,
+      "doi": null,
+      "catalog_claim": "For composition tensor networks on finite tripartite triangle complexes, intrinsic support reduction and actual simultaneous lattice stabilizers determine legal rectangular observations. The quotient of the adelic character group by the common stabilizer character image is preserved under every legal marked amplification and is the universal stable quotient. Every finite abelian group occurs as a permanent arithmetic obstruction, even for actual networks with torsion-free first homology; the result concerns the specified composition networks, not arbitrary tensors.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-intrinsic-supports-persistent-cycle-obstructions/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-intrinsic-supports-persistent-cycle-obstructions/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-intrinsic-supports-persistent-cycle-obstructions/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-intrinsic-supports-persistent-cycle-obstructions/"
+      ],
+      "scope_note": "Written mathematical review complete; formalization not yet undertaken."
     }
   ]
 }
