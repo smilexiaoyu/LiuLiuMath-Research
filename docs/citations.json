@@ -928,5 +928,35 @@
     "version": "1",
     "URL": "https://hexagonmath.org/2612.10712v1",
     "language": "en"
+  },
+  {
+    "id": "LiuLiu261211117",
+    "type": "article",
+    "title": "Integral Homology Realization in Nonorientable Nine-Manifolds",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.11117v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.11117v1",
+    "language": "en"
   }
 ]

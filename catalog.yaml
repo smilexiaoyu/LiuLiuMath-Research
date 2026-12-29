@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.41",
+  "catalog_version": "0.5.42",
   "works": [
     {
       "id": "integral-homology-realization-nonorientable-nine-manifolds",
@@ -17,7 +17,9 @@
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/integral-homology-realization-nonorientable-nine-manifolds/paper/source.zip",
         "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/integral-homology-realization-nonorientable-nine-manifolds/",
         "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/integral-homology-realization-nonorientable-nine-manifolds/verification/README.md",
-        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/integral-homology-realization-nonorientable-nine-manifolds/verification/lean-source.zip"
+        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/integral-homology-realization-nonorientable-nine-manifolds/verification/lean-source.zip",
+        "hexagon": "https://hexagonmath.org/2612.11117v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.11117/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -56,12 +58,17 @@
       },
       "external_submission": {
         "venue": "Hexagon",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2026-12-29T10:35:02.802612+00:00",
-        "status_observed_at_utc": "2026-12-29T10:35:29.313821+00:00",
-        "english_source_zip_sha256": "2122fbdc4148b67d0d51e187357ff8766b20cd737ec187b7acd3f2d695c61a5b"
-      }
+        "status_observed_at_utc": "2026-12-29T10:56:22.432972+00:00",
+        "english_source_zip_sha256": "2122fbdc4148b67d0d51e187357ff8766b20cd737ec187b7acd3f2d695c61a5b",
+        "published_at_utc": "2026-12-29T10:53:28.881Z",
+        "official_identifier": "2612.11117",
+        "official_version": "2612.11117v1",
+        "source_tree_sha256": "a039bf98f1ad308a39fa89d070923bc728172e97a7bc5c874ff97f945c745d42"
+      },
+      "hexagon_preprint": "2612.11117v1"
     },
     {
       "id": "arithmetic-tensor-geometry-intrinsic-supports-persistent-cycle-obstructions",
