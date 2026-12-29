@@ -17,7 +17,7 @@ For every integer triple a≥b≥c≥1, the entire central tile of the monotone 
 - [English-only TeX source (13 files)](paper/source.zip)
 - [Research record and citation](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/monotone-quartic-rauzy-ball-classification/)
 
-Independent written mathematical review complete; formalization in progress. The authors directed the research and used OpenAI ChatGPT Pro and Codex to assist with mathematical development, independent mathematical review, exact finite computations, and manuscript preparation. The manuscript combines human contributions and AI-generated text. Some parts of the mathematical contribution have been read and understood by a human. An independent written mathematical review is complete. The general parameter-uniform formalization is in progress and has not completed end-to-end verification.
+Submitted to Hexagon; processing. Independent written mathematical review complete; formalization in progress. The authors directed the research and used OpenAI ChatGPT Pro and Codex to assist with mathematical development, independent mathematical review, exact finite computations, and manuscript preparation. The manuscript combines human contributions and AI-generated text. Some parts of the mathematical contribution have been read and understood by a human. An independent written mathematical review is complete. The general parameter-uniform formalization is in progress and has not completed end-to-end verification.
 
 SHA-256:
 - English PDF: 8c5b82f1d0f4f227f5b37a85f40c625560a9c884c425313c9e1196d7f83429b8

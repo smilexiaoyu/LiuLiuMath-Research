@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.48 (2026-12-29 Monotone quartic Rauzy classification official API submission)
+
+- The independently reviewed Monotone quartic Rauzy classification English manuscript has been submitted to Hexagon; processing. The verified manuscript and 13-file English TeX archive are unchanged. The official deposit metadata uses the current MSC2020 class 57K30 for general 3-manifold topology. Formalization in progress. 35 research works, 33 publicly released Hexagon preprints, eight featured.
+
 ## Catalog v0.5.47 (2026-12-29 Monotone quartic Rauzy classification English-only author preprint)
 
 - Added [Monotone quartic Rauzy classification](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/monotone-quartic-rauzy-ball-classification/), a 33-page manuscript after independent mathematical review and independent anchor proofs and precision corrections, with the complete 13-file English-only TeX archive. Independent written mathematical review complete; formalization in progress. 35 research works, 33 publicly released Hexagon preprints, eight featured.

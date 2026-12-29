@@ -18,7 +18,7 @@
   "language": "en",
   "repository_deposit_date": "2026-12-29",
   "publisher": "Hexagon",
-  "publisher_status": "not-submitted",
+  "publisher_status": "processing",
   "doi": null,
   "formalization_status": "in-progress",
   "proof_state": "paper-only",
@@ -37,7 +37,7 @@
     "37B10",
     "52C23",
     "54F65",
-    "57N10",
+    "57K30",
     "11A63"
   ],
   "source_file_count": 13,
@@ -45,5 +45,13 @@
   "source_zip_sha256": "5113ccaa9409c1e69a7570b20ddc7ee3f85542a79252fcf46a725cc4d9b0d533",
   "author_pdf_sha256": "8c5b82f1d0f4f227f5b37a85f40c625560a9c884c425313c9e1196d7f83429b8",
   "pdf_bytes": 413902,
-  "provenance": "The authors directed the research and used OpenAI ChatGPT Pro and Codex to assist with mathematical development, independent mathematical review, exact finite computations, and manuscript preparation. The manuscript combines human contributions and AI-generated text. Some parts of the mathematical contribution have been read and understood by a human. An independent written mathematical review is complete. The general parameter-uniform formalization is in progress and has not completed end-to-end verification."
+  "provenance": "The authors directed the research and used OpenAI ChatGPT Pro and Codex to assist with mathematical development, independent mathematical review, exact finite computations, and manuscript preparation. The manuscript combines human contributions and AI-generated text. Some parts of the mathematical contribution have been read and understood by a human. An independent written mathematical review is complete. The general parameter-uniform formalization is in progress and has not completed end-to-end verification.",
+  "external_submission": {
+    "venue": "Hexagon",
+    "status": "processing",
+    "publicly_released": false,
+    "submitted_at_utc": "2026-12-29T21:54:46.424887+00:00",
+    "status_observed_at_utc": "2026-12-29T21:54:48.949010+00:00",
+    "english_source_zip_sha256": "5113ccaa9409c1e69a7570b20ddc7ee3f85542a79252fcf46a725cc4d9b0d533"
+  }
 }
