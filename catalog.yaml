@@ -1,7 +1,39 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.33",
+  "catalog_version": "0.5.34",
   "works": [
+    {
+      "id": "arithmetic-tensor-geometry-intrinsic-supports-persistent-cycle-obstructions",
+      "title": "Intrinsic Supports and Persistent Arithmetic Cycle Obstructions in Integral Composition Tensor Networks",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "For composition tensor networks on finite tripartite triangle complexes, intrinsic support reduction and actual simultaneous lattice stabilizers determine legal rectangular observations. The quotient of the adelic character group by the common stabilizer character image is preserved under every legal marked amplification and is the universal stable quotient. Every finite abelian group occurs as a permanent arithmetic obstruction, even for actual networks with torsion-free first homology; the result concerns the specified composition networks, not arbitrary tensors.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-intrinsic-supports-persistent-cycle-obstructions/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-intrinsic-supports-persistent-cycle-obstructions/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-intrinsic-supports-persistent-cycle-obstructions/"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "not-started",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "b6477ff40ea2012ebdd4f26bbd55bed2c61a001c73d5c3ed176b085dfceffd35",
+          "english_source_zip": "7460dcd69778de160db6b136da9c2a53dea4a4c496f4699ef45af91dc2f00358"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Written mathematical review complete; formalization not yet undertaken."
+      },
+      "repository_deposit_date": "2026-12-29"
+    },
     {
       "id": "arithmetic-tensor-geometry-finite-image-lattices-decidability",
       "title": "Finite Image Lattices and Decidability of Integral Tensor Conversion in Equal Effective Formats",
