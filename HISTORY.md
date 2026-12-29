@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.40 (2026-12-29 nonorientable nine-manifold theorem)
+
+- Added the independently reviewed, illustrated English preprint [Integral Homology Realization in Nonorientable Nine-Manifolds](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/integral-homology-realization-nonorientable-nine-manifolds/), its 3-file English TeX archive, and the exact 1,474-source native Lean proof closure. Two geometric endpoints accepted natively; 222 audited roots in the 31 current modules; three of six independent same-export checkers accepted at the frozen snapshot. No claim of full six-route completion. 33 research works, 31 publicly released Hexagon preprints, eight featured.
+
 ## Catalog v0.5.39 (2026-12-29 ATG-P7 verification)
 
 - Published the [exact ATG-P7 Lean sources and English verification evidence](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/verification/README.md): 191 accepted modules, 4,836 audited roots, 315 actual declaration types mapped to the published paper, and six same-export positive checks. Four direct strict negative rejections and two signed exact semantic rejection supplements are recorded separately, with original FAIL records preserved. The author manuscript, English TeX and original Hexagon version remain unchanged. 32 research works, 31 published preprints, eight featured.

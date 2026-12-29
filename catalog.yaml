@@ -1,7 +1,57 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.39",
+  "catalog_version": "0.5.40",
   "works": [
+    {
+      "id": "integral-homology-realization-nonorientable-nine-manifolds",
+      "title": "Integral Homology Realization in Nonorientable Nine-Manifolds",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Every ordinary integral six-class of a closed connected nonorientable smooth nine-manifold has a closed oriented smoothly embedded six-dimensional representative with exact fundamental-class pushforward. Every positive-codimension integral class is realizable below ambient dimension ten; the known order-three seven-class in dimension ten of Grant, Jung and Schutte gives sharpness.",
+      "proof_state": "lean-partial",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/integral-homology-realization-nonorientable-nine-manifolds/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/integral-homology-realization-nonorientable-nine-manifolds/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/integral-homology-realization-nonorientable-nine-manifolds/",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/integral-homology-realization-nonorientable-nine-manifolds/verification/README.md",
+        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/integral-homology-realization-nonorientable-nine-manifolds/verification/lean-source.zip"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "native-endpoints-accepted-independent-checks-in-progress",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "c660c32d5fdbdc388a47c4c4be197f303783e921c99cf3b64b535b25cc23eb9a",
+          "english_source_zip": "2122fbdc4148b67d0d51e187357ff8766b20cd737ec187b7acd3f2d695c61a5b",
+          "lean_source_zip": "17fb2345955b3546aa51b1a1de8471864bd36cbb4d8f97685ae2e0bfc6dd22dc"
+        },
+        "english_only_public_source": true,
+        "lean": "4.37.0",
+        "lean_source_zip": true
+      },
+      "evidence_label": {
+        "en": "Lean 4.37.0: both geometric endpoints accepted by the native checker; 1,474-source final closure, 222 audited roots in the current 31 modules; 3 of 6 independent same-export checking routes accepted at the frozen evidence timestamp."
+      },
+      "repository_deposit_date": "2026-12-29",
+      "verification_summary": {
+        "modules": 1474,
+        "audit_roots": 222,
+        "historical_modules": 1443,
+        "current_modules": 31,
+        "native_endpoints": 2,
+        "positive_routes": 3,
+        "route_total": 6,
+        "semantic_supplements": 0,
+        "export_sha256": "4edaaba3d25b991e40c3516e2ee2edb9343c9af7e195eaa26efa1cbe14c638ad",
+        "lean_source_zip_sha256": "17fb2345955b3546aa51b1a1de8471864bd36cbb4d8f97685ae2e0bfc6dd22dc",
+        "snapshot_utc": "2026-12-29T10:25:25.764151+00:00"
+      }
+    },
     {
       "id": "arithmetic-tensor-geometry-intrinsic-supports-persistent-cycle-obstructions",
       "title": "Intrinsic Supports and Persistent Arithmetic Cycle Obstructions in Integral Composition Tensor Networks",

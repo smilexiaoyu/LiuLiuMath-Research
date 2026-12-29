@@ -1,0 +1,60 @@
+{
+  "id": "repository:integral-homology-realization-nonorientable-nine-manifolds",
+  "title": "Integral Homology Realization in Nonorientable Nine-Manifolds",
+  "authors": [
+    "Chunqing Liu",
+    "Chuyu Liu"
+  ],
+  "status": "repository-preprint",
+  "author_manuscript_status": "public",
+  "author_revision": "R8; independently reviewed mathematical manuscript with two vector figures",
+  "site_canonical_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/integral-homology-realization-nonorientable-nine-manifolds/",
+  "repository_page": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/integral-homology-realization-nonorientable-nine-manifolds/",
+  "pdf": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/integral-homology-realization-nonorientable-nine-manifolds/manuscript.pdf",
+  "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/integral-homology-realization-nonorientable-nine-manifolds/paper/source.zip",
+  "pages": 17,
+  "licence": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "language": "en",
+  "repository_deposit_date": "2026-12-29",
+  "publisher": "Hexagon",
+  "publisher_status": "not-submitted",
+  "doi": null,
+  "formalization_status": "native-endpoints-accepted-independent-checks-in-progress",
+  "proof_state": "lean-partial",
+  "abstract": "Every class in the ordinary integral homology group H₆(X; ℤ) of a closed connected nonorientable smooth nine-manifold X is represented by an embedded closed oriented smooth six-manifold. We keep the Poincaré dual of the prescribed class fixed in the twisted Pontryagin–Thom construction. On the oriented determinant circle bundle the two obstruction equations have a common integral solution. Its fiber integral descends to the required normal coordinate after a two-torsion correction. We use the ten-dimensional torsion-Spinᶜ identity of Crowley, Grant and Upmeier and give a second proof by Thom-space methods. Together with the known nonrealizable integral seven-class of Grant, Jung and Schutte in a nonorientable ten-manifold, the result makes ten the least ambient dimension in which embedded realization of a positive-codimension integral class can fail on a closed nonorientable smooth manifold.",
+  "keywords": [
+    "Integral homology",
+    "nonorientable manifolds",
+    "embedded realization",
+    "twisted Thom class",
+    "Steenrod operations"
+  ],
+  "msc_2020": [
+    "57R95",
+    "55N25",
+    "55S45",
+    "57R19"
+  ],
+  "source_file_count": 3,
+  "source_entrypoint": "main.tex",
+  "source_zip_sha256": "2122fbdc4148b67d0d51e187357ff8766b20cd737ec187b7acd3f2d695c61a5b",
+  "author_pdf_sha256": "c660c32d5fdbdc388a47c4c4be197f303783e921c99cf3b64b535b25cc23eb9a",
+  "pdf_bytes": 493534,
+  "provenance": "The authors directed the research and used OpenAI ChatGPT Pro and Codex for mathematical development, independent AI-assisted technical reviews and manuscript preparation, and Lean 4.37.0 for formal verification. The manuscript combines human contributions and AI-generated text. Some parts of the mathematical contribution have been read and understood by a human. Both original geometric endpoints passed the native Lean build and axiom audit. Three of six independent checking routes had accepted the same proof export at the frozen verification snapshot; additional checking was in progress.",
+  "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/integral-homology-realization-nonorientable-nine-manifolds/verification/README.md",
+  "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/integral-homology-realization-nonorientable-nine-manifolds/verification/lean-source.zip",
+  "verification_summary": {
+    "modules": 1474,
+    "audit_roots": 222,
+    "historical_modules": 1443,
+    "current_modules": 31,
+    "native_endpoints": 2,
+    "positive_routes": 3,
+    "route_total": 6,
+    "semantic_supplements": 0,
+    "export_sha256": "4edaaba3d25b991e40c3516e2ee2edb9343c9af7e195eaa26efa1cbe14c638ad",
+    "lean_source_zip_sha256": "17fb2345955b3546aa51b1a1de8471864bd36cbb4d8f97685ae2e0bfc6dd22dc",
+    "snapshot_utc": "2026-12-29T10:25:25.764151+00:00"
+  }
+}

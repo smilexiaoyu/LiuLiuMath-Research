@@ -97,7 +97,8 @@ def evidence_text(work, chinese):
         l=work["links"]; version=work.get("hexagon_preprint")
         if version is None:
             label=work["evidence_label"].get("zh",work["evidence_label"]["en"]) if chinese else work["evidence_label"]["en"]
-            return f"[{'作者公开预印本' if chinese else 'Author repository preprint'}]({l['repository_preprint']}) · [English PDF]({l['repository_preprint']}manuscript.pdf) · [English TeX source]({l['source']}) · " + label
+            proof = f" · [Lean source ZIP]({l['lean_source']}) · [Verification]({l['verification']})" if "verification_summary" in work else ""
+            return f"[{'作者公开预印本' if chinese else 'Author repository preprint'}]({l['repository_preprint']}) · [English PDF]({l['repository_preprint']}manuscript.pdf) · [English TeX source]({l['source']})" + proof + " · " + label
         parts=[f"[Hexagon {'预印本' if chinese else 'preprint'} {version}]({l['hexagon']})",
                f"[{'英文 PDF' if chinese else 'English PDF'}]({l['repository_preprint']}manuscript.pdf)",
                f"[{'英文 TeX 源码' if chinese else 'English TeX source'}]({l['source']})"]
@@ -224,7 +225,9 @@ def validate_publication(x, seen):
         base.discard("hexagon_preprint")
         if "external_submission" not in x: base.discard("external_submission")
     verified="verification_summary" in x
-    demand(published or not verified,f"unsupported unsubmitted proof state {ident}")
+    partial = ident=="integral-homology-realization-nonorientable-nine-manifolds" and x["proof_state"]=="lean-partial"
+    demand(published or not verified or partial,f"unsupported unsubmitted proof state {ident}")
+    demand(not partial or verified, f"missing native evidence {ident}")
     extra={"verification_summary"} if verified else set()
     demand(set(x)-{"title_zh","claim_zh"}==base|extra and x["upstream_state"]=="in-catalog",f"rich schema mismatch {ident}")
     demand(("title_zh" in x)==("claim_zh" in x), f"incomplete translated navigation {ident}")
@@ -259,13 +262,23 @@ def validate_publication(x, seen):
         e=x.get("external_submission")
         if e is not None:
             demand(set(e)=={"venue","status","publicly_released","submitted_at_utc","status_observed_at_utc","english_source_zip_sha256"} and e["venue"]=="Hexagon" and e["status"] in {"processing","compiling","under_review"} and e["publicly_released"] is False and e["english_source_zip_sha256"]==hashes["english_source_zip"] and timestamp(e["submitted_at_utc"]) and timestamp(e["status_observed_at_utc"]),f"bad non-public submission metadata {ident}")
-        demand(x["proof_state"]=="paper-only",f"unpublished paper proof status {ident}")
+        demand(x["proof_state"]=="paper-only" or partial,f"unpublished paper proof status {ident}")
     r=json.loads((ROOT/"docs/research"/ident/"record.json").read_text())
     status="published" if published else (e["status"] if e else "not-submitted")
     demand(r["title"]==x["title"] and r["authors"]==AUTHORS and r.get("publisher_version")==v and r["publisher_status"]==status and r["proof_state"]==x["proof_state"] and r["formalization_status"]==m["formalization_status"] and r.get("author_pdf_sha256",r.get("pdf_sha256"))==hashes["english_pdf"] and r.get("source_zip_sha256",r.get("source_sha256"))==hashes["english_source_zip"],f"research record mismatch {ident}")
     if not published:
         demand(r.get("external_submission")==e and not r.get("publisher_identifier") and not r.get("publisher_version") and not r.get("published_at"),f"unpublished record exposes official id {ident}")
-    if verified:
+    if verified and partial:
+        q=x["verification_summary"]
+        demand(m["lean"]=="4.37.0" and m["lean_source_zip"] is True and m["formalization_status"]=="native-endpoints-accepted-independent-checks-in-progress",f"invalid native status {ident}")
+        demand(r["verification_summary"]==q and (q["modules"],q["historical_modules"],q["current_modules"],q["audit_roots"],q["native_endpoints"],q["route_total"])==(1474,1443,31,222,2,6) and 0<q["positive_routes"]<6 and q["semantic_supplements"]==0 and timestamp(q["snapshot_utc"]) and sha(q["export_sha256"]),f"invalid partial checker evidence {ident}")
+        demand(q["lean_source_zip_sha256"]==hashes["lean_source_zip"],f"wrong Lean archive binding {ident}")
+        path_hash("works/"+ident+"/verification/lean-source.zip",hashes["lean_source_zip"])
+        p=ROOT/"works"/ident/"verification/README.md"
+        demand(p.is_file() and hashes["lean_source_zip"] in p.read_text() and "1,474" in p.read_text() and "222" in p.read_text(),f"missing native proof evidence {ident}")
+        text=x["evidence_label"]["en"].lower()
+        demand("native checker" in text and str(q["positive_routes"])+" of 6" in text and "frozen evidence timestamp" in text,f"wrong partial status {ident}")
+    elif verified:
         demand(x["proof_state"]=="lean-formalized" and re.fullmatch(r"4\.\d+\.\d+",m["lean"]) and m["lean_source_zip"] is True,f"invalid verified status {ident}")
         q=x["verification_summary"]
         demand(r["verification_summary"]==q and all(type(q[k]) is int and q[k]>0 for k in ("modules","audit_roots")) and q["positive_routes"]==6 and all(type(q[k]) is int and q[k]>=0 for k in ("guarded_pass","semantic_supplements")) and q["guarded_pass"]+q["semantic_supplements"]==6 and type(q["original_fail_preserved"]) is bool and (not q["semantic_supplements"] or q["original_fail_preserved"]) and sha(q["export_sha256"]),f"invalid route receipt {ident}")
