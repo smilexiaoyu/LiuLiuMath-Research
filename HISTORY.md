@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.50 (2026-12-29 Monotone quartic Rauzy classification publication)
+
+- [Monotone quartic Rauzy classification](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/monotone-quartic-rauzy-ball-classification/) is now publicly published as [Hexagon 2612.11587v1](https://hexagonmath.org/2612.11587v1). Published 2026-12-29T22:13:26.185Z (UTC). The 33-page official PDF matches the accepted preview except for the publisher identifier; all 13 English TeX source files match the author archive byte for byte. Added the permanent publication page and citations. 35 research works, 34 public Hexagon preprints; 8 featured. Independent written mathematical review complete; formalization in progress.
+
 ## Catalog v0.5.49 (2026-12-29 Monotone quartic Rauzy classification official API submission)
 
 - The independently reviewed Monotone quartic Rauzy classification English manuscript has been submitted to Hexagon; under review. The verified manuscript and 13-file English TeX archive are unchanged. Formalization in progress. 35 research works, 33 publicly released Hexagon preprints, eight featured.

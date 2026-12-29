@@ -988,5 +988,35 @@
     "version": "1",
     "URL": "https://hexagonmath.org/2612.11546v1",
     "language": "en"
+  },
+  {
+    "id": "LiuLiu261211587",
+    "type": "article",
+    "title": "Closed-Ball and Boundary-Sphere Classification of Monotone Quartic Rauzy Tiles",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.11587v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.11587v1",
+    "language": "en"
   }
 ]

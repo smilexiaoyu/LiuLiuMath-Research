@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.49",
+  "catalog_version": "0.5.50",
   "works": [
     {
       "id": "monotone-quartic-rauzy-ball-classification",
@@ -15,7 +15,9 @@
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/monotone-quartic-rauzy-ball-classification/manuscript.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/monotone-quartic-rauzy-ball-classification/paper/source.zip",
-        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/monotone-quartic-rauzy-ball-classification/"
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/monotone-quartic-rauzy-ball-classification/",
+        "hexagon": "https://hexagonmath.org/2612.11587v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.11587/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -30,17 +32,22 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Submitted to Hexagon; under review. Independent written mathematical review complete; formalization in progress."
+        "en": "Hexagon preprint 2612.11587v1; Independent written mathematical review complete; formalization in progress."
       },
       "repository_deposit_date": "2026-12-29",
       "external_submission": {
         "venue": "Hexagon",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2026-12-29T21:54:46.424887+00:00",
-        "status_observed_at_utc": "2026-12-29T21:56:02.303401+00:00",
-        "english_source_zip_sha256": "5113ccaa9409c1e69a7570b20ddc7ee3f85542a79252fcf46a725cc4d9b0d533"
-      }
+        "status_observed_at_utc": "2026-12-29T22:20:18.473307+00:00",
+        "english_source_zip_sha256": "5113ccaa9409c1e69a7570b20ddc7ee3f85542a79252fcf46a725cc4d9b0d533",
+        "published_at_utc": "2026-12-29T22:13:26.185Z",
+        "official_identifier": "2612.11587",
+        "official_version": "2612.11587v1",
+        "source_tree_sha256": "518362b5a92656fb9823dc2bdbd83fbe90c6ca28b44beb0f5a674bf0a2c2bc79"
+      },
+      "hexagon_preprint": "2612.11587v1"
     },
     {
       "id": "arithmetic-tensor-geometry-primitive-genera-stable-classification",

@@ -1429,6 +1429,47 @@
         "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-primitive-genera-stable-classification/"
       ],
       "scope_note": "Written mathematical review complete; formalization planned."
+    },
+    {
+      "id": "hexagon:2612.11587v1",
+      "hexagon_id": "2612.11587",
+      "version": 1,
+      "slug": "monotone-quartic-rauzy-ball-classification",
+      "citekey": "LiuLiu261211587",
+      "title": "Closed-Ball and Boundary-Sphere Classification of Monotone Quartic Rauzy Tiles",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-29",
+      "published_at": "2026-12-29T22:13:26.185Z",
+      "abstract": "We classify the topology of the central Rauzy tile of the substitutions 1→1^a2, 2→1^b3, 3→1^c4, 4→1, for every integer triple a≥b≥c≥1. Three explicit arithmetic conditions characterize both the closed three-ball property of the entire tile and the two-sphere property of its ambient boundary. On the negative side we construct eventually periodic addresses whose complete sets of sources separate locally. The proof of the positive side has two distinct parts: the identification of the full two-dimensional boundary skeleton, followed by a relative three-dimensional shrinking argument. The unbounded parameter domain is reduced to exact finite certificates by compressing bounded integer carries and by certifying ordered families of affine stopping rules. The two small diagonal parameters are handled by separate arguments, not by the fourteen-neighbour theorem.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.11587v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.11587v1",
+      "pdf_sha256": "7e53d3263eebd5fa2081f3d674bfd39c04137ea22f43220b14828dd1d5002763",
+      "pdf_bytes": 411316,
+      "pdf_pages": 33,
+      "doi": null,
+      "catalog_claim": "For every integer triple a≥b≥c≥1, the entire central tile of the monotone quartic substitution is homeomorphic to a closed three-ball and its ambient boundary is homeomorphic to a two-sphere exactly when max(a−b,b−c)>c−3, 2b−a<2c, and either a=b or b>c. Outside this region the full ambient boundary is not a two-manifold. The proof includes separate finite-certificate arguments for the two small diagonal parameters; the classification is confined to the monotone quartic family.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/monotone-quartic-rauzy-ball-classification/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/monotone-quartic-rauzy-ball-classification/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/monotone-quartic-rauzy-ball-classification/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/monotone-quartic-rauzy-ball-classification/"
+      ],
+      "scope_note": "Independent written mathematical review complete; formalization in progress."
     }
   ]
 }
