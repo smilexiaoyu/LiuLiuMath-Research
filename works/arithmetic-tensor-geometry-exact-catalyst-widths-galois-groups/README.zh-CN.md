@@ -3,7 +3,7 @@
 **作者：** Chunqing Liu、Chuyu Liu
 
 **系列：** 算术张量几何（ATG-P8）  
-**状态：** 作者自有库预印本，本次仅公开论文。形式化验收进行中；已于 2026-12-28（UTC）在 Hexagon 正式公开：[2612.10521v1](https://hexagonmath.org/2612.10521v1)。[永久论文页面](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10521/)。
+**状态：** 作者自有库预印本，原始论文独立公开，后续冻结 Lean 工程另行验收；已于 2026-12-28（UTC）在 Hexagon 正式公开：[2612.10521v1](https://hexagonmath.org/2612.10521v1)。[永久论文页面](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10521/)。
 
 ## 主要结论
 
@@ -19,6 +19,8 @@
 
 纯英文作者源稿以 `P8-EN.tex` 为入口，已重编并核验与原英文论文一致。公开论文材料采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 
-作者使用 OpenAI ChatGPT Pro 进行数学推导、独立的 AI 辅助证明复审、精确计算及双语组稿。Codex/Astra 用于后续独立形式化准备。形式化仍在进行，不把部分结果称为完整机器验收。
+作者使用 OpenAI ChatGPT Pro 进行数学推导、独立的 AI 辅助证明复审、精确计算及双语组稿。Codex/Astra 用于后续独立形式化准备。Lean 4.37.0 冻结工程验收：205 模块、934 审计根；六路同源正验、4 常规负控 + 2 签署精确语义拒绝补证。原始两个 FAIL 记录保留。
 
 [English](README.md)
+
+- [冻结工程验收记录](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/verification/README.md) · [英文 Lean 源码与验证资料](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups/verification/lean-source.zip)

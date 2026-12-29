@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.38 (2026-12-29 overview synchronization)
+
+- Synchronized both repository navigation overviews and the P8/P9 status summaries to the current verified records. P3/P10 are listed in the Chinese navigation using their official English title and existing English public manuscript links. Updated the catalog validator and overview generator to recognise the exact current paper and proof metadata schemas; retained checks and the unchanged validation workflow. All 32 research works, 31 official preprints and eight featured entries are retained. No manuscript PDF, TeX source, Lean archive or original publication identifier changed.
+
 ## Catalog v0.5.37 (2026-12-29 ATG-P9 project verification)
 
 - Published the frozen [ATG-P9 Lean source and verification evidence](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/verification/README.md): 87 modules, 1,387 audited roots and six successful positive checker routes on one immutable project export. Four ordinary negative rejections and two exact signed semantic rejection supplements are recorded separately; original failed attempts are preserved. The English manuscript and published Hexagon v1 are unchanged. 32 research works, 31 public Hexagon preprints; 8 featured.

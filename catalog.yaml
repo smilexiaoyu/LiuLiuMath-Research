@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.37",
+  "catalog_version": "0.5.38",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-intrinsic-supports-persistent-cycle-obstructions",
@@ -187,7 +187,7 @@
       },
       "evidence_label": {
         "en": "Lean 4.37.0 project proof accepted: 87 modules, 1,387 audited roots; six same-export positive checks, four conventional negative rejections and two signed exact semantic rejection supplements. Verification covers the frozen project and its audited declarations; manuscript statement correspondence is a separate review.",
-        "zh": "Hexagon 预印本 2612.10575v1。"
+        "zh": "Lean 4.37.0 冻结工程验收：87 模块、1,387 审计根；六路同源正验、4 常规负控 + 2 签署精确语义拒绝补证；论文逐命题对应独立审查"
       },
       "repository_deposit_date": "2026-12-28",
       "external_submission": {
@@ -258,7 +258,7 @@
       },
       "evidence_label": {
         "en": "Lean 4.37.0: 205 modules, 934 audited roots; six same-export positive checks, four guarded positive/negative passes and two signed exact-pair semantic rejection supplements.",
-        "zh": "Hexagon 预印本 2612.10521v1；Lean 4.37.0 形式化及独立验收进行中。"
+        "zh": "Lean 4.37.0 冻结工程验收：205 模块、934 审计根；六路同源正验、4 常规负控 + 2 签署精确语义拒绝补证"
       },
       "repository_deposit_date": "2026-12-28",
       "external_submission": {
