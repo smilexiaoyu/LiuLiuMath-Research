@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.40",
+  "catalog_version": "0.5.41",
   "works": [
     {
       "id": "integral-homology-realization-nonorientable-nine-manifolds",
@@ -23,7 +23,7 @@
         "english_pdf": true,
         "chinese_pdf": false,
         "english_tex_zip": true,
-        "formalization_status": "native-endpoints-accepted-independent-checks-in-progress",
+        "formalization_status": "native-endpoints-accepted-independent-checks-paused",
         "frozen": true,
         "sha256": {
           "english_pdf": "c660c32d5fdbdc388a47c4c4be197f303783e921c99cf3b64b535b25cc23eb9a",
@@ -35,7 +35,7 @@
         "lean_source_zip": true
       },
       "evidence_label": {
-        "en": "Lean 4.37.0: both geometric endpoints accepted by the native checker; 1,474-source final closure, 222 audited roots in the current 31 modules; 3 of 6 independent same-export checking routes accepted at the frozen evidence timestamp."
+        "en": "Lean 4.37.0: both geometric endpoints accepted by the native checker; 1,474-source final closure, 222 audited roots in the current 31 modules; 3 of 6 independent same-export checking routes accepted at the frozen evidence timestamp. Remaining routes paused after resource-protection or execution stops, with no mathematical rejection; latest observed 2026-12-29 10:34 UTC."
       },
       "repository_deposit_date": "2026-12-29",
       "verification_summary": {
@@ -49,7 +49,18 @@
         "semantic_supplements": 0,
         "export_sha256": "4edaaba3d25b991e40c3516e2ee2edb9343c9af7e195eaa26efa1cbe14c638ad",
         "lean_source_zip_sha256": "17fb2345955b3546aa51b1a1de8471864bd36cbb4d8f97685ae2e0bfc6dd22dc",
-        "snapshot_utc": "2026-12-29T10:25:25.764151+00:00"
+        "snapshot_utc": "2026-12-29T10:25:25.764151+00:00",
+        "latest_state": "paused-after-resource-or-execution-stops-no-verdict",
+        "latest_observed_utc": "2026-12-29T10:34:25Z",
+        "lean4lean_resource_hold_receipt_sha256": "ad7f6382ee8fbec120bdf3100aa7e02a978188f25bde2085cb375ed3a3cf9cfa"
+      },
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "under_review",
+        "publicly_released": false,
+        "submitted_at_utc": "2026-12-29T10:35:02.802612+00:00",
+        "status_observed_at_utc": "2026-12-29T10:35:29.313821+00:00",
+        "english_source_zip_sha256": "2122fbdc4148b67d0d51e187357ff8766b20cd737ec187b7acd3f2d695c61a5b"
       }
     },
     {

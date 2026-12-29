@@ -15,6 +15,8 @@ Every ordinary integral six-class of a closed connected nonorientable smooth nin
 - [Verification and reproduction details](verification/README.md)
 - [Research record](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/integral-homology-realization-nonorientable-nine-manifolds/)
 
-Lean 4.37.0: both geometric endpoints accepted by the native checker; 1,474-source final closure, 222 audited roots in the current 31 modules; 3 of 6 independent same-export checking routes accepted at the frozen evidence timestamp.
+Lean 4.37.0: both geometric endpoints accepted by the native checker; 1,474-source final closure, 222 audited roots in the current 31 modules; 3 of 6 independent same-export checking routes accepted at the frozen evidence timestamp. Remaining routes paused after resource-protection or execution stops, with no mathematical rejection; latest observed 2026-12-29 10:34 UTC.
+
+The manuscript was submitted to Hexagon and is under review.
 
 The known ten-dimensional counterexample concerns H7, not H6. The additional checker routes and original negative controls are reported separately in the archive. For citations, use the original author manuscript; later publisher identifiers will be added to this record.

@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.41 (2026-12-29 nine-manifold submission and checker-status update)
+
+- Official submission is under review. Both native geometric endpoints and three independent positive routes remain accepted; the remaining routes are paused after resource-protection or execution stops without mathematical verdict. The exact Lean archive, English manuscript and TeX source remain unchanged. 33 research works, 31 published preprints, eight featured.
+
 ## Catalog v0.5.40 (2026-12-29 nonorientable nine-manifold theorem)
 
 - Added the independently reviewed, illustrated English preprint [Integral Homology Realization in Nonorientable Nine-Manifolds](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/integral-homology-realization-nonorientable-nine-manifolds/), its 3-file English TeX archive, and the exact 1,474-source native Lean proof closure. Two geometric endpoints accepted natively; 222 audited roots in the 31 current modules; three of six independent same-export checkers accepted at the frozen snapshot. No claim of full six-route completion. 33 research works, 31 publicly released Hexagon preprints, eight featured.

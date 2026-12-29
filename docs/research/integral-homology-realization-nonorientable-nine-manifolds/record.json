@@ -18,9 +18,9 @@
   "language": "en",
   "repository_deposit_date": "2026-12-29",
   "publisher": "Hexagon",
-  "publisher_status": "not-submitted",
+  "publisher_status": "under_review",
   "doi": null,
-  "formalization_status": "native-endpoints-accepted-independent-checks-in-progress",
+  "formalization_status": "native-endpoints-accepted-independent-checks-paused",
   "proof_state": "lean-partial",
   "abstract": "Every class in the ordinary integral homology group H₆(X; ℤ) of a closed connected nonorientable smooth nine-manifold X is represented by an embedded closed oriented smooth six-manifold. We keep the Poincaré dual of the prescribed class fixed in the twisted Pontryagin–Thom construction. On the oriented determinant circle bundle the two obstruction equations have a common integral solution. Its fiber integral descends to the required normal coordinate after a two-torsion correction. We use the ten-dimensional torsion-Spinᶜ identity of Crowley, Grant and Upmeier and give a second proof by Thom-space methods. Together with the known nonrealizable integral seven-class of Grant, Jung and Schutte in a nonorientable ten-manifold, the result makes ten the least ambient dimension in which embedded realization of a positive-codimension integral class can fail on a closed nonorientable smooth manifold.",
   "keywords": [
@@ -55,6 +55,18 @@
     "semantic_supplements": 0,
     "export_sha256": "4edaaba3d25b991e40c3516e2ee2edb9343c9af7e195eaa26efa1cbe14c638ad",
     "lean_source_zip_sha256": "17fb2345955b3546aa51b1a1de8471864bd36cbb4d8f97685ae2e0bfc6dd22dc",
-    "snapshot_utc": "2026-12-29T10:25:25.764151+00:00"
-  }
+    "snapshot_utc": "2026-12-29T10:25:25.764151+00:00",
+    "latest_state": "paused-after-resource-or-execution-stops-no-verdict",
+    "latest_observed_utc": "2026-12-29T10:34:25Z",
+    "lean4lean_resource_hold_receipt_sha256": "ad7f6382ee8fbec120bdf3100aa7e02a978188f25bde2085cb375ed3a3cf9cfa"
+  },
+  "external_submission": {
+    "venue": "Hexagon",
+    "status": "under_review",
+    "publicly_released": false,
+    "submitted_at_utc": "2026-12-29T10:35:02.802612+00:00",
+    "status_observed_at_utc": "2026-12-29T10:35:29.313821+00:00",
+    "english_source_zip_sha256": "2122fbdc4148b67d0d51e187357ff8766b20cd737ec187b7acd3f2d695c61a5b"
+  },
+  "current_checker_status": "Three of six accepted; remaining three paused after resource-protection or execution stops without mathematical verdict. Lean4Lean latest resource-protection termination at 2026-12-29 10:34:25 UTC."
 }

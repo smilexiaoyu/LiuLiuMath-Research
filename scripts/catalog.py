@@ -270,7 +270,7 @@ def validate_publication(x, seen):
         demand(r.get("external_submission")==e and not r.get("publisher_identifier") and not r.get("publisher_version") and not r.get("published_at"),f"unpublished record exposes official id {ident}")
     if verified and partial:
         q=x["verification_summary"]
-        demand(m["lean"]=="4.37.0" and m["lean_source_zip"] is True and m["formalization_status"]=="native-endpoints-accepted-independent-checks-in-progress",f"invalid native status {ident}")
+        demand(m["lean"]=="4.37.0" and m["lean_source_zip"] is True and m["formalization_status"] in {"native-endpoints-accepted-independent-checks-in-progress","native-endpoints-accepted-independent-checks-paused"},f"invalid native status {ident}")
         demand(r["verification_summary"]==q and (q["modules"],q["historical_modules"],q["current_modules"],q["audit_roots"],q["native_endpoints"],q["route_total"])==(1474,1443,31,222,2,6) and 0<q["positive_routes"]<6 and q["semantic_supplements"]==0 and timestamp(q["snapshot_utc"]) and sha(q["export_sha256"]),f"invalid partial checker evidence {ident}")
         demand(q["lean_source_zip_sha256"]==hashes["lean_source_zip"],f"wrong Lean archive binding {ident}")
         path_hash("works/"+ident+"/verification/lean-source.zip",hashes["lean_source_zip"])
