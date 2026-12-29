@@ -8,4 +8,4 @@
 - [英文 PDF（19页）](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/manuscript.pdf)
 - [纯英文 TeX 源（11文件）](paper/source.zip)
 
-形式化进行中。论文采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+Lean 4.37.0 冻结工程验收：191 模块、4,836 审计根；六路同源正验、四路直接严格负控及两项签署的精确语义拒绝补证；独立论文标签对应核验。 [英文验收证据](verification/README.md) · [原验收源码](verification/lean-source.zip)。论文采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。

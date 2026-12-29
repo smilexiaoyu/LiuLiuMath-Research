@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.38",
+  "catalog_version": "0.5.39",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-intrinsic-supports-persistent-cycle-obstructions",
@@ -106,30 +106,35 @@
       ],
       "claim": "Under the stated quadratic conversion, splitting-denominator, coprimality, concentrated-valuation and positive-deficit hypotheses, classifies minimum-format catalysts attaining all three determinantal bounds via a common multiplier order and exact ideal factorization. In one specified Gaussian genus of 324 locally feasible classes, exactly four are globally exact.",
       "claim_zh": "在论文所列二次转换、分裂分母、互素性、集中赋值和正缺口假设下，以公共乘子整序和精确理想分解分类同时达到三个行列式因子界的最小格式催化剂。在指定的一个高斯整属中，324 个局部可行整类恰有 4 个全局精确可行。",
-      "proof_state": "paper-only",
+      "proof_state": "lean-formalized",
       "upstream_state": "in-catalog",
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/manuscript.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/paper/source.zip",
         "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/",
         "hexagon": "https://hexagonmath.org/2612.10620v1",
-        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10620/"
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10620/",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/verification/README.md",
+        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/verification/lean-source.zip"
       },
       "release_materials": {
         "english_pdf": true,
         "chinese_pdf": false,
         "english_tex_zip": true,
-        "formalization_status": "in-progress",
+        "formalization_status": "accepted-with-two-signed-exact-semantic-supplements",
         "frozen": true,
         "sha256": {
           "english_pdf": "778cdd2a00de2d76e68f1171720a8d80ae9a60ff9167dc69fb5ba69fd0a00af2",
-          "english_source_zip": "9bfd8959de7fba9d2843b272d381cf03ae456bfced63d53e7707eaeb141831d3"
+          "english_source_zip": "9bfd8959de7fba9d2843b272d381cf03ae456bfced63d53e7707eaeb141831d3",
+          "lean_source_zip": "2e99405b1d4aab9b2782242c64313123193538acb88bd2c763a98f8c776593fe"
         },
-        "english_only_public_source": true
+        "english_only_public_source": true,
+        "lean": "4.37.0",
+        "lean_source_zip": true
       },
       "evidence_label": {
-        "en": "Hexagon preprint 2612.10620v1; Lean 4.37.0 formalization and independent verification are in progress.",
-        "zh": "Hexagon 预印本 2612.10620v1；Lean 4.37.0 形式化及独立验收进行中。"
+        "en": "Lean 4.37.0 project accepted: 191 modules (including three auxiliaries), 4,836 audited roots and six complete positive checks on one immutable export; four direct strict negative rejections and two signed exact semantic rejection supplements. The published-paper fidelity review binds 95 mathematical labels and 10 structural headings to a map containing 315 actual checked declaration types; scope is the stated quadratic setting.",
+        "zh": "Lean 4.37.0 冻结工程验收：191 模块、4,836 审计根；六路同源正验、四路直接严格负控及两项签署的精确语义拒绝补证；独立论文标签对应核验。"
       },
       "repository_deposit_date": "2026-12-28",
       "external_submission": {
@@ -147,7 +152,25 @@
         "reserved_version_url": "https://hexagonmath.org/2612.10620v1",
         "source_tree_sha256": "7e1abba150b395052e0f7e41481b3400d17f642ab05e05b88a9b486dd307a842"
       },
-      "hexagon_preprint": "2612.10620v1"
+      "hexagon_preprint": "2612.10620v1",
+      "verification_summary": {
+        "modules": 191,
+        "audit_roots": 4836,
+        "positive_routes": 6,
+        "guarded_pass": 4,
+        "semantic_supplements": 2,
+        "original_fail_preserved": true,
+        "export_sha256": "1a1db5ab7596ce841b82d3341eb5dc4e208416d759df5e97df1e7526f171ecfd",
+        "export_bytes": 728365186,
+        "validation_sha256": "31e16bcbc80a3a5e658325ed985beb94731733ea2451e8a065bada11e66a4f0b",
+        "final_actual_receipt_sha256": "7b2d77ef5dd60eaac580c21e43f442e8a7e0de85537b9daf4c53a25ad3251b69",
+        "lean_source_zip_sha256": "2e99405b1d4aab9b2782242c64313123193538acb88bd2c763a98f8c776593fe",
+        "mapped_paper_labels": 105,
+        "mapped_mathematical_labels": 95,
+        "mapped_actual_check_types": 315,
+        "exported_declarations": 88107,
+        "scope": "Frozen Lean project and declaration-level fidelity review against all 105 labels of the published manuscript, under the stated quadratic hypotheses."
+      }
     },
     {
       "id": "arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications",

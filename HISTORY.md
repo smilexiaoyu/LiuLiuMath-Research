@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.39 (2026-12-29 ATG-P7 verification)
+
+- Published the [exact ATG-P7 Lean sources and English verification evidence](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/verification/README.md): 191 accepted modules, 4,836 audited roots, 315 actual declaration types mapped to the published paper, and six same-export positive checks. Four direct strict negative rejections and two signed exact semantic rejection supplements are recorded separately, with original FAIL records preserved. The author manuscript, English TeX and original Hexagon version remain unchanged. 32 research works, 31 published preprints, eight featured.
+
 ## Catalog v0.5.38 (2026-12-29 overview synchronization)
 
 - Synchronized both repository navigation overviews and the P8/P9 status summaries to the current verified records. P3/P10 are listed in the Chinese navigation using their official English title and existing English public manuscript links. Updated the catalog validator and overview generator to recognise the exact current paper and proof metadata schemas; retained checks and the unchanged validation workflow. All 32 research works, 31 official preprints and eight featured entries are retained. No manuscript PDF, TeX source, Lean archive or original publication identifier changed.

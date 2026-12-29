@@ -21,9 +21,9 @@
   "publisher": "Hexagon",
   "publisher_status": "published",
   "doi": null,
-  "formalization_status": "in-progress",
-  "proof_state": "paper-only",
-  "independent_six_checker_acceptance": "not completed",
+  "formalization_status": "accepted-with-two-signed-exact-semantic-supplements",
+  "proof_state": "lean-formalized",
+  "independent_six_checker_acceptance": "accepted: six complete positives; four direct strict negative rejections and two signed exact semantic rejection supplements",
   "abstract": "For a fixed quadratic conversion at a prescribed denominator, we classify the integral catalysts of minimum format that attain all determinantal lower bounds at the three sites. Under the splitting-denominator, coprimality, concentrated-valuation and positive-deficit hypotheses of the minimum-width theorem, every such tensor has a common quadratic multiplier order and is represented by a pair of invertible ideal classes. Exactness is equivalent to a factorization of an explicit fractional ideal into three integral invertible ideals with prescribed class squares. The proof permits arbitrary rational mixing of the original and auxiliary coordinates and constructs the three integer conversion matrices from every successful factorization. A conductor bound makes the classification finite. We exhibit a family with a unique exact class in genera of unbounded size and a Gaussian genus of 324 genuinely locally feasible classes with exactly four globally feasible classes. A nonnested-order example separates integral norm from integrality of the conversion ideal.",
   "keywords": [
     "Arithmetic Tensor Geometry (ATG)",
@@ -44,7 +44,7 @@
   "source_zip_sha256": "9bfd8959de7fba9d2843b272d381cf03ae456bfced63d53e7707eaeb141831d3",
   "author_pdf_sha256": "778cdd2a00de2d76e68f1171720a8d80ae9a60ff9167dc69fb5ba69fd0a00af2",
   "pdf_bytes": 309852,
-  "provenance": "The authors directed the research and used OpenAI ChatGPT Pro and Codex to assist with mathematical development, proof review, exact finite computations and manuscript preparation. The manuscript combines human contributions and AI-generated text. Some parts of the mathematical contribution have been read and understood by a human. Partial Lean 4.37.0 formalization has been compiled; complete formalization and independent kernel checks remain in progress.",
+  "provenance": "The authors directed the research and used OpenAI ChatGPT Pro and Codex to assist with mathematical development, proof review, exact finite computations and manuscript preparation. The manuscript combines human contributions and AI-generated text. Some parts of the mathematical contribution have been read and understood by a human. At publication, partial Lean 4.37.0 formalization had been compiled. The frozen project was subsequently fully accepted as documented in the verification evidence.",
   "public_manuscript_language": "en",
   "external_submission": {
     "venue": "Hexagon",
@@ -70,5 +70,25 @@
   "publisher_source_url": "https://hexagonmath.org/src/2612.10620v1",
   "publisher_pdf_sha256": "30cb9c4be8506e202b7182d0b7e5f1850ff4eb1a4f3a90afd8c7f10df9d49f2a",
   "publisher_source_archive_sha256": "46ceec714ed51cc9ca1aa9f4108f07241388dab10a2c6d55fa62abaa5b6b6bc4",
-  "publisher_exact_source_files": 11
+  "publisher_exact_source_files": 11,
+  "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/verification/README.md",
+  "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-quadratic-catalysts-determinantal-bounds/verification/lean-source.zip",
+  "verification_summary": {
+    "modules": 191,
+    "audit_roots": 4836,
+    "positive_routes": 6,
+    "guarded_pass": 4,
+    "semantic_supplements": 2,
+    "original_fail_preserved": true,
+    "export_sha256": "1a1db5ab7596ce841b82d3341eb5dc4e208416d759df5e97df1e7526f171ecfd",
+    "export_bytes": 728365186,
+    "validation_sha256": "31e16bcbc80a3a5e658325ed985beb94731733ea2451e8a065bada11e66a4f0b",
+    "final_actual_receipt_sha256": "7b2d77ef5dd60eaac580c21e43f442e8a7e0de85537b9daf4c53a25ad3251b69",
+    "lean_source_zip_sha256": "2e99405b1d4aab9b2782242c64313123193538acb88bd2c763a98f8c776593fe",
+    "mapped_paper_labels": 105,
+    "mapped_mathematical_labels": 95,
+    "mapped_actual_check_types": 315,
+    "exported_declarations": 88107,
+    "scope": "Frozen Lean project and declaration-level fidelity review against all 105 labels of the published manuscript, under the stated quadratic hypotheses."
+  }
 }
