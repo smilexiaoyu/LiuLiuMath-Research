@@ -1,7 +1,39 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.42",
+  "catalog_version": "0.5.43",
   "works": [
+    {
+      "id": "arithmetic-tensor-geometry-primitive-genera-stable-classification",
+      "title": "Primitive Genera and Stable Classification of Integral Composition Tensor Networks",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "For integral composition tensor networks on reduced ordered three-colour triangle complexes, a single model determines a minimum marked genus and an arithmetic torsor point; legal simultaneous rational transports classify stable equivalence. The paired projective categories with their cyclic contraction and positive block rays give a second complete invariant. Exact integral division is characterized by divisibility of the regular corner classes in integral K₀; a largest removable profile exists, and the primitive-witness profiles form an explicit divisibility interval. These results concern the specified networks and fixed ordered null ranks, not arbitrary tensors.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-primitive-genera-stable-classification/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-primitive-genera-stable-classification/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-primitive-genera-stable-classification/"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "not-started",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "2a937d40955191890321c9d0d38eb3ab19db1968bf99237c219239e5de36e9ac",
+          "english_source_zip": "24400a7354bb49cf0f0e20dcbc600e9c289a6f4a21a1d129098fb9c203f832ff"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Written mathematical review complete; formalization planned."
+      },
+      "repository_deposit_date": "2026-12-29"
+    },
     {
       "id": "integral-homology-realization-nonorientable-nine-manifolds",
       "title": "Integral Homology Realization in Nonorientable Nine-Manifolds",

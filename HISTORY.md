@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.43 (2026-12-29 ATG-P11 English-only author preprint)
+
+- Added [ATG-P11](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-primitive-genera-stable-classification/), a 34-page manuscript after independent mathematical review and targeted precision corrections, with the complete 15-file English-only TeX archive. Written mathematical review complete; formalization planned. 34 research works, 32 publicly released Hexagon preprints, eight featured.
+
 ## Catalog v0.5.42 (2026-12-29 nonorientable nine-manifold publication)
 
 - [Integral Homology Realization in Nonorientable Nine-Manifolds](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/integral-homology-realization-nonorientable-nine-manifolds/) is published as [Hexagon 2612.11117v1](https://hexagonmath.org/2612.11117v1) at 2026-12-29T10:53:28.881Z (UTC). The 17-page official PDF matches the author manuscript apart from the publisher identifier. All three official source-tree hashes match; the publisher public download includes the main TeX only, and the complete English TeX plus two figures remain available in this repository. The exact native Lean archive and three-of-six independent checker status remain unchanged. 33 research works, 32 public Hexagon preprints, eight featured.
