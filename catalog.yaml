@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.36",
+  "catalog_version": "0.5.37",
   "works": [
     {
       "id": "arithmetic-tensor-geometry-intrinsic-supports-persistent-cycle-obstructions",
@@ -159,30 +159,35 @@
       ],
       "claim": "For compatible full integral lattices over a separable rational algebra, the paper classifies the marked diagram of rectangular amplifications under the stated hypotheses. Three normalized single-vertex amplifications retain all recoverable information; the exact spectrum of freely chosen proper observations is 0, 1, 2, 3, ∞, with an explicit permanently invisible five-class fibre.",
       "claim_zh": "对于可分有理代数上的相容满整数格，在论文所列假设下分类标记矩形放大图谱，证明三个规范化单顶点放大保留全部可恢复信息；最少自由选择非恒等观测数的精确谱为 0、1、2、3、∞，并给出永久不可见五元纤维的显式算术实现。",
-      "proof_state": "paper-only",
+      "proof_state": "lean-formalized",
       "upstream_state": "in-catalog",
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/manuscript.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/paper/source.zip",
         "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/",
         "hexagon": "https://hexagonmath.org/2612.10575v1",
-        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10575/"
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.10575/",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/verification/README.md",
+        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/verification/lean-source.zip"
       },
       "release_materials": {
         "english_pdf": true,
         "chinese_pdf": false,
         "english_tex_zip": true,
-        "formalization_status": "in-progress",
+        "formalization_status": "accepted-with-two-signed-exact-semantic-supplements",
         "frozen": true,
         "sha256": {
           "english_pdf": "5d0fcf113a654a67ef1b1d70b7d6964e8bbe77f223d2661df4ca0fb39f5093b3",
-          "english_source_zip": "c67592e31aa295700bb065489ae4b15b589242ec33fa27ad9fda399d8a0db8cd"
+          "english_source_zip": "c67592e31aa295700bb065489ae4b15b589242ec33fa27ad9fda399d8a0db8cd",
+          "lean_source_zip": "53bcf3da776356e7d74cd69a9b69465c636a306b0e88ecef281474656f628572"
         },
-        "english_only_public_source": true
+        "english_only_public_source": true,
+        "lean": "4.37.0",
+        "lean_source_zip": true
       },
       "evidence_label": {
-        "en": "Hexagon preprint 2612.10575v1; Lean 4.37.0 formalization and independent verification are in progress.",
-        "zh": "Hexagon 预印本 2612.10575v1；Lean 4.37.0 形式化及独立验收进行中。"
+        "en": "Lean 4.37.0 project proof accepted: 87 modules, 1,387 audited roots; six same-export positive checks, four conventional negative rejections and two signed exact semantic rejection supplements. Verification covers the frozen project and its audited declarations; manuscript statement correspondence is a separate review.",
+        "zh": "Hexagon 预印本 2612.10575v1。"
       },
       "repository_deposit_date": "2026-12-28",
       "external_submission": {
@@ -200,7 +205,20 @@
         "reserved_version_url": "https://hexagonmath.org/2612.10575v1",
         "source_tree_sha256": "90de29fff3268577e2e800b59ea817f57735ee395e28eda41a19d3758b1cd5a5"
       },
-      "hexagon_preprint": "2612.10575v1"
+      "hexagon_preprint": "2612.10575v1",
+      "verification_summary": {
+        "modules": 87,
+        "audit_roots": 1387,
+        "positive_routes": 6,
+        "guarded_pass": 4,
+        "semantic_supplements": 2,
+        "original_fail_preserved": true,
+        "export_sha256": "c49edd98e92d62d55aa5d1ad372d25b61c1978c4112b677278752d84f630e10b",
+        "export_bytes": 369752949,
+        "validation_sha256": "ef558ac759975842eefe8d09acdc8449d300eec51a2a3336e94cc952f9fa2c4e",
+        "lean_source_zip_sha256": "53bcf3da776356e7d74cd69a9b69465c636a306b0e88ecef281474656f628572",
+        "scope": "Frozen project proof and audited declarations. Statement-level manuscript correspondence is a separate review."
+      }
     },
     {
       "id": "arithmetic-tensor-geometry-exact-catalyst-widths-galois-groups",

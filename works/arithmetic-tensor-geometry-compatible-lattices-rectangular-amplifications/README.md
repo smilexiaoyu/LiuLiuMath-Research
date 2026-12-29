@@ -5,6 +5,7 @@
 - [Research page and citation](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/)
 - [English paper (28 pages)](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/manuscript.pdf)
 - [English TeX source (10 files)](paper/source.zip)
+- [Lean project verification](verification/README.md) · [Frozen source and evidence ZIP](verification/lean-source.zip)
 
 ## Result
 
@@ -14,7 +15,9 @@ We study composition on three arbitrary full integral lattices over a separable 
 
 For compatible full integral lattices over a separable rational algebra, the paper classifies the marked diagram of rectangular amplifications under the stated hypotheses. Three normalized single-vertex amplifications retain all recoverable information; the exact spectrum of freely chosen proper observations is 0, 1, 2, 3, ∞, with an explicit permanently invisible five-class fibre.
 
-The authors directed the research and used OpenAI ChatGPT Pro to assist with mathematical development, independent AI-assisted proof review, exact finite computations, and bilingual writing. The manuscript combines human contributions and AI-generated text. Some parts, but not all, of the mathematical contribution have been read and understood by a human. Lean 4.37.0 has been used in the initial formalization and compilation attempts; proof refinement and machine verification are in progress.
+The authors directed the research and used OpenAI ChatGPT Pro to assist with mathematical development, independent AI-assisted proof review, exact finite computations, and bilingual writing. The manuscript combines human contributions and AI-generated text. Some parts, but not all, of the mathematical contribution have been read and understood by a human. The frozen Lean 4.37.0 project proof subsequently passed the verification documented below.
+
+Lean 4.37.0 project proof accepted: 87 modules, 1,387 audited roots; six same-export positive checks, four conventional negative rejections and two signed exact semantic rejection supplements. Verification covers the frozen project and its audited declarations; manuscript statement correspondence is a separate review. The Lean sources use the Apache-2.0 license.
 
 The public English manuscript and English-only TeX source are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 

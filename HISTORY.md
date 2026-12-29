@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.37 (2026-12-29 ATG-P9 project verification)
+
+- Published the frozen [ATG-P9 Lean source and verification evidence](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-compatible-lattices-rectangular-amplifications/verification/README.md): 87 modules, 1,387 audited roots and six successful positive checker routes on one immutable project export. Four ordinary negative rejections and two exact signed semantic rejection supplements are recorded separately; original failed attempts are preserved. The English manuscript and published Hexagon v1 are unchanged. 32 research works, 31 public Hexagon preprints; 8 featured.
+
 ## Catalog v0.5.36 (2026-12-29 ATG-P10 publication)
 
 - [ATG-P10](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-intrinsic-supports-persistent-cycle-obstructions/) is now publicly published as [Hexagon 2612.10712v1](https://hexagonmath.org/2612.10712v1). Published 2026-12-29T00:23:36.341Z (UTC). The 60-page official PDF matches the accepted preview except for the publisher identifier. All 15 publicly downloadable English TeX source files match exactly; all 16 publisher source-tree hashes, including the figure, match the full author archive. Added the permanent publication page and citations. 32 research works, 31 public Hexagon preprints; 8 featured.
