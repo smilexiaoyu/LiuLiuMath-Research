@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.48",
+  "catalog_version": "0.5.49",
   "works": [
     {
       "id": "monotone-quartic-rauzy-ball-classification",
@@ -30,15 +30,15 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Submitted to Hexagon; processing. Independent written mathematical review complete; formalization in progress."
+        "en": "Submitted to Hexagon; under review. Independent written mathematical review complete; formalization in progress."
       },
       "repository_deposit_date": "2026-12-29",
       "external_submission": {
         "venue": "Hexagon",
-        "status": "processing",
+        "status": "under_review",
         "publicly_released": false,
         "submitted_at_utc": "2026-12-29T21:54:46.424887+00:00",
-        "status_observed_at_utc": "2026-12-29T21:54:48.949010+00:00",
+        "status_observed_at_utc": "2026-12-29T21:56:02.303401+00:00",
         "english_source_zip_sha256": "5113ccaa9409c1e69a7570b20ddc7ee3f85542a79252fcf46a725cc4d9b0d533"
       }
     },

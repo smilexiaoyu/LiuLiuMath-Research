@@ -18,7 +18,7 @@
   "language": "en",
   "repository_deposit_date": "2026-12-29",
   "publisher": "Hexagon",
-  "publisher_status": "processing",
+  "publisher_status": "under_review",
   "doi": null,
   "formalization_status": "in-progress",
   "proof_state": "paper-only",
@@ -48,10 +48,10 @@
   "provenance": "The authors directed the research and used OpenAI ChatGPT Pro and Codex to assist with mathematical development, independent mathematical review, exact finite computations, and manuscript preparation. The manuscript combines human contributions and AI-generated text. Some parts of the mathematical contribution have been read and understood by a human. An independent written mathematical review is complete. The general parameter-uniform formalization is in progress and has not completed end-to-end verification.",
   "external_submission": {
     "venue": "Hexagon",
-    "status": "processing",
+    "status": "under_review",
     "publicly_released": false,
     "submitted_at_utc": "2026-12-29T21:54:46.424887+00:00",
-    "status_observed_at_utc": "2026-12-29T21:54:48.949010+00:00",
+    "status_observed_at_utc": "2026-12-29T21:56:02.303401+00:00",
     "english_source_zip_sha256": "5113ccaa9409c1e69a7570b20ddc7ee3f85542a79252fcf46a725cc4d9b0d533"
   }
 }
