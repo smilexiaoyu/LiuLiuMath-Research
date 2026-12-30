@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.55",
+  "catalog_version": "0.5.56",
   "works": [
     {
       "id": "common-recovery-relabeling-cycle-flow-duality",
@@ -17,7 +17,9 @@
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/common-recovery-relabeling-cycle-flow-duality/paper/source.zip",
         "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/common-recovery-relabeling-cycle-flow-duality/",
         "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/common-recovery-relabeling-cycle-flow-duality/verification/README.md",
-        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/common-recovery-relabeling-cycle-flow-duality/verification/lean-source.zip"
+        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/common-recovery-relabeling-cycle-flow-duality/verification/lean-source.zip",
+        "hexagon": "https://hexagonmath.org/2612.12135v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.12135/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -35,7 +37,7 @@
         "lean_source_zip": true
       },
       "evidence_label": {
-        "en": "Submitted to Hexagon; under review. Lean 4.37.0: 73 exact frozen source modules and 259 audited roots; six complete same-export positive checks, four direct strict negative rejections and two exact semantic negative-rejection supplements. Original diagnostic HOLDs preserved."
+        "en": "Hexagon preprint 2612.12135v1; Lean 4.37.0: 73 exact frozen source modules and 259 audited roots; six complete same-export positive checks, four direct strict negative rejections and two exact semantic negative-rejection supplements. Original diagnostic HOLDs preserved."
       },
       "repository_deposit_date": "2026-12-30",
       "verification_summary": {
@@ -57,12 +59,17 @@
       },
       "external_submission": {
         "venue": "Hexagon",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2026-12-30T09:13:51.246796+00:00",
-        "status_observed_at_utc": "2026-12-30T09:14:25.046432+00:00",
-        "english_source_zip_sha256": "4bacbb733703a5a43a03405c7444765ffda93f3edd564928808d4ba86f7ccfd1"
-      }
+        "status_observed_at_utc": "2026-12-30T09:25:46.409916+00:00",
+        "english_source_zip_sha256": "4bacbb733703a5a43a03405c7444765ffda93f3edd564928808d4ba86f7ccfd1",
+        "published_at_utc": "2026-12-30T09:23:10.311Z",
+        "official_identifier": "2612.12135",
+        "official_version": "2612.12135v1",
+        "source_tree_sha256": "34a7ffbca28d0c4f27d80fe23c08fa6130117c625206e84426eba0cd0065db77"
+      },
+      "hexagon_preprint": "2612.12135v1"
     },
     {
       "id": "odd-girth-thresholds-isospectral-instability",

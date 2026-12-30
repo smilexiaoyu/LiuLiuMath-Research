@@ -1,7 +1,7 @@
 [
   {
-    "id": "LiuLiuGLNP2",
-    "type": "manuscript",
+    "id": "LiuLiu261212135",
+    "type": "article",
     "title": "Common Recovery under Relabeling: Exact Cycle-Flow Duality and Rigid Stability Gaps",
     "author": [
       {
@@ -22,7 +22,11 @@
         ]
       ]
     },
-    "URL": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/common-recovery-relabeling-cycle-flow-duality/",
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.12135v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.12135v1",
     "language": "en"
   }
 ]

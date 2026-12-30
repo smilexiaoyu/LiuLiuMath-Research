@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.56 (2026-12-30 GLN-P2 publication)
+
+- [GLN-P2](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/common-recovery-relabeling-cycle-flow-duality/) is now publicly published as [Hexagon 2612.12135v1](https://hexagonmath.org/2612.12135v1). Published 2026-12-30T09:23:10.311Z (UTC). The 14-page official PDF matches the accepted preview except for the publisher identifier; both English TeX source files match the author archive byte for byte. Added the permanent publication page and citations. 37 research works, 36 public Hexagon preprints; 8 featured. Frozen 259-root verification accepted (four direct strict negative rejections and two exact semantic negative-rejection supplements).
+
 ## Catalog v0.5.55 (2026-12-30 GLN-P2 official API submission)
 
 - The independently reviewed GLN-P2 English manuscript and 2-file TeX source have been submitted to Hexagon; under review. The frozen Lean code and 259-root acceptance evidence are unchanged. 37 research works, 35 publicly released Hexagon preprints, eight featured.
