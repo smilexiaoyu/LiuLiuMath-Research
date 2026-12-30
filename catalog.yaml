@@ -1,7 +1,66 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.59",
+  "catalog_version": "0.5.60",
   "works": [
+    {
+      "id": "smooth-binary-word-complexity",
+      "title": "A near-critical complexity bound for smooth binary words",
+      "title_zh": "光滑二元词复杂度的近临界上界",
+      "claim": "The full smooth binary language has factor complexity O(n^(ρ + 1.63 × 10⁻⁸)) unconditionally, with an independent signed-energy certificate; the separate 1.62 × 10⁻⁸ refinement assumes Rao’s reported depth-33 cycle bound.",
+      "claim_zh": "全体光滑二元词的复杂度为 O(n^(ρ + 1.63 × 10⁻⁸))，并给出独立有符号能量证书的无条件证明；另引 Rao 报告的深度 33 循环界可条件性改进至 1.62 × 10⁻⁸。",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "repository_deposit_date": "2026-12-30",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/smooth-binary-word-complexity/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/smooth-binary-word-complexity/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/smooth-binary-word-complexity/",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/smooth-binary-word-complexity/verification/README.md",
+        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/smooth-binary-word-complexity/verification/lean-source.zip"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "native-lean-verified",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "ec74f6d2c9226b2251209ec2fc4e4fd5ab6aff7c95ce85e1de525ee739c4bacf",
+          "english_source_zip": "1e1f80e6676d57ea1a2e1c85d08604c83d8f9c9bb4fdf5eb6886b4399089dc73",
+          "lean_source_zip": "b44cd9bf5f19522d2c1a6c6ef04aacfb2669da38eb1012bddf4f55954b1ed45a"
+        },
+        "english_only_public_source": true,
+        "lean": "4.37.0",
+        "lean_source_zip": true
+      },
+      "evidence_label": {
+        "en": "Verified in Lean 4.37.0: 237 frozen source files and 3,416 audited roots; the unconditional main theorem uses the independent signed-energy certificate.",
+        "zh": "Lean 4.37.0已验证；237个冻结源文件、3416个公理审计根；无条件主定理由独立有符号能量证书获得。"
+      },
+      "verification_summary": {
+        "modules": 237,
+        "ordinary_build_modules": 236,
+        "audit_modules": 1,
+        "source_files": 237,
+        "audit_roots": 3416,
+        "native_audit_receipt_sha256": "67a0c886cf9ef841656557a79e63213e19ce7deeb8cd5d5939ebb0f592084cf4",
+        "native_main_receipt_sha256": "644f20df890c3923cc68ae052a494845b273732522932cd603198ce4f3795b11",
+        "native_guard_receipt_sha256": "39c97d08fc13a81de464178f83580f328dedc6cb249f9230228b5514e5dcf6eb",
+        "source_lock_sha256": "b8c660f2bd5d4cc9792cd9fcf3e2f528df98a16e8445fa64553e4459deee4336",
+        "lean_source_zip_sha256": "b44cd9bf5f19522d2c1a6c6ef04aacfb2669da38eb1012bddf4f55954b1ed45a",
+        "validation_sha256": "e8e46b2554d67b811cb524429db8b56ea70fe383ed212becd4452e5c3c74513f",
+        "axiom_whitelist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Native Lean 4.37.0 build and axiom audit of the frozen original source closure, including the unconditional main theorem via the independent energy certificate."
+      }
+    },
     {
       "id": "local-indistinguishability-unbounded-global-stability-gaps",
       "title": "Local Indistinguishability and Unbounded Global Stability Gaps",
@@ -1251,29 +1310,6 @@
           "url": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/d04c216adda5a5bf38bbc433bff40c7dd28cc46b/works/classical-n-bonacci-rauzy-ball-classification/verification/README.md"
         }
       ]
-    },
-    {
-      "id": "smooth-binary-word-complexity",
-      "title": "A near-critical complexity bound for smooth binary words",
-      "title_zh": "光滑二元词复杂度的近临界上界",
-      "claim": "The full smooth binary language has complexity O(n^(ρ + 1.63 × 10⁻⁸)); the separate 1.62 × 10⁻⁸ refinement uses Rao’s reported depth-33 cycle bound.",
-      "claim_zh": "全体光滑二元词的复杂度为 O(n^(ρ + 1.63 × 10⁻⁸))；另引 Rao 报告的深度 33 循环界可取 1.62 × 10⁻⁸。",
-      "authors": [
-        "Chunqing Liu",
-        "Chuyu Liu"
-      ],
-      "proof_state": "lean-partial",
-      "upstream_state": "in-catalog",
-      "links": {
-        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/c7cd64d39ec54f2098ed0f020a1cb860846dec44/works/smooth-binary-word-complexity/paper/smooth-word-complexity.pdf",
-        "proof": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/c7cd64d39ec54f2098ed0f020a1cb860846dec44/works/smooth-binary-word-complexity/verification/README.md",
-        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/c7cd64d39ec54f2098ed0f020a1cb860846dec44/works/smooth-binary-word-complexity/verification/README.md"
-      },
-      "release_materials": {
-        "lean": "4.36.0",
-        "english_pdf": true,
-        "frozen": false
-      }
     },
     {
       "id": "rational-base-fourier-and-repetitions",

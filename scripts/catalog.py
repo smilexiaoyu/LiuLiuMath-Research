@@ -111,7 +111,7 @@ def evidence_text(work, chinese):
             status=records_by_version()[version]["scope_note"]
         elif chinese:
             status=work["evidence_label"].get("zh", work["evidence_label"]["en"])
-            if not ("六" in status and ("四" in status or "4" in status) and ("两" in status or "二" in status or "2" in status)) and work["verification_summary"]["semantic_supplements"] == 2:
+            if not ("六" in status and ("四" in status or "4" in status) and ("两" in status or "二" in status or "2" in status)) and work["verification_summary"].get("semantic_supplements") == 2:
                 status=work["evidence_label"]["en"]
         parts.append(status)
         return " · ".join(parts)
@@ -229,8 +229,10 @@ def validate_publication(x, seen):
     glnp1 = ident=="odd-girth-thresholds-isospectral-instability" and x["proof_state"]=="lean-formalized"
     glnp2 = ident=="common-recovery-relabeling-cycle-flow-duality" and x["proof_state"]=="lean-formalized"
     glnp3 = ident=="local-indistinguishability-unbounded-global-stability-gaps" and x["proof_state"]=="lean-formalized"
+    smooth_native = ident=="smooth-binary-word-complexity" and x["proof_state"]=="lean-formalized"
+    demand(not smooth_native or verified, f"missing SmoothBinary native verification {ident}")
     demand(not (glnp1 or glnp2 or glnp3) or verified,f"missing frozen GLN evidence {ident}")
-    demand(published or not verified or partial or glnp1 or glnp2 or glnp3,f"unsupported unsubmitted proof state {ident}")
+    demand(published or not verified or partial or glnp1 or glnp2 or glnp3 or smooth_native,f"unsupported unsubmitted proof state {ident}")
     demand(not partial or verified, f"missing native evidence {ident}")
     extra={"verification_summary"} if verified else set()
     demand(set(x)-{"title_zh","claim_zh"}==base|extra and x["upstream_state"]=="in-catalog",f"rich schema mismatch {ident}")
@@ -266,7 +268,7 @@ def validate_publication(x, seen):
         e=x.get("external_submission")
         if e is not None:
             demand(set(e)=={"venue","status","publicly_released","submitted_at_utc","status_observed_at_utc","english_source_zip_sha256"} and e["venue"]=="Hexagon" and e["status"] in {"processing","compiling","under_review"} and e["publicly_released"] is False and e["english_source_zip_sha256"]==hashes["english_source_zip"] and timestamp(e["submitted_at_utc"]) and timestamp(e["status_observed_at_utc"]),f"bad non-public submission metadata {ident}")
-        demand(x["proof_state"]=="paper-only" or partial or glnp1 or glnp2 or glnp3,f"unpublished paper proof status {ident}")
+        demand(x["proof_state"]=="paper-only" or partial or glnp1 or glnp2 or glnp3 or smooth_native,f"unpublished paper proof status {ident}")
     r=json.loads((ROOT/"docs/research"/ident/"record.json").read_text())
     status="published" if published else (e["status"] if e else "not-submitted")
     demand(r["title"]==x["title"] and r["authors"]==AUTHORS and r.get("publisher_version")==v and r["publisher_status"]==status and r["proof_state"]==x["proof_state"] and r["formalization_status"]==m["formalization_status"] and r.get("author_pdf_sha256",r.get("pdf_sha256"))==hashes["english_pdf"] and r.get("source_zip_sha256",r.get("source_sha256"))==hashes["english_source_zip"],f"research record mismatch {ident}")
@@ -282,6 +284,24 @@ def validate_publication(x, seen):
         demand(p.is_file() and hashes["lean_source_zip"] in p.read_text() and "1,474" in p.read_text() and "222" in p.read_text(),f"missing native proof evidence {ident}")
         text=x["evidence_label"]["en"].lower()
         demand("native checker" in text and str(q["positive_routes"])+" of 6" in text and "frozen evidence timestamp" in text,f"wrong partial status {ident}")
+    elif verified and smooth_native:
+        q=x["verification_summary"]
+        demand(m["lean"]=="4.37.0" and m["formalization_status"]=="native-lean-verified" and m["lean_source_zip"] is True,f"wrong SmoothBinary native status {ident}")
+        demand(q==r["verification_summary"] and (q["modules"],q["ordinary_build_modules"],q["audit_modules"],q["source_files"],q["audit_roots"])==(237,236,1,237,3416),f"wrong native source/audit counts {ident}")
+        demand(q["native_audit_receipt_sha256"]=="67a0c886cf9ef841656557a79e63213e19ce7deeb8cd5d5939ebb0f592084cf4" and q["native_main_receipt_sha256"]=="644f20df890c3923cc68ae052a494845b273732522932cd603198ce4f3795b11" and q["native_guard_receipt_sha256"]=="39c97d08fc13a81de464178f83580f328dedc6cb249f9230228b5514e5dcf6eb" and q["source_lock_sha256"]=="b8c660f2bd5d4cc9792cd9fcf3e2f528df98a16e8445fa64553e4459deee4336",f"wrong native receipt/lock {ident}")
+        demand(q["axiom_whitelist"]==["propext","Classical.choice","Quot.sound"] and q["lean_source_zip_sha256"]==hashes["lean_source_zip"],f"wrong native binding {ident}")
+        # An actual full large source artifact is stored using Git LFS.
+        # Checkout without smudge yields a pointer; bind its exact oid and size.
+        artifact=ROOT/"works"/ident/"verification/lean-source.zip"
+        demand(artifact.is_file(),f"missing SmoothBinary source {ident}")
+        body=artifact.read_bytes()
+        pointer=("version https://git-lfs.github.com/spec/v1\n"+"oid sha256:"+hashes["lean_source_zip"]+"\n"+"size 35464790\n").encode()
+        demand(hashlib.sha256(body).hexdigest()==hashes["lean_source_zip"] and len(body)==35464790 or body==pointer,f"wrong SmoothBinary LFS archive oid/size {ident}")
+        path_hash("works/"+ident+"/verification/NATIVE-VERIFICATION-EN.json",q["validation_sha256"])
+        vdata=json.loads((ROOT/"works"/ident/"verification/NATIVE-VERIFICATION-EN.json").read_text())
+        demand(vdata["native_audit_receipt_sha256"]==q["native_audit_receipt_sha256"] and vdata["audit_roots"]==3416 and vdata["status"]=="PASS",f"missing actual native evidence {ident}")
+        vtext=(ROOT/"works"/ident/"verification/README.md").read_text()
+        demand(hashes["lean_source_zip"] in vtext and "237" in vtext and "3,416" in vtext and "Verified in Lean" in x["evidence_label"]["en"],f"missing native proof label {ident}")
     elif verified:
         demand(x["proof_state"]=="lean-formalized" and re.fullmatch(r"4\.\d+\.\d+",m["lean"]) and m["lean_source_zip"] is True,f"invalid verified status {ident}")
         q=x["verification_summary"]

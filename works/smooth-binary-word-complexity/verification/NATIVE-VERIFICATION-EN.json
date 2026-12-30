@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "verification_scope": "Native Lean 4.37.0 build and axiom audit of the frozen original source closure, including the unconditional main theorem via the independent energy certificate.",
+  "lean_version": "4.37.0",
+  "source_count": 237,
+  "ordinary_build_modules": 236,
+  "audit_modules": 1,
+  "audit_roots": 3416,
+  "axiom_whitelist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "main_module": "SmoothBinary.EnergyClosure",
+  "main_root": "SmoothBinary.smooth_binary_complexity",
+  "main_root_source_sha256": "72887ca14e7aa08ecb1f6822b662d7b24ea5d8788356c5b968b984bb8af2dbe6",
+  "native_audit_receipt_sha256": "67a0c886cf9ef841656557a79e63213e19ce7deeb8cd5d5939ebb0f592084cf4",
+  "native_main_receipt_sha256": "644f20df890c3923cc68ae052a494845b273732522932cd603198ce4f3795b11",
+  "native_guard_receipt_sha256": "39c97d08fc13a81de464178f83580f328dedc6cb249f9230228b5514e5dcf6eb",
+  "source_lock_sha256": "b8c660f2bd5d4cc9792cd9fcf3e2f528df98a16e8445fa64553e4459deee4336",
+  "ordinary_accepted_utc": "2026-12-30T16:45:16Z",
+  "source_manifest_sha256": "1ba6bd8e97aaaa08fd6de76d65f6a6abc581badaaa16718668a0a2b65ea07e11",
+  "root_inventory_sha256": "a9cecae33df587fa1e5515d4b7bc491ff2085236b2c676d43410545be2774850",
+  "frozen_order_sha256": "2ada08206f8003b024325407610cf65468b08a2a4dc67dc92d0284c03316f35f",
+  "paper_pdf_sha256": "ec74f6d2c9226b2251209ec2fc4e4fd5ab6aff7c95ce85e1de525ee739c4bacf",
+  "paper_tex_zip_sha256": "1e1f80e6676d57ea1a2e1c85d08604c83d8f9c9bb4fdf5eb6886b4399089dc73",
+  "paper_scope": "The unconditional full-language exponent bound; the separate Rao refinement retains the stated input assumption. The external Cassaigne–Henry result is cited in the first written proof and not asserted to be separately machine proved."
+}

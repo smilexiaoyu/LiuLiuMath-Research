@@ -1,0 +1,66 @@
+{
+  "id": "repository:smooth-binary-word-complexity",
+  "title": "A near-critical complexity bound for smooth binary words",
+  "authors": [
+    "Chunqing Liu",
+    "Chuyu Liu"
+  ],
+  "status": "repository-preprint",
+  "author_manuscript_status": "public",
+  "author_revision": "R3 independent mathematical and layout review complete",
+  "site_canonical_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/smooth-binary-word-complexity/",
+  "repository_page": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/smooth-binary-word-complexity/",
+  "pdf": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/smooth-binary-word-complexity/manuscript.pdf",
+  "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/smooth-binary-word-complexity/paper/source.zip",
+  "pages": 8,
+  "license": "CC BY 4.0",
+  "licence": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "language": "en",
+  "repository_deposit_date": "2026-12-30",
+  "publisher": "Hexagon",
+  "publisher_status": "not-submitted",
+  "doi": null,
+  "formalization_status": "native-lean-verified",
+  "proof_state": "lean-formalized",
+  "abstract": "Let p(n) denote the number of all smooth words of length n over {1,2}, and let ρ=log 3/log(3/2). We prove p(n)=O(n^{ρ+1.63×10^{-8}}) in two ways. The first uses the uniform frequency estimate of Cassaigne and Henry; the second uses a finite signed-energy certificate on run cascades, independently of that estimate. The argument groups complementary branches of the strong-bispecial tree and averages negative powers of their lengths. The linear frequency discrepancy cancels under this average, leaving a quadratic contribution to the exponent. A conditional refinement using Rao's reported depth-33 weighted cycle bound gives 1.62×10^{-8} in place of 1.63×10^{-8}.",
+  "claim": "The full smooth binary language has factor complexity O(n^(ρ + 1.63 × 10⁻⁸)) unconditionally, with an independent signed-energy certificate; the separate 1.62 × 10⁻⁸ refinement assumes Rao’s reported depth-33 cycle bound.",
+  "keywords": [
+    "smooth words",
+    "factor complexity",
+    "complementary primitives",
+    "Kolakoski sequence"
+  ],
+  "msc_2020": [
+    "68R15",
+    "37B10"
+  ],
+  "source_file_count": 5,
+  "source_entrypoint": "main.tex",
+  "source_zip_sha256": "1e1f80e6676d57ea1a2e1c85d08604c83d8f9c9bb4fdf5eb6886b4399089dc73",
+  "author_pdf_sha256": "ec74f6d2c9226b2251209ec2fc4e4fd5ab6aff7c95ce85e1de525ee739c4bacf",
+  "pdf_bytes": 351769,
+  "provenance": "The authors used ChatGPT and Codex to assist with research and manuscript preparation. The main theorem was verified in Lean 4.37.0. Some parts of the mathematical contribution have been read and understood by a human.",
+  "verification_summary": {
+    "modules": 237,
+    "ordinary_build_modules": 236,
+    "audit_modules": 1,
+    "source_files": 237,
+    "audit_roots": 3416,
+    "native_audit_receipt_sha256": "67a0c886cf9ef841656557a79e63213e19ce7deeb8cd5d5939ebb0f592084cf4",
+    "native_main_receipt_sha256": "644f20df890c3923cc68ae052a494845b273732522932cd603198ce4f3795b11",
+    "native_guard_receipt_sha256": "39c97d08fc13a81de464178f83580f328dedc6cb249f9230228b5514e5dcf6eb",
+    "source_lock_sha256": "b8c660f2bd5d4cc9792cd9fcf3e2f528df98a16e8445fa64553e4459deee4336",
+    "lean_source_zip_sha256": "b44cd9bf5f19522d2c1a6c6ef04aacfb2669da38eb1012bddf4f55954b1ed45a",
+    "validation_sha256": "e8e46b2554d67b811cb524429db8b56ea70fe383ed212becd4452e5c3c74513f",
+    "axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "scope": "Native Lean 4.37.0 build and axiom audit of the frozen original source closure, including the unconditional main theorem via the independent energy certificate."
+  },
+  "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/smooth-binary-word-complexity/verification/lean-source.zip",
+  "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/smooth-binary-word-complexity/verification/README.md",
+  "lean_source_zip_sha256": "b44cd9bf5f19522d2c1a6c6ef04aacfb2669da38eb1012bddf4f55954b1ed45a"
+}

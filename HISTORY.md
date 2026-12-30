@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.60 (2026-12-30 SmoothBinary R3 author deposit)
+
+- Updated the existing [SmoothBinary research work](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/smooth-binary-word-complexity/) to the independent-reviewed English 8-page manuscript and frozen Lean 4.37.0 source archive, with 237 sources and 3,416 audited roots. The unconditional main bound and separate conditional refinement retain their stated scope. 38 research works, 37 publicly released Hexagon preprints.
+
 ## Catalog v0.5.59 (2026-12-30 GLN-P3 publication)
 
 - [GLN-P3](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/local-indistinguishability-unbounded-global-stability-gaps/) is now publicly published as [Hexagon 2612.12287v1](https://hexagonmath.org/2612.12287v1). Published 2026-12-30T13:43:39.323Z (UTC). The 12-page official PDF matches the accepted preview except for the publisher identifier; both English TeX source files match the author archive byte for byte. Added the permanent publication page and citations. 38 research works, 37 public Hexagon preprints; 8 featured. Frozen 116-root verification accepted (four direct strict negative rejections and two exact semantic negative-rejection supplements).

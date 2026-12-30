@@ -1,10 +1,17 @@
-# Verification
+# Smooth binary words: exact frozen Lean sources
 
-The manuscript proves the asymptotic upper bound using cited theorems. The Lean development is **partial**: `SmoothWords.MainStatement` and `RaoVariant` name target propositions but have no proof terms. Do not count them as theorems.
+Chunqing Liu and Chuyu Liu. Lean 4.37.0. Apache-2.0.
 
-The finite derivative uses run lengths in {1,2} and drops a singleton at either end. Five substantive Lean 4.36.0 modules define the actual finite language and prove exact primitive length, complement and grandchild identities for every depth; they also check two rational arithmetic gates and general finite-path potential inequalities. The finite-path lemmas alone do not certify an explicit 33-level transducer. The strong-bispecial count for the full language, all-words frequency input and final analytic transfer are not all proved here.
+The original native build accepted all 237 files (236 build modules, one audit module), with 3,416 ordered audited roots. The original proof guard permits only propext, Classical.choice and Quot.sound. The unconditional full smooth-language complexity theorem is SmoothBinary.smooth_binary_complexity in EnergyClosure.lean. The exact main source and native audit receipts are recorded in evidence/NATIVE-VERIFICATION-EN.json; source SHA-256 and every ordered audited root are preserved.
 
-- [Lean sources and axiom audit](lean/); [compiler pin](lean/lean-toolchain)
-- [Independent Python checks](check.py); [expected output](replay.txt)
-- Checks: `python3 check.py`; the Python standard library is sufficient. They cover all binary candidates at lengths 0 through 17, exact first inverse moments at eight levels and alternative rational enclosures of the two constants. They neither establish an asymptotic theorem independently nor recompute Rao’s cycle optimization.
-- Lean: with pinned Lean 4.36.0 installed, `sh lean/replay.sh` compiles the modules into a fresh temporary output directory, serially and without fetching any dependencies. All exported auxiliary theorems were checked using at most propext, Classical.choice and Quot.sound. No mathlib or vendored third-party proof code is needed for these modules.
+The independent 16-layer stopping certificate and complete 27-layer signed-energy certificate, including the full potential grid, are included as original source bytes. The first written proof uses the external Cassaigne–Henry frequency bound; the second establishes the unconditional main exponent independently. The separately stated Rao improvement is conditional on the paper's reported input.
+
+For reproducibility, the archive provides a standalone Lake wrapper with Lean 4.37.0 and Mathlib revision b19a33db3379b26e9dd8e640ee93c4f0548fca0a. From the extracted lean/ directory run lake build SmoothBinary.ProofGuard SmoothBinary.Audit. The standalone packaging wrapper has not been separately rebuilt. Dependencies are fetched separately under their existing licenses.
+
+Paper and English TeX: CC BY 4.0. Original Lean source: Apache-2.0.
+
+Exact Lean source ZIP SHA-256: b44cd9bf5f19522d2c1a6c6ef04aacfb2669da38eb1012bddf4f55954b1ed45a.
+
+[Native verification evidence](NATIVE-VERIFICATION-EN.json) · [Historical auxiliary verification](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/c7cd64d39ec54f2098ed0f020a1cb860846dec44/works/smooth-binary-word-complexity/verification/README.md).
+
+[Download complete verified source ZIP](https://media.githubusercontent.com/media/smilexiaoyu/LiuLiuMath-Research/main/works/smooth-binary-word-complexity/verification/lean-source.zip) (35,464,790 bytes; SHA-256 b44cd9bf5f19522d2c1a6c6ef04aacfb2669da38eb1012bddf4f55954b1ed45a). The repository stores this exact artifact through Git LFS.
