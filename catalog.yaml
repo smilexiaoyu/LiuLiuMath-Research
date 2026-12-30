@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.58",
+  "catalog_version": "0.5.59",
   "works": [
     {
       "id": "local-indistinguishability-unbounded-global-stability-gaps",
@@ -17,7 +17,9 @@
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/local-indistinguishability-unbounded-global-stability-gaps/paper/source.zip",
         "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/local-indistinguishability-unbounded-global-stability-gaps/",
         "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/local-indistinguishability-unbounded-global-stability-gaps/verification/README.md",
-        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/local-indistinguishability-unbounded-global-stability-gaps/verification/lean-source.zip"
+        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/local-indistinguishability-unbounded-global-stability-gaps/verification/lean-source.zip",
+        "hexagon": "https://hexagonmath.org/2612.12287v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.12287/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -35,7 +37,7 @@
         "lean_source_zip": true
       },
       "evidence_label": {
-        "en": "Submitted to Hexagon; under review. Lean 4.37.0: 84 exact frozen source files and 116 audited roots; six complete same-export positive checks, four direct strict negative rejections and two exact semantic negative-rejection supplements. Original diagnostic HOLDs preserved."
+        "en": "Hexagon preprint 2612.12287v1; Lean 4.37.0: 84 exact frozen source files and 116 audited roots; six complete same-export positive checks, four direct strict negative rejections and two exact semantic negative-rejection supplements. Original diagnostic HOLDs preserved."
       },
       "repository_deposit_date": "2026-12-30",
       "verification_summary": {
@@ -57,12 +59,17 @@
       },
       "external_submission": {
         "venue": "Hexagon",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2026-12-30T13:25:46.125353+00:00",
-        "status_observed_at_utc": "2026-12-30T13:26:14.953105+00:00",
-        "english_source_zip_sha256": "be5b98a0a8c7ac28454bdd692806e1a6f1f07806834d177629ad0d7fd15ed125"
-      }
+        "status_observed_at_utc": "2026-12-30T13:45:34.886606+00:00",
+        "english_source_zip_sha256": "be5b98a0a8c7ac28454bdd692806e1a6f1f07806834d177629ad0d7fd15ed125",
+        "published_at_utc": "2026-12-30T13:43:39.323Z",
+        "official_identifier": "2612.12287",
+        "official_version": "2612.12287v1",
+        "source_tree_sha256": "b3b118132ce89d5ac8d5ffbbed9655b0343eecdbe63d4be1b2e9eb92b6a5cc04"
+      },
+      "hexagon_preprint": "2612.12287v1"
     },
     {
       "id": "common-recovery-relabeling-cycle-flow-duality",

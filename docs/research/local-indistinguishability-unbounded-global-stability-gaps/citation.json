@@ -1,7 +1,7 @@
 [
   {
-    "id": "LiuLiuGLNP3",
-    "type": "manuscript",
+    "id": "LiuLiu261212287",
+    "type": "article",
     "title": "Local Indistinguishability and Unbounded Global Stability Gaps",
     "author": [
       {
@@ -22,7 +22,11 @@
         ]
       ]
     },
-    "URL": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/local-indistinguishability-unbounded-global-stability-gaps/",
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.12287v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.12287v1",
     "language": "en"
   }
 ]

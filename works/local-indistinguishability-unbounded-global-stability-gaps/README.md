@@ -19,7 +19,7 @@ The indexed zero-sum tables on at most four labels determine all depth-two obser
 - [Verification and evidence scope](verification/README.md)
 - [Research record and citation](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/local-indistinguishability-unbounded-global-stability-gaps/)
 
-Submitted to Hexagon; under review. Lean 4.37.0: 84 exact frozen source files and 116 audited roots; six complete same-export positive checks, four direct strict negative rejections and two exact semantic negative-rejection supplements. Original diagnostic HOLDs preserved.
+Published in Hexagon as [2612.12287v1](https://hexagonmath.org/2612.12287v1) at 2026-12-30T13:43:39.323Z (UTC). [Permanent publication and citation page](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.12287/). Both public English TeX files match the author archive byte for byte. Lean 4.37.0: 84 exact frozen source files and 116 audited roots; six complete same-export positive checks, four direct strict negative rejections and two exact semantic negative-rejection supplements. Original diagnostic HOLDs preserved.
 
 SHA-256:
 - English PDF: 8073228d4108e5cd10b7220de71e52d1278cdcb891ce7d7bbddc63dee6bf1021
