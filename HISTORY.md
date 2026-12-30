@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.58 (2026-12-30 GLN-P3 official API submission)
+
+- The independently reviewed GLN-P3 English manuscript and 2-file TeX source have been submitted to Hexagon; under review. The frozen Lean code and 116-root acceptance evidence are unchanged. 38 research works, 36 publicly released Hexagon preprints, eight featured.
+
 ## Catalog v0.5.57 (2026-12-30 GLN-P3 English-only author preprint)
 
 - Added [GLN-P3](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/local-indistinguishability-unbounded-global-stability-gaps/), the reviewed 12-page English manuscript and two TeX files. Native Lean accepted 84 source files and 116 roots; all six independent positive checks, four direct strict negatives, two exact semantic supplements; original diagnostic HOLDs preserved. 38 research works, 36 published Hexagon preprints, eight featured.

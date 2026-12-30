@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.57",
+  "catalog_version": "0.5.58",
   "works": [
     {
       "id": "local-indistinguishability-unbounded-global-stability-gaps",
@@ -35,7 +35,7 @@
         "lean_source_zip": true
       },
       "evidence_label": {
-        "en": "Lean 4.37.0: 84 exact frozen source files and 116 audited roots; six complete same-export positive checks, four direct strict negative rejections and two exact semantic negative-rejection supplements. Original diagnostic HOLDs preserved."
+        "en": "Submitted to Hexagon; under review. Lean 4.37.0: 84 exact frozen source files and 116 audited roots; six complete same-export positive checks, four direct strict negative rejections and two exact semantic negative-rejection supplements. Original diagnostic HOLDs preserved."
       },
       "repository_deposit_date": "2026-12-30",
       "verification_summary": {
@@ -54,6 +54,14 @@
         "lean_source_zip_sha256": "aff6059edd0cc6a7051285740de97c04ebec3cf0aacd16e894d4ca8e38395c54",
         "rollup_receipt_sha256": "2487dea03df061a3fcc33e83f656da6d0a332c95605fd4ec240bc252b8859b38",
         "scope": "Frozen GLN-P3 Intrinsic Final Audit dependency closure and 116 audited roots. General statements and local deck comparisons retain the specific common recovery model and local matching assumptions of the reviewed paper."
+      },
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "under_review",
+        "publicly_released": false,
+        "submitted_at_utc": "2026-12-30T13:25:46.125353+00:00",
+        "status_observed_at_utc": "2026-12-30T13:26:14.953105+00:00",
+        "english_source_zip_sha256": "be5b98a0a8c7ac28454bdd692806e1a6f1f07806834d177629ad0d7fd15ed125"
       }
     },
     {
