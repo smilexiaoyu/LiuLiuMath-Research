@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.60",
+  "catalog_version": "0.5.61",
   "works": [
     {
       "id": "smooth-binary-word-complexity",
@@ -38,8 +38,8 @@
         "lean_source_zip": true
       },
       "evidence_label": {
-        "en": "Verified in Lean 4.37.0: 237 frozen source files and 3,416 audited roots; the unconditional main theorem uses the independent signed-energy certificate.",
-        "zh": "Lean 4.37.0已验证；237个冻结源文件、3416个公理审计根；无条件主定理由独立有符号能量证书获得。"
+        "en": "Submitted to Hexagon; processing. Verified in Lean 4.37.0: 237 frozen source files and 3,416 audited roots; the unconditional main theorem uses the independent signed-energy certificate.",
+        "zh": "已提交Hexagon；处理中。Lean 4.37.0已验证；237个冻结源文件、3416个公理审计根；无条件主定理由独立有符号能量证书获得。"
       },
       "verification_summary": {
         "modules": 237,
@@ -59,6 +59,14 @@
           "Quot.sound"
         ],
         "scope": "Native Lean 4.37.0 build and axiom audit of the frozen original source closure, including the unconditional main theorem via the independent energy certificate."
+      },
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "processing",
+        "publicly_released": false,
+        "submitted_at_utc": "2026-12-30T20:41:18.819317+00:00",
+        "status_observed_at_utc": "2026-12-30T20:41:21.156411+00:00",
+        "english_source_zip_sha256": "1e1f80e6676d57ea1a2e1c85d08604c83d8f9c9bb4fdf5eb6886b4399089dc73"
       }
     },
     {

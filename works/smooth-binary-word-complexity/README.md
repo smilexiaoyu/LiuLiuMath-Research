@@ -6,7 +6,7 @@ The full smooth binary language has factor complexity O(n^(ρ + 1.63 × 10⁻⁸
 
 [English manuscript (8 pages)](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/smooth-binary-word-complexity/manuscript.pdf) · [Complete English TeX source](paper/source.zip) · [Verification](verification/README.md) · [Frozen Lean source archive](verification/lean-source.zip)
 
-Verified in Lean 4.37.0: 237 frozen source files and 3,416 audited roots; the unconditional main theorem uses the independent signed-energy certificate. The paper concerns the full finite smooth language, not the limiting letter density of a single initialized Kolakoski sequence. Its first proof uses Cassaigne–Henry's uniform frequency estimate; the second uses a finite signed-energy certificate independently of that estimate.
+Submitted to Hexagon; processing. Verified in Lean 4.37.0: 237 frozen source files and 3,416 audited roots; the unconditional main theorem uses the independent signed-energy certificate. The paper concerns the full finite smooth language, not the limiting letter density of a single initialized Kolakoski sequence. Its first proof uses Cassaigne–Henry's uniform frequency estimate; the second uses a finite signed-energy certificate independently of that estimate.
 
 [Historical short note](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/c7cd64d39ec54f2098ed0f020a1cb860846dec44/works/smooth-binary-word-complexity/paper/smooth-word-complexity.pdf) and [earlier auxiliary Lean evidence](https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/c7cd64d39ec54f2098ed0f020a1cb860846dec44/works/smooth-binary-word-complexity/verification/README.md) remain available at their pinned historical commit.
 

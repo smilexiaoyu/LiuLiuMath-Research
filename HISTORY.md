@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.61 (2026-12-30 SmoothBinary submission)
+
+- The reviewed R3 English manuscript was submitted to Hexagon through its official API. Current official status: processing. The existing repository manuscript and native Lean verification remain available. 38 research works, 37 publicly published Hexagon preprints.
+
 ## Catalog v0.5.60 (2026-12-30 SmoothBinary R3 author deposit)
 
 - Updated the existing [SmoothBinary research work](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/smooth-binary-word-complexity/) to the independent-reviewed English 8-page manuscript and frozen Lean 4.37.0 source archive, with 237 sources and 3,416 audited roots. The unconditional main bound and separate conditional refinement retain their stated scope. 38 research works, 37 publicly released Hexagon preprints.
