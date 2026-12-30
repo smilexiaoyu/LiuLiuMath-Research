@@ -1470,6 +1470,49 @@
         "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/monotone-quartic-rauzy-ball-classification/"
       ],
       "scope_note": "Independent written mathematical review complete; formalization in progress."
+    },
+    {
+      "id": "hexagon:2612.12027v1",
+      "hexagon_id": "2612.12027",
+      "version": 1,
+      "slug": "odd-girth-thresholds-isospectral-instability",
+      "citekey": "LiuLiu261212027",
+      "title": "Odd-Girth Thresholds and Isospectral Instability in Finite Spectral Recovery",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-30",
+      "published_at": "2026-12-30T05:53:53.721Z",
+      "abstract": "For a finite elementary abelian two-group and a set of nonzero directions, consider recovery of the total spectral mass from subgroup averages of bounded depth. The shortest odd relation determines the first possible depth, but need not determine the optimal stability constant. Given odd girth g=2r+1, the depth threshold is r+1, the largest optimal recovery cost is 2·3^r−1, and we give uniform lower bounds and exact minima 5, 35/3, 163/7 for g=3,5,7. For g=9 we give an explicit interval for the infimum, not an exact value. Our main separation result is a pair of thirteen-direction configurations of odd girth five, with identical Cayley adjacency spectra and relation-weight distributions, but optimal costs 17 and 47/3. A parity-tagged joining construction yields pairs with the same spectra and the same depth 3+3n, whose optimal costs have ratio at least (81/77)^n. Thus even exact adjacency spectra together with the recovery depth cannot bound the relative loss of stability uniformly. All constructions and bounds concern the specified finite observation model.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.12027v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.12027v1",
+      "pdf_sha256": "98f811beb96ab4c6c5c0798c62b7aaa751d0ffd6c5abb6182d458762fe54ce98",
+      "pdf_bytes": 352376,
+      "pdf_pages": 14,
+      "doi": null,
+      "catalog_claim": "For finite elementary abelian two-groups and subgroup-average observations, the shortest odd relation controls the first feasible depth. Two thirteen-direction configurations have the same Cayley adjacency spectra, odd girth five, and relation-weight distribution, but optimal reconstruction costs 17 and 47/3. A parity-tagged join gives isospectral pairs with equal and growing minimum depths and cost ratio at least (81/77)^n. Exact minima at odd girths 3, 5 and 7 and a rigorous interval at girth 9 are provided; no exact girth-9 minimum or fixed-girth unbounded ratio is claimed.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/odd-girth-thresholds-isospectral-instability/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/odd-girth-thresholds-isospectral-instability/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/odd-girth-thresholds-isospectral-instability/",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/odd-girth-thresholds-isospectral-instability/verification/README.md",
+        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/odd-girth-thresholds-isospectral-instability/verification/lean-source.zip"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/odd-girth-thresholds-isospectral-instability/"
+      ],
+      "scope_note": "Lean 4.37.0 frozen project accepted: 93 mathematical modules plus Audit (94 exact source files), 156 audited roots; six same-export complete positive checks, two direct strict negative rejections and four exact diagnostic or semantic negative-rejection supplements. Original failures are preserved. The paper’s noisy nonlinear minimax supplement is a written argument, not a separately audited Lean root."
     }
   ]
 }

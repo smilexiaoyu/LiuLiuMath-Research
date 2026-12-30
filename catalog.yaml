@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.52",
+  "catalog_version": "0.5.53",
   "works": [
     {
       "id": "odd-girth-thresholds-isospectral-instability",
@@ -17,7 +17,9 @@
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/odd-girth-thresholds-isospectral-instability/paper/source.zip",
         "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/odd-girth-thresholds-isospectral-instability/",
         "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/odd-girth-thresholds-isospectral-instability/verification/README.md",
-        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/odd-girth-thresholds-isospectral-instability/verification/lean-source.zip"
+        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/odd-girth-thresholds-isospectral-instability/verification/lean-source.zip",
+        "hexagon": "https://hexagonmath.org/2612.12027v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.12027/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -35,7 +37,7 @@
         "lean_source_zip": true
       },
       "evidence_label": {
-        "en": "Submitted to Hexagon; under review. Lean 4.37.0 frozen project accepted: 93 mathematical modules plus Audit (94 exact source files), 156 audited roots; six same-export complete positive checks, two direct strict negative rejections and four exact diagnostic or semantic negative-rejection supplements. Original failures are preserved. The paper’s noisy nonlinear minimax supplement is a written argument, not a separately audited Lean root."
+        "en": "Hexagon preprint 2612.12027v1; Lean 4.37.0 frozen project accepted: 93 mathematical modules plus Audit (94 exact source files), 156 audited roots; six same-export complete positive checks, two direct strict negative rejections and four exact diagnostic or semantic negative-rejection supplements. Original failures are preserved. The paper’s noisy nonlinear minimax supplement is a written argument, not a separately audited Lean root."
       },
       "repository_deposit_date": "2026-12-30",
       "verification_summary": {
@@ -55,12 +57,17 @@
       },
       "external_submission": {
         "venue": "Hexagon",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2026-12-30T05:42:39.146111+00:00",
-        "status_observed_at_utc": "2026-12-30T05:43:12.908110+00:00",
-        "english_source_zip_sha256": "40648f0cdd5e86008ba491d9af63dee6f0dab301442ea0a7861ebab4c75ce868"
-      }
+        "status_observed_at_utc": "2026-12-30T06:00:01.567921+00:00",
+        "english_source_zip_sha256": "40648f0cdd5e86008ba491d9af63dee6f0dab301442ea0a7861ebab4c75ce868",
+        "published_at_utc": "2026-12-30T05:53:53.721Z",
+        "official_identifier": "2612.12027",
+        "official_version": "2612.12027v1",
+        "source_tree_sha256": "1fffad951a2d1aaa4d89ca2c97b0be590e8404cce187869beae9d3c251523540"
+      },
+      "hexagon_preprint": "2612.12027v1"
     },
     {
       "id": "monotone-quartic-rauzy-ball-classification",

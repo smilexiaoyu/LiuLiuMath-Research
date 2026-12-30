@@ -1,7 +1,7 @@
 [
   {
-    "id": "LiuLiuGLNP1",
-    "type": "manuscript",
+    "id": "LiuLiu261212027",
+    "type": "article",
     "title": "Odd-Girth Thresholds and Isospectral Instability in Finite Spectral Recovery",
     "author": [
       {
@@ -22,7 +22,11 @@
         ]
       ]
     },
-    "URL": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/odd-girth-thresholds-isospectral-instability/",
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.12027v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.12027v1",
     "language": "en"
   }
 ]

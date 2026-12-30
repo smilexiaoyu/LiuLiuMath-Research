@@ -16,3 +16,7 @@ The finite observation problem is inspired by the separate constantterm/gln and 
 - Sanitized validation summary within archive: 3eb8aef6cf4190231a6568e5ed73640a61cc1113f3cb134e2e04435208e0c99b
 - Author English PDF: 375192ed33b6b0eb70a43f940cca0c79aeb5c99594106955b6e90e245dd33df2
 - Author English TeX ZIP: 40648f0cdd5e86008ba491d9af63dee6f0dab301442ea0a7861ebab4c75ce868
+
+## Standalone archive layout
+
+After extracting the public source archive, change into its lean/ directory. The supplied exact-version Lake wrapper exposes the audit target GLNLeanFirst.Audit (for example, lake build GLNLeanFirst.Audit in that directory). This separately packaged wrapper was not rebuilt here; original native and six-route acceptance is bound to the frozen source and original production environment.
