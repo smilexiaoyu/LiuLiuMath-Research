@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.51 (2026-12-30 GLN-P1 English-only author preprint and verified source)
+
+- Added [GLN-P1](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/odd-girth-thresholds-isospectral-instability/), the 14-page English author manuscript and 13-file TeX archive, plus 94 exact frozen Lean sources (93 mathematical modules plus Audit), 156 audited roots, six same-export positive checks, two direct strict negative rejections and four exact diagnostic or semantic negative-rejection supplements. Original failures preserved. New result is not yet a publicly released Hexagon preprint. 36 research works, 34 published Hexagon preprints, eight featured.
+
 ## Catalog v0.5.50 (2026-12-29 Monotone quartic Rauzy classification publication)
 
 - [Monotone quartic Rauzy classification](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/monotone-quartic-rauzy-ball-classification/) is now publicly published as [Hexagon 2612.11587v1](https://hexagonmath.org/2612.11587v1). Published 2026-12-29T22:13:26.185Z (UTC). The 33-page official PDF matches the accepted preview except for the publisher identifier; all 13 English TeX source files match the author archive byte for byte. Added the permanent publication page and citations. 35 research works, 34 public Hexagon preprints; 8 featured. Independent written mathematical review complete; formalization in progress.

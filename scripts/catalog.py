@@ -226,7 +226,9 @@ def validate_publication(x, seen):
         if "external_submission" not in x: base.discard("external_submission")
     verified="verification_summary" in x
     partial = ident=="integral-homology-realization-nonorientable-nine-manifolds" and x["proof_state"]=="lean-partial"
-    demand(published or not verified or partial,f"unsupported unsubmitted proof state {ident}")
+    glnp1 = ident=="odd-girth-thresholds-isospectral-instability" and x["proof_state"]=="lean-formalized"
+    demand(not glnp1 or verified,f"missing frozen GLN-P1 evidence {ident}")
+    demand(published or not verified or partial or glnp1,f"unsupported unsubmitted proof state {ident}")
     demand(not partial or verified, f"missing native evidence {ident}")
     extra={"verification_summary"} if verified else set()
     demand(set(x)-{"title_zh","claim_zh"}==base|extra and x["upstream_state"]=="in-catalog",f"rich schema mismatch {ident}")
@@ -262,7 +264,7 @@ def validate_publication(x, seen):
         e=x.get("external_submission")
         if e is not None:
             demand(set(e)=={"venue","status","publicly_released","submitted_at_utc","status_observed_at_utc","english_source_zip_sha256"} and e["venue"]=="Hexagon" and e["status"] in {"processing","compiling","under_review"} and e["publicly_released"] is False and e["english_source_zip_sha256"]==hashes["english_source_zip"] and timestamp(e["submitted_at_utc"]) and timestamp(e["status_observed_at_utc"]),f"bad non-public submission metadata {ident}")
-        demand(x["proof_state"]=="paper-only" or partial,f"unpublished paper proof status {ident}")
+        demand(x["proof_state"]=="paper-only" or partial or glnp1,f"unpublished paper proof status {ident}")
     r=json.loads((ROOT/"docs/research"/ident/"record.json").read_text())
     status="published" if published else (e["status"] if e else "not-submitted")
     demand(r["title"]==x["title"] and r["authors"]==AUTHORS and r.get("publisher_version")==v and r["publisher_status"]==status and r["proof_state"]==x["proof_state"] and r["formalization_status"]==m["formalization_status"] and r.get("author_pdf_sha256",r.get("pdf_sha256"))==hashes["english_pdf"] and r.get("source_zip_sha256",r.get("source_sha256"))==hashes["english_source_zip"],f"research record mismatch {ident}")
@@ -285,6 +287,9 @@ def validate_publication(x, seen):
         n=q["semantic_supplements"]
         allowed_status={"accepted-full-six"} if n==0 else {"accepted-with-signed-exact-semantic-supplements"}
         if n==2: allowed_status.add("accepted-with-two-signed-exact-semantic-supplements")
+        if glnp1:
+            allowed_status={"accepted-with-four-exact-diagnostic-supplements"}
+            demand((q["modules"],q["source_files"],q["audit_roots"],q["guarded_pass"],n)==(93,94,156,2,4) and q["original_fail_preserved"] is True and q["rollup_receipt_sha256"]=="763c8e8939f69738d43b376ad82e258abad5b319516c347f785128cafaa88632" and q["export_sha256"]=="db1e0cec5ac736fbc3b4b0436963515899e9135738fa5916d419d5f24fa89eee",f"GLN-P1 frozen receipt mismatch {ident}")
         demand(m["formalization_status"] in allowed_status,f"route status/count mismatch {ident}")
         fixed={"2612.10521v1":(205,934),"2612.10575v1":(87,1387)}
         if v in fixed:
@@ -294,7 +299,10 @@ def validate_publication(x, seen):
         p=ROOT/"works"/ident/"verification/README.md"
         demand(p.is_file() and hashes["lean_source_zip"] in p.read_text() and str(q["modules"]) in p.read_text() and (str(q["audit_roots"]) in p.read_text() or f'{q["audit_roots"]:,}' in p.read_text()),f"missing real proof evidence {ident}")
         text=x["evidence_label"]["en"].lower()
-        demand(("six" in text or "6" in text) and "positive" in text and (not n or "semantic" in text and "signed" in text),f"helper-only or misleading status {ident}")
+        if glnp1:
+            demand("six" in text and "positive" in text and "two direct" in text and "four exact diagnostic" in text and "original failures" in text,f"incorrect GLN-P1 2+4 label {ident}")
+        else:
+            demand(("six" in text or "6" in text) and "positive" in text and (not n or "semantic" in text and "signed" in text),f"helper-only or misleading status {ident}")
         if v in fixed: demand("four" in text and "two" in text,f"incorrect known 4+2 label {ident}")
     else:
         demand(x["proof_state"]=="paper-only" and m["formalization_status"] in {"not-started","candidate-source-not-compiled","in-progress"} and "verification" not in r and "lean_source" not in r,f"paper-only overclaim {ident}")

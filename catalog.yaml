@@ -1,7 +1,59 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.50",
+  "catalog_version": "0.5.51",
   "works": [
+    {
+      "id": "odd-girth-thresholds-isospectral-instability",
+      "title": "Odd-Girth Thresholds and Isospectral Instability in Finite Spectral Recovery",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "For finite elementary abelian two-groups and subgroup-average observations, the shortest odd relation controls the first feasible depth. Two thirteen-direction configurations have the same Cayley adjacency spectra, odd girth five, and relation-weight distribution, but optimal reconstruction costs 17 and 47/3. A parity-tagged join gives isospectral pairs with equal and growing minimum depths and cost ratio at least (81/77)^n. Exact minima at odd girths 3, 5 and 7 and a rigorous interval at girth 9 are provided; no exact girth-9 minimum or fixed-girth unbounded ratio is claimed.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/odd-girth-thresholds-isospectral-instability/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/odd-girth-thresholds-isospectral-instability/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/odd-girth-thresholds-isospectral-instability/",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/odd-girth-thresholds-isospectral-instability/verification/README.md",
+        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/odd-girth-thresholds-isospectral-instability/verification/lean-source.zip"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "accepted-with-four-exact-diagnostic-supplements",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "375192ed33b6b0eb70a43f940cca0c79aeb5c99594106955b6e90e245dd33df2",
+          "english_source_zip": "40648f0cdd5e86008ba491d9af63dee6f0dab301442ea0a7861ebab4c75ce868",
+          "lean_source_zip": "f0b5b519ad9869a30e5727cd7c35b606a79cb0fcdaf855da4b1f5ddf180d0364"
+        },
+        "english_only_public_source": true,
+        "lean": "4.37.0",
+        "lean_source_zip": true
+      },
+      "evidence_label": {
+        "en": "Lean 4.37.0 frozen project accepted: 93 mathematical modules plus Audit (94 exact source files), 156 audited roots; six same-export complete positive checks, two direct strict negative rejections and four exact diagnostic or semantic negative-rejection supplements. Original failures are preserved. The paper’s noisy nonlinear minimax supplement is a written argument, not a separately audited Lean root."
+      },
+      "repository_deposit_date": "2026-12-30",
+      "verification_summary": {
+        "modules": 93,
+        "source_files": 94,
+        "audit_roots": 156,
+        "positive_routes": 6,
+        "guarded_pass": 2,
+        "semantic_supplements": 4,
+        "original_fail_preserved": true,
+        "export_sha256": "db1e0cec5ac736fbc3b4b0436963515899e9135738fa5916d419d5f24fa89eee",
+        "export_bytes": 191825628,
+        "validation_sha256": "3eb8aef6cf4190231a6568e5ed73640a61cc1113f3cb134e2e04435208e0c99b",
+        "lean_source_zip_sha256": "f0b5b519ad9869a30e5727cd7c35b606a79cb0fcdaf855da4b1f5ddf180d0364",
+        "rollup_receipt_sha256": "763c8e8939f69738d43b376ad82e258abad5b319516c347f785128cafaa88632",
+        "scope": "Frozen first-stage project proof and audited named roots. No later Next/P2 results. The manuscript includes a separate written noisy nonlinear minimax argument."
+      }
+    },
     {
       "id": "monotone-quartic-rauzy-ball-classification",
       "title": "Closed-Ball and Boundary-Sphere Classification of Monotone Quartic Rauzy Tiles",
