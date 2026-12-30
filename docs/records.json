@@ -1642,6 +1642,129 @@
         "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/smooth-binary-word-complexity/"
       ],
       "scope_note": "Verified in Lean 4.37.0: 237 frozen source files and 3,416 audited roots; the unconditional main theorem uses the independent signed-energy certificate."
+    },
+    {
+      "id": "hexagon:2612.12682v1",
+      "hexagon_id": "2612.12682",
+      "version": 1,
+      "slug": "sharp-stability-spectral-recovery-multiquadratic-fields",
+      "citekey": "LiuLiu261212682",
+      "title": "Sharp stability for spectral recovery in multiquadratic fields",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-30",
+      "published_at": "2026-12-30T23:53:21.246Z",
+      "abstract": "For the 4^r characters of a multiquadratic field we weight the critical-line zeros of their L-functions by the squared modulus of the Fourier transform of one unknown nonnegative test function. We recover the total weight by linear combinations of normalized subgroup averages. Among fields and support windows for which depth r+1 is necessary, we determine the least worst-case amplification B_r of bounded observation errors. For all sufficiently large r, it equals a minimum coefficient norm in r+1 real variables and is attained on a single finite prime table. We prove B_r ≍ (3√3/2)^r, compared with 2·3^r-1 for unrestricted weights. Quadratic reciprocity forces the ramified contributions into stars and reduces the lower bound to two parity constraints. The corresponding polynomial problems have the same exponential rate but differ by a factor of order √r. We identify a complementary error function law for the highest query layers and give its first correction. The arithmetic reduction uses the one-sided prime estimates of Alpöge and Claude.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.12682v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.12682v1",
+      "pdf_sha256": "29b18a82718fdb5bd98275bd598ca6bd22ab5b5cff1f2249e4e3a41c4a206f44",
+      "pdf_bytes": 546370,
+      "pdf_pages": 28,
+      "doi": null,
+      "catalog_claim": "For multiquadratic fields at minimum recovery depth r+1, the least worst-case amplification is a finite coefficient-norm extremum for all sufficiently large r, with growth B_r comparable to (3√3/2)^r. The theorem concerns the stated critical-line spectral model.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/sharp-stability-spectral-recovery-multiquadratic-fields/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/sharp-stability-spectral-recovery-multiquadratic-fields/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sharp-stability-spectral-recovery-multiquadratic-fields/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sharp-stability-spectral-recovery-multiquadratic-fields/"
+      ],
+      "scope_note": "Independent written mathematical review complete; Lean formalization in progress."
+    },
+    {
+      "id": "hexagon:2612.12683v1",
+      "hexagon_id": "2612.12683",
+      "version": 1,
+      "slug": "arithmetic-tensor-geometry-sharp-discriminant-obstructions-denominator-spectra",
+      "citekey": "LiuLiu261212683",
+      "title": "Sharp Discriminant Obstructions and Denominator Spectra in Tensor Powers of Quadratic Orders",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-30",
+      "published_at": "2026-12-30T23:53:45.376Z",
+      "abstract": "We study the common denominators that permit exact integral catalysis between genuine tensor powers attached to an imaginary quadratic order. The auxiliary tensor is arbitrary, finite, and returned coefficient by coefficient; its three station dimensions need not agree. We prove a discriminant obstruction that couples each norm-prime deficit to every discriminant-prime budget, with a universally sharp coefficient. The proof estimates actual integer columns at all three stations along one common matching, and removes the auxiliary error by reusing a fixed catalyst. For the maximal Gaussian order we determine the complete denominator spectrum at every power, its finite generators, minimum, recurrence, and stable cost. A recursive construction from coloured Boolean tilings gives simultaneous integral witnesses in a uniform strict budget cone for every order under consideration. For norm greater than one, the stable cost has a positive gap from separate primewise optimization. For two orders in the same field with the same element and identical separate primewise spectra, the ratio of the minimum denominators can grow exponentially with the power, and the stable logarithmic costs can differ by an arbitrarily large amount. We also give structural reductions of the unresolved critical boundary for discriminant -7, distinguishing an integral correlated-transfer quotient from the unproved strict filtration descent that would decide that boundary.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.12683v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.12683v1",
+      "pdf_sha256": "afddea380a2d8eea61702be34db95aaa675141eb9f1fe09dec3b9ede65117697",
+      "pdf_bytes": 524656,
+      "pdf_pages": 31,
+      "doi": null,
+      "catalog_claim": "Sharp joint discriminant obstructions for arbitrary finite catalysts, the complete all-power Gaussian denominator spectrum, recursive common integral witnesses, and unbounded separation between simultaneous and separate primewise stable costs. The 1372 critical problem remains open.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-sharp-discriminant-obstructions-denominator-spectra/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-sharp-discriminant-obstructions-denominator-spectra/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-sharp-discriminant-obstructions-denominator-spectra/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-sharp-discriminant-obstructions-denominator-spectra/"
+      ],
+      "scope_note": "Independent written mathematical review complete; Lean formalization in progress."
+    },
+    {
+      "id": "hexagon:2612.12684v1",
+      "hexagon_id": "2612.12684",
+      "version": 1,
+      "slug": "universal-rationalization-integral-common-realizability-secret-sharing",
+      "citekey": "LiuLiu261212684",
+      "title": "Universal Rationalization and Integral Common Realizability of Entropy-Optimal Secret Sharing",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-30",
+      "published_at": "2026-12-30T23:53:50.168Z",
+      "abstract": "Let a rational polyhedron carry finitely many rational affine maps to probability simplices. We prove that rational points are dense in the region on which all the Shannon entropies are bounded above by logarithms of positive rational numbers. The same conclusion holds for positive algebraic parameters. Approximation preserves every rational affine identity of the original point, its polyhedral face, and all marginal supports. The proof uses OpenAI's differential independence theorem to construct one direction that decreases every moving tight entropy; rational cancellation equations treat the remaining boundary constraints. We also characterize the boundary cancellation tensor by algebraicity and establish a finite rational contact decomposition. Applied to Yeo's compatible witness tables, the theorem proves that real feasibility, rational feasibility and one common integer row population are equivalent, both for a prescribed table and when the table may vary. We derive incidence identities and an exact criterion for replacing correlated witnesses by independent ones while retaining their decoders and conditional supports. At secret order 36 we give an optimal four-left, three-right construction and prove a strict entropy cost for extending its prescribed joint law, even with additional randomness. Sharp mixture examples and two genuine correlation counterexamples delineate these results. Unrestricted four-left, four-right feasibility at order 36 remains open.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.12684v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.12684v1",
+      "pdf_sha256": "941d5be9aff6556d28fdb142b31f9483cb25aae465ec0b4f9a177780738b7c3d",
+      "pdf_bytes": 600074,
+      "pdf_pages": 38,
+      "doi": null,
+      "catalog_claim": "Rational density under simultaneous closed entropy constraints with positive algebraic caps gives equivalent real, rational and common integral feasibility in faithful secret-sharing tables. Exact order-36 four-left three-right realizations and fixed-law extension obstructions are established; unrestricted four-left four-right existence remains open.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/universal-rationalization-integral-common-realizability-secret-sharing/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/universal-rationalization-integral-common-realizability-secret-sharing/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/universal-rationalization-integral-common-realizability-secret-sharing/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/universal-rationalization-integral-common-realizability-secret-sharing/"
+      ],
+      "scope_note": "Independent written mathematical review complete; Lean formalization in progress."
     }
   ]
 }

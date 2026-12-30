@@ -3,6 +3,13 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.66 (2026-12-30 three official publications)
+
+- All three author-approved English manuscripts are now publicly published on Hexagon. Verified the official PDFs against the accepted previews and all 35 English TeX files against the author archives. 41 research works, 41 public Hexagon preprints; Lean formalization remains in progress for these papers.
+- [Sharp stability for spectral recovery in multiquadratic fields](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.12682/) — Hexagon 2612.12682v1, published 2026-12-30T23:53:21.246Z (UTC); 28 official pages.
+- [Sharp Discriminant Obstructions and Denominator Spectra in Tensor Powers of Quadratic Orders](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.12683/) — Hexagon 2612.12683v1, published 2026-12-30T23:53:45.376Z (UTC); 31 official pages.
+- [Universal Rationalization and Integral Common Realizability of Entropy-Optimal Secret Sharing](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.12684/) — Hexagon 2612.12684v1, published 2026-12-30T23:53:50.168Z (UTC); 38 official pages.
+
 ## Catalog v0.5.65 (2026-12-30 official submission status)
 
 - All three author-approved English manuscripts were submitted once to Hexagon. Updated the observed official non-public review status only; manuscripts and English source archives remain unchanged. 41 works, 38 published preprints.

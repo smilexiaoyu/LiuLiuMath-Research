@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.65",
+  "catalog_version": "0.5.66",
   "works": [
     {
       "id": "sharp-stability-spectral-recovery-multiquadratic-fields",
@@ -17,7 +17,9 @@
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/sharp-stability-spectral-recovery-multiquadratic-fields/manuscript.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/sharp-stability-spectral-recovery-multiquadratic-fields/paper/source.zip",
-        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sharp-stability-spectral-recovery-multiquadratic-fields/"
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sharp-stability-spectral-recovery-multiquadratic-fields/",
+        "hexagon": "https://hexagonmath.org/2612.12682v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.12682/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -32,18 +34,23 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Submitted to Hexagon; under review. Independent written mathematical review complete; Lean formalization in progress.",
-        "zh": "已提交Hexagon；审核中。书面数学独立审查完成；正在进行Lean形式化。"
+        "en": "Hexagon preprint 2612.12682v1; Independent written mathematical review complete; Lean formalization in progress.",
+        "zh": "Hexagon 2612.12682v1 已发表。书面数学独立审查完成；正在进行Lean形式化。"
       },
       "repository_deposit_date": "2026-12-30",
       "external_submission": {
         "venue": "Hexagon",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2026-12-30T23:32:45.396112+00:00",
-        "status_observed_at_utc": "2026-12-30T23:34:34.390750+00:00",
-        "english_source_zip_sha256": "5f01357c07b19fb99b827b0cd82c171a1deb07c5846f55e1617494a0ce55940e"
-      }
+        "status_observed_at_utc": "2026-12-30T23:55:37.535870+00:00",
+        "english_source_zip_sha256": "5f01357c07b19fb99b827b0cd82c171a1deb07c5846f55e1617494a0ce55940e",
+        "published_at_utc": "2026-12-30T23:53:21.246Z",
+        "official_identifier": "2612.12682",
+        "official_version": "2612.12682v1",
+        "source_tree_sha256": "056a756aa3b239e46cf92d3575b00aa62d20c584994160b5a7f74f96069e13a6"
+      },
+      "hexagon_preprint": "2612.12682v1"
     },
     {
       "id": "arithmetic-tensor-geometry-sharp-discriminant-obstructions-denominator-spectra",
@@ -60,7 +67,9 @@
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-sharp-discriminant-obstructions-denominator-spectra/manuscript.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-sharp-discriminant-obstructions-denominator-spectra/paper/source.zip",
-        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-sharp-discriminant-obstructions-denominator-spectra/"
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-sharp-discriminant-obstructions-denominator-spectra/",
+        "hexagon": "https://hexagonmath.org/2612.12683v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.12683/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -75,18 +84,23 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Submitted to Hexagon; under review. Independent written mathematical review complete; Lean formalization in progress.",
-        "zh": "已提交Hexagon；审核中。书面数学独立审查完成；正在进行Lean形式化。"
+        "en": "Hexagon preprint 2612.12683v1; Independent written mathematical review complete; Lean formalization in progress.",
+        "zh": "Hexagon 2612.12683v1 已发表。书面数学独立审查完成；正在进行Lean形式化。"
       },
       "repository_deposit_date": "2026-12-30",
       "external_submission": {
         "venue": "Hexagon",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2026-12-30T23:33:09.929462+00:00",
-        "status_observed_at_utc": "2026-12-30T23:34:34.427255+00:00",
-        "english_source_zip_sha256": "0480526a4d6334cfcc0a0dcbe3eea98806f7222c09ab29b76cbace200963b475"
-      }
+        "status_observed_at_utc": "2026-12-30T23:55:37.565759+00:00",
+        "english_source_zip_sha256": "0480526a4d6334cfcc0a0dcbe3eea98806f7222c09ab29b76cbace200963b475",
+        "published_at_utc": "2026-12-30T23:53:45.376Z",
+        "official_identifier": "2612.12683",
+        "official_version": "2612.12683v1",
+        "source_tree_sha256": "13303002d04f5413f5876514a376f99aba4a5f7149cac33b46100b47b2d33ab0"
+      },
+      "hexagon_preprint": "2612.12683v1"
     },
     {
       "id": "universal-rationalization-integral-common-realizability-secret-sharing",
@@ -103,7 +117,9 @@
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/universal-rationalization-integral-common-realizability-secret-sharing/manuscript.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/universal-rationalization-integral-common-realizability-secret-sharing/paper/source.zip",
-        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/universal-rationalization-integral-common-realizability-secret-sharing/"
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/universal-rationalization-integral-common-realizability-secret-sharing/",
+        "hexagon": "https://hexagonmath.org/2612.12684v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.12684/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -118,18 +134,23 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Submitted to Hexagon; compiling. Independent written mathematical review complete; Lean formalization in progress.",
-        "zh": "已提交Hexagon；编译中。书面数学独立审查完成；正在进行Lean形式化。"
+        "en": "Hexagon preprint 2612.12684v1; Independent written mathematical review complete; Lean formalization in progress.",
+        "zh": "Hexagon 2612.12684v1 已发表。书面数学独立审查完成；正在进行Lean形式化。"
       },
       "repository_deposit_date": "2026-12-30",
       "external_submission": {
         "venue": "Hexagon",
-        "status": "compiling",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2026-12-30T23:34:07.434826+00:00",
-        "status_observed_at_utc": "2026-12-30T23:34:34.224651+00:00",
-        "english_source_zip_sha256": "4a4fd574b20917f6e7381426066f72de6b24b5fb5c72b284742b59081485e67b"
-      }
+        "status_observed_at_utc": "2026-12-30T23:55:37.507463+00:00",
+        "english_source_zip_sha256": "4a4fd574b20917f6e7381426066f72de6b24b5fb5c72b284742b59081485e67b",
+        "published_at_utc": "2026-12-30T23:53:50.168Z",
+        "official_identifier": "2612.12684",
+        "official_version": "2612.12684v1",
+        "source_tree_sha256": "02b9fd02fc057c3ad4e6ded7683f22c6a65efeb8649ec2a7211a36a4c8a52a8b"
+      },
+      "hexagon_preprint": "2612.12684v1"
     },
     {
       "id": "smooth-binary-word-complexity",
