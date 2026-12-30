@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.62 (2026-12-30 SmoothBinary review status)
+
+- The existing SmoothBinary R3 submission is under review at Hexagon. The author manuscript, source and native verification remain unchanged.
+
 ## Catalog v0.5.61 (2026-12-30 SmoothBinary submission)
 
 - The reviewed R3 English manuscript was submitted to Hexagon through its official API. Current official status: processing. The existing repository manuscript and native Lean verification remain available. 38 research works, 37 publicly published Hexagon preprints.
