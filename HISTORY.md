@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.55 (2026-12-30 GLN-P2 official API submission)
+
+- The independently reviewed GLN-P2 English manuscript and 2-file TeX source have been submitted to Hexagon; under review. The frozen Lean code and 259-root acceptance evidence are unchanged. 37 research works, 35 publicly released Hexagon preprints, eight featured.
+
 ## Catalog v0.5.54 (2026-12-30 GLN-P2 English-only author preprint and verified source)
 
 - Added [GLN-P2](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/common-recovery-relabeling-cycle-flow-duality/), the 14-page English manuscript and two TeX files, 73 exact frozen Lean sources and 259 audited roots, six positive routes, four direct strict negative controls and two exact semantic supplements. Original diagnostic HOLDs preserved. 37 research works, 35 published Hexagon preprints, eight featured.

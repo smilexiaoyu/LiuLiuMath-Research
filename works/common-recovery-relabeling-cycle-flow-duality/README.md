@@ -19,7 +19,7 @@ A parity-weighted bipartite graph characterizes common recovery under arbitrary 
 - [Verification and evidence scope](verification/README.md)
 - [Research record and citation](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/common-recovery-relabeling-cycle-flow-duality/)
 
-Lean 4.37.0: 73 exact frozen source modules and 259 audited roots; six complete same-export positive checks, four direct strict negative rejections and two exact semantic negative-rejection supplements. Original diagnostic HOLDs preserved.
+Submitted to Hexagon; under review. Lean 4.37.0: 73 exact frozen source modules and 259 audited roots; six complete same-export positive checks, four direct strict negative rejections and two exact semantic negative-rejection supplements. Original diagnostic HOLDs preserved.
 
 SHA-256:
 - English PDF: c9412d656c7346123565d8c990a923332dfb69495e69ea6fb169ff13cd258298

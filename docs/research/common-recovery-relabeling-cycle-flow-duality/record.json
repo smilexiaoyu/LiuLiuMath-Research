@@ -18,7 +18,7 @@
   "language": "en",
   "repository_deposit_date": "2026-12-30",
   "publisher": "Hexagon",
-  "publisher_status": "not-submitted",
+  "publisher_status": "under_review",
   "doi": null,
   "formalization_status": "accepted-with-two-exact-semantic-supplements",
   "proof_state": "lean-formalized",
@@ -64,5 +64,13 @@
     "rollup_receipt_sha256": "0ccc07207adf95f488e1375163bb31df989d10b1e19e59c5b4aaaee57161e9c7",
     "scope": "Frozen Cycle/CycleHigher/Rigid P2 scope; no future Intrinsic or ArithmeticCost. The sharp ratio is confined to the marked class with costs above five."
   },
-  "lean_source_zip_sha256": "a0369912d75ef293cf07129636ec95ad22643681f961805cc9a38dd232fb3f64"
+  "lean_source_zip_sha256": "a0369912d75ef293cf07129636ec95ad22643681f961805cc9a38dd232fb3f64",
+  "external_submission": {
+    "venue": "Hexagon",
+    "status": "under_review",
+    "publicly_released": false,
+    "submitted_at_utc": "2026-12-30T09:13:51.246796+00:00",
+    "status_observed_at_utc": "2026-12-30T09:14:25.046432+00:00",
+    "english_source_zip_sha256": "4bacbb733703a5a43a03405c7444765ffda93f3edd564928808d4ba86f7ccfd1"
+  }
 }
