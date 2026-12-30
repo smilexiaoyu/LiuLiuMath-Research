@@ -1,0 +1,47 @@
+{
+  "id": "repository:universal-rationalization-integral-common-realizability-secret-sharing",
+  "title": "Universal Rationalization and Integral Common Realizability of Entropy-Optimal Secret Sharing",
+  "authors": [
+    "Chunqing Liu",
+    "Chuyu Liu"
+  ],
+  "status": "repository-preprint",
+  "author_manuscript_status": "public",
+  "author_revision": "Author-approved final English manuscript; written mathematical review complete",
+  "site_canonical_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/universal-rationalization-integral-common-realizability-secret-sharing/",
+  "repository_page": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/universal-rationalization-integral-common-realizability-secret-sharing/",
+  "pdf": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/universal-rationalization-integral-common-realizability-secret-sharing/manuscript.pdf",
+  "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/universal-rationalization-integral-common-realizability-secret-sharing/paper/source.zip",
+  "pages": 39,
+  "license": "CC BY 4.0",
+  "licence": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "language": "en",
+  "repository_deposit_date": "2026-12-30",
+  "publisher": "Hexagon",
+  "publisher_status": "not-submitted",
+  "doi": null,
+  "formalization_status": "in-progress",
+  "proof_state": "paper-only",
+  "abstract": "Let a rational polyhedron carry finitely many rational affine maps to probability simplices. We prove that rational points are dense in the region on which all the Shannon entropies are bounded above by logarithms of positive rational numbers. The same conclusion holds for positive algebraic parameters. Approximation preserves every rational affine identity of the original point, its polyhedral face, and all marginal supports. The proof uses OpenAI's differential independence theorem to construct one direction that decreases every moving tight entropy; rational cancellation equations treat the remaining boundary constraints. We also characterize the boundary cancellation tensor by algebraicity and establish a finite rational contact decomposition. Applied to Yeo's compatible witness tables, the theorem proves that real feasibility, rational feasibility and one common integer row population are equivalent, both for a prescribed table and when the table may vary. We derive incidence identities and an exact criterion for replacing correlated witnesses by independent ones while retaining their decoders and conditional supports. At secret order 36 we give an optimal four-left, three-right construction and prove a strict entropy cost for extending its prescribed joint law, even with additional randomness. Sharp mixture examples and two genuine correlation counterexamples delineate these results. Unrestricted four-left, four-right feasibility at order 36 remains open.",
+  "claim": "Rational density under simultaneous closed entropy constraints with positive algebraic caps gives equivalent real, rational and common integral feasibility in faithful secret-sharing tables. Exact order-36 four-left three-right realizations and fixed-law extension obstructions are established; unrestricted four-left four-right existence remains open.",
+  "keywords": [
+    "Shannon entropy",
+    "rational approximation",
+    "secret sharing",
+    "field derivations",
+    "compatible witness tables",
+    "orthogonal arrays"
+  ],
+  "msc_2020": [
+    "94A17",
+    "94A62",
+    "11J81"
+  ],
+  "source_file_count": 16,
+  "source_entrypoint": "main.tex",
+  "source_zip_sha256": "4a4fd574b20917f6e7381426066f72de6b24b5fb5c72b284742b59081485e67b",
+  "author_pdf_sha256": "0e4c27860dc397ffac5a5f8b88de52b48948b9ae608340358531bffb24f5ed5e",
+  "pdf_bytes": 408392,
+  "provenance": "The authors used ChatGPT and Codex to assist with research and manuscript preparation. Some parts of the mathematical contribution have been read and understood by a human."
+}

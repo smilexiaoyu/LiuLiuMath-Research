@@ -1,7 +1,112 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.63",
+  "catalog_version": "0.5.64",
   "works": [
+    {
+      "id": "sharp-stability-spectral-recovery-multiquadratic-fields",
+      "title": "Sharp stability for spectral recovery in multiquadratic fields",
+      "title_zh": "多二次域中谱恢复的最优稳定性",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "For multiquadratic fields at minimum recovery depth r+1, the least worst-case amplification is a finite coefficient-norm extremum for all sufficiently large r, with growth B_r comparable to (3√3/2)^r. The theorem concerns the stated critical-line spectral model.",
+      "claim_zh": "在最小恢复深度 r+1 的多二次域临界线谱模型内，最优观测误差放大约为 (3√3/2)^r，并给出有限多项式极值实现。",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/sharp-stability-spectral-recovery-multiquadratic-fields/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/sharp-stability-spectral-recovery-multiquadratic-fields/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sharp-stability-spectral-recovery-multiquadratic-fields/"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "in-progress",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "42cad0218499d5a536a4f0d6d947f7c317a595dfb2473153afaf891ae46b3ce0",
+          "english_source_zip": "5f01357c07b19fb99b827b0cd82c171a1deb07c5846f55e1617494a0ce55940e"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Independent written mathematical review complete; Lean formalization in progress.",
+        "zh": "书面数学独立审查完成；正在进行Lean形式化。"
+      },
+      "repository_deposit_date": "2026-12-30"
+    },
+    {
+      "id": "arithmetic-tensor-geometry-sharp-discriminant-obstructions-denominator-spectra",
+      "title": "Sharp Discriminant Obstructions and Denominator Spectra in Tensor Powers of Quadratic Orders",
+      "title_zh": "二次整序张量幂的锐判别式障碍与分母谱",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Sharp joint discriminant obstructions for arbitrary finite catalysts, the complete all-power Gaussian denominator spectrum, recursive common integral witnesses, and unbounded separation between simultaneous and separate primewise stable costs. The 1372 critical problem remains open.",
+      "claim_zh": "二次整序真张量幂的普适锐判别式障碍、高斯整环完整全幂分母谱、递归共同整数见证以及逐素数信息与共同成本的无界分离。1372 临界问题仍开放。",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-sharp-discriminant-obstructions-denominator-spectra/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-sharp-discriminant-obstructions-denominator-spectra/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-sharp-discriminant-obstructions-denominator-spectra/"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "in-progress",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "143130f3d49701c7a6468cf4c5577f219049ae497d4773680ffa9b758100e47e",
+          "english_source_zip": "0480526a4d6334cfcc0a0dcbe3eea98806f7222c09ab29b76cbace200963b475"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Independent written mathematical review complete; Lean formalization in progress.",
+        "zh": "书面数学独立审查完成；正在进行Lean形式化。"
+      },
+      "repository_deposit_date": "2026-12-30"
+    },
+    {
+      "id": "universal-rationalization-integral-common-realizability-secret-sharing",
+      "title": "Universal Rationalization and Integral Common Realizability of Entropy-Optimal Secret Sharing",
+      "title_zh": "最优熵的普遍有理化与共同整数实现基本定理",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Rational density under simultaneous closed entropy constraints with positive algebraic caps gives equivalent real, rational and common integral feasibility in faithful secret-sharing tables. Exact order-36 four-left three-right realizations and fixed-law extension obstructions are established; unrestricted four-left four-right existence remains open.",
+      "claim_zh": "同时闭熵约束下的普遍有理稠密性、忠实见证表共同整数实现、阶36四左三右方案及固定律延拓障碍。自由四左四右问题仍开放。",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/universal-rationalization-integral-common-realizability-secret-sharing/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/universal-rationalization-integral-common-realizability-secret-sharing/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/universal-rationalization-integral-common-realizability-secret-sharing/"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "in-progress",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "0e4c27860dc397ffac5a5f8b88de52b48948b9ae608340358531bffb24f5ed5e",
+          "english_source_zip": "4a4fd574b20917f6e7381426066f72de6b24b5fb5c72b284742b59081485e67b"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Independent written mathematical review complete; Lean formalization in progress.",
+        "zh": "书面数学独立审查完成；正在进行Lean形式化。"
+      },
+      "repository_deposit_date": "2026-12-30"
+    },
     {
       "id": "smooth-binary-word-complexity",
       "title": "A near-critical complexity bound for smooth binary words",

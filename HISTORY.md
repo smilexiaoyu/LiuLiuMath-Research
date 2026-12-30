@@ -3,6 +3,13 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.64 (2026-12-30 three author-approved English manuscripts)
+
+- Added three separate English-only research preprints and their complete LaTeX sources. Written mathematical review complete; Lean formalization in progress. No new paper is counted as a Hexagon publication until independently confirmed. 41 research works, 38 published Hexagon preprints; 8 featured.
+- [Sharp stability for spectral recovery in multiquadratic fields](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sharp-stability-spectral-recovery-multiquadratic-fields/).
+- [Sharp Discriminant Obstructions and Denominator Spectra in Tensor Powers of Quadratic Orders](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-sharp-discriminant-obstructions-denominator-spectra/).
+- [Universal Rationalization and Integral Common Realizability of Entropy-Optimal Secret Sharing](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/universal-rationalization-integral-common-realizability-secret-sharing/).
+
 ## Catalog v0.5.63 (2026-12-30 SmoothBinary publication)
 
 - [Smooth binary word complexity](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/smooth-binary-word-complexity/) is now publicly published as [Hexagon 2612.12603v1](https://hexagonmath.org/2612.12603v1). Published 2026-12-30T20:53:15.640Z (UTC). The 8-page official PDF matches the accepted preview except for the publisher identifier; all five English TeX source files match the author archive byte for byte. Added the permanent publication and citations page. 38 research works, 38 public Hexagon preprints; 8 featured. Verified in Lean 4.37.0: 237 frozen source files and 3,416 audited roots; the unconditional main theorem uses the independent signed-energy certificate.
