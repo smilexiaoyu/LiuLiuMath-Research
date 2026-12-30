@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.52 (2026-12-30 GLN-P1 official API submission)
+
+- The independently reviewed GLN-P1 English manuscript and 13-file source archive have been submitted to Hexagon; under review. The frozen Lean code and 156-root acceptance evidence are unchanged. 36 research works, 34 publicly released Hexagon preprints, eight featured.
+
 ## Catalog v0.5.51 (2026-12-30 GLN-P1 English-only author preprint and verified source)
 
 - Added [GLN-P1](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/odd-girth-thresholds-isospectral-instability/), the 14-page English author manuscript and 13-file TeX archive, plus 94 exact frozen Lean sources (93 mathematical modules plus Audit), 156 audited roots, six same-export positive checks, two direct strict negative rejections and four exact diagnostic or semantic negative-rejection supplements. Original failures preserved. New result is not yet a publicly released Hexagon preprint. 36 research works, 34 published Hexagon preprints, eight featured.

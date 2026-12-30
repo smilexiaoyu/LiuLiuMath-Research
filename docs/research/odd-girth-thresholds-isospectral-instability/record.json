@@ -18,7 +18,7 @@
   "language": "en",
   "repository_deposit_date": "2026-12-30",
   "publisher": "Hexagon",
-  "publisher_status": "not-submitted",
+  "publisher_status": "under_review",
   "doi": null,
   "formalization_status": "accepted-with-four-exact-diagnostic-supplements",
   "proof_state": "lean-formalized",
@@ -60,5 +60,13 @@
     "rollup_receipt_sha256": "763c8e8939f69738d43b376ad82e258abad5b319516c347f785128cafaa88632",
     "scope": "Frozen first-stage project proof and audited named roots. No later Next/P2 results. The manuscript includes a separate written noisy nonlinear minimax argument."
   },
-  "lean_source_zip_sha256": "f0b5b519ad9869a30e5727cd7c35b606a79cb0fcdaf855da4b1f5ddf180d0364"
+  "lean_source_zip_sha256": "f0b5b519ad9869a30e5727cd7c35b606a79cb0fcdaf855da4b1f5ddf180d0364",
+  "external_submission": {
+    "venue": "Hexagon",
+    "status": "under_review",
+    "publicly_released": false,
+    "submitted_at_utc": "2026-12-30T05:42:39.146111+00:00",
+    "status_observed_at_utc": "2026-12-30T05:43:12.908110+00:00",
+    "english_source_zip_sha256": "40648f0cdd5e86008ba491d9af63dee6f0dab301442ea0a7861ebab4c75ce868"
+  }
 }
