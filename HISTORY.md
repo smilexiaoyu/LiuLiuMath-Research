@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.63 (2026-12-30 SmoothBinary publication)
+
+- [Smooth binary word complexity](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/smooth-binary-word-complexity/) is now publicly published as [Hexagon 2612.12603v1](https://hexagonmath.org/2612.12603v1). Published 2026-12-30T20:53:15.640Z (UTC). The 8-page official PDF matches the accepted preview except for the publisher identifier; all five English TeX source files match the author archive byte for byte. Added the permanent publication and citations page. 38 research works, 38 public Hexagon preprints; 8 featured. Verified in Lean 4.37.0: 237 frozen source files and 3,416 audited roots; the unconditional main theorem uses the independent signed-energy certificate.
+
 ## Catalog v0.5.62 (2026-12-30 SmoothBinary review status)
 
 - The existing SmoothBinary R3 submission is under review at Hexagon. The author manuscript, source and native verification remain unchanged.

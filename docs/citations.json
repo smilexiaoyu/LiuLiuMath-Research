@@ -1108,5 +1108,35 @@
     "version": "1",
     "URL": "https://hexagonmath.org/2612.12287v1",
     "language": "en"
+  },
+  {
+    "id": "LiuLiu261212603",
+    "type": "article",
+    "title": "A near-critical complexity bound for smooth binary words",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.12603v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.12603v1",
+    "language": "en"
   }
 ]

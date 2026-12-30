@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.62",
+  "catalog_version": "0.5.63",
   "works": [
     {
       "id": "smooth-binary-word-complexity",
@@ -20,7 +20,9 @@
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/smooth-binary-word-complexity/paper/source.zip",
         "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/smooth-binary-word-complexity/",
         "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/smooth-binary-word-complexity/verification/README.md",
-        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/smooth-binary-word-complexity/verification/lean-source.zip"
+        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/smooth-binary-word-complexity/verification/lean-source.zip",
+        "hexagon": "https://hexagonmath.org/2612.12603v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.12603/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -38,8 +40,8 @@
         "lean_source_zip": true
       },
       "evidence_label": {
-        "en": "Submitted to Hexagon; under review. Verified in Lean 4.37.0: 237 frozen source files and 3,416 audited roots; the unconditional main theorem uses the independent signed-energy certificate.",
-        "zh": "已提交Hexagon；审核中。Lean 4.37.0已验证；237个冻结源文件、3416个公理审计根；无条件主定理由独立有符号能量证书获得。"
+        "en": "Hexagon preprint 2612.12603v1; Verified in Lean 4.37.0: 237 frozen source files and 3,416 audited roots; the unconditional main theorem uses the independent signed-energy certificate.",
+        "zh": "Hexagon 2612.12603v1 已发表。Lean 4.37.0已验证；237个冻结源文件、3416个公理审计根；无条件主定理由独立有符号能量证书获得。"
       },
       "verification_summary": {
         "modules": 237,
@@ -62,12 +64,17 @@
       },
       "external_submission": {
         "venue": "Hexagon",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2026-12-30T20:41:18.819317+00:00",
-        "status_observed_at_utc": "2026-12-30T20:42:16.474462+00:00",
-        "english_source_zip_sha256": "1e1f80e6676d57ea1a2e1c85d08604c83d8f9c9bb4fdf5eb6886b4399089dc73"
-      }
+        "status_observed_at_utc": "2026-12-30T21:00:47.595882+00:00",
+        "english_source_zip_sha256": "1e1f80e6676d57ea1a2e1c85d08604c83d8f9c9bb4fdf5eb6886b4399089dc73",
+        "published_at_utc": "2026-12-30T20:53:15.640Z",
+        "official_identifier": "2612.12603",
+        "official_version": "2612.12603v1",
+        "source_tree_sha256": "0958933c14173563dba51c097cd3c0730dc516574e335d9f6f5b3b623c435173"
+      },
+      "hexagon_preprint": "2612.12603v1"
     },
     {
       "id": "local-indistinguishability-unbounded-global-stability-gaps",
