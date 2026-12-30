@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.54 (2026-12-30 GLN-P2 English-only author preprint and verified source)
+
+- Added [GLN-P2](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/common-recovery-relabeling-cycle-flow-duality/), the 14-page English manuscript and two TeX files, 73 exact frozen Lean sources and 259 audited roots, six positive routes, four direct strict negative controls and two exact semantic supplements. Original diagnostic HOLDs preserved. 37 research works, 35 published Hexagon preprints, eight featured.
+
 ## Catalog v0.5.53 (2026-12-30 GLN-P1 publication)
 
 - [GLN-P1](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/odd-girth-thresholds-isospectral-instability/) is now publicly published as [Hexagon 2612.12027v1](https://hexagonmath.org/2612.12027v1). Published 2026-12-30T05:53:53.721Z (UTC). The 14-page official PDF matches the accepted preview except for the publisher identifier; all 13 English TeX source files match the author archive byte for byte. Added the permanent publication page and citations. 36 research works, 35 public Hexagon preprints; 8 featured. Frozen 156-root verification accepted (two direct strict negative rejections and four exact diagnostic or semantic negative-rejection supplements).

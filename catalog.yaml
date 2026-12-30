@@ -1,7 +1,61 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.53",
+  "catalog_version": "0.5.54",
   "works": [
+    {
+      "id": "common-recovery-relabeling-cycle-flow-duality",
+      "title": "Common Recovery under Relabeling: Exact Cycle-Flow Duality and Rigid Stability Gaps",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "A parity-weighted bipartite graph characterizes common recovery under arbitrary relabeling; the minimum signed-circulation norm in observation coordinates equals an attained dual maximum. In a five-direction binary example the common cost is 7 while the independent edge-fare ratio is 9. For each n≥2, two rigid relabelings of the same 6n+3 directions, with common depth two, have exact costs 10n+3 and (10n+3)/(2n−1). Their ratio 2n−1 is sharp in the specified marked class with costs above five, not all configurations.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/common-recovery-relabeling-cycle-flow-duality/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/common-recovery-relabeling-cycle-flow-duality/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/common-recovery-relabeling-cycle-flow-duality/",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/common-recovery-relabeling-cycle-flow-duality/verification/README.md",
+        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/common-recovery-relabeling-cycle-flow-duality/verification/lean-source.zip"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "accepted-with-two-exact-semantic-supplements",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "c9412d656c7346123565d8c990a923332dfb69495e69ea6fb169ff13cd258298",
+          "english_source_zip": "4bacbb733703a5a43a03405c7444765ffda93f3edd564928808d4ba86f7ccfd1",
+          "lean_source_zip": "a0369912d75ef293cf07129636ec95ad22643681f961805cc9a38dd232fb3f64"
+        },
+        "english_only_public_source": true,
+        "lean": "4.37.0",
+        "lean_source_zip": true
+      },
+      "evidence_label": {
+        "en": "Lean 4.37.0: 73 exact frozen source modules and 259 audited roots; six complete same-export positive checks, four direct strict negative rejections and two exact semantic negative-rejection supplements. Original diagnostic HOLDs preserved."
+      },
+      "repository_deposit_date": "2026-12-30",
+      "verification_summary": {
+        "modules": 73,
+        "mathematical_modules": 71,
+        "wrapper_modules": 2,
+        "source_files": 73,
+        "audit_roots": 259,
+        "positive_routes": 6,
+        "guarded_pass": 4,
+        "semantic_supplements": 2,
+        "original_fail_preserved": true,
+        "export_sha256": "364f78a708b9810e4efabe99ed1bc0992c4e7e9f40d59b9bb5791a78c83e5c9d",
+        "export_bytes": 172168151,
+        "validation_sha256": "a5bde3f1e56c6a536277199bac6f637a7ba66c07ad614b4492c7c4d6bde94b60",
+        "lean_source_zip_sha256": "a0369912d75ef293cf07129636ec95ad22643681f961805cc9a38dd232fb3f64",
+        "rollup_receipt_sha256": "0ccc07207adf95f488e1375163bb31df989d10b1e19e59c5b4aaaee57161e9c7",
+        "scope": "Frozen Cycle/CycleHigher/Rigid P2 scope; no future Intrinsic or ArithmeticCost. The sharp ratio is confined to the marked class with costs above five."
+      }
+    },
     {
       "id": "odd-girth-thresholds-isospectral-instability",
       "title": "Odd-Girth Thresholds and Isospectral Instability in Finite Spectral Recovery",
