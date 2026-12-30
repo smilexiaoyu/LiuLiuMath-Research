@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.57 (2026-12-30 GLN-P3 English-only author preprint)
+
+- Added [GLN-P3](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/local-indistinguishability-unbounded-global-stability-gaps/), the reviewed 12-page English manuscript and two TeX files. Native Lean accepted 84 source files and 116 roots; all six independent positive checks, four direct strict negatives, two exact semantic supplements; original diagnostic HOLDs preserved. 38 research works, 36 published Hexagon preprints, eight featured.
+
 ## Catalog v0.5.56 (2026-12-30 GLN-P2 publication)
 
 - [GLN-P2](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/common-recovery-relabeling-cycle-flow-duality/) is now publicly published as [Hexagon 2612.12135v1](https://hexagonmath.org/2612.12135v1). Published 2026-12-30T09:23:10.311Z (UTC). The 14-page official PDF matches the accepted preview except for the publisher identifier; both English TeX source files match the author archive byte for byte. Added the permanent publication page and citations. 37 research works, 36 public Hexagon preprints; 8 featured. Frozen 259-root verification accepted (four direct strict negative rejections and two exact semantic negative-rejection supplements).

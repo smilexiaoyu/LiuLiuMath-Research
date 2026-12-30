@@ -1,7 +1,61 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.56",
+  "catalog_version": "0.5.57",
   "works": [
+    {
+      "id": "local-indistinguishability-unbounded-global-stability-gaps",
+      "title": "Local Indistinguishability and Unbounded Global Stability Gaps",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "The indexed zero-sum tables on at most four labels determine all depth-two observation laws, separately at each endpoint. On the same N=6(h+j+2)+3 nonzero binary directions, two rigid bijective markings have equivalent restricted recovery data at every depth for all carriers of size at most d=3h+1, with a multiplicity-preserving pairing and two ambient linear automorphisms. Their exact global depth-two common cost ratio is R=2j+3, with N=2d+3R+4. No uniform factor estimate invariant under these local data is possible even arbitrarily close to half retention. This is a constructed family in the specified common recovery model, not a universal graph reconstruction threshold.",
+      "proof_state": "lean-formalized",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/local-indistinguishability-unbounded-global-stability-gaps/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/local-indistinguishability-unbounded-global-stability-gaps/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/local-indistinguishability-unbounded-global-stability-gaps/",
+        "verification": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/local-indistinguishability-unbounded-global-stability-gaps/verification/README.md",
+        "lean_source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/local-indistinguishability-unbounded-global-stability-gaps/verification/lean-source.zip"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "accepted-with-two-exact-semantic-supplements",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "8073228d4108e5cd10b7220de71e52d1278cdcb891ce7d7bbddc63dee6bf1021",
+          "english_source_zip": "be5b98a0a8c7ac28454bdd692806e1a6f1f07806834d177629ad0d7fd15ed125",
+          "lean_source_zip": "aff6059edd0cc6a7051285740de97c04ebec3cf0aacd16e894d4ca8e38395c54"
+        },
+        "english_only_public_source": true,
+        "lean": "4.37.0",
+        "lean_source_zip": true
+      },
+      "evidence_label": {
+        "en": "Lean 4.37.0: 84 exact frozen source files and 116 audited roots; six complete same-export positive checks, four direct strict negative rejections and two exact semantic negative-rejection supplements. Original diagnostic HOLDs preserved."
+      },
+      "repository_deposit_date": "2026-12-30",
+      "verification_summary": {
+        "modules": 84,
+        "ordinary_build_modules": 83,
+        "audit_modules": 1,
+        "source_files": 84,
+        "audit_roots": 116,
+        "positive_routes": 6,
+        "guarded_pass": 4,
+        "semantic_supplements": 2,
+        "original_fail_preserved": true,
+        "export_sha256": "3e9837608f49f73c2c3042a08cc53ce79cc77247489bd5c49f587fcca8079ca4",
+        "export_bytes": 179216904,
+        "validation_sha256": "8d60accfd4c4735b93e671afa6d1bbf5a59cb3c6bc478deb733682c6d55963ea",
+        "lean_source_zip_sha256": "aff6059edd0cc6a7051285740de97c04ebec3cf0aacd16e894d4ca8e38395c54",
+        "rollup_receipt_sha256": "2487dea03df061a3fcc33e83f656da6d0a332c95605fd4ec240bc252b8859b38",
+        "scope": "Frozen GLN-P3 Intrinsic Final Audit dependency closure and 116 audited roots. General statements and local deck comparisons retain the specific common recovery model and local matching assumptions of the reviewed paper."
+      }
+    },
     {
       "id": "common-recovery-relabeling-cycle-flow-duality",
       "title": "Common Recovery under Relabeling: Exact Cycle-Flow Duality and Rigid Stability Gaps",

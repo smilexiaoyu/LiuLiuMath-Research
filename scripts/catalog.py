@@ -228,8 +228,9 @@ def validate_publication(x, seen):
     partial = ident=="integral-homology-realization-nonorientable-nine-manifolds" and x["proof_state"]=="lean-partial"
     glnp1 = ident=="odd-girth-thresholds-isospectral-instability" and x["proof_state"]=="lean-formalized"
     glnp2 = ident=="common-recovery-relabeling-cycle-flow-duality" and x["proof_state"]=="lean-formalized"
-    demand(not (glnp1 or glnp2) or verified,f"missing frozen GLN evidence {ident}")
-    demand(published or not verified or partial or glnp1 or glnp2,f"unsupported unsubmitted proof state {ident}")
+    glnp3 = ident=="local-indistinguishability-unbounded-global-stability-gaps" and x["proof_state"]=="lean-formalized"
+    demand(not (glnp1 or glnp2 or glnp3) or verified,f"missing frozen GLN evidence {ident}")
+    demand(published or not verified or partial or glnp1 or glnp2 or glnp3,f"unsupported unsubmitted proof state {ident}")
     demand(not partial or verified, f"missing native evidence {ident}")
     extra={"verification_summary"} if verified else set()
     demand(set(x)-{"title_zh","claim_zh"}==base|extra and x["upstream_state"]=="in-catalog",f"rich schema mismatch {ident}")
@@ -265,7 +266,7 @@ def validate_publication(x, seen):
         e=x.get("external_submission")
         if e is not None:
             demand(set(e)=={"venue","status","publicly_released","submitted_at_utc","status_observed_at_utc","english_source_zip_sha256"} and e["venue"]=="Hexagon" and e["status"] in {"processing","compiling","under_review"} and e["publicly_released"] is False and e["english_source_zip_sha256"]==hashes["english_source_zip"] and timestamp(e["submitted_at_utc"]) and timestamp(e["status_observed_at_utc"]),f"bad non-public submission metadata {ident}")
-        demand(x["proof_state"]=="paper-only" or partial or glnp1 or glnp2,f"unpublished paper proof status {ident}")
+        demand(x["proof_state"]=="paper-only" or partial or glnp1 or glnp2 or glnp3,f"unpublished paper proof status {ident}")
     r=json.loads((ROOT/"docs/research"/ident/"record.json").read_text())
     status="published" if published else (e["status"] if e else "not-submitted")
     demand(r["title"]==x["title"] and r["authors"]==AUTHORS and r.get("publisher_version")==v and r["publisher_status"]==status and r["proof_state"]==x["proof_state"] and r["formalization_status"]==m["formalization_status"] and r.get("author_pdf_sha256",r.get("pdf_sha256"))==hashes["english_pdf"] and r.get("source_zip_sha256",r.get("source_sha256"))==hashes["english_source_zip"],f"research record mismatch {ident}")
@@ -294,6 +295,9 @@ def validate_publication(x, seen):
         if glnp2:
             allowed_status={"accepted-with-two-exact-semantic-supplements"}
             demand((q["modules"],q["source_files"],q["audit_roots"],q["guarded_pass"],n)==(73,73,259,4,2) and q["original_fail_preserved"] is True and q["rollup_receipt_sha256"]=="0ccc07207adf95f488e1375163bb31df989d10b1e19e59c5b4aaaee57161e9c7" and q["export_sha256"]=="364f78a708b9810e4efabe99ed1bc0992c4e7e9f40d59b9bb5791a78c83e5c9d",f"GLN-P2 frozen receipt mismatch {ident}")
+        if glnp3:
+            allowed_status={"accepted-with-two-exact-semantic-supplements"}
+            demand((q["modules"],q["ordinary_build_modules"],q["audit_modules"],q["source_files"],q["audit_roots"],q["guarded_pass"],n)==(84,83,1,84,116,4,2) and q["original_fail_preserved"] is True and q["rollup_receipt_sha256"]=="2487dea03df061a3fcc33e83f656da6d0a332c95605fd4ec240bc252b8859b38" and q["export_sha256"]=="3e9837608f49f73c2c3042a08cc53ce79cc77247489bd5c49f587fcca8079ca4" and q["export_bytes"]==179216904,f"GLN-P3 frozen receipt mismatch {ident}")
         demand(m["formalization_status"] in allowed_status,f"route status/count mismatch {ident}")
         fixed={"2612.10521v1":(205,934),"2612.10575v1":(87,1387)}
         if v in fixed:
@@ -307,6 +311,8 @@ def validate_publication(x, seen):
             demand("six" in text and "positive" in text and "two direct" in text and "four exact diagnostic" in text and "original failures" in text,f"incorrect GLN-P1 2+4 label {ident}")
         elif glnp2:
             demand("six" in text and "positive" in text and "four direct" in text and "two exact semantic" in text and "original diagnostic holds" in text,f"incorrect GLN-P2 4+2 label {ident}")
+        elif glnp3:
+            demand("six" in text and "positive" in text and "four direct" in text and "two exact semantic" in text and "original diagnostic holds" in text,f"incorrect GLN-P3 4+2 label {ident}")
         else:
             demand(("six" in text or "6" in text) and "positive" in text and (not n or "semantic" in text and "signed" in text),f"helper-only or misleading status {ident}")
         if v in fixed: demand("four" in text and "two" in text,f"incorrect known 4+2 label {ident}")
