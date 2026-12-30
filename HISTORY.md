@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.65 (2026-12-30 official submission status)
+
+- All three author-approved English manuscripts were submitted once to Hexagon. Updated the observed official non-public review status only; manuscripts and English source archives remain unchanged. 41 works, 38 published preprints.
+
 ## Catalog v0.5.64 (2026-12-30 three author-approved English manuscripts)
 
 - Added three separate English-only research preprints and their complete LaTeX sources. Written mathematical review complete; Lean formalization in progress. No new paper is counted as a Hexagon publication until independently confirmed. 41 research works, 38 published Hexagon preprints; 8 featured.

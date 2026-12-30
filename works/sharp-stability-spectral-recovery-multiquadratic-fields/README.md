@@ -6,6 +6,6 @@ For multiquadratic fields at minimum recovery depth r+1, the least worst-case am
 
 [English manuscript (28 pages)](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sharp-stability-spectral-recovery-multiquadratic-fields/manuscript.pdf) · [Complete English TeX source](paper/source.zip) · [Research and citation page](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sharp-stability-spectral-recovery-multiquadratic-fields/)
 
-Independent written mathematical review complete; Lean formalization in progress.
+Submitted to Hexagon; under review. Independent written mathematical review complete; Lean formalization in progress.
 
 License: CC BY 4.0.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.64",
+  "catalog_version": "0.5.65",
   "works": [
     {
       "id": "sharp-stability-spectral-recovery-multiquadratic-fields",
@@ -32,10 +32,18 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Independent written mathematical review complete; Lean formalization in progress.",
-        "zh": "书面数学独立审查完成；正在进行Lean形式化。"
+        "en": "Submitted to Hexagon; under review. Independent written mathematical review complete; Lean formalization in progress.",
+        "zh": "已提交Hexagon；审核中。书面数学独立审查完成；正在进行Lean形式化。"
       },
-      "repository_deposit_date": "2026-12-30"
+      "repository_deposit_date": "2026-12-30",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "under_review",
+        "publicly_released": false,
+        "submitted_at_utc": "2026-12-30T23:32:45.396112+00:00",
+        "status_observed_at_utc": "2026-12-30T23:34:34.390750+00:00",
+        "english_source_zip_sha256": "5f01357c07b19fb99b827b0cd82c171a1deb07c5846f55e1617494a0ce55940e"
+      }
     },
     {
       "id": "arithmetic-tensor-geometry-sharp-discriminant-obstructions-denominator-spectra",
@@ -67,10 +75,18 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Independent written mathematical review complete; Lean formalization in progress.",
-        "zh": "书面数学独立审查完成；正在进行Lean形式化。"
+        "en": "Submitted to Hexagon; under review. Independent written mathematical review complete; Lean formalization in progress.",
+        "zh": "已提交Hexagon；审核中。书面数学独立审查完成；正在进行Lean形式化。"
       },
-      "repository_deposit_date": "2026-12-30"
+      "repository_deposit_date": "2026-12-30",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "under_review",
+        "publicly_released": false,
+        "submitted_at_utc": "2026-12-30T23:33:09.929462+00:00",
+        "status_observed_at_utc": "2026-12-30T23:34:34.427255+00:00",
+        "english_source_zip_sha256": "0480526a4d6334cfcc0a0dcbe3eea98806f7222c09ab29b76cbace200963b475"
+      }
     },
     {
       "id": "universal-rationalization-integral-common-realizability-secret-sharing",
@@ -102,10 +118,18 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Independent written mathematical review complete; Lean formalization in progress.",
-        "zh": "书面数学独立审查完成；正在进行Lean形式化。"
+        "en": "Submitted to Hexagon; compiling. Independent written mathematical review complete; Lean formalization in progress.",
+        "zh": "已提交Hexagon；编译中。书面数学独立审查完成；正在进行Lean形式化。"
       },
-      "repository_deposit_date": "2026-12-30"
+      "repository_deposit_date": "2026-12-30",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "compiling",
+        "publicly_released": false,
+        "submitted_at_utc": "2026-12-30T23:34:07.434826+00:00",
+        "status_observed_at_utc": "2026-12-30T23:34:34.224651+00:00",
+        "english_source_zip_sha256": "4a4fd574b20917f6e7381426066f72de6b24b5fb5c72b284742b59081485e67b"
+      }
     },
     {
       "id": "smooth-binary-word-complexity",

@@ -19,7 +19,7 @@
   "language": "en",
   "repository_deposit_date": "2026-12-30",
   "publisher": "Hexagon",
-  "publisher_status": "not-submitted",
+  "publisher_status": "compiling",
   "doi": null,
   "formalization_status": "in-progress",
   "proof_state": "paper-only",
@@ -43,5 +43,13 @@
   "source_zip_sha256": "4a4fd574b20917f6e7381426066f72de6b24b5fb5c72b284742b59081485e67b",
   "author_pdf_sha256": "0e4c27860dc397ffac5a5f8b88de52b48948b9ae608340358531bffb24f5ed5e",
   "pdf_bytes": 408392,
-  "provenance": "The authors used ChatGPT and Codex to assist with research and manuscript preparation. Some parts of the mathematical contribution have been read and understood by a human."
+  "provenance": "The authors used ChatGPT and Codex to assist with research and manuscript preparation. Some parts of the mathematical contribution have been read and understood by a human.",
+  "external_submission": {
+    "venue": "Hexagon",
+    "status": "compiling",
+    "publicly_released": false,
+    "submitted_at_utc": "2026-12-30T23:34:07.434826+00:00",
+    "status_observed_at_utc": "2026-12-30T23:34:34.224651+00:00",
+    "english_source_zip_sha256": "4a4fd574b20917f6e7381426066f72de6b24b5fb5c72b284742b59081485e67b"
+  }
 }
