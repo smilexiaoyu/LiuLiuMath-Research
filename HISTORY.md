@@ -3,6 +3,12 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.77 (2026-12-31 two reviewed manuscript deposits)
+
+- Added the author-approved English manuscripts with their original English TeX sources and licensed mathematical evidence. Lean formalization in progress; no additional native verification claimed. 49 research works, 44 published Hexagon preprints.
+- [Roots of Unity on Curves in Mixed Characteristic: Pole Bounds and Polynomial Translations](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/roots-of-unity-mixed-characteristic-pole-translations/).
+- [Integral catalysts of width 21 for a nonic Galois field: Smith rigidity at 307, common witnesses and arithmetic classes](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/).
+
 ## Catalog v0.5.76 (2026-12-31 Mahler variational principle manuscript deposit)
 
 - Added the author-approved English manuscript and complete English TeX source with its figure. No formal verification claimed. 47 research works, 44 published Hexagon preprints.

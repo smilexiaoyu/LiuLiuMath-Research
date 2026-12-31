@@ -1,7 +1,73 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.76",
+  "catalog_version": "0.5.77",
   "works": [
+    {
+      "id": "roots-of-unity-mixed-characteristic-pole-translations",
+      "title": "Roots of Unity on Curves in Mixed Characteristic: Pole Bounds and Polynomial Translations",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "For fixed disjoint poles, mixed-characteristic integral layer dimensions encode the special-fibre section count at exact rounded pole bounds. A polynomial-translation comparison describes arbitrary horizontal Cartier divisors, including motion, collisions, jumping sections and the surviving products.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/roots-of-unity-mixed-characteristic-pole-translations/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/roots-of-unity-mixed-characteristic-pole-translations/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/roots-of-unity-mixed-characteristic-pole-translations/"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "in-progress",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "d1c1e74e39e7d02311ca323ecf9eb4d9d70fc96f888dedf4ad320178619b00cc",
+          "english_source_zip": "1cd7dd11f204e6e3fb558734ae0fde289314d92c1e69a2a1759c3333b1e5d726"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Written mathematics independently reviewed; Lean formalization in progress, no native verification claimed.",
+        "zh": "书面数学已独立审查；Lean形式化进行中，未声称原生验证完成。"
+      },
+      "repository_deposit_date": "2026-12-31"
+    },
+    {
+      "id": "arithmetic-tensor-geometry-nonic-width21-integral-catalysts",
+      "title": "Integral catalysts of width 21 for a nonic Galois field: Smith rigidity at 307, common witnesses and arithmetic classes",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "For the specified nonic field and width 21, the partial explicit arithmetic classification includes the complete primitive 307-primary Smith spectrum, simultaneous attainment of 63 sharp factors, the 63S conductor bound, and a common-witness test. A rigorous lower count of 180242976059263048736369866664987729758 labelled classes is given; five residual terms and the exact total remain open.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "in-progress",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "fb51e4ed8da1919e73d266981a8f16c770bcd0cba2656de6e1004fab45c7b8a7",
+          "english_source_zip": "b352e6533516680215a7820a00a2d0dd13494fdf4f6fefde426efd3698e93104"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Written mathematics independently reviewed; Lean formalization in progress, no native verification claimed.",
+        "zh": "书面数学已独立审查；Lean形式化进行中，未声称原生验证完成。"
+      },
+      "repository_deposit_date": "2026-12-31"
+    },
     {
       "id": "mahler-variational-principle-integral-laurent-operators",
       "title": "An exact Mahler variational principle for integral Laurent operators",

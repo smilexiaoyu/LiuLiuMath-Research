@@ -1,0 +1,48 @@
+{
+  "id": "repository:arithmetic-tensor-geometry-nonic-width21-integral-catalysts",
+  "title": "Integral catalysts of width 21 for a nonic Galois field: Smith rigidity at 307, common witnesses and arithmetic classes",
+  "authors": [
+    "Chunqing Liu",
+    "Chuyu Liu"
+  ],
+  "status": "repository-preprint",
+  "author_manuscript_status": "public",
+  "author_revision": "Author-approved final English manuscript",
+  "site_canonical_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/",
+  "repository_page": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/",
+  "pdf": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/manuscript.pdf",
+  "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/paper/source.zip",
+  "pages": 40,
+  "license": "CC BY 4.0",
+  "licence": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "language": "en",
+  "repository_deposit_date": "2026-12-31",
+  "publisher": "Hexagon",
+  "publisher_status": "not-submitted",
+  "doi": null,
+  "formalization_status": "in-progress",
+  "proof_state": "paper-only",
+  "abstract": "For a fixed exact tensor conversion over the compositum of the real cubic fields of conductors seven and nine, the minimum auxiliary width is known to be 21. We classify the integral catalysts of that width by a finite set of lattice records after removing content. For primitive catalysts the complete 307-primary Smith list is fixed at each site. All 63 determinantal bounds can be attained together. On the equality locus we prove that the common order contains 63 times the maximal order, and reduce the classification to two orientations over each of four algebras and ordered ideal pairs subject to an exact simultaneous test. Two tensors with the same order, oriented defect and complete Smith lists give opposite answers to this test. Evaluating disjoint parts of the resulting count gives at least 180242976059263048736369866664987729758 labelled classes. We specify the five remaining terms in the count.",
+  "claim": "For the specified nonic field and width 21, the partial explicit arithmetic classification includes the complete primitive 307-primary Smith spectrum, simultaneous attainment of 63 sharp factors, the 63S conductor bound, and a common-witness test. A rigorous lower count of 180242976059263048736369866664987729758 labelled classes is given; five residual terms and the exact total remain open.",
+  "keywords": [
+    "arithmetic tensor geometry",
+    "exact catalysis",
+    "Smith normal form",
+    "orders",
+    "ideal classes",
+    "Galois descent"
+  ],
+  "msc_2020": [
+    "15A69",
+    "11R54",
+    "11R29",
+    "15A21"
+  ],
+  "source_file_count": 75,
+  "source_entrypoint": "main.tex",
+  "source_zip_sha256": "b352e6533516680215a7820a00a2d0dd13494fdf4f6fefde426efd3698e93104",
+  "author_pdf_sha256": "fb51e4ed8da1919e73d266981a8f16c770bcd0cba2656de6e1004fab45c7b8a7",
+  "pdf_bytes": 455726,
+  "compiler_inputs_count": 20
+}
