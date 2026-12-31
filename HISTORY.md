@@ -3,6 +3,11 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.78 (2026-12-31 reviewed SAC manuscript deposit)
+
+- Added the author-approved, English-only manuscript and TeX source, with accurate AI-generation and human-understanding status. 50 research works, 44 published Hexagon preprints.
+- [Critical Nonvanishing and Rational Projection Obstructions in Synthetic Arithmetic Cohomology](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sac-critical-nonvanishing-rational-projection-obstructions/).
+
 ## Catalog v0.5.77 (2026-12-31 two reviewed manuscript deposits)
 
 - Added the author-approved English manuscripts with their original English TeX sources and licensed mathematical evidence. Lean formalization in progress; no additional native verification claimed. 49 research works, 44 published Hexagon preprints.

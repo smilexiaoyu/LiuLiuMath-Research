@@ -1,0 +1,51 @@
+{
+  "id": "repository:sac-critical-nonvanishing-rational-projection-obstructions",
+  "title": "Critical Nonvanishing and Rational Projection Obstructions in Synthetic Arithmetic Cohomology",
+  "authors": [
+    "Chunqing Liu",
+    "Chuyu Liu"
+  ],
+  "status": "repository-preprint",
+  "author_manuscript_status": "public",
+  "author_revision": "Author-approved final English manuscript",
+  "site_canonical_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sac-critical-nonvanishing-rational-projection-obstructions/",
+  "repository_page": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sac-critical-nonvanishing-rational-projection-obstructions/",
+  "pdf": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sac-critical-nonvanishing-rational-projection-obstructions/manuscript.pdf",
+  "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/sac-critical-nonvanishing-rational-projection-obstructions/paper/source.zip",
+  "pages": 19,
+  "license": "CC BY 4.0",
+  "licence": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "language": "en",
+  "repository_deposit_date": "2026-12-31",
+  "publisher": "Hexagon",
+  "publisher_status": "not-submitted",
+  "doi": null,
+  "formalization_status": "in-progress",
+  "proof_state": "paper-only",
+  "abstract": "We prove that zero-width critical first cohomology need not vanish on the original reference lattice of synthetic arithmetic cohomology. The union of two specified one-axis, three-letter signed Tate families contains infinitely many nonzero objects at rational cutoffs t = 1/n, and the maximum of their entropy lengths, multiplied by sqrt(n), has positive limsup. We identify the finite uniquely divisible cokernel in the original integral Čech complex and prove uniform real inverse estimates for a moving small cutoff. The key step verifies the prefix-zero and current-slice identity of each lift in one common high-vertex flag. A determinant comparison on two fixed actual bands relates the critical lengths to exact prime-power lengths; a nonvanishing Mellin residue forces quantitative nonvanishing. We further identify the denominator quotient of every nonzero integer multiple of the conjugated physical subband projector on its source lattice. Rational preservation is equivalent to vanishing of the critical obstruction. The argument is relative to the fixed original SAC framework and its inherited Artin holomorphy, critical-line and positive-interpolation inputs. The new analytic argument introduces no additional Riemann hypothesis or preservation assumption. The counterexamples are specified by infinite existence in explicit families; no individual numerical index is evaluated.",
+  "claim": "Within the fixed original SAC framework and its inherited foundational inputs, two explicit zero-width one-axis Tate word families contain infinitely many nonzero rank-zero first-cohomology objects, invisible to local realizations; their entropy lengths have a strictly positive square-root-scale limsup. The same critical cokernel is the denominator quotient of a conjugated physical subband projector, giving a precise rational-preservation obstruction.",
+  "keywords": [
+    "Synthetic arithmetic cohomology",
+    "critical nonvanishing",
+    "Tate words",
+    "entropy",
+    "lattice projections",
+    "Mellin transforms"
+  ],
+  "msc_2020": [
+    "14F17",
+    "14F43",
+    "11M26",
+    "14G40"
+  ],
+  "source_file_count": 1,
+  "source_entrypoint": "main.tex",
+  "source_zip_sha256": "d7a6dfd3d1f855eac00c64add995f413bf42934e7b0ab0cded2f8f76fee1ae3f",
+  "author_pdf_sha256": "c20f433014959f95afa938b52e574569fb45ce450546dafe5bee2253e3231f9e",
+  "pdf_bytes": 412850,
+  "compiler_inputs_count": 1,
+  "authorship_mode": "no-human-author-claimed",
+  "human_understanding": "none",
+  "provenance": "The mathematical research and manuscript were generated with ChatGPT and Codex. No part of the mathematical contribution has been checked and understood by a human at the time of submission."
+}

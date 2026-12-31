@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.77",
+  "catalog_version": "0.5.78",
   "works": [
+    {
+      "id": "sac-critical-nonvanishing-rational-projection-obstructions",
+      "title": "Critical Nonvanishing and Rational Projection Obstructions in Synthetic Arithmetic Cohomology",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Within the fixed original SAC framework and its inherited foundational inputs, two explicit zero-width one-axis Tate word families contain infinitely many nonzero rank-zero first-cohomology objects, invisible to local realizations; their entropy lengths have a strictly positive square-root-scale limsup. The same critical cokernel is the denominator quotient of a conjugated physical subband projector, giving a precise rational-preservation obstruction.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/sac-critical-nonvanishing-rational-projection-obstructions/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/sac-critical-nonvanishing-rational-projection-obstructions/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sac-critical-nonvanishing-rational-projection-obstructions/"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "in-progress",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "c20f433014959f95afa938b52e574569fb45ce450546dafe5bee2253e3231f9e",
+          "english_source_zip": "d7a6dfd3d1f855eac00c64add995f413bf42934e7b0ab0cded2f8f76fee1ae3f"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "AI-generated mathematical research and manuscript with independent AI-assisted written review; no part has been checked and understood by a human. Lean formalization in progress; no complete native verification claimed.",
+        "zh": "数学研究和稿件由AI生成，经过独立AI辅助书面审查；无任何部分由人核读理解，未声称原生Lean全稿验证完成。"
+      },
+      "repository_deposit_date": "2026-12-31"
+    },
     {
       "id": "roots-of-unity-mixed-characteristic-pole-translations",
       "title": "Roots of Unity on Curves in Mixed Characteristic: Pole Bounds and Polynomial Translations",
