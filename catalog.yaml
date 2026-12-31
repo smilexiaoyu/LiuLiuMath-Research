@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.74",
+  "catalog_version": "0.5.75",
   "works": [
+    {
+      "id": "wythoff-composite-path-constants",
+      "title": "An Explicit Path-Constant Formula for Composite Wythoff Position Maps",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "An expository note gives an explicit Fibonacci sum for the path constant in the classical affine formula for composite Wythoff position maps, a complementary Zeckendorf rank, and a signed reversal residue that recovers the original path at known weight. It attributes the underlying classical formulas and gap law to their established precursors.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/wythoff-composite-path-constants/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/wythoff-composite-path-constants/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/wythoff-composite-path-constants/"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "in-progress",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "31fe25894329f43020d7704c8357fce6966253edfad7b68806955f9e8a4510c7",
+          "english_source_zip": "923e16993ea73e9054c447063cd113e9aa04bf407d9d5285b52c83fcdbc36abc"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Written mathematical proof; Lean formalization in progress.",
+        "zh": "书面数学证明；Lean 形式化正在进行。"
+      },
+      "repository_deposit_date": "2026-12-31"
+    },
     {
       "id": "golden-rotation-first-entrance-smith-normal-forms",
       "title": "Golden-Rotation First-Entrance Matrices and Their Complete Smith Normal Forms at Fibonacci Scales",

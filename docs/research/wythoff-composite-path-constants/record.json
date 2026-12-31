@@ -1,0 +1,44 @@
+{
+  "id": "repository:wythoff-composite-path-constants",
+  "title": "An Explicit Path-Constant Formula for Composite Wythoff Position Maps",
+  "authors": [
+    "Chunqing Liu",
+    "Chuyu Liu"
+  ],
+  "status": "repository-preprint",
+  "author_manuscript_status": "public",
+  "author_revision": "Author-approved final English manuscript",
+  "site_canonical_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/wythoff-composite-path-constants/",
+  "repository_page": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/wythoff-composite-path-constants/",
+  "pdf": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/wythoff-composite-path-constants/manuscript.pdf",
+  "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/wythoff-composite-path-constants/paper/source.zip",
+  "pages": 6,
+  "license": "CC BY 4.0",
+  "licence": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "language": "en",
+  "repository_deposit_date": "2026-12-31",
+  "publisher": "Hexagon",
+  "publisher_status": "not-submitted",
+  "doi": null,
+  "formalization_status": "in-progress",
+  "proof_state": "paper-only",
+  "abstract": "In the classical affine formula for a composition of Wythoff position maps, a single constant records the order of the factors. Write ℓ_s=1 or 2 according as the sth factor from the left is the lower or upper map, and put r_s=ℓ_1+⋯+ℓ_s. The constant subtracted in the formula is the Fibonacci sum Σ_{ℓ_s=1}F_{r_s−1}. The complementary sum Σ_{ℓ_s=2}F_{r_s} gives the first value minus one. At fixed total weight r, each sum takes every value from 0 to F_{r+1}−1 once. This expository note derives both sums from four floor identities and identifies them with the digit formulas of Dekking and Lang, respectively. As a consequence, one signed sum for the reversed path, taken modulo F_{r+2}, recovers the original constant and path at known weight.",
+  "claim": "An expository note gives an explicit Fibonacci sum for the path constant in the classical affine formula for composite Wythoff position maps, a complementary Zeckendorf rank, and a signed reversal residue that recovers the original path at known weight. It attributes the underlying classical formulas and gap law to their established precursors.",
+  "keywords": [
+    "Wythoff sequences",
+    "Fibonacci word",
+    "composition",
+    "Zeckendorf representation"
+  ],
+  "msc_2020": [
+    "11B39",
+    "11A63",
+    "68R15"
+  ],
+  "source_file_count": 2,
+  "source_entrypoint": "main.tex",
+  "source_zip_sha256": "923e16993ea73e9054c447063cd113e9aa04bf407d9d5285b52c83fcdbc36abc",
+  "author_pdf_sha256": "31fe25894329f43020d7704c8357fce6966253edfad7b68806955f9e8a4510c7",
+  "pdf_bytes": 242320
+}

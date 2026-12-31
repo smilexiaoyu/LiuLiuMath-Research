@@ -3,6 +3,11 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.75 (2026-12-31 Wythoff path-constant manuscript deposit)
+
+- Added the author-approved English historical note and complete English LaTeX source. Lean formalization remains in progress. 46 research works, 44 published Hexagon preprints.
+- [An Explicit Path-Constant Formula for Composite Wythoff Position Maps](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/wythoff-composite-path-constants/).
+
 ## Catalog v0.5.74 (2026-12-31 golden-rotation manuscript deposit)
 
 - Added the author-approved English manuscript and its complete English LaTeX source. The manuscript contains written mathematical proofs; no claim of completed machine verification. 45 research works, 44 published Hexagon preprints.
