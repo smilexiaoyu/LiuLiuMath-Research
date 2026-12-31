@@ -1,7 +1,42 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.69",
+  "catalog_version": "0.5.70",
   "works": [
+    {
+      "id": "prescribed-torsion-intrinsic-fitting-strata-colored-divisor-addition",
+      "title": "Prescribed Torsion in Intrinsic Fitting Strata of Colored Divisor Addition",
+      "title_zh": "配色除子相加的内在 Fitting 层中的指定阶挠元",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Constructs profiles with two consecutive row lengths whose integral total-collision fiber is free and whose intrinsic Fitting neighborhoods first differ from the ambient powers at a precisely prescribed layer with torsion of exact exponent q, for every integer q ≥ 3. Determines cyclic summands and characteristic-dependent jumps, the first image-equation order for arbitrary profiles, and two successive strata of lengths 149 and 148.",
+      "claim_zh": "证明对所有整数 q≥3 存在两种相邻行长的谱，使整系数全碰撞纤维自由，内在 Fitting 层的前 q 个邻域不变，而下一层出现指数恰为 q 的挠元；确定循环直和项、特征跳跃、一般谱首个像方程的最低阶及两个具体相邻层。",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/prescribed-torsion-intrinsic-fitting-strata-colored-divisor-addition/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/prescribed-torsion-intrinsic-fitting-strata-colored-divisor-addition/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/prescribed-torsion-intrinsic-fitting-strata-colored-divisor-addition/"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "not-started",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "476d1656a631f52f0fe91f2929b9b4efc2d00cf6262d43b2ef33d438eceeeda7",
+          "english_source_zip": "163e426486eba9d5c48f57f1404a82cd0a7a9046e5fef4a95dca1f4bccea1800"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Written mathematical manuscript; Lean formalization has not started.",
+        "zh": "书面数学稿；Lean形式化尚未启动。"
+      },
+      "repository_deposit_date": "2026-12-31"
+    },
     {
       "id": "shuffle-ideals-nilpotent-invariant-grassmannians",
       "title": "Shuffle Ideals of Nilpotent-Invariant Grassmannians: Rectangular Primality and Integral Bases",

@@ -3,6 +3,11 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.70 (2026-12-31 colored-divisor Fitting manuscript)
+
+- Added the author-approved colored-divisor Fitting stratification English manuscript and its complete English LaTeX source. No claim of machine verification. 43 research works, 42 published Hexagon preprints; 8 featured. A new paper is counted as published only after the platform confirms publication.
+- [Prescribed Torsion in Intrinsic Fitting Strata of Colored Divisor Addition](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/prescribed-torsion-intrinsic-fitting-strata-colored-divisor-addition/).
+
 ## Catalog v0.5.69 (2026-12-31 HNSS official publication)
 
 - The HNSS R1 English manuscript is now publicly published on Hexagon. Verified the official PDF against the accepted preview and all 12 English source files, including bibliography files, against the author archive. 42 research works, 42 public Hexagon preprints; Lean formalization remains in progress.

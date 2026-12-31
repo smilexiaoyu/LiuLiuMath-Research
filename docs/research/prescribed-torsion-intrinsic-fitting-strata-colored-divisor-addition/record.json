@@ -1,0 +1,49 @@
+{
+  "id": "repository:prescribed-torsion-intrinsic-fitting-strata-colored-divisor-addition",
+  "title": "Prescribed Torsion in Intrinsic Fitting Strata of Colored Divisor Addition",
+  "authors": [
+    "Chunqing Liu",
+    "Chuyu Liu"
+  ],
+  "status": "repository-preprint",
+  "author_manuscript_status": "public",
+  "author_revision": "Author-approved R3 final English manuscript",
+  "site_canonical_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/prescribed-torsion-intrinsic-fitting-strata-colored-divisor-addition/",
+  "repository_page": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/prescribed-torsion-intrinsic-fitting-strata-colored-divisor-addition/",
+  "pdf": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/prescribed-torsion-intrinsic-fitting-strata-colored-divisor-addition/manuscript.pdf",
+  "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/prescribed-torsion-intrinsic-fitting-strata-colored-divisor-addition/paper/source.zip",
+  "pages": 26,
+  "license": "CC BY 4.0",
+  "licence": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "language": "en",
+  "repository_deposit_date": "2026-12-31",
+  "publisher": "Hexagon",
+  "publisher_status": "not-submitted",
+  "doi": null,
+  "formalization_status": "not-started",
+  "proof_state": "paper-only",
+  "abstract": "We study the finite map which records the divisors P_i+Q_i and ∑_i P_i on a smooth curve. Its source normalizes its reduced image. For every integer q≥3 we give profiles with just two consecutive row lengths for which the total-collision fiber over the integers is free and a long initial segment of the ambient Fitting strata consists of flat power neighborhoods of the collision line. On the image the first q neighborhoods are unchanged, but the next has torsion of exact exponent q. We determine every cyclic summand and the jump in each residue characteristic. For arbitrary profiles we compute the order of the first image equation. The proof combines integral bases in a finite exterior power, minors of graded relations, and interpolation at a configuration with many normalization branches. We also compute two successive strata of lengths 149 and 148, and show why their product formula fails for other profiles.",
+  "claim": "Constructs profiles with two consecutive row lengths whose integral total-collision fiber is free and whose intrinsic Fitting neighborhoods first differ from the ambient powers at a precisely prescribed layer with torsion of exact exponent q, for every integer q ≥ 3. Determines cyclic summands and characteristic-dependent jumps, the first image-equation order for arbitrary profiles, and two successive strata of lengths 149 and 148.",
+  "keywords": [
+    "Fitting ideals",
+    "normalization",
+    "colored incidence strata",
+    "integer torsion",
+    "flatness",
+    "symmetric powers"
+  ],
+  "msc_2020": [
+    "14B05",
+    "14B20",
+    "13C12",
+    "14C20",
+    "05E05"
+  ],
+  "source_file_count": 2,
+  "source_entrypoint": "main.tex",
+  "source_zip_sha256": "163e426486eba9d5c48f57f1404a82cd0a7a9046e5fef4a95dca1f4bccea1800",
+  "author_pdf_sha256": "476d1656a631f52f0fe91f2929b9b4efc2d00cf6262d43b2ef33d438eceeeda7",
+  "pdf_bytes": 230610,
+  "provenance": "The authors used ChatGPT and Codex to assist with research and manuscript preparation. Some parts of the mathematical contribution have been read and understood by a human."
+}
