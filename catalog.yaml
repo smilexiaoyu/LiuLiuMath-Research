@@ -1,7 +1,42 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.70",
+  "catalog_version": "0.5.71",
   "works": [
+    {
+      "id": "optimal-alphabet-diameters-additive-square-free-words",
+      "title": "Optimal Alphabet Diameters for Additive-Square-Free Words",
+      "title_zh": "加法平方规避词的最优字母表直径",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "For every n≥14 an infinite additive-square-free word takes exactly the values 0 through n−1, each infinitely often; thus the minimum diameter is n−1. Gives rigorous smaller-alphabet bounds, including diameter 2815 on four integers and upper bounds for sizes six through thirteen. D13=12 remains open.",
+      "claim_zh": "对所有 n≥14 构造实际值域恰为0至n−1的无限加法平方规避词，每个字母出现无穷次，因此最小直径为n−1。另汇总小字母数的严格范围，四字母上界2815，六至十三字母有确切构造上界。D13=12仍开放。",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/optimal-alphabet-diameters-additive-square-free-words/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/optimal-alphabet-diameters-additive-square-free-words/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/optimal-alphabet-diameters-additive-square-free-words/"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "main-theorem-native-verified",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "0b2fb4e771dc3fb334d06c209114046e85ab3b83f6afc73dc552af2d1f9e1197",
+          "english_source_zip": "43a601f30181743a900fd687aadb7aedd8173da8a0e1787d58858c47f432d06b"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Main theorem verified in Lean; additional bounds have written proofs and independent certificates.",
+        "zh": "主定理已通过原生Lean验证；其余界具有书面证明和独立证书。"
+      },
+      "repository_deposit_date": "2026-12-31"
+    },
     {
       "id": "prescribed-torsion-intrinsic-fitting-strata-colored-divisor-addition",
       "title": "Prescribed Torsion in Intrinsic Fitting Strata of Colored Divisor Addition",

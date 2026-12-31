@@ -3,6 +3,11 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.71 (2026-12-31 additive-square-free alphabet diameters manuscript)
+
+- Added the author-approved additive-square-free alphabet diameters English manuscript and complete English LaTeX source with original mathematical certificates. Main theorem verified in Lean; additional bounds have written proofs and independent certificates. 44 research works, 42 published Hexagon preprints; 8 featured. A new paper is counted as published only after the platform confirms publication.
+- [Optimal Alphabet Diameters for Additive-Square-Free Words](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/optimal-alphabet-diameters-additive-square-free-words/).
+
 ## Catalog v0.5.70 (2026-12-31 colored-divisor Fitting manuscript)
 
 - Added the author-approved colored-divisor Fitting stratification English manuscript and its complete English LaTeX source. No claim of machine verification. 43 research works, 42 published Hexagon preprints; 8 featured. A new paper is counted as published only after the platform confirms publication.

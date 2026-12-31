@@ -1,0 +1,47 @@
+{
+  "id": "repository:optimal-alphabet-diameters-additive-square-free-words",
+  "title": "Optimal Alphabet Diameters for Additive-Square-Free Words",
+  "authors": [
+    "Chunqing Liu",
+    "Chuyu Liu"
+  ],
+  "status": "repository-preprint",
+  "author_manuscript_status": "public",
+  "author_revision": "Author-approved R2 final English manuscript",
+  "site_canonical_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/optimal-alphabet-diameters-additive-square-free-words/",
+  "repository_page": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/optimal-alphabet-diameters-additive-square-free-words/",
+  "pdf": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/optimal-alphabet-diameters-additive-square-free-words/manuscript.pdf",
+  "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/optimal-alphabet-diameters-additive-square-free-words/paper/source.zip",
+  "pages": 15,
+  "license": "CC BY 4.0",
+  "licence": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "language": "en",
+  "repository_deposit_date": "2026-12-31",
+  "publisher": "Hexagon",
+  "publisher_status": "not-submitted",
+  "doi": null,
+  "formalization_status": "main-theorem-native-verified",
+  "proof_state": "paper-only",
+  "abstract": "Let D_n be the least diameter of the set of values taken by an infinite integer word that uses exactly n letters and contains no adjacent nonempty blocks of equal length and equal sum. We prove that D_n=n−1 for every n≥14. Our words take every value in {0,…,n−1} infinitely often. For 14≤n≤32 we shift the letters of a fixed point of a 153-uniform substitution according to their positions modulo 17. For n≥27 we scale and round the prefix sums of the same word. The rounding error is too small to cancel a nonzero second difference, yet allows us to prescribe a letter at each of an infinite sequence of disjoint pairs of cuts. We also give bounds for the smaller alphabets. The least N such that D_n=n−1 for all n≥N lies between 6 and 14.",
+  "claim": "For every n≥14 an infinite additive-square-free word takes exactly the values 0 through n−1, each infinitely often; thus the minimum diameter is n−1. Gives rigorous smaller-alphabet bounds, including diameter 2815 on four integers and upper bounds for sizes six through thirteen. D13=12 remains open.",
+  "keywords": [
+    "additive square",
+    "infinite word",
+    "alphabet diameter",
+    "prefix sum",
+    "periodic coding",
+    "uniform substitution"
+  ],
+  "msc_2020": [
+    "68R15",
+    "11B75",
+    "05D10"
+  ],
+  "source_file_count": 2,
+  "source_entrypoint": "diameters.tex",
+  "source_zip_sha256": "43a601f30181743a900fd687aadb7aedd8173da8a0e1787d58858c47f432d06b",
+  "author_pdf_sha256": "0b2fb4e771dc3fb334d06c209114046e85ab3b83f6afc73dc552af2d1f9e1197",
+  "pdf_bytes": 463163,
+  "provenance": "The authors used ChatGPT and Codex to assist with research and manuscript preparation. Some parts of the mathematical contribution have been read and understood by a human."
+}

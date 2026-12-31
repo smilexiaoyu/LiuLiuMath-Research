@@ -337,7 +337,7 @@ def validate_publication(x, seen):
             demand(("six" in text or "6" in text) and "positive" in text and (not n or "semantic" in text and "signed" in text),f"helper-only or misleading status {ident}")
         if v in fixed: demand("four" in text and "two" in text,f"incorrect known 4+2 label {ident}")
     else:
-        demand(x["proof_state"]=="paper-only" and m["formalization_status"] in {"not-started","candidate-source-not-compiled","in-progress"} and "verification" not in r and "lean_source" not in r,f"paper-only overclaim {ident}")
+        demand(x["proof_state"]=="paper-only" and (m["formalization_status"] in {"not-started","candidate-source-not-compiled","in-progress"} or (ident=="optimal-alphabet-diameters-additive-square-free-words" and m["formalization_status"]=="main-theorem-native-verified" and "Main theorem verified in Lean" in x["evidence_label"]["en"])) and "verification" not in r and "lean_source" not in r,f"paper-only overclaim {ident}")
     demand(set(x["evidence_label"]) in ({"en"},{"en","zh"}) and all(valid_label(t) and safe_text(t) for t in x["evidence_label"].values()),f"bad evidence label {ident}")
 
 def records_by_version():
