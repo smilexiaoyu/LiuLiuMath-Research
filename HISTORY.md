@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.72 (2026-12-31 official submission status)
+
+- The author-approved colored-divisor Fitting and alphabet diameter English manuscripts were each submitted once to Hexagon. Recorded the observed review status only; manuscripts and English source archives remain unchanged. 44 works, 42 published preprints.
+
 ## Catalog v0.5.71 (2026-12-31 additive-square-free alphabet diameters manuscript)
 
 - Added the author-approved additive-square-free alphabet diameters English manuscript and complete English LaTeX source with original mathematical certificates. Main theorem verified in Lean; additional bounds have written proofs and independent certificates. 44 research works, 42 published Hexagon preprints; 8 featured. A new paper is counted as published only after the platform confirms publication.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.71",
+  "catalog_version": "0.5.72",
   "works": [
     {
       "id": "optimal-alphabet-diameters-additive-square-free-words",
@@ -32,10 +32,18 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Main theorem verified in Lean; additional bounds have written proofs and independent certificates.",
-        "zh": "主定理已通过原生Lean验证；其余界具有书面证明和独立证书。"
+        "en": "Submitted to Hexagon; under review. Main theorem verified in Lean; additional bounds have written proofs and independent certificates.",
+        "zh": "已提交Hexagon；审核中。主定理已通过原生Lean验证；其余界具有书面证明和独立证书。"
       },
-      "repository_deposit_date": "2026-12-31"
+      "repository_deposit_date": "2026-12-31",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "under_review",
+        "publicly_released": false,
+        "submitted_at_utc": "2026-12-31T12:26:16.160572+00:00",
+        "status_observed_at_utc": "2026-12-31T12:26:45.967229+00:00",
+        "english_source_zip_sha256": "43a601f30181743a900fd687aadb7aedd8173da8a0e1787d58858c47f432d06b"
+      }
     },
     {
       "id": "prescribed-torsion-intrinsic-fitting-strata-colored-divisor-addition",
@@ -67,10 +75,18 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Written mathematical manuscript; Lean formalization has not started.",
-        "zh": "书面数学稿；Lean形式化尚未启动。"
+        "en": "Submitted to Hexagon; under review. Written mathematical manuscript; Lean formalization has not started.",
+        "zh": "已提交Hexagon；审核中。书面数学稿；Lean形式化尚未启动。"
       },
-      "repository_deposit_date": "2026-12-31"
+      "repository_deposit_date": "2026-12-31",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "under_review",
+        "publicly_released": false,
+        "submitted_at_utc": "2026-12-31T12:24:56.517127+00:00",
+        "status_observed_at_utc": "2026-12-31T12:26:43.633486+00:00",
+        "english_source_zip_sha256": "163e426486eba9d5c48f57f1404a82cd0a7a9046e5fef4a95dca1f4bccea1800"
+      }
     },
     {
       "id": "shuffle-ideals-nilpotent-invariant-grassmannians",

@@ -19,7 +19,7 @@
   "language": "en",
   "repository_deposit_date": "2026-12-31",
   "publisher": "Hexagon",
-  "publisher_status": "not-submitted",
+  "publisher_status": "under_review",
   "doi": null,
   "formalization_status": "main-theorem-native-verified",
   "proof_state": "paper-only",
@@ -43,5 +43,13 @@
   "source_zip_sha256": "43a601f30181743a900fd687aadb7aedd8173da8a0e1787d58858c47f432d06b",
   "author_pdf_sha256": "0b2fb4e771dc3fb334d06c209114046e85ab3b83f6afc73dc552af2d1f9e1197",
   "pdf_bytes": 463163,
-  "provenance": "The authors used ChatGPT and Codex to assist with research and manuscript preparation. Some parts of the mathematical contribution have been read and understood by a human."
+  "provenance": "The authors used ChatGPT and Codex to assist with research and manuscript preparation. Some parts of the mathematical contribution have been read and understood by a human.",
+  "external_submission": {
+    "venue": "Hexagon",
+    "status": "under_review",
+    "publicly_released": false,
+    "submitted_at_utc": "2026-12-31T12:26:16.160572+00:00",
+    "status_observed_at_utc": "2026-12-31T12:26:45.967229+00:00",
+    "english_source_zip_sha256": "43a601f30181743a900fd687aadb7aedd8173da8a0e1787d58858c47f432d06b"
+  }
 }
