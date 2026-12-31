@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.73",
+  "catalog_version": "0.5.74",
   "works": [
+    {
+      "id": "golden-rotation-first-entrance-smith-normal-forms",
+      "title": "Golden-Rotation First-Entrance Matrices and Their Complete Smith Normal Forms at Fibonacci Scales",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Determines the complete Smith normal form of golden-ratio first-entrance matrices at Fibonacci scales, including every invariant factor, rank and nullity. Gives the support, density and logarithmic error for every nonempty finite selection of columns at fixed modulus.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/golden-rotation-first-entrance-smith-normal-forms/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/golden-rotation-first-entrance-smith-normal-forms/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/golden-rotation-first-entrance-smith-normal-forms/"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "candidate-source-not-compiled",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "2f8a565b979a41bbb7d88afaeadc0992cef2d47f2a9a9759f7bde364cbd4b07e",
+          "english_source_zip": "5a05d7f3c442e33e925f07b3b320f6de0796eb7b09fb75dfc0a1499a2e8b53e1"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Written mathematical proof; formalization candidate not machine-verified.",
+        "zh": "书面数学证明；形式化候选尚未经过机验。"
+      },
+      "repository_deposit_date": "2026-12-31"
+    },
     {
       "id": "optimal-alphabet-diameters-additive-square-free-words",
       "title": "Optimal Alphabet Diameters for Additive-Square-Free Words",

@@ -3,6 +3,11 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.74 (2026-12-31 golden-rotation manuscript deposit)
+
+- Added the author-approved English manuscript and its complete English LaTeX source. The manuscript contains written mathematical proofs; no claim of completed machine verification. 45 research works, 44 published Hexagon preprints.
+- [Golden-Rotation First-Entrance Matrices and Their Complete Smith Normal Forms at Fibonacci Scales](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/golden-rotation-first-entrance-smith-normal-forms/).
+
 ## Catalog v0.5.73 (2026-12-31 dual official publication)
 
 - Both author-approved English manuscripts on colored-divisor Fitting strata and additive-square-free alphabet diameters were published on Hexagon. Official PDFs were checked against accepted previews, and all four submitted English TeX/bibliography files match the original source archives exactly. The complete author diameter archive retains all mathematical certificates. The colored-divisor manuscript is a written mathematics result; the alphabet diameter main theorem is verified in Lean, with other bounds supported by written proofs and certificates. 44 research works, 44 published preprints.
