@@ -1806,6 +1806,88 @@
         "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/shuffle-ideals-nilpotent-invariant-grassmannians/"
       ],
       "scope_note": "Independent written mathematical review complete; Lean formalization in progress."
+    },
+    {
+      "id": "hexagon:2612.13288v1",
+      "hexagon_id": "2612.13288",
+      "version": 1,
+      "slug": "optimal-alphabet-diameters-additive-square-free-words",
+      "citekey": "LiuLiu261213288",
+      "title": "Optimal Alphabet Diameters for Additive-Square-Free Words",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-31",
+      "published_at": "2026-12-31T12:38:21.770Z",
+      "abstract": "Let D_n be the least diameter of the set of values taken by an infinite integer word that uses exactly n letters and contains no adjacent nonempty blocks of equal length and equal sum. We prove that D_n=n−1 for every n≥14. Our words take every value in {0,…,n−1} infinitely often. For 14≤n≤32 we shift the letters of a fixed point of a 153-uniform substitution according to their positions modulo 17. For n≥27 we scale and round the prefix sums of the same word. The rounding error is too small to cancel a nonzero second difference, yet allows us to prescribe a letter at each of an infinite sequence of disjoint pairs of cuts. We also give bounds for the smaller alphabets. The least N such that D_n=n−1 for all n≥N lies between 6 and 14.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.13288v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.13288v1",
+      "pdf_sha256": "846d2569d0ba9936dfedd6b11803ed366910856e75b60f18cf8e11abb2ff997c",
+      "pdf_bytes": 461885,
+      "pdf_pages": 15,
+      "doi": null,
+      "catalog_claim": "For every n≥14 an infinite additive-square-free word takes exactly the values 0 through n−1, each infinitely often; thus the minimum diameter is n−1. Gives rigorous smaller-alphabet bounds, including diameter 2815 on four integers and upper bounds for sizes six through thirteen. D13=12 remains open.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/optimal-alphabet-diameters-additive-square-free-words/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/optimal-alphabet-diameters-additive-square-free-words/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/optimal-alphabet-diameters-additive-square-free-words/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/optimal-alphabet-diameters-additive-square-free-words/"
+      ],
+      "scope_note": "Main theorem verified in Lean; additional bounds have written proofs and independent certificates."
+    },
+    {
+      "id": "hexagon:2612.13286v1",
+      "hexagon_id": "2612.13286",
+      "version": 1,
+      "slug": "prescribed-torsion-intrinsic-fitting-strata-colored-divisor-addition",
+      "citekey": "LiuLiu261213286",
+      "title": "Prescribed Torsion in Intrinsic Fitting Strata of Colored Divisor Addition",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2026-12-31",
+      "published_at": "2026-12-31T12:38:04.769Z",
+      "abstract": "We study the finite map which records the divisors P_i+Q_i and ∑_i P_i on a smooth curve. Its source normalizes its reduced image. For every integer q≥3 we give profiles with just two consecutive row lengths for which the total-collision fiber over the integers is free and a long initial segment of the ambient Fitting strata consists of flat power neighborhoods of the collision line. On the image the first q neighborhoods are unchanged, but the next has torsion of exact exponent q. We determine every cyclic summand and the jump in each residue characteristic. For arbitrary profiles we compute the order of the first image equation. The proof combines integral bases in a finite exterior power, minors of graded relations, and interpolation at a configuration with many normalization branches. We also compute two successive strata of lengths 149 and 148, and show why their product formula fails for other profiles.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2612.13286v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2612.13286v1",
+      "pdf_sha256": "c5cb878b894097483050da5bc99578ffc3679b992712d4c41d8d8e78c27ad90f",
+      "pdf_bytes": 400997,
+      "pdf_pages": 26,
+      "doi": null,
+      "catalog_claim": "Constructs profiles with two consecutive row lengths whose integral total-collision fiber is free and whose intrinsic Fitting neighborhoods first differ from the ambient powers at a precisely prescribed layer with torsion of exact exponent q, for every integer q ≥ 3. Determines cyclic summands and characteristic-dependent jumps, the first image-equation order for arbitrary profiles, and two successive strata of lengths 149 and 148.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/prescribed-torsion-intrinsic-fitting-strata-colored-divisor-addition/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/prescribed-torsion-intrinsic-fitting-strata-colored-divisor-addition/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/prescribed-torsion-intrinsic-fitting-strata-colored-divisor-addition/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/prescribed-torsion-intrinsic-fitting-strata-colored-divisor-addition/"
+      ],
+      "scope_note": "Written mathematical manuscript; Lean formalization has not started."
     }
   ]
 }

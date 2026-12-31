@@ -6,6 +6,6 @@ For every n≥14 an infinite additive-square-free word takes exactly the values 
 
 [English manuscript (15 pages)](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/optimal-alphabet-diameters-additive-square-free-words/manuscript.pdf) · [Complete English TeX source](paper/source.zip) · [Research and citation page](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/optimal-alphabet-diameters-additive-square-free-words/)
 
-Submitted to Hexagon; under review. Main theorem verified in Lean; additional bounds have written proofs and independent certificates.
+Published in Hexagon as [2612.13288v1](https://hexagonmath.org/2612.13288v1) at 2026-12-31T12:38:21.770Z (UTC). [Permanent publication and citation page](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.13288/). All 2 public English source files match the original author source. Main theorem verified in Lean; additional bounds have written proofs and independent certificates.
 
 License: CC BY 4.0.

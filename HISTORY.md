@@ -3,6 +3,12 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.73 (2026-12-31 dual official publication)
+
+- Both author-approved English manuscripts on colored-divisor Fitting strata and additive-square-free alphabet diameters were published on Hexagon. Official PDFs were checked against accepted previews, and all four submitted English TeX/bibliography files match the original source archives exactly. The complete author diameter archive retains all mathematical certificates. The colored-divisor manuscript is a written mathematics result; the alphabet diameter main theorem is verified in Lean, with other bounds supported by written proofs and certificates. 44 research works, 44 published preprints.
+- [Optimal Alphabet Diameters for Additive-Square-Free Words](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.13288/) — Hexagon 2612.13288v1, published 2026-12-31T12:38:21.770Z (UTC); 15 official pages.
+- [Prescribed Torsion in Intrinsic Fitting Strata of Colored Divisor Addition](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.13286/) — Hexagon 2612.13286v1, published 2026-12-31T12:38:04.769Z (UTC); 26 official pages.
+
 ## Catalog v0.5.72 (2026-12-31 official submission status)
 
 - The author-approved colored-divisor Fitting and alphabet diameter English manuscripts were each submitted once to Hexagon. Recorded the observed review status only; manuscripts and English source archives remain unchanged. 44 works, 42 published preprints.
