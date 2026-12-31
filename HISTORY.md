@@ -3,6 +3,11 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.76 (2026-12-31 Mahler variational principle manuscript deposit)
+
+- Added the author-approved English manuscript and complete English TeX source with its figure. No formal verification claimed. 47 research works, 44 published Hexagon preprints.
+- [An exact Mahler variational principle for integral Laurent operators](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/mahler-variational-principle-integral-laurent-operators/).
+
 ## Catalog v0.5.75 (2026-12-31 Wythoff path-constant manuscript deposit)
 
 - Added the author-approved English historical note and complete English LaTeX source. Lean formalization remains in progress. 46 research works, 44 published Hexagon preprints.

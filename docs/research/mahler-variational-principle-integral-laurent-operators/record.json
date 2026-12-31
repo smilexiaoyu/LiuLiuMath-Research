@@ -1,0 +1,47 @@
+{
+  "id": "repository:mahler-variational-principle-integral-laurent-operators",
+  "title": "An exact Mahler variational principle for integral Laurent operators",
+  "authors": [
+    "Chunqing Liu",
+    "Chuyu Liu"
+  ],
+  "status": "repository-preprint",
+  "author_manuscript_status": "public",
+  "author_revision": "Author-approved final English manuscript",
+  "site_canonical_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/mahler-variational-principle-integral-laurent-operators/",
+  "repository_page": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/mahler-variational-principle-integral-laurent-operators/",
+  "pdf": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/mahler-variational-principle-integral-laurent-operators/manuscript.pdf",
+  "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/mahler-variational-principle-integral-laurent-operators/paper/source.zip",
+  "pages": 21,
+  "license": "CC BY 4.0",
+  "licence": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "language": "en",
+  "repository_deposit_date": "2026-12-31",
+  "publisher": "Hexagon",
+  "publisher_status": "not-submitted",
+  "doi": null,
+  "formalization_status": "not-started",
+  "proof_state": "paper-only",
+  "abstract": "Let F be a square matrix over ℤ[t,t⁻¹] with nonzero determinant, acting on the reference lattice of synthetic arithmetic cohomology. We determine the optimal product of residual rank and logarithmic real radius among ordinary rational approximate inverses with an exact denominator-length budget θ. If a is the integer content of det F, the optimum is infinite below log a and equals (m(det F)−θ)₊ at every budget above that threshold. The ranks and denominator lengths are additive totals, without division by the matrix size. The proof constructs integral inverse chains for arbitrary primitive primary polynomials, including nonmonic polynomials and roots on the unit circle. A field-norm bound, extended through the lowest nonzero jet, controls all successive minima of the relevant congruence lattices. Different chain lengths, a fixed-denominator repair, and a matrix repair at the exact primary budget produce matching upper bounds on the actual reference lattice. The identical frontier is also established for classical finite windows, independently of the SAC framework. The resulting frontier depends only on the determinant and satisfies an infimal-convolution identity for products and direct sums.",
+  "claim": "For a one-variable integral Laurent matrix of nonzero determinant with positive integer content a, the exact integral approximate-inverse frontier is infinite for θ < log a and (m(det F) − θ)₊ for θ ≥ log a. The SAC statement uses the explicitly stated structural inputs; the classical finite-window theorem has an independent proof.",
+  "keywords": [
+    "Synthetic arithmetic cohomology",
+    "Mahler measure",
+    "integral Laurent operator",
+    "approximate inverse",
+    "denominator length",
+    "geometry of numbers"
+  ],
+  "msc_2020": [
+    "11R06",
+    "11C20",
+    "11H06",
+    "18G90"
+  ],
+  "source_file_count": 2,
+  "source_entrypoint": "main.tex",
+  "source_zip_sha256": "7b30a33f6aa9780aa29db8bb934baedd0d7a03a2fb878626578344280bf45511",
+  "author_pdf_sha256": "68c20bfe185042112d55496ce8ab94b25612226969f2969e57fc2bd325712a24",
+  "pdf_bytes": 280536
+}

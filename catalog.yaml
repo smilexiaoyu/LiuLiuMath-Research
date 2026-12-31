@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.75",
+  "catalog_version": "0.5.76",
   "works": [
+    {
+      "id": "mahler-variational-principle-integral-laurent-operators",
+      "title": "An exact Mahler variational principle for integral Laurent operators",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "For a one-variable integral Laurent matrix of nonzero determinant with positive integer content a, the exact integral approximate-inverse frontier is infinite for θ < log a and (m(det F) − θ)₊ for θ ≥ log a. The SAC statement uses the explicitly stated structural inputs; the classical finite-window theorem has an independent proof.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/mahler-variational-principle-integral-laurent-operators/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/mahler-variational-principle-integral-laurent-operators/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/mahler-variational-principle-integral-laurent-operators/"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "not-started",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "68c20bfe185042112d55496ce8ab94b25612226969f2969e57fc2bd325712a24",
+          "english_source_zip": "7b30a33f6aa9780aa29db8bb934baedd0d7a03a2fb878626578344280bf45511"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Written mathematical manuscript, independently reviewed; no completed formal verification claimed.",
+        "zh": "书面数学论文已独立审查；尚未形式化验证。"
+      },
+      "repository_deposit_date": "2026-12-31"
+    },
     {
       "id": "wythoff-composite-path-constants",
       "title": "An Explicit Path-Constant Formula for Composite Wythoff Position Maps",
