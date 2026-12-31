@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.68 (2026-12-31 official submission status)
+
+- The author-approved HNSS R1 English manuscript was submitted once to Hexagon. Updated the observed official non-public review status only; manuscripts and English source archives remain unchanged. 42 works, 41 published preprints.
+
 ## Catalog v0.5.67 (2026-12-31 HNSS flagship English manuscript)
 
 - Added the author-approved HNSS flagship English manuscript and its complete English LaTeX source. Written mathematical review complete; Lean formalization in progress. No new paper is counted as a Hexagon publication until independently confirmed. 42 research works, 41 published Hexagon preprints; 8 featured.
