@@ -1,7 +1,42 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.66",
+  "catalog_version": "0.5.67",
   "works": [
+    {
+      "id": "shuffle-ideals-nilpotent-invariant-grassmannians",
+      "title": "Shuffle Ideals of Nilpotent-Invariant Grassmannians: Rectangular Primality and Integral Bases",
+      "title_zh": "幂零不变格拉斯曼簇的洗牌理想：矩形素性与整数基",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Proves the raw homogeneous shuffle-plus-Plücker ideal is geometrically prime for rectangular nilpotent Jordan types in every characteristic; obtains geometric radicality, a primality criterion and integral homogeneous bases for nearly rectangular types.",
+      "claim_zh": "证明任意特征下矩形幂零Jordan型的原齐次洗牌与Plücker理想几何素性，并建立近矩形型的几何根性、素性判据与整系数齐次基。",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/shuffle-ideals-nilpotent-invariant-grassmannians/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/shuffle-ideals-nilpotent-invariant-grassmannians/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/shuffle-ideals-nilpotent-invariant-grassmannians/"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "in-progress",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "f66039b01c3e3961b38f0c75b50e8fa490feb2e3ab15fd84aafa7cb8ac67ea02",
+          "english_source_zip": "9cf594446930ecfab5714d9f31e6faaca4597ece3a77a0ccd237e0354817d696"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Independent written mathematical review complete; Lean formalization in progress.",
+        "zh": "书面数学独立审查完成；正在进行Lean形式化。"
+      },
+      "repository_deposit_date": "2026-12-31"
+    },
     {
       "id": "sharp-stability-spectral-recovery-multiquadratic-fields",
       "title": "Sharp stability for spectral recovery in multiquadratic fields",

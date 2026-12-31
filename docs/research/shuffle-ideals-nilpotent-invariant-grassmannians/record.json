@@ -1,0 +1,47 @@
+{
+  "id": "repository:shuffle-ideals-nilpotent-invariant-grassmannians",
+  "title": "Shuffle Ideals of Nilpotent-Invariant Grassmannians: Rectangular Primality and Integral Bases",
+  "authors": [
+    "Chunqing Liu",
+    "Chuyu Liu"
+  ],
+  "status": "repository-preprint",
+  "author_manuscript_status": "public",
+  "author_revision": "Author-approved R1 final English manuscript; written mathematical review complete",
+  "site_canonical_url": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/shuffle-ideals-nilpotent-invariant-grassmannians/",
+  "repository_page": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/shuffle-ideals-nilpotent-invariant-grassmannians/",
+  "pdf": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/shuffle-ideals-nilpotent-invariant-grassmannians/manuscript.pdf",
+  "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/shuffle-ideals-nilpotent-invariant-grassmannians/paper/source.zip",
+  "pages": 32,
+  "license": "CC BY 4.0",
+  "licence": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "language": "en",
+  "repository_deposit_date": "2026-12-31",
+  "publisher": "Hexagon",
+  "publisher_status": "not-submitted",
+  "doi": null,
+  "formalization_status": "in-progress",
+  "proof_state": "paper-only",
+  "abstract": "We prove that the shuffle linear forms and the Plücker quadrics generate a geometrically prime ideal for every rectangular nilpotent Jordan type and every plane dimension. This proves Conjecture 12 of Hahn, Nebe, Stanojkovski and Sturmfels over arbitrary fields. For block lengths differing by at most one we obtain geometric radicality, a criterion for primality and degreewise freeness over the integers. The argument starts with a monic polynomial in place of a common Jordan block. A filtration by row and column counts gives an integral Plücker monomial basis, compatible with arbitrary specialization. A distinguished coordinate acts injectively. We then realize the original homogeneous quotient as the coordinate ring of a union of Schubert cones, using a common standard monomial basis in every degree. We also construct integral bases for several families of degree-one quotients with unequal block lengths.",
+  "claim": "Proves the raw homogeneous shuffle-plus-Plücker ideal is geometrically prime for rectangular nilpotent Jordan types in every characteristic; obtains geometric radicality, a primality criterion and integral homogeneous bases for nearly rectangular types.",
+  "keywords": [
+    "shuffle equations",
+    "invariant subspaces",
+    "Plücker ideals",
+    "affine Schubert varieties",
+    "integral bases"
+  ],
+  "msc_2020": [
+    "14M15",
+    "13P10",
+    "17B67",
+    "05E05"
+  ],
+  "source_file_count": 12,
+  "source_entrypoint": "main.tex",
+  "source_zip_sha256": "9cf594446930ecfab5714d9f31e6faaca4597ece3a77a0ccd237e0354817d696",
+  "author_pdf_sha256": "f66039b01c3e3961b38f0c75b50e8fa490feb2e3ab15fd84aafa7cb8ac67ea02",
+  "pdf_bytes": 321634,
+  "provenance": "The authors used ChatGPT and Codex to assist with research and manuscript preparation. Some parts of the mathematical contribution have been read and understood by a human."
+}
