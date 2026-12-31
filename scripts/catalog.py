@@ -8,6 +8,7 @@ import zipfile
 from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlsplit
+from citations import synchronize
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/"
@@ -153,7 +154,7 @@ def render(cfg, chinese):
         head = [
           "# LiuLiuMath 数学研究成果",
           "",
-          "[English](README.md) · [引用](CITATION.cff) · [版本记录](HISTORY.md)",
+          "[English](README.md) · [引用](CITATION.cff) · [BibTeX](CITATIONS.bib) · [版本记录](HISTORY.md)",
           "",
           "Chunqing Liu、Chuyu Liu 的数学成果公开目录。",
           "每项列出准确结论、边界及固定复验版本。作品页区分英文论文与源码；仅发布源码的条目不附论文。",
@@ -164,7 +165,7 @@ def render(cfg, chinese):
         head = [
           "# LiuLiuMath Research",
           "",
-          "[中文](README.zh-CN.md) · [Citation](CITATION.cff) · [Release history](HISTORY.md)",
+          "[中文](README.zh-CN.md) · [Citation](CITATION.cff) · [BibTeX](CITATIONS.bib) · [Release history](HISTORY.md)",
           "",
           "A public index of mathematical results by Chunqing Liu and Chuyu Liu.",
           "Each entry states its scope and links to pinned evidence. Work pages distinguish",
@@ -385,6 +386,7 @@ def main():
             path.write_text(rendered, encoding="utf-8")
         elif path.read_text(encoding="utf-8") != rendered:
             raise SystemExit(f"{name} is stale; run python3 scripts/catalog.py --write")
+    synchronize(ROOT, write=args.write)
     print(f"Catalog {cfg['catalog_version']}: {len(cfg['works'])} entries verified")
 
 if __name__ == "__main__":

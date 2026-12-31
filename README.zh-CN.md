@@ -1,6 +1,6 @@
 # LiuLiuMath 数学研究成果
 
-[English](README.md) · [引用](CITATION.cff) · [版本记录](HISTORY.md)
+[English](README.md) · [引用](CITATION.cff) · [BibTeX](CITATIONS.bib) · [版本记录](HISTORY.md)
 
 Chunqing Liu、Chuyu Liu 的数学成果公开目录。
 每项列出准确结论、边界及固定复验版本。作品页区分英文论文与源码；仅发布源码的条目不附论文。

@@ -33,3 +33,6 @@ footer { font-size: .88rem; color: #52616a; }
 .featured-grid .featured-links { margin-block-start: auto; margin-bottom: 0; font-size: .78rem; line-height: 1.42; overflow-wrap: break-word; }
 .featured-links a { display: inline-flex; align-items: center; min-block-size: 24px; padding-inline: .05rem; overflow-wrap: anywhere; }
 @media (pointer: coarse) { .featured-links a { min-block-size: 44px; } }
+
+/* Long version identifiers and proof hashes must wrap on narrow screens. */
+main code, .suggested-citation { overflow-wrap: anywhere; }

@@ -1,6 +1,6 @@
 # LiuLiuMath Research
 
-[中文](README.zh-CN.md) · [Citation](CITATION.cff) · [Release history](HISTORY.md)
+[中文](README.zh-CN.md) · [Citation](CITATION.cff) · [BibTeX](CITATIONS.bib) · [Release history](HISTORY.md)
 
 A public index of mathematical results by Chunqing Liu and Chuyu Liu.
 Each entry states its scope and links to pinned evidence. Work pages distinguish
