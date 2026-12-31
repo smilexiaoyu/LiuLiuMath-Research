@@ -3,6 +3,11 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.69 (2026-12-31 HNSS official publication)
+
+- The HNSS R1 English manuscript is now publicly published on Hexagon. Verified the official PDF against the accepted preview and all 12 English source files, including bibliography files, against the author archive. 42 research works, 42 public Hexagon preprints; Lean formalization remains in progress.
+- [Shuffle Ideals of Nilpotent-Invariant Grassmannians: Rectangular Primality and Integral Bases](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.13134/) — Hexagon 2612.13134v1, published 2026-12-31T08:43:39.709Z (UTC); 33 official pages.
+
 ## Catalog v0.5.68 (2026-12-31 official submission status)
 
 - The author-approved HNSS R1 English manuscript was submitted once to Hexagon. Updated the observed official non-public review status only; manuscripts and English source archives remain unchanged. 42 works, 41 published preprints.

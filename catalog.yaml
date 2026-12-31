@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.68",
+  "catalog_version": "0.5.69",
   "works": [
     {
       "id": "shuffle-ideals-nilpotent-invariant-grassmannians",
@@ -17,7 +17,9 @@
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/shuffle-ideals-nilpotent-invariant-grassmannians/manuscript.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/shuffle-ideals-nilpotent-invariant-grassmannians/paper/source.zip",
-        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/shuffle-ideals-nilpotent-invariant-grassmannians/"
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/shuffle-ideals-nilpotent-invariant-grassmannians/",
+        "hexagon": "https://hexagonmath.org/2612.13134v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2612.13134/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -32,18 +34,23 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Submitted to Hexagon; processing. Independent written mathematical review complete; Lean formalization in progress.",
-        "zh": "已提交Hexagon；处理中。书面数学独立审查完成；正在进行Lean形式化。"
+        "en": "Hexagon preprint 2612.13134v1; Independent written mathematical review complete; Lean formalization in progress.",
+        "zh": "Hexagon 2612.13134v1 已发表。书面数学独立审查完成；正在进行Lean形式化。"
       },
       "repository_deposit_date": "2026-12-31",
       "external_submission": {
         "venue": "Hexagon",
-        "status": "processing",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2026-12-31T08:33:36.114063+00:00",
-        "status_observed_at_utc": "2026-12-31T08:33:38.504180+00:00",
-        "english_source_zip_sha256": "9cf594446930ecfab5714d9f31e6faaca4597ece3a77a0ccd237e0354817d696"
-      }
+        "status_observed_at_utc": "2026-12-31T08:46:38.709750+00:00",
+        "english_source_zip_sha256": "9cf594446930ecfab5714d9f31e6faaca4597ece3a77a0ccd237e0354817d696",
+        "published_at_utc": "2026-12-31T08:43:39.709Z",
+        "official_identifier": "2612.13134",
+        "official_version": "2612.13134v1",
+        "source_tree_sha256": "4f088b93433efb2197601e163db1041819def029da2169e8b2c8302b89d5a522"
+      },
+      "hexagon_preprint": "2612.13134v1"
     },
     {
       "id": "sharp-stability-spectral-recovery-multiquadratic-fields",

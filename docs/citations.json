@@ -1228,5 +1228,35 @@
     "version": "1",
     "URL": "https://hexagonmath.org/2612.12684v1",
     "language": "en"
+  },
+  {
+    "id": "LiuLiu261213134",
+    "type": "article",
+    "title": "Shuffle Ideals of Nilpotent-Invariant Grassmannians: Rectangular Primality and Integral Bases",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2612.13134v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2612.13134v1",
+    "language": "en"
   }
 ]
