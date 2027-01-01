@@ -3,6 +3,11 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.84 (2027-01-02 Beijing time)
+
+- Added the officially published English-only Kolakoski ordered-active-ancestry preprint. Publisher source matches the approved TeX; public PDF text matches the accepted preview except publisher stamp. 54 works, 54 published Hexagon preprints.
+- [Ordered Active Ancestry and Exponential Coalescence in the Classical Kolakoski Sequence](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00919/) — Hexagon 2701.00919v1, published 2027-01-01T20:23:07.307Z (UTC).
+
 ## Catalog v0.5.83 (2027-01-02 Beijing time)
 
 - Added the officially published English-only Kolakoski positive-eigenlaws preprint. Publisher source matches the approved TeX; public PDF text matches the accepted preview except publisher stamp. 53 works, 53 published Hexagon preprints.

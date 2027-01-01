@@ -1,7 +1,55 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.83",
+  "catalog_version": "0.5.84",
   "works": [
+    {
+      "id": "kolakoski-ordered-active-ancestry-exponential-coalescence",
+      "title": "Ordered Active Ancestry and Exponential Coalescence in the Classical Kolakoski Sequence",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Constructs an explicit nondecreasing surjection on selected even ones and odd singleton continuations in the initialized Kolakoski hierarchy, with displacement at most five outside a finite initial region and iteration discrepancy at most 28 along paths outside that region. At fixed distance M, distinct pairs in any interval I whose ancestors remain distinct after k synchronized steps number at most (M+1)^2 α^(−k) times the interval length+O_{M,k}(1), with α=18749/12500 and additive constant uniform in I. The local computations use coherent expansions rather than long-prefix tests; no letter-frequency convergence is claimed.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/kolakoski-ordered-active-ancestry-exponential-coalescence/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/kolakoski-ordered-active-ancestry-exponential-coalescence/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/kolakoski-ordered-active-ancestry-exponential-coalescence/",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00919/",
+        "hexagon": "https://hexagonmath.org/2701.00919v1"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "not-started",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "b732322c025d362dc35423ca501e709d688c90b7e4fd05547411ec985d196948",
+          "english_source_zip": "303d6edd98318ba3c5b4ef3d3219b2e7cd0439a924c72e6f03b64aed3c64c12c"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Hexagon preprint 2701.00919v1; Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started.",
+        "zh": "Hexagon preprint 2701.00919v1; Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started."
+      },
+      "repository_deposit_date": "2027-01-01",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "published",
+        "publicly_released": true,
+        "submitted_at_utc": "2027-01-01T20:11:43.332959+00:00",
+        "status_observed_at_utc": "2027-01-01T20:29:58.738429+00:00",
+        "english_source_zip_sha256": "303d6edd98318ba3c5b4ef3d3219b2e7cd0439a924c72e6f03b64aed3c64c12c",
+        "published_at_utc": "2027-01-01T20:23:07.307Z",
+        "official_identifier": "2701.00919",
+        "official_version": "2701.00919v1",
+        "source_tree_sha256": "797de828199ed3e9981be9911ace8613cfdea908a53418129334ee47d77bfdc6"
+      },
+      "hexagon_preprint": "2701.00919v1"
+    },
     {
       "id": "kolakoski-positive-eigenlaws-multiscale-energy",
       "title": "Positive Eigenlaws and Multiscale Energy Inequalities for the Initialized Kolakoski Sequence",

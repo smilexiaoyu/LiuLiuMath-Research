@@ -2257,6 +2257,47 @@
         "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/kolakoski-positive-eigenlaws-multiscale-energy/"
       ],
       "scope_note": "Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started."
+    },
+    {
+      "id": "hexagon:2701.00919v1",
+      "hexagon_id": "2701.00919",
+      "version": 1,
+      "slug": "kolakoski-ordered-active-ancestry-exponential-coalescence",
+      "citekey": "LiuLiu270100919",
+      "title": "Ordered Active Ancestry and Exponential Coalescence in the Classical Kolakoski Sequence",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2027-01-01",
+      "published_at": "2027-01-01T20:23:07.307Z",
+      "abstract": "We study a specified class of marked sites of the classical Kolakoski sequence, consisting of selected even ones and odd singleton continuations. The ordinary run-owner map does not preserve this class. We construct an explicit local reassignment that preserves it, is nondecreasing and is onto the marked tail. Outside a finite initial region its displacement from the ordinary parent is at most five; as long as the ancestor path stays outside that region, the displacement of its iterates from the ordinary inverse iterates is bounded by $28$. The resulting ancestor fibres are contiguous. For every fixed distance bound $M$, the number of distinct marked pairs in an arbitrary interval $I$ whose separation is at most $M$ and whose ancestors remain distinct after $k$ synchronized steps is at most $$ (M+1)^2\\alpha^{-k}|I|+O_{M,k}(1),\\qquad \\alpha=18749/12500 . $$ The additive constant is uniform over the location and length of $I$. The local assertions follow from a complete finite calculation on coherent expansions of smooth words, rather than from a long-prefix test or a new independence assumption about phases. A bounded-distance contact at a fixed offset between expansion levels can also be aligned. These results concern the geometry of the initialized hierarchy; they do not imply cancellation or convergence of letter frequencies.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2701.00919v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2701.00919v1",
+      "pdf_sha256": "a18a01a152844445dc02f3e6703459fda7a75f08b60386ff7cc907d7c8f24838",
+      "pdf_bytes": 300117,
+      "pdf_pages": 9,
+      "doi": null,
+      "catalog_claim": "Constructs an explicit nondecreasing surjection on selected even ones and odd singleton continuations in the initialized Kolakoski hierarchy, with displacement at most five outside a finite initial region and iteration discrepancy at most 28 along paths outside that region. At fixed distance M, distinct pairs in any interval I whose ancestors remain distinct after k synchronized steps number at most (M+1)^2 α^(−k) times the interval length+O_{M,k}(1), with α=18749/12500 and additive constant uniform in I. The local computations use coherent expansions rather than long-prefix tests; no letter-frequency convergence is claimed.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/kolakoski-ordered-active-ancestry-exponential-coalescence/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/kolakoski-ordered-active-ancestry-exponential-coalescence/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/kolakoski-ordered-active-ancestry-exponential-coalescence/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/kolakoski-ordered-active-ancestry-exponential-coalescence/"
+      ],
+      "scope_note": "Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started."
     }
   ]
 }
