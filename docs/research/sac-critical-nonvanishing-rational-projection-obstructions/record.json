@@ -19,7 +19,7 @@
   "language": "en",
   "repository_deposit_date": "2026-12-31",
   "publisher": "Hexagon",
-  "publisher_status": "not-submitted",
+  "publisher_status": "under_review",
   "doi": null,
   "formalization_status": "in-progress",
   "proof_state": "paper-only",
@@ -47,5 +47,13 @@
   "compiler_inputs_count": 1,
   "authorship_mode": "no-human-author-claimed",
   "human_understanding": "none",
-  "provenance": "The mathematical research and manuscript were generated with ChatGPT and Codex. No part of the mathematical contribution has been checked and understood by a human at the time of submission."
+  "provenance": "The mathematical research and manuscript were generated with ChatGPT and Codex. No part of the mathematical contribution has been checked and understood by a human at the time of submission.",
+  "external_submission": {
+    "venue": "Hexagon",
+    "status": "under_review",
+    "publicly_released": false,
+    "submitted_at_utc": "2027-01-01T00:03:14.232677+00:00",
+    "status_observed_at_utc": "2027-01-01T00:06:18.014625+00:00",
+    "english_source_zip_sha256": "d7a6dfd3d1f855eac00c64add995f413bf42934e7b0ab0cded2f8f76fee1ae3f"
+  }
 }

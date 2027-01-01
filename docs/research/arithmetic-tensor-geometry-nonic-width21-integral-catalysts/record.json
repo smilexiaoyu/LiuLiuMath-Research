@@ -19,7 +19,7 @@
   "language": "en",
   "repository_deposit_date": "2026-12-31",
   "publisher": "Hexagon",
-  "publisher_status": "not-submitted",
+  "publisher_status": "under_review",
   "doi": null,
   "formalization_status": "in-progress",
   "proof_state": "paper-only",
@@ -44,5 +44,13 @@
   "source_zip_sha256": "b352e6533516680215a7820a00a2d0dd13494fdf4f6fefde426efd3698e93104",
   "author_pdf_sha256": "fb51e4ed8da1919e73d266981a8f16c770bcd0cba2656de6e1004fab45c7b8a7",
   "pdf_bytes": 455726,
-  "compiler_inputs_count": 20
+  "compiler_inputs_count": 20,
+  "external_submission": {
+    "venue": "Hexagon",
+    "status": "under_review",
+    "publicly_released": false,
+    "submitted_at_utc": "2027-01-01T00:02:37.711640+00:00",
+    "status_observed_at_utc": "2027-01-01T00:06:15.659735+00:00",
+    "english_source_zip_sha256": "b352e6533516680215a7820a00a2d0dd13494fdf4f6fefde426efd3698e93104"
+  }
 }

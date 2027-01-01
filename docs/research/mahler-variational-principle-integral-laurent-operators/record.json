@@ -19,9 +19,9 @@
   "language": "en",
   "repository_deposit_date": "2026-12-31",
   "publisher": "Hexagon",
-  "publisher_status": "not-submitted",
+  "publisher_status": "under_review",
   "doi": null,
-  "formalization_status": "not-started",
+  "formalization_status": "in-progress",
   "proof_state": "paper-only",
   "abstract": "Let F be a square matrix over ℤ[t,t⁻¹] with nonzero determinant, acting on the reference lattice of synthetic arithmetic cohomology. We determine the optimal product of residual rank and logarithmic real radius among ordinary rational approximate inverses with an exact denominator-length budget θ. If a is the integer content of det F, the optimum is infinite below log a and equals (m(det F)−θ)₊ at every budget above that threshold. The ranks and denominator lengths are additive totals, without division by the matrix size. The proof constructs integral inverse chains for arbitrary primitive primary polynomials, including nonmonic polynomials and roots on the unit circle. A field-norm bound, extended through the lowest nonzero jet, controls all successive minima of the relevant congruence lattices. Different chain lengths, a fixed-denominator repair, and a matrix repair at the exact primary budget produce matching upper bounds on the actual reference lattice. The identical frontier is also established for classical finite windows, independently of the SAC framework. The resulting frontier depends only on the determinant and satisfies an infimal-convolution identity for products and direct sums.",
   "claim": "For a one-variable integral Laurent matrix of nonzero determinant with positive integer content a, the exact integral approximate-inverse frontier is infinite for θ < log a and (m(det F) − θ)₊ for θ ≥ log a. The SAC statement uses the explicitly stated structural inputs; the classical finite-window theorem has an independent proof.",
@@ -43,5 +43,13 @@
   "source_entrypoint": "main.tex",
   "source_zip_sha256": "7b30a33f6aa9780aa29db8bb934baedd0d7a03a2fb878626578344280bf45511",
   "author_pdf_sha256": "68c20bfe185042112d55496ce8ab94b25612226969f2969e57fc2bd325712a24",
-  "pdf_bytes": 280536
+  "pdf_bytes": 280536,
+  "external_submission": {
+    "venue": "Hexagon",
+    "status": "under_review",
+    "publicly_released": false,
+    "submitted_at_utc": "2027-01-01T00:01:07.169336+00:00",
+    "status_observed_at_utc": "2027-01-01T00:06:10.562390+00:00",
+    "english_source_zip_sha256": "7b30a33f6aa9780aa29db8bb934baedd0d7a03a2fb878626578344280bf45511"
+  }
 }

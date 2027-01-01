@@ -6,7 +6,7 @@ For a one-variable integral Laurent matrix of nonzero determinant with positive 
 
 [English manuscript (21 pages)](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/mahler-variational-principle-integral-laurent-operators/manuscript.pdf) · [Complete English TeX source and figure](paper/source.zip) · [Research page](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/mahler-variational-principle-integral-laurent-operators/)
 
-Written mathematical manuscript, independently reviewed; no completed formal verification claimed.
+Submitted to Hexagon; under review. Written mathematical manuscript, independently reviewed; Lean formalization in progress, no completed formal verification claimed.
 
 **Suggested citation (repository preprint):** Chunqing Liu and Chuyu Liu, *An exact Mahler variational principle for integral Laurent operators*, author repository preprint, 2026-12-31, [https://smilexiaoyu.github.io/LiuLiuMath-Research/research/mahler-variational-principle-integral-laurent-operators/](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/mahler-variational-principle-integral-laurent-operators/).
 

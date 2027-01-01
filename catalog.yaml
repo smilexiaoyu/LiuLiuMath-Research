@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.78",
+  "catalog_version": "0.5.79",
   "works": [
     {
       "id": "sac-critical-nonvanishing-rational-projection-obstructions",
@@ -30,10 +30,18 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "AI-generated mathematical research and manuscript with independent AI-assisted written review; no part has been checked and understood by a human. Lean formalization in progress; no complete native verification claimed.",
-        "zh": "数学研究和稿件由AI生成，经过独立AI辅助书面审查；无任何部分由人核读理解，未声称原生Lean全稿验证完成。"
+        "en": "Submitted to Hexagon; under review. AI-generated mathematical research and manuscript with independent AI-assisted written review; no part has been checked and understood by a human. Lean formalization in progress; no complete native verification claimed.",
+        "zh": "已提交Hexagon；审核中。数学研究和稿件由AI生成，经过独立AI辅助书面审查；无任何部分由人核读理解，未声称原生Lean全稿验证完成。"
       },
-      "repository_deposit_date": "2026-12-31"
+      "repository_deposit_date": "2026-12-31",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "under_review",
+        "publicly_released": false,
+        "submitted_at_utc": "2027-01-01T00:03:14.232677+00:00",
+        "status_observed_at_utc": "2027-01-01T00:06:18.014625+00:00",
+        "english_source_zip_sha256": "d7a6dfd3d1f855eac00c64add995f413bf42934e7b0ab0cded2f8f76fee1ae3f"
+      }
     },
     {
       "id": "roots-of-unity-mixed-characteristic-pole-translations",
@@ -63,10 +71,18 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Written mathematics independently reviewed; Lean formalization in progress, no native verification claimed.",
-        "zh": "书面数学已独立审查；Lean形式化进行中，未声称原生验证完成。"
+        "en": "Submitted to Hexagon; under review. Written mathematics independently reviewed; Lean formalization in progress, no native verification claimed.",
+        "zh": "已提交Hexagon；审核中。书面数学已独立审查；Lean形式化进行中，未声称原生验证完成。"
       },
-      "repository_deposit_date": "2026-12-31"
+      "repository_deposit_date": "2026-12-31",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "under_review",
+        "publicly_released": false,
+        "submitted_at_utc": "2027-01-01T00:01:37.358039+00:00",
+        "status_observed_at_utc": "2027-01-01T00:06:12.848339+00:00",
+        "english_source_zip_sha256": "1cd7dd11f204e6e3fb558734ae0fde289314d92c1e69a2a1759c3333b1e5d726"
+      }
     },
     {
       "id": "arithmetic-tensor-geometry-nonic-width21-integral-catalysts",
@@ -96,10 +112,18 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Written mathematics independently reviewed; Lean formalization in progress, no native verification claimed.",
-        "zh": "书面数学已独立审查；Lean形式化进行中，未声称原生验证完成。"
+        "en": "Submitted to Hexagon; under review. Written mathematics independently reviewed; Lean formalization in progress, no native verification claimed.",
+        "zh": "已提交Hexagon；审核中。书面数学已独立审查；Lean形式化进行中，未声称原生验证完成。"
       },
-      "repository_deposit_date": "2026-12-31"
+      "repository_deposit_date": "2026-12-31",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "under_review",
+        "publicly_released": false,
+        "submitted_at_utc": "2027-01-01T00:02:37.711640+00:00",
+        "status_observed_at_utc": "2027-01-01T00:06:15.659735+00:00",
+        "english_source_zip_sha256": "b352e6533516680215a7820a00a2d0dd13494fdf4f6fefde426efd3698e93104"
+      }
     },
     {
       "id": "mahler-variational-principle-integral-laurent-operators",
@@ -120,7 +144,7 @@
         "english_pdf": true,
         "chinese_pdf": false,
         "english_tex_zip": true,
-        "formalization_status": "not-started",
+        "formalization_status": "in-progress",
         "frozen": true,
         "sha256": {
           "english_pdf": "68c20bfe185042112d55496ce8ab94b25612226969f2969e57fc2bd325712a24",
@@ -129,10 +153,18 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Written mathematical manuscript, independently reviewed; no completed formal verification claimed.",
-        "zh": "书面数学论文已独立审查；尚未形式化验证。"
+        "en": "Submitted to Hexagon; under review. Written mathematical manuscript, independently reviewed; Lean formalization in progress, no completed formal verification claimed.",
+        "zh": "已提交Hexagon；审核中。书面数学论文已独立审查；Lean形式化进行中，尚未完成原生验证。"
       },
-      "repository_deposit_date": "2026-12-31"
+      "repository_deposit_date": "2026-12-31",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "under_review",
+        "publicly_released": false,
+        "submitted_at_utc": "2027-01-01T00:01:07.169336+00:00",
+        "status_observed_at_utc": "2027-01-01T00:06:10.562390+00:00",
+        "english_source_zip_sha256": "7b30a33f6aa9780aa29db8bb934baedd0d7a03a2fb878626578344280bf45511"
+      }
     },
     {
       "id": "wythoff-composite-path-constants",
@@ -162,10 +194,18 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Written mathematical proof; Lean formalization in progress.",
-        "zh": "书面数学证明；Lean 形式化正在进行。"
+        "en": "Submitted to Hexagon; under review. Written mathematical proof; Lean formalization in progress.",
+        "zh": "已提交Hexagon；审核中。书面数学证明；Lean 形式化正在进行。"
       },
-      "repository_deposit_date": "2026-12-31"
+      "repository_deposit_date": "2026-12-31",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "under_review",
+        "publicly_released": false,
+        "submitted_at_utc": "2027-01-01T00:00:10.278616+00:00",
+        "status_observed_at_utc": "2027-01-01T00:06:05.714988+00:00",
+        "english_source_zip_sha256": "923e16993ea73e9054c447063cd113e9aa04bf407d9d5285b52c83fcdbc36abc"
+      }
     },
     {
       "id": "golden-rotation-first-entrance-smith-normal-forms",
@@ -195,10 +235,18 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Written mathematical proof; formalization candidate not machine-verified.",
-        "zh": "书面数学证明；形式化候选尚未经过机验。"
+        "en": "Submitted to Hexagon; under review. Written mathematical proof; formalization candidate not machine-verified.",
+        "zh": "已提交Hexagon；审核中。书面数学证明；形式化候选尚未经过机验。"
       },
-      "repository_deposit_date": "2026-12-31"
+      "repository_deposit_date": "2026-12-31",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "under_review",
+        "publicly_released": false,
+        "submitted_at_utc": "2027-01-01T00:00:37.027534+00:00",
+        "status_observed_at_utc": "2027-01-01T00:06:08.167682+00:00",
+        "english_source_zip_sha256": "5a05d7f3c442e33e925f07b3b320f6de0796eb7b09fb75dfc0a1499a2e8b53e1"
+      }
     },
     {
       "id": "optimal-alphabet-diameters-additive-square-free-words",

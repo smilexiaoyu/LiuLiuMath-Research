@@ -3,6 +3,10 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.79 (2027-01-01 official submission status)
+
+- Six author-approved English manuscripts were submitted once to Hexagon after the UTC calendar boundary. All six were observed under review. No unpublished identifier is exposed and no publication claim is made. The 50 research works and 44 public Hexagon preprints are unchanged; all original manuscripts, English source archives and prior publication records are preserved.
+
 ## Catalog v0.5.78 (2026-12-31 reviewed SAC manuscript deposit)
 
 - Added the author-approved, English-only manuscript and TeX source, with accurate AI-generation and human-understanding status. 50 research works, 44 published Hexagon preprints.

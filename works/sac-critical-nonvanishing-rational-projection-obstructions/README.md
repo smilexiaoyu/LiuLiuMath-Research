@@ -6,7 +6,7 @@ Within the fixed original SAC framework and its inherited foundational inputs, t
 
 [English manuscript (19 pages)](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sac-critical-nonvanishing-rational-projection-obstructions/manuscript.pdf) · [Complete English TeX source](paper/source.zip) · [Research page](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sac-critical-nonvanishing-rational-projection-obstructions/)
 
-AI-generated mathematical research and manuscript with independent AI-assisted written review; no part has been checked and understood by a human. Lean formalization in progress; no complete native verification claimed.
+Submitted to Hexagon; under review. AI-generated mathematical research and manuscript with independent AI-assisted written review; no part has been checked and understood by a human. Lean formalization in progress; no complete native verification claimed.
 
 **Suggested citation (repository preprint):** Chunqing Liu and Chuyu Liu, *Critical Nonvanishing and Rational Projection Obstructions in Synthetic Arithmetic Cohomology*, author repository preprint, 2026-12-31, [https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sac-critical-nonvanishing-rational-projection-obstructions/](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sac-critical-nonvanishing-rational-projection-obstructions/).
 
