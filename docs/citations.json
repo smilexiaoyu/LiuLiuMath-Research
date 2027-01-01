@@ -1618,5 +1618,35 @@
     "version": "1",
     "URL": "https://hexagonmath.org/2701.00919v1",
     "language": "en"
+  },
+  {
+    "id": "LiuLiu270100940",
+    "type": "article",
+    "title": "Ordered Lifetime Decompositions and Three-Colour Conservation in the Initialized Kolakoski Sequence",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          1
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2701.00940v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2701.00940v1",
+    "language": "en"
   }
 ]

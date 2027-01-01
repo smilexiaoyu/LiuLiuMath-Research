@@ -3,6 +3,11 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.85 (2027-01-02 Beijing time)
+
+- Added the officially published English-only Kolakoski ordered-lifetime and three-colour conservation preprint. Publisher source matches the approved TeX; public PDF text matches the accepted preview except publisher stamp. 55 works, 55 published Hexagon preprints.
+- [Ordered Lifetime Decompositions and Three-Colour Conservation in the Initialized Kolakoski Sequence](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00940/) — Hexagon 2701.00940v1, published 2027-01-01T20:53:08.899Z (UTC).
+
 ## Catalog v0.5.84 (2027-01-02 Beijing time)
 
 - Added the officially published English-only Kolakoski ordered-active-ancestry preprint. Publisher source matches the approved TeX; public PDF text matches the accepted preview except publisher stamp. 54 works, 54 published Hexagon preprints.

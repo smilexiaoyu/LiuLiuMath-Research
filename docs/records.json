@@ -2298,6 +2298,47 @@
         "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/kolakoski-ordered-active-ancestry-exponential-coalescence/"
       ],
       "scope_note": "Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started."
+    },
+    {
+      "id": "hexagon:2701.00940v1",
+      "hexagon_id": "2701.00940",
+      "version": 1,
+      "slug": "kolakoski-ordered-lifetime-three-colour-conservation",
+      "citekey": "LiuLiu270100940",
+      "title": "Ordered Lifetime Decompositions and Three-Colour Conservation in the Initialized Kolakoski Sequence",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2027-01-01",
+      "published_at": "2027-01-01T20:53:08.899Z",
+      "abstract": "We construct two distinct sign-preserving forward partial injections on the actual pure-pair positions of the classical Kolakoski sequence. In the first, the two signs are ordered jointly and every ancestry chain is finite. Common-age intervals of opposite birth partners form a laminar forest, with strictly younger pure positions in the interior. Consequently the prefix discrepancy equals the signed stock of unequal-lifetime tails up to a one-sided logarithmic error and a fixed bounded term. On this allocation we establish exact terminal-transfer identities and a modulo-three criterion for colour-preserving common-age payments. We also show that any fixed bounded-crossing opposite pairing retaining native birth pairs requires positive lower density of paired-to-singleton activations. A second, alternative allocation uses native pairs alone as sources and has chain size at most two. All three colour classes of the auxiliary walk are matched compatibly, except one opposite-signed unit at each unpaired singleton; each colour's signed long-edge current is two-thirds of the true one-clock discrepancy increment up to bounded error. Uniform finite integer certificates and infinite-ray arguments are used, rather than empirical frequency estimates. Neither signed lifetime stock nor long-edge current is proved sublinear, and half-density remains open.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2701.00940v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2701.00940v1",
+      "pdf_sha256": "7036d3dd379842070e95968b5adc3df48ae01f0245ff30fd2b21ad9983e353b3",
+      "pdf_bytes": 295183,
+      "pdf_pages": 15,
+      "doi": null,
+      "catalog_claim": "Constructs two alternative sign-preserving allocations on actual Kolakoski pure-pair positions. The first has finite ancestry chains and a laminar common-age forest, reducing prefix discrepancy to signed unequal-lifetime stock with a one-sided logarithmic error; it gives terminal-transfer and modulo-three payment identities and positive-density singleton activation. The second uses native pairs alone as sources, chain size at most two, and common three-colour payment with signed long-edge currents. Neither residual is proved sublinear; half-density remains open.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/kolakoski-ordered-lifetime-three-colour-conservation/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/kolakoski-ordered-lifetime-three-colour-conservation/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/kolakoski-ordered-lifetime-three-colour-conservation/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/kolakoski-ordered-lifetime-three-colour-conservation/"
+      ],
+      "scope_note": "Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started."
     }
   ]
 }

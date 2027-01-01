@@ -1,7 +1,55 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.84",
+  "catalog_version": "0.5.85",
   "works": [
+    {
+      "id": "kolakoski-ordered-lifetime-three-colour-conservation",
+      "title": "Ordered Lifetime Decompositions and Three-Colour Conservation in the Initialized Kolakoski Sequence",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Constructs two alternative sign-preserving allocations on actual Kolakoski pure-pair positions. The first has finite ancestry chains and a laminar common-age forest, reducing prefix discrepancy to signed unequal-lifetime stock with a one-sided logarithmic error; it gives terminal-transfer and modulo-three payment identities and positive-density singleton activation. The second uses native pairs alone as sources, chain size at most two, and common three-colour payment with signed long-edge currents. Neither residual is proved sublinear; half-density remains open.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/kolakoski-ordered-lifetime-three-colour-conservation/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/kolakoski-ordered-lifetime-three-colour-conservation/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/kolakoski-ordered-lifetime-three-colour-conservation/",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00940/",
+        "hexagon": "https://hexagonmath.org/2701.00940v1"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "not-started",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "a18effa866aee76890116505c1d5330c1ddb1a86759808bd2d2725f1be8499e7",
+          "english_source_zip": "7245d6ab8e9487d50fafccd888e87887a8bb159ccd5a76cedd0759e07daea6b7"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Hexagon preprint 2701.00940v1; Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started.",
+        "zh": "Hexagon preprint 2701.00940v1; Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started."
+      },
+      "repository_deposit_date": "2027-01-01",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "published",
+        "publicly_released": true,
+        "submitted_at_utc": "2027-01-01T20:45:41.894424+00:00",
+        "status_observed_at_utc": "2027-01-01T21:00:07.352703+00:00",
+        "english_source_zip_sha256": "7245d6ab8e9487d50fafccd888e87887a8bb159ccd5a76cedd0759e07daea6b7",
+        "published_at_utc": "2027-01-01T20:53:08.899Z",
+        "official_identifier": "2701.00940",
+        "official_version": "2701.00940v1",
+        "source_tree_sha256": "5bc15d82cc46e659e48308a6b8b438ad4a62595d7633ead34915d7e033149bae"
+      },
+      "hexagon_preprint": "2701.00940v1"
+    },
     {
       "id": "kolakoski-ordered-active-ancestry-exponential-coalescence",
       "title": "Ordered Active Ancestry and Exponential Coalescence in the Classical Kolakoski Sequence",
