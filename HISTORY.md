@@ -3,6 +3,12 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.81 (2027-01-01 remaining official publications)
+
+- Both remaining manuscripts were observed publicly published on Hexagon. The publisher PDFs match their accepted previews except the publisher identifier stamp and link. The 21 official compilation-input files match the approved English inputs byte for byte. The complete approved author source archives and mathematical evidence remain unchanged. 50 research works, 50 formally published Hexagon preprints. No manuscripts remain under review in the catalog.
+- [Integral catalysts of width 21 for a nonic Galois field: Smith rigidity at 307, common witnesses and arithmetic classes](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00008/) — Hexagon 2701.00008v1, published 2027-01-01T00:23:06.290Z (UTC); 40 pages.
+- [Critical Nonvanishing and Rational Projection Obstructions in Synthetic Arithmetic Cohomology](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00009/) — Hexagon 2701.00009v1, published 2027-01-01T00:23:23.952Z (UTC); 19 pages.
+
 ## Catalog v0.5.80 (2027-01-01 four official publications)
 
 - Four of the six submitted manuscripts were observed publicly published on Hexagon. All four publisher PDFs match their accepted previews except the publisher identifier stamp and link. All six official compilation-input hashes match the approved English inputs; five files are actually included in the publisher downloads. The Mahler figure is listed in the publisher source manifest but omitted in its public source archive; the unchanged complete English author archive contains that figure. 50 research works, 48 formally published Hexagon preprints. Two manuscripts remain under review.

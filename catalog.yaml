@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.80",
+  "catalog_version": "0.5.81",
   "works": [
     {
       "id": "sac-critical-nonvanishing-rational-projection-obstructions",
@@ -15,7 +15,9 @@
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/sac-critical-nonvanishing-rational-projection-obstructions/manuscript.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/sac-critical-nonvanishing-rational-projection-obstructions/paper/source.zip",
-        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sac-critical-nonvanishing-rational-projection-obstructions/"
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sac-critical-nonvanishing-rational-projection-obstructions/",
+        "hexagon": "https://hexagonmath.org/2701.00009v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00009/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -30,18 +32,23 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Submitted to Hexagon; under review. AI-generated mathematical research and manuscript with independent AI-assisted written review; no part has been checked and understood by a human. Lean formalization in progress; no complete native verification claimed.",
-        "zh": "已提交Hexagon；审核中。数学研究和稿件由AI生成，经过独立AI辅助书面审查；无任何部分由人核读理解，未声称原生Lean全稿验证完成。"
+        "en": "Hexagon preprint 2701.00009v1; AI-generated mathematical research and manuscript with independent AI-assisted written review; no part has been checked and understood by a human. Lean formalization in progress; no complete native verification claimed.",
+        "zh": "Hexagon 2701.00009v1 已发表。数学研究和稿件由AI生成，经过独立AI辅助书面审查；无任何部分由人核读理解，未声称原生Lean全稿验证完成。"
       },
       "repository_deposit_date": "2026-12-31",
       "external_submission": {
         "venue": "Hexagon",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2027-01-01T00:03:14.232677+00:00",
-        "status_observed_at_utc": "2027-01-01T00:06:18.014625+00:00",
-        "english_source_zip_sha256": "d7a6dfd3d1f855eac00c64add995f413bf42934e7b0ab0cded2f8f76fee1ae3f"
-      }
+        "status_observed_at_utc": "2027-01-01T00:25:32.544889+00:00",
+        "english_source_zip_sha256": "d7a6dfd3d1f855eac00c64add995f413bf42934e7b0ab0cded2f8f76fee1ae3f",
+        "published_at_utc": "2027-01-01T00:23:23.952Z",
+        "official_identifier": "2701.00009",
+        "official_version": "2701.00009v1",
+        "source_tree_sha256": "ff6003c5d341cfdb0fbb67975184e82c2b8289a43f943dce7b69e17bcc697cd2"
+      },
+      "hexagon_preprint": "2701.00009v1"
     },
     {
       "id": "roots-of-unity-mixed-characteristic-pole-translations",
@@ -104,7 +111,9 @@
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/manuscript.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/paper/source.zip",
-        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/"
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/",
+        "hexagon": "https://hexagonmath.org/2701.00008v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00008/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -119,18 +128,23 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Submitted to Hexagon; under review. Written mathematics independently reviewed; Lean formalization in progress, no native verification claimed.",
-        "zh": "已提交Hexagon；审核中。书面数学已独立审查；Lean形式化进行中，未声称原生验证完成。"
+        "en": "Hexagon preprint 2701.00008v1; Written mathematics independently reviewed; Lean formalization in progress, no native verification claimed.",
+        "zh": "Hexagon 2701.00008v1 已发表。书面数学已独立审查；Lean形式化进行中，未声称原生验证完成。"
       },
       "repository_deposit_date": "2026-12-31",
       "external_submission": {
         "venue": "Hexagon",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2027-01-01T00:02:37.711640+00:00",
-        "status_observed_at_utc": "2027-01-01T00:06:15.659735+00:00",
-        "english_source_zip_sha256": "b352e6533516680215a7820a00a2d0dd13494fdf4f6fefde426efd3698e93104"
-      }
+        "status_observed_at_utc": "2027-01-01T00:25:32.007559+00:00",
+        "english_source_zip_sha256": "b352e6533516680215a7820a00a2d0dd13494fdf4f6fefde426efd3698e93104",
+        "published_at_utc": "2027-01-01T00:23:06.290Z",
+        "official_identifier": "2701.00008",
+        "official_version": "2701.00008v1",
+        "source_tree_sha256": "45d90eec18c21e1ca5ea256121a1f3d2de0b19c74e2c16a1c77d33d5898900fb"
+      },
+      "hexagon_preprint": "2701.00008v1"
     },
     {
       "id": "mahler-variational-principle-integral-laurent-operators",

@@ -2052,6 +2052,88 @@
         "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/roots-of-unity-mixed-characteristic-pole-translations/"
       ],
       "scope_note": "Written mathematics independently reviewed; Lean formalization in progress, no native verification claimed."
+    },
+    {
+      "id": "hexagon:2701.00008v1",
+      "hexagon_id": "2701.00008",
+      "version": 1,
+      "slug": "arithmetic-tensor-geometry-nonic-width21-integral-catalysts",
+      "citekey": "LiuLiu270100008",
+      "title": "Integral catalysts of width 21 for a nonic Galois field: Smith rigidity at 307, common witnesses and arithmetic classes",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2027-01-01",
+      "published_at": "2027-01-01T00:23:06.290Z",
+      "abstract": "For a fixed exact tensor conversion over the compositum of the real cubic fields of conductors seven and nine, the minimum auxiliary width is known to be 21. We classify the integral catalysts of that width by a finite set of lattice records after removing content. For primitive catalysts the complete 307-primary Smith list is fixed at each site. All 63 determinantal bounds can be attained together. On the equality locus we prove that the common order contains 63 times the maximal order, and reduce the classification to two orientations over each of four algebras and ordered ideal pairs subject to an exact simultaneous test. Two tensors with the same order, oriented defect and complete Smith lists give opposite answers to this test. Evaluating disjoint parts of the resulting count gives at least 180242976059263048736369866664987729758 labelled classes. We specify the five remaining terms in the count.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2701.00008v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2701.00008v1",
+      "pdf_sha256": "42dbe4c11dbe5047e31c2f55ce85990c969047f52a5275e7c8ca777ed42db92a",
+      "pdf_bytes": 452572,
+      "pdf_pages": 40,
+      "doi": null,
+      "catalog_claim": "For the specified nonic field and width 21, the partial explicit arithmetic classification includes the complete primitive 307-primary Smith spectrum, simultaneous attainment of 63 sharp factors, the 63S conductor bound, and a common-witness test. A rigorous lower count of 180242976059263048736369866664987729758 labelled classes is given; five residual terms and the exact total remain open.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/"
+      ],
+      "scope_note": "Written mathematics independently reviewed; Lean formalization in progress, no native verification claimed."
+    },
+    {
+      "id": "hexagon:2701.00009v1",
+      "hexagon_id": "2701.00009",
+      "version": 1,
+      "slug": "sac-critical-nonvanishing-rational-projection-obstructions",
+      "citekey": "LiuLiu270100009",
+      "title": "Critical Nonvanishing and Rational Projection Obstructions in Synthetic Arithmetic Cohomology",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2027-01-01",
+      "published_at": "2027-01-01T00:23:23.952Z",
+      "abstract": "We prove that zero-width critical first cohomology need not vanish on the original reference lattice of synthetic arithmetic cohomology. The union of two specified one-axis, three-letter signed Tate families contains infinitely many nonzero objects at rational cutoffs t = 1/n, and the maximum of their entropy lengths, multiplied by sqrt(n), has positive limsup. We identify the finite uniquely divisible cokernel in the original integral Čech complex and prove uniform real inverse estimates for a moving small cutoff. The key step verifies the prefix-zero and current-slice identity of each lift in one common high-vertex flag. A determinant comparison on two fixed actual bands relates the critical lengths to exact prime-power lengths; a nonvanishing Mellin residue forces quantitative nonvanishing. We further identify the denominator quotient of every nonzero integer multiple of the conjugated physical subband projector on its source lattice. Rational preservation is equivalent to vanishing of the critical obstruction. The argument is relative to the fixed original SAC framework and its inherited Artin holomorphy, critical-line and positive-interpolation inputs. The new analytic argument introduces no additional Riemann hypothesis or preservation assumption. The counterexamples are specified by infinite existence in explicit families; no individual numerical index is evaluated.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2701.00009v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2701.00009v1",
+      "pdf_sha256": "b79ab2768ddf2f5e3449b4d8d7d67dec7e911355bc381527aacdd76a0e6e9c15",
+      "pdf_bytes": 411864,
+      "pdf_pages": 19,
+      "doi": null,
+      "catalog_claim": "Within the fixed original SAC framework and its inherited foundational inputs, two explicit zero-width one-axis Tate word families contain infinitely many nonzero rank-zero first-cohomology objects, invisible to local realizations; their entropy lengths have a strictly positive square-root-scale limsup. The same critical cokernel is the denominator quotient of a conjugated physical subband projector, giving a precise rational-preservation obstruction.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/sac-critical-nonvanishing-rational-projection-obstructions/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/sac-critical-nonvanishing-rational-projection-obstructions/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sac-critical-nonvanishing-rational-projection-obstructions/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/sac-critical-nonvanishing-rational-projection-obstructions/"
+      ],
+      "scope_note": "AI-generated mathematical research and manuscript with independent AI-assisted written review; no part has been checked and understood by a human. Lean formalization in progress; no complete native verification claimed."
     }
   ]
 }

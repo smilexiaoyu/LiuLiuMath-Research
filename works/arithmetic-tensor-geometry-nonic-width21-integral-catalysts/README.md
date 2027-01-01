@@ -6,8 +6,8 @@ For the specified nonic field and width 21, the partial explicit arithmetic clas
 
 [English manuscript (40 pages)](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/manuscript.pdf) · [Complete English source and mathematical evidence](paper/source.zip) · [Research page](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/)
 
-Submitted to Hexagon; under review. Written mathematics independently reviewed; Lean formalization in progress, no native verification claimed.
+Published in Hexagon as [2701.00008v1](https://hexagonmath.org/2701.00008v1) at 2027-01-01T00:23:06.290Z (UTC). [Permanent publication and citation page](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00008/). All 20 publicly downloadable publisher compilation source files match the approved input bytes. Written mathematics independently reviewed; Lean formalization in progress, no native verification claimed.
 
-**Suggested citation (repository preprint):** Chunqing Liu and Chuyu Liu, *Integral catalysts of width 21 for a nonic Galois field: Smith rigidity at 307, common witnesses and arithmetic classes*, author repository preprint, 2026-12-31, [https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/](https://smilexiaoyu.github.io/LiuLiuMath-Research/research/arithmetic-tensor-geometry-nonic-width21-integral-catalysts/).
+**Suggested citation:** Chunqing Liu and Chuyu Liu, *Integral catalysts of width 21 for a nonic Galois field: Smith rigidity at 307, common witnesses and arithmetic classes*, Hexagon preprint 2701.00008v1, 2027-01-01, [https://hexagonmath.org/2701.00008v1](https://hexagonmath.org/2701.00008v1).
 
 License: CC BY 4.0 for the paper and accompanying mathematical data, with the script licences stated in the original source archive. Compile main.tex with pdfLaTeX.
