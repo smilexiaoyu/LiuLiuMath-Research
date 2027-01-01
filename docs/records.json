@@ -2339,6 +2339,47 @@
         "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/kolakoski-ordered-lifetime-three-colour-conservation/"
       ],
       "scope_note": "Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started."
+    },
+    {
+      "id": "hexagon:2701.00947v1",
+      "hexagon_id": "2701.00947",
+      "version": 1,
+      "slug": "kolakoski-joint-height-matching-quantitative-density-obstructions",
+      "citekey": "LiuLiu270100947",
+      "title": "Joint Height-Constrained Matching and Quantitative Density Obstructions in the Classical Kolakoski Sequence",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2027-01-01",
+      "published_at": "2027-01-01T21:28:17.304Z",
+      "abstract": "Let $K$ be the classical initialized Kolakoski sequence, $B(t)$ its prefix sum, and $D(t)=2B(t)-3t$. For every integer cut $t\\ge2$ we construct simultaneous partial opposite-letter matchings with auxiliary caps in the two adjacent-pair offsets of the actual prefix. Their augmented union has a single path monotone in the integer discrepancy height. At each internal height, prescribed roots for the next expansion can be incorporated into this path, with at most five vertices retained. This provides a physical shared reserve rather than independent colour-wise capacities. For a positive integer source-height radius $R$, or $R=\\infty$, let $\\widehat r_R(t)$ be the minimum number of unmatched next-row pure runs whose roots are outside this designated reserve. We give an exact integral flow optimization jointly over both colours and the admissible cap choices, and an exact two-coordinate dynamic program when $R=\\infty$. Writing $M=\\limsup_n|D(n)|/n$, the literal nonlinear clock yields\n$$\n \\limsup_{t\\to\\infty}\\frac{\\widehat r_R(t)}{t}\\ge\\frac{M^2}{2},\n \\qquad\n \\limsup_{j\\to\\infty}\\frac{1}{2^{2j}}\n \\sum_{t=2^j}^{2^{j+1}-1}\\widehat r_R(t)\\ge\\frac{M^4}{28}.\n$$\nFor unrestricted height radius, sublinear residual, equivalently vanishing normalized dyadic residual, is equivalent to letter frequency one half. An upper bound on the actual optimized residual sufficient for the conjecture remains open.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2701.00947v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2701.00947v1",
+      "pdf_sha256": "91b9cb9d0bc1db9644c279fc1e21106ac4f7b899e91a9eaf6628f1b1efe2da67",
+      "pdf_bytes": 349998,
+      "pdf_pages": 10,
+      "doi": null,
+      "catalog_claim": "At every integer cut, constructs a common-physical-path reserve for two adjacent-pair offsets, realizes the coupled height-constrained next-row matching deficiency by exact integral flow, and gives a two-coordinate dynamic program at unrestricted height radius. With M the limiting upper normalized absolute discrepancy, proves residual lower bounds M²/2 pointwise in the limsup and M⁴/28 for normalized dyadic sums. At unrestricted radius, sublinear residual is equivalent to half-density, but no upper bound establishing it is claimed.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/kolakoski-joint-height-matching-quantitative-density-obstructions/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/kolakoski-joint-height-matching-quantitative-density-obstructions/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/kolakoski-joint-height-matching-quantitative-density-obstructions/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/kolakoski-joint-height-matching-quantitative-density-obstructions/"
+      ],
+      "scope_note": "Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started."
     }
   ]
 }

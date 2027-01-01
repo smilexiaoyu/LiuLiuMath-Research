@@ -1,7 +1,55 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.85",
+  "catalog_version": "0.5.86",
   "works": [
+    {
+      "id": "kolakoski-joint-height-matching-quantitative-density-obstructions",
+      "title": "Joint Height-Constrained Matching and Quantitative Density Obstructions in the Classical Kolakoski Sequence",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "At every integer cut, constructs a common-physical-path reserve for two adjacent-pair offsets, realizes the coupled height-constrained next-row matching deficiency by exact integral flow, and gives a two-coordinate dynamic program at unrestricted height radius. With M the limiting upper normalized absolute discrepancy, proves residual lower bounds M²/2 pointwise in the limsup and M⁴/28 for normalized dyadic sums. At unrestricted radius, sublinear residual is equivalent to half-density, but no upper bound establishing it is claimed.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/kolakoski-joint-height-matching-quantitative-density-obstructions/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/kolakoski-joint-height-matching-quantitative-density-obstructions/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/kolakoski-joint-height-matching-quantitative-density-obstructions/",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00947/",
+        "hexagon": "https://hexagonmath.org/2701.00947v1"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "not-started",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "817304bc69fab356bca3447bbe25a6a34549f54e590c73708d24f59955818f70",
+          "english_source_zip": "d3eea9e58d7c0ae87a9dbf27acf12386c5d1f6a16e5cf2f218b5a484c34432cb"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Hexagon preprint 2701.00947v1; Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started.",
+        "zh": "Hexagon preprint 2701.00947v1; Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started."
+      },
+      "repository_deposit_date": "2027-01-01",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "published",
+        "publicly_released": true,
+        "submitted_at_utc": "2027-01-01T21:07:46.394465+00:00",
+        "status_observed_at_utc": "2027-01-01T21:30:26.164421+00:00",
+        "english_source_zip_sha256": "d3eea9e58d7c0ae87a9dbf27acf12386c5d1f6a16e5cf2f218b5a484c34432cb",
+        "published_at_utc": "2027-01-01T21:28:17.304Z",
+        "official_identifier": "2701.00947",
+        "official_version": "2701.00947v1",
+        "source_tree_sha256": "fd1d984897c814f5a4f11d114256f4fe0cccb61b958a57d911d39ce975e78396"
+      },
+      "hexagon_preprint": "2701.00947v1"
+    },
     {
       "id": "kolakoski-ordered-lifetime-three-colour-conservation",
       "title": "Ordered Lifetime Decompositions and Three-Colour Conservation in the Initialized Kolakoski Sequence",

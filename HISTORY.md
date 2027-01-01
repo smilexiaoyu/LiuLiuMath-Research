@@ -3,6 +3,11 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.86 (2027-01-02 Beijing time)
+
+- Added the officially published English-only Kolakoski joint-height-matching preprint. Publisher source matches the approved TeX; public PDF text matches the accepted preview except publisher stamp. 56 works, 56 published Hexagon preprints.
+- [Joint Height-Constrained Matching and Quantitative Density Obstructions in the Classical Kolakoski Sequence](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00947/) — Hexagon 2701.00947v1, published 2027-01-01T21:28:17.304Z (UTC).
+
 ## Catalog v0.5.85 (2027-01-02 Beijing time)
 
 - Added the officially published English-only Kolakoski ordered-lifetime and three-colour conservation preprint. Publisher source matches the approved TeX; public PDF text matches the accepted preview except publisher stamp. 55 works, 55 published Hexagon preprints.
