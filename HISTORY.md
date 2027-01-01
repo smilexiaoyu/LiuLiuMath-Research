@@ -3,6 +3,12 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.82 (2027-01-02 Beijing time)
+
+- Added two officially published English-only Kolakoski/smooth-word preprints. Publisher sources match the approved TeX; public PDF text matches the accepted preview except publisher stamps. 52 works, 52 published Hexagon preprints.
+- [Simultaneous Cut-Optimal Matchings on Two Scales of the Classical Kolakoski Sequence](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00878/) — Hexagon 2701.00878v1, published 2027-01-01T18:58:05.739Z (UTC).
+- [Sharp Parity-Decimation Thresholds and Linear Repair Bounds for Smooth Binary Words](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00879/) — Hexagon 2701.00879v1, published 2027-01-01T18:58:26.494Z (UTC).
+
 ## Catalog v0.5.81 (2027-01-01 remaining official publications)
 
 - Both remaining manuscripts were observed publicly published on Hexagon. The publisher PDFs match their accepted previews except the publisher identifier stamp and link. The 21 official compilation-input files match the approved English inputs byte for byte. The complete approved author source archives and mathematical evidence remain unchanged. 50 research works, 50 formally published Hexagon preprints. No manuscripts remain under review in the catalog.

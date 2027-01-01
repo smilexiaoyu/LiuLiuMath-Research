@@ -1,7 +1,103 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.81",
+  "catalog_version": "0.5.82",
   "works": [
+    {
+      "id": "smooth-binary-words-parity-decimation-repair",
+      "title": "Sharp Parity-Decimation Thresholds and Linear Repair Bounds for Smooth Binary Words",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Establishes sharp finite thresholds 31 and 37 for stride-two smooth and three-times differentiable factors, and source-length thresholds 39 and 30 for both parity streams. The latter also applies to simultaneous smoothness. Proves linear Levenshtein repair lower bounds for fixed parity sampling, not for parity-changing source edits.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/smooth-binary-words-parity-decimation-repair/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/smooth-binary-words-parity-decimation-repair/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/smooth-binary-words-parity-decimation-repair/",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00879/",
+        "hexagon": "https://hexagonmath.org/2701.00879v1"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "not-started",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "f54fa20028aee6d4a6c3549f33f138b811e28d47051fd55d6d831f93aff2c4ae",
+          "english_source_zip": "65a97af557236645532e968fb0afd5e152e45dbd02e5d64e2a32d524677dab7c"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Hexagon preprint 2701.00879v1; Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started.",
+        "zh": "Hexagon preprint 2701.00879v1; Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started."
+      },
+      "repository_deposit_date": "2027-01-01",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "published",
+        "publicly_released": true,
+        "submitted_at_utc": "2027-01-01T18:37:07.821829+00:00",
+        "status_observed_at_utc": "2027-01-01T19:06:15.824565+00:00",
+        "english_source_zip_sha256": "65a97af557236645532e968fb0afd5e152e45dbd02e5d64e2a32d524677dab7c",
+        "published_at_utc": "2027-01-01T18:58:26.494Z",
+        "official_identifier": "2701.00879",
+        "official_version": "2701.00879v1",
+        "source_tree_sha256": "2eee20b796517bc99c27fa59b5d88921c02df23977827be8a59fc6e15c29f25d"
+      },
+      "hexagon_preprint": "2701.00879v1"
+    },
+    {
+      "id": "kolakoski-simultaneous-cut-optimal-matchings",
+      "title": "Simultaneous Cut-Optimal Matchings on Two Scales of the Classical Kolakoski Sequence",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Determines the pointwise greatest shared-edge profile for two actual signed Kolakoski inventories on each finite even prefix under the stated constraints, and constructs a common infinite pair of individually cut-optimal matchings attaining the universal combined unshared crossing lower bound up to bounded error. This does not prove half-density.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/kolakoski-simultaneous-cut-optimal-matchings/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/kolakoski-simultaneous-cut-optimal-matchings/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/kolakoski-simultaneous-cut-optimal-matchings/",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00878/",
+        "hexagon": "https://hexagonmath.org/2701.00878v1"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "not-started",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "6a85f6513ef75602cf7e269b9fa1ef5ab8822ded0d97123f2593ec55b506b928",
+          "english_source_zip": "5cd1e9330cb455fad16c48a6c7757ebdacbab0a6993871ae14b38bbea41b89fc"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Hexagon preprint 2701.00878v1; Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started.",
+        "zh": "Hexagon preprint 2701.00878v1; Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started."
+      },
+      "repository_deposit_date": "2027-01-01",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "published",
+        "publicly_released": true,
+        "submitted_at_utc": "2027-01-01T18:36:35.479446+00:00",
+        "status_observed_at_utc": "2027-01-01T19:06:13.067458+00:00",
+        "english_source_zip_sha256": "5cd1e9330cb455fad16c48a6c7757ebdacbab0a6993871ae14b38bbea41b89fc",
+        "published_at_utc": "2027-01-01T18:58:05.739Z",
+        "official_identifier": "2701.00878",
+        "official_version": "2701.00878v1",
+        "source_tree_sha256": "c8cd53bc67bd73ee6fec6257595ef0f429146410ad34455734c860439c6bd624"
+      },
+      "hexagon_preprint": "2701.00878v1"
+    },
     {
       "id": "sac-critical-nonvanishing-rational-projection-obstructions",
       "title": "Critical Nonvanishing and Rational Projection Obstructions in Synthetic Arithmetic Cohomology",

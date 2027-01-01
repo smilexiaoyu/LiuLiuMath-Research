@@ -1498,5 +1498,65 @@
     "version": "1",
     "URL": "https://hexagonmath.org/2701.00009v1",
     "language": "en"
+  },
+  {
+    "id": "LiuLiu270100878",
+    "type": "article",
+    "title": "Simultaneous Cut-Optimal Matchings on Two Scales of the Classical Kolakoski Sequence",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          1
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2701.00878v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2701.00878v1",
+    "language": "en"
+  },
+  {
+    "id": "LiuLiu270100879",
+    "type": "article",
+    "title": "Sharp Parity-Decimation Thresholds and Linear Repair Bounds for Smooth Binary Words",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          1
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2701.00879v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2701.00879v1",
+    "language": "en"
   }
 ]
