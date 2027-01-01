@@ -1,7 +1,55 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.82",
+  "catalog_version": "0.5.83",
   "works": [
+    {
+      "id": "kolakoski-positive-eigenlaws-multiscale-energy",
+      "title": "Positive Eigenlaws and Multiscale Energy Inequalities for the Initialized Kolakoski Sequence",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "Characterizes positive eigenvalues of the marked run-expansion count operator on actual prefix empirical laws by the canonical orbit growth interval; every value is realized. Establishes exact descendant-width moments, persistent width-weighted conditional squared bias at least [12500(c−3/2)]² for noncentral eigenvalues, and a separate ancestor-rank Bessel inequality with constant 9917/630<16. The two estimates concern different observables and do not prove half-density.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/kolakoski-positive-eigenlaws-multiscale-energy/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/kolakoski-positive-eigenlaws-multiscale-energy/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/kolakoski-positive-eigenlaws-multiscale-energy/",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00900/",
+        "hexagon": "https://hexagonmath.org/2701.00900v1"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "not-started",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "3acecd4ffaa31949b71b5f7a066412d6812d8ae58bcd5d9ca1ca4dac27da01b5",
+          "english_source_zip": "eb011fee3d1a005a59c83c9233154d13ba139e4d5e278d6d9d2af665112727dc"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Hexagon preprint 2701.00900v1; Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started.",
+        "zh": "Hexagon preprint 2701.00900v1; Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started."
+      },
+      "repository_deposit_date": "2027-01-01",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "published",
+        "publicly_released": true,
+        "submitted_at_utc": "2027-01-01T19:19:55.132343+00:00",
+        "status_observed_at_utc": "2027-01-01T20:02:58.589282+00:00",
+        "english_source_zip_sha256": "eb011fee3d1a005a59c83c9233154d13ba139e4d5e278d6d9d2af665112727dc",
+        "published_at_utc": "2027-01-01T19:38:19.710Z",
+        "official_identifier": "2701.00900",
+        "official_version": "2701.00900v1",
+        "source_tree_sha256": "9c61e5a09c0f92457de297d1565f3756390bf81d892d10943bb075bc96110618"
+      },
+      "hexagon_preprint": "2701.00900v1"
+    },
     {
       "id": "smooth-binary-words-parity-decimation-repair",
       "title": "Sharp Parity-Decimation Thresholds and Linear Repair Bounds for Smooth Binary Words",

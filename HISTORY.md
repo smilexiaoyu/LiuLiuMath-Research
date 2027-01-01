@@ -3,6 +3,11 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.83 (2027-01-02 Beijing time)
+
+- Added the officially published English-only Kolakoski positive-eigenlaws preprint. Publisher source matches the approved TeX; public PDF text matches the accepted preview except publisher stamp. 53 works, 53 published Hexagon preprints.
+- [Positive Eigenlaws and Multiscale Energy Inequalities for the Initialized Kolakoski Sequence](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00900/) — Hexagon 2701.00900v1, published 2027-01-01T19:38:19.710Z (UTC).
+
 ## Catalog v0.5.82 (2027-01-02 Beijing time)
 
 - Added two officially published English-only Kolakoski/smooth-word preprints. Publisher sources match the approved TeX; public PDF text matches the accepted preview except publisher stamps. 52 works, 52 published Hexagon preprints.

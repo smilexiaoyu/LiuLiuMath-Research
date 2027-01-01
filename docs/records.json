@@ -2216,6 +2216,47 @@
         "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/smooth-binary-words-parity-decimation-repair/"
       ],
       "scope_note": "Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started."
+    },
+    {
+      "id": "hexagon:2701.00900v1",
+      "hexagon_id": "2701.00900",
+      "version": 1,
+      "slug": "kolakoski-positive-eigenlaws-multiscale-energy",
+      "citekey": "LiuLiu270100900",
+      "title": "Positive Eigenlaws and Multiscale Energy Inequalities for the Initialized Kolakoski Sequence",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2027-01-01",
+      "published_at": "2027-01-01T19:38:19.710Z",
+      "abstract": "Let $B$ be the prefix-sum map of the classical initialized Kolakoski word. We characterize the positive eigenvalues of the marked run-expansion count operator on the closed convex tail hull of the actual prefix empirical laws. They form precisely the scalar long-window growth interval of the canonical orbit $B^h(2)$, and every value is realized by positive weighted averages along that one orbit. On each such eigenlaw, all literal descendant-width moments and their highest-phase correlations satisfy exact identities. The uniform smooth-word frequency bound then forces any noncentral eigenvalue $c$ to carry a persistent width-weighted conditional squared bias of at least $[12500(c-3/2)]^2$. Independently, alternating ranks of ancestor cells of length label two give a Bessel inequality with explicit constant $9917/630<16$ on every complete ancestor cut, with a quantitative extension to ordinary prefixes and growing heights. These two energy estimates act on different observables. Neither asserts convergence of the letter frequencies.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2701.00900v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2701.00900v1",
+      "pdf_sha256": "6093e646cfff1e992252db5eda0d9add79eb7532b653f8b14cf88de29613aad9",
+      "pdf_bytes": 328758,
+      "pdf_pages": 10,
+      "doi": null,
+      "catalog_claim": "Characterizes positive eigenvalues of the marked run-expansion count operator on actual prefix empirical laws by the canonical orbit growth interval; every value is realized. Establishes exact descendant-width moments, persistent width-weighted conditional squared bias at least [12500(c−3/2)]² for noncentral eigenvalues, and a separate ancestor-rank Bessel inequality with constant 9917/630<16. The two estimates concern different observables and do not prove half-density.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/kolakoski-positive-eigenlaws-multiscale-energy/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/kolakoski-positive-eigenlaws-multiscale-energy/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/kolakoski-positive-eigenlaws-multiscale-energy/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/kolakoski-positive-eigenlaws-multiscale-energy/"
+      ],
+      "scope_note": "Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started."
     }
   ]
 }
