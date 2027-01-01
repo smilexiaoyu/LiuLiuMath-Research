@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.79",
+  "catalog_version": "0.5.80",
   "works": [
     {
       "id": "sac-critical-nonvanishing-rational-projection-obstructions",
@@ -56,7 +56,9 @@
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/roots-of-unity-mixed-characteristic-pole-translations/manuscript.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/roots-of-unity-mixed-characteristic-pole-translations/paper/source.zip",
-        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/roots-of-unity-mixed-characteristic-pole-translations/"
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/roots-of-unity-mixed-characteristic-pole-translations/",
+        "hexagon": "https://hexagonmath.org/2701.00005v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00005/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -71,18 +73,23 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Submitted to Hexagon; under review. Written mathematics independently reviewed; Lean formalization in progress, no native verification claimed.",
-        "zh": "已提交Hexagon；审核中。书面数学已独立审查；Lean形式化进行中，未声称原生验证完成。"
+        "en": "Hexagon preprint 2701.00005v1; Written mathematics independently reviewed; Lean formalization in progress, no native verification claimed.",
+        "zh": "Hexagon 2701.00005v1 已发表。书面数学已独立审查；Lean形式化进行中，未声称原生验证完成。"
       },
       "repository_deposit_date": "2026-12-31",
       "external_submission": {
         "venue": "Hexagon",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2027-01-01T00:01:37.358039+00:00",
-        "status_observed_at_utc": "2027-01-01T00:06:12.848339+00:00",
-        "english_source_zip_sha256": "1cd7dd11f204e6e3fb558734ae0fde289314d92c1e69a2a1759c3333b1e5d726"
-      }
+        "status_observed_at_utc": "2027-01-01T00:17:05.348048+00:00",
+        "english_source_zip_sha256": "1cd7dd11f204e6e3fb558734ae0fde289314d92c1e69a2a1759c3333b1e5d726",
+        "published_at_utc": "2027-01-01T00:14:41.735Z",
+        "official_identifier": "2701.00005",
+        "official_version": "2701.00005v1",
+        "source_tree_sha256": "96b0fb15fc0a966739ff018b1c6058c3079c111ed9b8282b357414d0cf5adc88"
+      },
+      "hexagon_preprint": "2701.00005v1"
     },
     {
       "id": "arithmetic-tensor-geometry-nonic-width21-integral-catalysts",
@@ -138,7 +145,9 @@
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/mahler-variational-principle-integral-laurent-operators/manuscript.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/mahler-variational-principle-integral-laurent-operators/paper/source.zip",
-        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/mahler-variational-principle-integral-laurent-operators/"
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/mahler-variational-principle-integral-laurent-operators/",
+        "hexagon": "https://hexagonmath.org/2701.00004v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00004/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -153,18 +162,23 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Submitted to Hexagon; under review. Written mathematical manuscript, independently reviewed; Lean formalization in progress, no completed formal verification claimed.",
-        "zh": "已提交Hexagon；审核中。书面数学论文已独立审查；Lean形式化进行中，尚未完成原生验证。"
+        "en": "Hexagon preprint 2701.00004v1; Written mathematical manuscript, independently reviewed; Lean formalization in progress, no completed formal verification claimed.",
+        "zh": "Hexagon 2701.00004v1 已发表。书面数学论文已独立审查；Lean形式化进行中，尚未完成原生验证。"
       },
       "repository_deposit_date": "2026-12-31",
       "external_submission": {
         "venue": "Hexagon",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2027-01-01T00:01:07.169336+00:00",
-        "status_observed_at_utc": "2027-01-01T00:06:10.562390+00:00",
-        "english_source_zip_sha256": "7b30a33f6aa9780aa29db8bb934baedd0d7a03a2fb878626578344280bf45511"
-      }
+        "status_observed_at_utc": "2027-01-01T00:17:02.804400+00:00",
+        "english_source_zip_sha256": "7b30a33f6aa9780aa29db8bb934baedd0d7a03a2fb878626578344280bf45511",
+        "published_at_utc": "2027-01-01T00:14:28.433Z",
+        "official_identifier": "2701.00004",
+        "official_version": "2701.00004v1",
+        "source_tree_sha256": "303dacc4d5fe4c9d63c85c99c38f6dec78642ce0740e8aca7f7be62b075bd83c"
+      },
+      "hexagon_preprint": "2701.00004v1"
     },
     {
       "id": "wythoff-composite-path-constants",
@@ -179,7 +193,9 @@
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/wythoff-composite-path-constants/manuscript.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/wythoff-composite-path-constants/paper/source.zip",
-        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/wythoff-composite-path-constants/"
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/wythoff-composite-path-constants/",
+        "hexagon": "https://hexagonmath.org/2701.00002v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00002/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -194,18 +210,23 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Submitted to Hexagon; under review. Written mathematical proof; Lean formalization in progress.",
-        "zh": "已提交Hexagon；审核中。书面数学证明；Lean 形式化正在进行。"
+        "en": "Hexagon preprint 2701.00002v1; Written mathematical proof; Lean formalization in progress.",
+        "zh": "Hexagon 2701.00002v1 已发表。书面数学证明；Lean 形式化正在进行。"
       },
       "repository_deposit_date": "2026-12-31",
       "external_submission": {
         "venue": "Hexagon",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2027-01-01T00:00:10.278616+00:00",
-        "status_observed_at_utc": "2027-01-01T00:06:05.714988+00:00",
-        "english_source_zip_sha256": "923e16993ea73e9054c447063cd113e9aa04bf407d9d5285b52c83fcdbc36abc"
-      }
+        "status_observed_at_utc": "2027-01-01T00:16:58.020100+00:00",
+        "english_source_zip_sha256": "923e16993ea73e9054c447063cd113e9aa04bf407d9d5285b52c83fcdbc36abc",
+        "published_at_utc": "2027-01-01T00:14:35.307Z",
+        "official_identifier": "2701.00002",
+        "official_version": "2701.00002v1",
+        "source_tree_sha256": "eaa20e3e1530937ac64493767f1947628b326e9d80b29ba620d2ab99b4916cb7"
+      },
+      "hexagon_preprint": "2701.00002v1"
     },
     {
       "id": "golden-rotation-first-entrance-smith-normal-forms",
@@ -220,7 +241,9 @@
       "links": {
         "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/golden-rotation-first-entrance-smith-normal-forms/manuscript.pdf",
         "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/golden-rotation-first-entrance-smith-normal-forms/paper/source.zip",
-        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/golden-rotation-first-entrance-smith-normal-forms/"
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/golden-rotation-first-entrance-smith-normal-forms/",
+        "hexagon": "https://hexagonmath.org/2701.00003v1",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00003/"
       },
       "release_materials": {
         "english_pdf": true,
@@ -235,18 +258,23 @@
         "english_only_public_source": true
       },
       "evidence_label": {
-        "en": "Submitted to Hexagon; under review. Written mathematical proof; formalization candidate not machine-verified.",
-        "zh": "已提交Hexagon；审核中。书面数学证明；形式化候选尚未经过机验。"
+        "en": "Hexagon preprint 2701.00003v1; Written mathematical proof; formalization candidate not machine-verified.",
+        "zh": "Hexagon 2701.00003v1 已发表。书面数学证明；形式化候选尚未经过机验。"
       },
       "repository_deposit_date": "2026-12-31",
       "external_submission": {
         "venue": "Hexagon",
-        "status": "under_review",
-        "publicly_released": false,
+        "status": "published",
+        "publicly_released": true,
         "submitted_at_utc": "2027-01-01T00:00:37.027534+00:00",
-        "status_observed_at_utc": "2027-01-01T00:06:08.167682+00:00",
-        "english_source_zip_sha256": "5a05d7f3c442e33e925f07b3b320f6de0796eb7b09fb75dfc0a1499a2e8b53e1"
-      }
+        "status_observed_at_utc": "2027-01-01T00:17:00.468707+00:00",
+        "english_source_zip_sha256": "5a05d7f3c442e33e925f07b3b320f6de0796eb7b09fb75dfc0a1499a2e8b53e1",
+        "published_at_utc": "2027-01-01T00:13:51.808Z",
+        "official_identifier": "2701.00003",
+        "official_version": "2701.00003v1",
+        "source_tree_sha256": "9c8231f603c017315f1f242f82dde1134ded70b2988a957624fa6379a129f7e1"
+      },
+      "hexagon_preprint": "2701.00003v1"
     },
     {
       "id": "optimal-alphabet-diameters-additive-square-free-words",

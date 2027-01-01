@@ -1318,5 +1318,125 @@
     "version": "1",
     "URL": "https://hexagonmath.org/2612.13286v1",
     "language": "en"
+  },
+  {
+    "id": "LiuLiu270100002",
+    "type": "article",
+    "title": "An Explicit Path-Constant Formula for Composite Wythoff Position Maps",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          1
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2701.00002v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2701.00002v1",
+    "language": "en"
+  },
+  {
+    "id": "LiuLiu270100003",
+    "type": "article",
+    "title": "Golden-Rotation First-Entrance Matrices and Their Complete Smith Normal Forms at Fibonacci Scales",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          1
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2701.00003v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2701.00003v1",
+    "language": "en"
+  },
+  {
+    "id": "LiuLiu270100004",
+    "type": "article",
+    "title": "An exact Mahler variational principle for integral Laurent operators",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          1
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2701.00004v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2701.00004v1",
+    "language": "en"
+  },
+  {
+    "id": "LiuLiu270100005",
+    "type": "article",
+    "title": "Roots of Unity on Curves in Mixed Characteristic: Pole Bounds and Polynomial Translations",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          1
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2701.00005v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2701.00005v1",
+    "language": "en"
   }
 ]

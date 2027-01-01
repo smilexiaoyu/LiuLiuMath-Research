@@ -1888,6 +1888,170 @@
         "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/prescribed-torsion-intrinsic-fitting-strata-colored-divisor-addition/"
       ],
       "scope_note": "Written mathematical manuscript; Lean formalization has not started."
+    },
+    {
+      "id": "hexagon:2701.00002v1",
+      "hexagon_id": "2701.00002",
+      "version": 1,
+      "slug": "wythoff-composite-path-constants",
+      "citekey": "LiuLiu270100002",
+      "title": "An Explicit Path-Constant Formula for Composite Wythoff Position Maps",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2027-01-01",
+      "published_at": "2027-01-01T00:14:35.307Z",
+      "abstract": "In the classical affine formula for a composition of Wythoff position maps, a single constant records the order of the factors. Write ℓ_s=1 or 2 according as the sth factor from the left is the lower or upper map, and put r_s=ℓ_1+⋯+ℓ_s. The constant subtracted in the formula is the Fibonacci sum Σ_{ℓ_s=1}F_{r_s−1}. The complementary sum Σ_{ℓ_s=2}F_{r_s} gives the first value minus one. At fixed total weight r, each sum takes every value from 0 to F_{r+1}−1 once. This expository note derives both sums from four floor identities and identifies them with the digit formulas of Dekking and Lang, respectively. As a consequence, one signed sum for the reversed path, taken modulo F_{r+2}, recovers the original constant and path at known weight.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2701.00002v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2701.00002v1",
+      "pdf_sha256": "1edde2f1cb9706e2459e352c3c95388bf5d4baab7930d8f25571d1a4193dc475",
+      "pdf_bytes": 241397,
+      "pdf_pages": 6,
+      "doi": null,
+      "catalog_claim": "An expository note gives an explicit Fibonacci sum for the path constant in the classical affine formula for composite Wythoff position maps, a complementary Zeckendorf rank, and a signed reversal residue that recovers the original path at known weight. It attributes the underlying classical formulas and gap law to their established precursors.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/wythoff-composite-path-constants/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/wythoff-composite-path-constants/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/wythoff-composite-path-constants/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/wythoff-composite-path-constants/"
+      ],
+      "scope_note": "Written mathematical proof; Lean formalization in progress."
+    },
+    {
+      "id": "hexagon:2701.00003v1",
+      "hexagon_id": "2701.00003",
+      "version": 1,
+      "slug": "golden-rotation-first-entrance-smith-normal-forms",
+      "citekey": "LiuLiu270100003",
+      "title": "Golden-Rotation First-Entrance Matrices and Their Complete Smith Normal Forms at Fibonacci Scales",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2027-01-01",
+      "published_at": "2027-01-01T00:13:51.808Z",
+      "abstract": "For the golden ratio φ, the (p, q) entry of our matrix is the least k ≥ 0 with p + km > 0 and ⌊(p + km)φ⌋ ≡ q (mod m), where 0 ≤ p, q < m. We determine its complete Smith normal form for m = F_n. For n ≥ 5 the only possible nonzero factors other than 1 are F_{n−1} F_n and F_{n−1} F_n F_{n+1}. The latter occurs F_{n−5} times, the nullity is 2F_{n−4} − (n mod 2), and the unit multiplicity is 1 + ⌊(F_{n−1}+F_{n+1}+3)/5⌋. After permuting and differencing, each column differs from a common vector in at most three places. Three partitions of the columns yield the exact prime-power exponents. Motivated by Kimberling’s question on the first two Wythoff columns, we also give the support, density and logarithmic counting error for every nonempty finite selection of columns at fixed modulus.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2701.00003v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2701.00003v1",
+      "pdf_sha256": "012e9799133709f94f5f6fce8cd8c055321ff8754b7e66ad1075b4d961049ddb",
+      "pdf_bytes": 287137,
+      "pdf_pages": 12,
+      "doi": null,
+      "catalog_claim": "Determines the complete Smith normal form of golden-ratio first-entrance matrices at Fibonacci scales, including every invariant factor, rank and nullity. Gives the support, density and logarithmic error for every nonempty finite selection of columns at fixed modulus.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/golden-rotation-first-entrance-smith-normal-forms/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/golden-rotation-first-entrance-smith-normal-forms/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/golden-rotation-first-entrance-smith-normal-forms/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/golden-rotation-first-entrance-smith-normal-forms/"
+      ],
+      "scope_note": "Written mathematical proof; formalization candidate not machine-verified."
+    },
+    {
+      "id": "hexagon:2701.00004v1",
+      "hexagon_id": "2701.00004",
+      "version": 1,
+      "slug": "mahler-variational-principle-integral-laurent-operators",
+      "citekey": "LiuLiu270100004",
+      "title": "An exact Mahler variational principle for integral Laurent operators",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2027-01-01",
+      "published_at": "2027-01-01T00:14:28.433Z",
+      "abstract": "Let F be a square matrix over ℤ[t,t⁻¹] with nonzero determinant, acting on the reference lattice of synthetic arithmetic cohomology. We determine the optimal product of residual rank and logarithmic real radius among ordinary rational approximate inverses with an exact denominator-length budget θ. If a is the integer content of det F, the optimum is infinite below log a and equals (m(det F)−θ)₊ at every budget above that threshold. The ranks and denominator lengths are additive totals, without division by the matrix size. The proof constructs integral inverse chains for arbitrary primitive primary polynomials, including nonmonic polynomials and roots on the unit circle. A field-norm bound, extended through the lowest nonzero jet, controls all successive minima of the relevant congruence lattices. Different chain lengths, a fixed-denominator repair, and a matrix repair at the exact primary budget produce matching upper bounds on the actual reference lattice. The identical frontier is also established for classical finite windows, independently of the SAC framework. The resulting frontier depends only on the determinant and satisfies an infimal-convolution identity for products and direct sums.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2701.00004v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2701.00004v1",
+      "pdf_sha256": "548c5e94add9c455ddb94b8c4295019e1fea2133ecd14759bb8793038ad3428d",
+      "pdf_bytes": 274682,
+      "pdf_pages": 21,
+      "doi": null,
+      "catalog_claim": "For a one-variable integral Laurent matrix of nonzero determinant with positive integer content a, the exact integral approximate-inverse frontier is infinite for θ < log a and (m(det F) − θ)₊ for θ ≥ log a. The SAC statement uses the explicitly stated structural inputs; the classical finite-window theorem has an independent proof.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/mahler-variational-principle-integral-laurent-operators/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/mahler-variational-principle-integral-laurent-operators/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/mahler-variational-principle-integral-laurent-operators/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/mahler-variational-principle-integral-laurent-operators/"
+      ],
+      "scope_note": "Written mathematical manuscript, independently reviewed; Lean formalization in progress, no completed formal verification claimed."
+    },
+    {
+      "id": "hexagon:2701.00005v1",
+      "hexagon_id": "2701.00005",
+      "version": 1,
+      "slug": "roots-of-unity-mixed-characteristic-pole-translations",
+      "citekey": "LiuLiu270100005",
+      "title": "Roots of Unity on Curves in Mixed Characteristic: Pole Bounds and Polynomial Translations",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2027-01-01",
+      "published_at": "2027-01-01T00:14:41.735Z",
+      "abstract": "We study functions on a smooth projective curve over Z_p with prescribed poles, value one at a base point and p-th power one. We allow simultaneous multiplicative relations. For fixed disjoint poles the dimension of the j-th integral layer for one function counts special-fibre sections vanishing at the base point after each pole bound is divided by p^j and rounded down. For arbitrary effective horizontal Cartier divisors we identify the dual of the coordinate ring modulo p^n with polynomials killed by p d whose translates satisfy the pole bounds coefficient by coefficient. The comparison is finite and remains valid when sections fail to lift. It recovers the layer algebras, their products and the elementary divisors. The obstruction varies affinely with the last digit of the divisors. On a curve over Z_2 it kills the product of two surviving tangent parameters. We compute the layer for every deformation of this divisor fixed modulo four.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2701.00005v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2701.00005v1",
+      "pdf_sha256": "273e74c6000a43802ef16d08457d24fe81100b667c019510cd397cd0eec82a9c",
+      "pdf_bytes": 363204,
+      "pdf_pages": 21,
+      "doi": null,
+      "catalog_claim": "For fixed disjoint poles, mixed-characteristic integral layer dimensions encode the special-fibre section count at exact rounded pole bounds. A polynomial-translation comparison describes arbitrary horizontal Cartier divisors, including motion, collisions, jumping sections and the surviving products.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/roots-of-unity-mixed-characteristic-pole-translations/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/roots-of-unity-mixed-characteristic-pole-translations/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/roots-of-unity-mixed-characteristic-pole-translations/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/roots-of-unity-mixed-characteristic-pole-translations/"
+      ],
+      "scope_note": "Written mathematics independently reviewed; Lean formalization in progress, no native verification claimed."
     }
   ]
 }

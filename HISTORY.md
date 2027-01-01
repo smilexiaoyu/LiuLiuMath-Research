@@ -3,6 +3,14 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.80 (2027-01-01 four official publications)
+
+- Four of the six submitted manuscripts were observed publicly published on Hexagon. All four publisher PDFs match their accepted previews except the publisher identifier stamp and link. All six official compilation-input hashes match the approved English inputs; five files are actually included in the publisher downloads. The Mahler figure is listed in the publisher source manifest but omitted in its public source archive; the unchanged complete English author archive contains that figure. 50 research works, 48 formally published Hexagon preprints. Two manuscripts remain under review.
+- [An Explicit Path-Constant Formula for Composite Wythoff Position Maps](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00002/) — Hexagon 2701.00002v1, published 2027-01-01T00:14:35.307Z (UTC); 6 pages.
+- [Golden-Rotation First-Entrance Matrices and Their Complete Smith Normal Forms at Fibonacci Scales](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00003/) — Hexagon 2701.00003v1, published 2027-01-01T00:13:51.808Z (UTC); 12 pages.
+- [An exact Mahler variational principle for integral Laurent operators](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00004/) — Hexagon 2701.00004v1, published 2027-01-01T00:14:28.433Z (UTC); 21 pages.
+- [Roots of Unity on Curves in Mixed Characteristic: Pole Bounds and Polynomial Translations](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.00005/) — Hexagon 2701.00005v1, published 2027-01-01T00:14:41.735Z (UTC); 21 pages.
+
 ## Catalog v0.5.79 (2027-01-01 official submission status)
 
 - Six author-approved English manuscripts were submitted once to Hexagon after the UTC calendar boundary. All six were observed under review. No unpublished identifier is exposed and no publication claim is made. The 50 research works and 44 public Hexagon preprints are unchanged; all original manuscripts, English source archives and prior publication records are preserved.
