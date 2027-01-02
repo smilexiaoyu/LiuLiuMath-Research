@@ -1,7 +1,55 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.87",
+  "catalog_version": "0.5.88",
   "works": [
+    {
+      "id": "crg-simultaneous-bounded-pole-marked-integral-quotients",
+      "title": "Simultaneous Bounded-Pole Realization of Marked Integral Quotients on a Single Smooth Proper Curve over Z_p",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "On one fixed smooth proper curve over Z_p for each fixed p and s, realizes all marked ideal cosets and their inclusion maps and nonempty finite joins by normalized pth roots of unity; genus p^s+1 and pole degree at most p^{s+1}+2 are independent of the numbers of labels, outputs and branches. For p=2 and s=1, degree four is sharp among positive-genus curves in the stated model. The sharp ideal-coset Helly number is the central coefficient of (1+z+...+z^{p-1})^n plus one, with the relevant classical algebraic precedents acknowledged. The paper does not establish universal common realization across arbitrary curves or heights.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/crg-simultaneous-bounded-pole-marked-integral-quotients/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/crg-simultaneous-bounded-pole-marked-integral-quotients/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/crg-simultaneous-bounded-pole-marked-integral-quotients/",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.01849/",
+        "hexagon": "https://hexagonmath.org/2701.01849v1"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "not-started",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "b822649719fb2d61896dcc03e20a2f04f1622d179e910d69d6eed5f05ffd9807",
+          "english_source_zip": "c6554f7865f56472e85123af066ec99bc90c39bbcfc437a517e2e4dae27903a8"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Hexagon preprint 2701.01849v1; Published mathematical manuscript. The text is a mix of human-written and AI-generated material. Some parts of the mathematical contribution have been read and understood by a human.",
+        "zh": "Hexagon preprint 2701.01849v1; Published mathematical manuscript. The text is a mix of human-written and AI-generated material. Some parts of the mathematical contribution have been read and understood by a human."
+      },
+      "repository_deposit_date": "2027-01-02",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "published",
+        "publicly_released": true,
+        "submitted_at_utc": "2027-01-02T17:44:14.384317+00:00",
+        "status_observed_at_utc": "2027-01-02T18:01:12.930078+00:00",
+        "english_source_zip_sha256": "c6554f7865f56472e85123af066ec99bc90c39bbcfc437a517e2e4dae27903a8",
+        "published_at_utc": "2027-01-02T17:53:04.932Z",
+        "official_identifier": "2701.01849",
+        "official_version": "2701.01849v1",
+        "source_tree_sha256": "970451182928b9de40a7b8166183c5e59473c732ea3eb1b0de5277df8ac5de59"
+      },
+      "hexagon_preprint": "2701.01849v1"
+    },
     {
       "id": "gln-unbounded-minimal-obstructions-common-linear-recovery",
       "title": "Unbounded Minimal Obstructions to Common Linear Recovery on Short-Circuit-Connected Binary Direction Systems",

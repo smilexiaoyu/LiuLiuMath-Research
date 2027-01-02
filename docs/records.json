@@ -2421,6 +2421,47 @@
         "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/gln-unbounded-minimal-obstructions-common-linear-recovery/"
       ],
       "scope_note": "Published mathematical manuscript. The text is a mix of human-written and AI-generated material. Some parts of the mathematical contribution have been read and understood by a human."
+    },
+    {
+      "id": "hexagon:2701.01849v1",
+      "hexagon_id": "2701.01849",
+      "version": 1,
+      "slug": "crg-simultaneous-bounded-pole-marked-integral-quotients",
+      "citekey": "LiuLiu270101849",
+      "title": "Simultaneous Bounded-Pole Realization of Marked Integral Quotients on a Single Smooth Proper Curve over Z_p",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2027-01-02",
+      "published_at": "2027-01-02T17:53:04.932Z",
+      "abstract": "We construct systems of normalized $p$th roots of unity on a single smooth proper curve over $\\mathbb Z_p$ whose marked quotient algebras realize all translates of Cartesian powers of ideals inside the corresponding power of the maximal ideal of a truncated polynomial ring, together with their inclusions and nonempty finite joins. Individual branches have the same integral algebra and induce the same maps on every torsion layer; their joint algebras with the common marking distinguish the specified ideals and offsets. For fixed $p$ and height $s$, the curve has genus $p^s+1$ and each pole bound has degree at most $p^{s+1}+2$, independently of the numbers of variables, outputs and branches. At $p=2$, $s=1$, degree four is both sufficient on an explicit genus-three curve and necessary on any positive-genus curve in this model. For $n$ basic labels the sharp Helly number for a common witness retaining the full basic algebra is one more than the central coefficient of $(1+z+\\cdots+z^{p-1})^n$. We also recover the marked quotient from finite coefficient-ring tests when its common source is given.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2701.01849v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2701.01849v1",
+      "pdf_sha256": "b822649719fb2d61896dcc03e20a2f04f1622d179e910d69d6eed5f05ffd9807",
+      "pdf_bytes": 305651,
+      "pdf_pages": 10,
+      "doi": null,
+      "catalog_claim": "On one fixed smooth proper curve over Z_p for each fixed p and s, realizes all marked ideal cosets and their inclusion maps and nonempty finite joins by normalized pth roots of unity; genus p^s+1 and pole degree at most p^{s+1}+2 are independent of the numbers of labels, outputs and branches. For p=2 and s=1, degree four is sharp among positive-genus curves in the stated model. The sharp ideal-coset Helly number is the central coefficient of (1+z+...+z^{p-1})^n plus one, with the relevant classical algebraic precedents acknowledged. The paper does not establish universal common realization across arbitrary curves or heights.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/crg-simultaneous-bounded-pole-marked-integral-quotients/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/crg-simultaneous-bounded-pole-marked-integral-quotients/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/crg-simultaneous-bounded-pole-marked-integral-quotients/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/crg-simultaneous-bounded-pole-marked-integral-quotients/"
+      ],
+      "scope_note": "Published mathematical manuscript. The text is a mix of human-written and AI-generated material. Some parts of the mathematical contribution have been read and understood by a human."
     }
   ]
 }

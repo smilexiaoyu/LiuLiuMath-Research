@@ -3,6 +3,11 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.88 (2027-01-03 Beijing time)
+
+- Added the officially published CRG marked integral quotients preprint. Exact public English ten-member source archive and official published PDF mirrored; source files equal the approved English input and PDF text matches the accepted preview except the publisher stamp. 58 works, 58 published Hexagon preprints.
+- [Simultaneous Bounded-Pole Realization of Marked Integral Quotients on a Single Smooth Proper Curve over Z_p](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.01849/) — Hexagon 2701.01849v1, published 2027-01-02T17:53:04.932Z (UTC).
+
 ## Catalog v0.5.87 (2027-01-03 Beijing time)
 
 - Added the officially published GLN unbounded minimal obstructions preprint. Exact public English five-member source archive and official published PDF mirrored; source files equal the approved English input and PDF text matches the accepted preview except the publisher stamp. 57 works, 57 published Hexagon preprints.
