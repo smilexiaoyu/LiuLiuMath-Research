@@ -2380,6 +2380,47 @@
         "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/kolakoski-joint-height-matching-quantitative-density-obstructions/"
       ],
       "scope_note": "Written mathematical results, independently AI-reviewed; no part has been checked and understood by a human. Lean formalization has not been started."
+    },
+    {
+      "id": "hexagon:2701.01755v1",
+      "hexagon_id": "2701.01755",
+      "version": 1,
+      "slug": "gln-unbounded-minimal-obstructions-common-linear-recovery",
+      "citekey": "LiuLiu270101755",
+      "title": "Unbounded Minimal Obstructions to Common Linear Recovery on Short-Circuit-Connected Binary Direction Systems",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2027-01-02",
+      "published_at": "2027-01-02T15:58:53.128Z",
+      "abstract": "For every $r\\ge2$ we construct $r$ bijective labelings of one generating set of nonzero binary vectors. For every nonempty proper subfamily, one set of coefficients recovers the value of an arbitrary real function at the origin from normalized subset averages of depth at most two; the least coefficient norm is $5$. No such depth-two linear formula works for all $r$ labelings. Both rank and number of directions grow only linearly with $r$, and the circuits of sizes three and four already connect the direction set. The construction arranges that each deletion preserves a triangle of labels, whereas each pair of labels has an isolated sum in at least one labeling. For $r\\ge3$, the median of any three deletion formulas, using just twelve readings, nonetheless recovers the target without knowing the labeling, with sharp Lipschitz constant $5$. For $r=2$, even all labeled depth-two readings admit no decoder valid for both markings.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2701.01755v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2701.01755v1",
+      "pdf_sha256": "4ac75bfc8d54dcf8347eed5f828eb247b99da1b245f161be97b32b28b16f354f",
+      "pdf_bytes": 189923,
+      "pdf_pages": 6,
+      "doi": null,
+      "catalog_claim": "For every r ≥ 2, constructs a short-circuit-connected binary direction system with r markings, each nonempty proper subfamily having a common depth-two linear recovery rule of optimal cost 5, while the full family has no such linear rule. For r ≥ 3 a blind nonlinear median decoder uses twelve readings with sharp Lipschitz constant 5; for r = 2 all labeled depth-two readings admit no blind decoder. This is a depth-two construction, not a three-connectivity or all-depth theorem.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/gln-unbounded-minimal-obstructions-common-linear-recovery/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/gln-unbounded-minimal-obstructions-common-linear-recovery/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/gln-unbounded-minimal-obstructions-common-linear-recovery/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/gln-unbounded-minimal-obstructions-common-linear-recovery/"
+      ],
+      "scope_note": "Published mathematical manuscript. The text is a mix of human-written and AI-generated material. Some parts of the mathematical contribution have been read and understood by a human."
     }
   ]
 }

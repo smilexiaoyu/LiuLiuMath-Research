@@ -3,6 +3,11 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.87 (2027-01-03 Beijing time)
+
+- Added the officially published GLN unbounded minimal obstructions preprint. Exact public English five-member source archive and official published PDF mirrored; source files equal the approved English input and PDF text matches the accepted preview except the publisher stamp. 57 works, 57 published Hexagon preprints.
+- [Unbounded Minimal Obstructions to Common Linear Recovery on Short-Circuit-Connected Binary Direction Systems](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.01755/) — Hexagon 2701.01755v1, published 2027-01-02T15:58:53.128Z (UTC).
+
 ## Catalog v0.5.86 (2027-01-02 Beijing time)
 
 - Added the officially published English-only Kolakoski joint-height-matching preprint. Publisher source matches the approved TeX; public PDF text matches the accepted preview except publisher stamp. 56 works, 56 published Hexagon preprints.
