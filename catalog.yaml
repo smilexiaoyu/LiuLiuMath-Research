@@ -1,7 +1,55 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.88",
+  "catalog_version": "0.5.89",
   "works": [
+    {
+      "id": "gln-common-recovery-all-relabelings-rigid-binary-systems",
+      "title": "Common Recovery under All Relabelings: Exact Depth, Threshold Cost, and Rigid Binary Systems",
+      "authors": [
+        "Chunqing Liu",
+        "Chuyu Liu"
+      ],
+      "claim": "For a fixed binary direction set, the full relabeling orbit has finite minimum common linear depth exactly the number of distinct positive character counts if every count is positive; a zero count rules out recovery. The optimal coefficient norm at that threshold has an explicit binomial-basis interpolation formula. At depth at most b, up to b disjoint transpositions already enforce all full-orbit coefficient constraints. A rigid graphic family with three-connected matroids and unbounded graph vertex connectivity exhibits linear-growth common linear depth although each subfamily of any fixed bounded size admits optimal depth-two cost five and the whole transposition family has sharp blind nonlinear Lipschitz constant five. The exponential threshold cost holds for the full relabeling orbit. The exact minimum depth and threshold cost for the transposition subfamily remain open.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/gln-common-recovery-all-relabelings-rigid-binary-systems/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/gln-common-recovery-all-relabelings-rigid-binary-systems/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/gln-common-recovery-all-relabelings-rigid-binary-systems/",
+        "published_paper": "https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.01862/",
+        "hexagon": "https://hexagonmath.org/2701.01862v1"
+      },
+      "release_materials": {
+        "english_pdf": true,
+        "chinese_pdf": false,
+        "english_tex_zip": true,
+        "formalization_status": "not-started",
+        "frozen": true,
+        "sha256": {
+          "english_pdf": "c49a5471946473c5c4016cc31333990de265f0135b6d474fa60dd9cd85364bbd",
+          "english_source_zip": "f91bd75601f765367d7187217a66be42d902b8160f848a15d14c6ce533e72638"
+        },
+        "english_only_public_source": true
+      },
+      "evidence_label": {
+        "en": "Hexagon preprint 2701.01862v1; Published mathematical manuscript. The text is a mix of human-written and AI-generated material. Some parts of the mathematical contribution have been read and understood by a human.",
+        "zh": "Hexagon preprint 2701.01862v1; Published mathematical manuscript. The text is a mix of human-written and AI-generated material. Some parts of the mathematical contribution have been read and understood by a human."
+      },
+      "repository_deposit_date": "2027-01-02",
+      "external_submission": {
+        "venue": "Hexagon",
+        "status": "published",
+        "publicly_released": true,
+        "submitted_at_utc": "2027-01-02T18:08:59.046148+00:00",
+        "status_observed_at_utc": "2027-01-02T18:31:09.282703+00:00",
+        "english_source_zip_sha256": "f91bd75601f765367d7187217a66be42d902b8160f848a15d14c6ce533e72638",
+        "published_at_utc": "2027-01-02T18:23:11.191Z",
+        "official_identifier": "2701.01862",
+        "official_version": "2701.01862v1",
+        "source_tree_sha256": "13acfdc9110780c2045d6fd11614642b6549a2320a6d48fc0c7aac6caee23fd4"
+      },
+      "hexagon_preprint": "2701.01862v1"
+    },
     {
       "id": "crg-simultaneous-bounded-pole-marked-integral-quotients",
       "title": "Simultaneous Bounded-Pole Realization of Marked Integral Quotients on a Single Smooth Proper Curve over Z_p",

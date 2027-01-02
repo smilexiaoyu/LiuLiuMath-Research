@@ -1738,5 +1738,35 @@
     "version": "1",
     "URL": "https://hexagonmath.org/2701.01849v1",
     "language": "en"
+  },
+  {
+    "id": "LiuLiu270101862",
+    "type": "article",
+    "title": "Common Recovery under All Relabelings: Exact Depth, Threshold Cost, and Rigid Binary Systems",
+    "author": [
+      {
+        "given": "Chunqing",
+        "family": "Liu"
+      },
+      {
+        "given": "Chuyu",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          2
+        ]
+      ]
+    },
+    "genre": "Preprint",
+    "archive": "Hexagon",
+    "archive_location": "hexagon:2701.01862v1",
+    "version": "1",
+    "URL": "https://hexagonmath.org/2701.01862v1",
+    "language": "en"
   }
 ]

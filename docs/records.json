@@ -2462,6 +2462,47 @@
         "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/crg-simultaneous-bounded-pole-marked-integral-quotients/"
       ],
       "scope_note": "Published mathematical manuscript. The text is a mix of human-written and AI-generated material. Some parts of the mathematical contribution have been read and understood by a human."
+    },
+    {
+      "id": "hexagon:2701.01862v1",
+      "hexagon_id": "2701.01862",
+      "version": 1,
+      "slug": "gln-common-recovery-all-relabelings-rigid-binary-systems",
+      "citekey": "LiuLiu270101862",
+      "title": "Common Recovery under All Relabelings: Exact Depth, Threshold Cost, and Rigid Binary Systems",
+      "authors": [
+        {
+          "given": "Chunqing",
+          "family": "Liu"
+        },
+        {
+          "given": "Chuyu",
+          "family": "Liu"
+        }
+      ],
+      "publication_date": "2027-01-02",
+      "published_at": "2027-01-02T18:23:11.191Z",
+      "abstract": "A direction measurement averages an unknown real function on a binary vector space along a nonempty word of labeled directions. We ask for one linear formula that recovers its value at the origin without knowing the labeling. Over all relabelings the least word length required is the number of distinct counts of directions on which a character equals one, provided no count is zero. We determine the optimal coefficient norm at this depth by interpolation in the binomial basis. A family obtained using at most b disjoint transpositions imposes exactly the full set of coefficient constraints through depth b. We construct rigid graphic direction sets with three-connected matroids and underlying graphs of unbounded vertex connectivity. For any fixed q≥2, every nonempty subfamily of at most q markings in a suitable transposition family shares a depth-two formula of cost five; the entire family has a blind depth-two decoder of sharp Lipschitz constant five, yet its common linear depth grows linearly in the number of directions. On the same direction set the full relabeling family has exponentially large cost at its exact threshold.",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "record_url": "https://hexagonmath.org/2701.01862v1",
+      "pdf_url": "https://hexagonmath.org/pdf/2701.01862v1",
+      "pdf_sha256": "c49a5471946473c5c4016cc31333990de265f0135b6d474fa60dd9cd85364bbd",
+      "pdf_bytes": 235940,
+      "pdf_pages": 13,
+      "doi": null,
+      "catalog_claim": "For a fixed binary direction set, the full relabeling orbit has finite minimum common linear depth exactly the number of distinct positive character counts if every count is positive; a zero count rules out recovery. The optimal coefficient norm at that threshold has an explicit binomial-basis interpolation formula. At depth at most b, up to b disjoint transpositions already enforce all full-orbit coefficient constraints. A rigid graphic family with three-connected matroids and unbounded graph vertex connectivity exhibits linear-growth common linear depth although each subfamily of any fixed bounded size admits optimal depth-two cost five and the whole transposition family has sharp blind nonlinear Lipschitz constant five. The exponential threshold cost holds for the full relabeling orbit. The exact minimum depth and threshold cost for the transposition subfamily remain open.",
+      "proof_state": "paper-only",
+      "upstream_state": "in-catalog",
+      "evidence_links": {
+        "document": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/docs/research/gln-common-recovery-all-relabelings-rigid-binary-systems/manuscript.pdf",
+        "source": "https://github.com/smilexiaoyu/LiuLiuMath-Research/blob/main/works/gln-common-recovery-all-relabelings-rigid-binary-systems/paper/source.zip",
+        "repository_preprint": "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/gln-common-recovery-all-relabelings-rigid-binary-systems/"
+      },
+      "companion_links": [
+        "https://smilexiaoyu.github.io/LiuLiuMath-Research/research/gln-common-recovery-all-relabelings-rigid-binary-systems/"
+      ],
+      "scope_note": "Published mathematical manuscript. The text is a mix of human-written and AI-generated material. Some parts of the mathematical contribution have been read and understood by a human."
     }
   ]
 }

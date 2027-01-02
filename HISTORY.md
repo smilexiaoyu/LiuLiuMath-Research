@@ -3,6 +3,11 @@
 This history records changes to the catalog, not the discovery or publication
 dates of the linked works. Work-level versions and dates belong to their sources.
 
+## Catalog v0.5.89 (2027-01-03 Beijing time)
+
+- Added the officially published GLN common recovery across all relabelings preprint. Exact public English three-member source archive and official published PDF mirrored; source files equal the approved English input and PDF text matches the accepted preview except the publisher stamp. 59 works, 59 published Hexagon preprints.
+- [Common Recovery under All Relabelings: Exact Depth, Threshold Cost, and Rigid Binary Systems](https://smilexiaoyu.github.io/LiuLiuMath-Research/papers/2701.01862/) — Hexagon 2701.01862v1, published 2027-01-02T18:23:11.191Z (UTC).
+
 ## Catalog v0.5.88 (2027-01-03 Beijing time)
 
 - Added the officially published CRG marked integral quotients preprint. Exact public English ten-member source archive and official published PDF mirrored; source files equal the approved English input and PDF text matches the accepted preview except the publisher stamp. 58 works, 58 published Hexagon preprints.
